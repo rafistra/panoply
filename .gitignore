@@ -14,3 +14,5 @@ rakit/tenang/
 bengkel/**/*.npz
 bengkel/**/*.npy
 *.so
+# acuan rupa dan hasil bandingannya
+.reference/

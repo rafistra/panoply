@@ -9,8 +9,17 @@
     "bangun": "node tools/build.mjs",
     "bangun:mesin": "node tools/build.mjs --mesin",
     "uji": "node tests/pages.mjs",
-    "uji:gerak": "node tests/motion.mjs"
+    "uji:gerak": "node tests/motion.mjs",
+    "acuan": "node tools/reference.mjs",
+    "uji:rupa": "node tests/visual.mjs .reference/situs situs"
   },
-  "dependencies": { "meshoptimizer": "^1.3.0" },
-  "devDependencies": { "playwright": "^1.50.0", "esbuild": "^0.28.2" }
+  "dependencies": {
+    "meshoptimizer": "^1.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.50.0",
+    "pngjs": "^7.0.0"
+  }
 }
