@@ -1,6 +1,6 @@
 // memeriksa perintah bangun. npm run uji:bangun   (sekitar satu menit, karena data disiapkan sungguhan)
 // Data di web/ dipindah sementara, lalu dikembalikan. situs/ ikut dibangun ulang dari kode yang ada
-import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawn,spawnSync} from 'node:child_process';import {createHash} from 'node:crypto';import {AKAR} from '../tools/serve.mjs';import {sidikData} from '../tools/fingerprint.mjs';
+import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawn,spawnSync} from 'node:child_process';import {createHash} from 'node:crypto';import {AKAR} from '../tools/serve.mjs';import {SUMBER,sidikData} from '../tools/fingerprint.mjs';
 const P=f=>path.join(AKAR,f),DATA=['web/public','web/src/generated','web/.stamp'],SISIH=P('.trial/aside'),nama=f=>path.join(SISIH,f.replaceAll('/','_'));let buruk=0;
 const cek=(apa,ok,rinci='')=>{console.log(ok?'baik ':'SALAH',apa,ok?'':rinci);if(!ok)buruk++};
 const sidik=d=>{const h=createHash('sha256');for(const f of fs.readdirSync(P(d),{recursive:true}).sort()){const q=path.join(P(d),f);if(fs.statSync(q).isFile())h.update(f).update(fs.readFileSync(q))}return h.digest('hex')};
@@ -8,6 +8,7 @@ const bangun=(a=[],env={})=>{const r=spawnSync(process.execPath,[P('tools/build.
 const tanpaPython={PATH:'',Path:''};
 if(fs.existsSync(SISIH)){console.error('Ada data tersisih di '+SISIH+' dari uji yang terputus. Kembalikan dulu.');process.exit(2)}
 const awal=sidik('situs'),ada=DATA.filter(f=>fs.existsSync(P(f)));fs.mkdirSync(SISIH,{recursive:true});for(const f of ada)fs.renameSync(P(f),nama(f));
+const tiada=SUMBER.filter(f=>!fs.existsSync(P(f)));cek('semua sumber di fingerprint.mjs ada',!tiada.length,tiada);
 try{
   let r=bangun([],tanpaPython);cek('tanpa data dan tanpa Python: gagal dengan pesan jelas',r.kode!==0&&r.teks.includes('Python 3 tidak ditemukan'),r);cek('situs/ tidak tersentuh saat gagal',sidik('situs')===awal);
   r=bangun();cek('tanpa data: data disiapkan sendiri lalu dibangun',r.kode===0&&DATA.every(f=>fs.existsSync(P(f))),r.teks.slice(-1500));cek('situs/ berisi kode dan data',['index.html','.nojekyll','data/en.json','paket/kirasir/model.json'].every(f=>fs.existsSync(P('situs/'+f))));
