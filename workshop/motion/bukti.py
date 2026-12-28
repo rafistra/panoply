@@ -9,7 +9,7 @@ def _situs():
                 if isinstance(s,dict): A.setdefault(s['url'],s)
             for v in o.values(): cari(v)
         elif isinstance(o,list): [cari(v) for v in o]
-    for f in glob.glob(H+'/../page/data/*.json')+glob.glob(H+'/../page/paket/*/zirah.json'):
+    for f in glob.glob('/home/claude/zirah/page/data/*.json')+glob.glob('/home/claude/zirah/page/paket/*/zirah.json'):
         if not f.endswith('/urai.json'): cari(json.load(open(f)))
     return A
 def terapkan(U):

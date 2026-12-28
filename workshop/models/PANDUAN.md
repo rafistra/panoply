@@ -17,7 +17,7 @@ Skrip dan panduan ini memakai alamat lama. `bash tools/setup-workshop.sh` menyus
 | `bahasa/` | `translations/` |
 | `padat/` | `tools/compress/` |
 
-`page/`, `rakit/`, `gerak/`, dan `gerak/hasil/` adalah folder biasa yang isinya ditautkan satu per satu. Berkas atau folder baru yang dibuat langsung di dalamnya hanya ada di WSL, jadi salin sendiri ke repo, lalu jalankan lagi skripnya. Yang dibuat di subfoldernya langsung masuk repo.
+`page/`, `rakit/`, `gerak/`, dan `gerak/hasil/` adalah folder biasa yang isinya ditautkan satu per satu. Berkas atau folder baru yang dibuat langsung di dalamnya hanya ada di WSL, jadi salin sendiri ke repo, lalu jalankan lagi skripnya: salinan di WSL diganti tautan kalau isinya sudah sama. Yang dibuat di subfoldernya langsung masuk repo.
 
 ## Aturan utama
 1. **Seakurat mungkin.** Riset dulu (WebSearch/WebFetch; koleksi museum, literatur, reenactor serius), tetapkan satu contoh dan tahun, catat ukuran nyata (tinggi, lebar, berat, jumlah lempeng) dan urutan pakai. Bentuk harus bisa dikenali ahli. Apa yang tidak punya bukti ditandai, bukan ditebak diam-diam: `terbukti` (ada benda/gambar sezaman), `ditafsirkan` (sumber berbeda atau tak lengkap), `perkiraan` (diisi pembuat model). Simpan catatan di `bengkel/<id>/catatan.md`. Paling banyak kira-kira 20 panggilan web.

@@ -21,7 +21,7 @@ Diperiksa pada 2026-12-28 di `8f1b4b8`. Percobaan dilakukan di salinan sementara
 | Berkas yang terlibat | 1.180, di 8 folder | Dipindah dengan `git mv`, supaya riwayatnya tersambung |
 | `situs/` dari susunan baru dibanding sekarang | 507 berkas, 0 beda | Cukup dibandingkan per byte, tidak perlu `uji:rupa` |
 | Berkas bengkel yang memakai alamat `/home/claude/` | 179 | Alamat lama dipertahankan lewat tautan |
-| Alamat lama yang masih ditemukan lewat tautan baru | 1.164 dari 1.165. Satu sisanya `en_kirasir.json`, yang sengaja dipindah | Hanya 3 skrip pembuat model yang perlu diubah |
+| Alamat lama yang masih ditemukan lewat tautan baru | 1.164 dari 1.165. Satu sisanya `en_kirasir.json`, yang sengaja dipindah | Hanya 5 skrip pembuat model yang perlu diubah (2 di antaranya baru ketahuan di tinjauan akhir) |
 | `page/bagian/` dan `aset/bagian_asli/` | 83 berkas kembar. Yang kedua punya tambahan `taji-ksatria.json` | Satu salinan saja |
 | `aset/manekin_laki.json` dan `page/data/manekin_laki.json` | Kembar. Bengkel menulis yang kedua, bangunan membaca yang pertama | Pakai yang kedua |
 | Skrip bengkel yang butuh `alat*.mjs` | 23, dan berkas itu tidak ada di repo | Sudah tidak jalan sebelum rencana ini, dan tidak diperbaiki di sini |
@@ -90,14 +90,14 @@ Subfolder `assets/site/` (`paket/`, `data/`, `pose/`, dan seterusnya) tidak dite
 - Menghasilkan: `setup-workshop.sh` menerima `LAMA=<folder>` (pengganti `/home/claude`) dan `TANPA_C=1` (tidak menyusun pustaka C).
 - Menghasilkan: `node tests/workshop.mjs`, keluar 0 bila semua alamat lama masih benar. Di dalamnya ada `PINDAH` (alamat lama yang sengaja hilang) dan `UBAH` (isi yang sengaja berubah). Tugas berikutnya menambah keduanya.
 
-- [ ] **Langkah 1:** Di `tests/build.mjs`, impor `SUMBER` dan tambahkan sebelum blok `try` pertama:
+- [x] **Langkah 1:** Di `tests/build.mjs`, impor `SUMBER` dan tambahkan sebelum blok `try` pertama:
 
 ```js
 const hilang=SUMBER.filter(f=>!fs.existsSync(P(f)));cek('semua sumber di fingerprint.mjs ada',!hilang.length,hilang);
 ```
 
-- [ ] **Langkah 2:** Ekspor `SUMBER`. Ganti sementara `'padat'` menjadi `'padatt'`, lalu jalankan `npm run uji:bangun`. Harapan: `SALAH semua sumber di fingerprint.mjs ada [ 'padatt' ]`. Kembalikan. Harapan: `semua baik`.
-- [ ] **Langkah 3:** Tulis `tests/workshop.mjs`:
+- [x] **Langkah 2:** Ekspor `SUMBER`. Ganti sementara `'padat'` menjadi `'padatt'`, lalu jalankan `npm run uji:bangun`. Harapan: `SALAH semua sumber di fingerprint.mjs ada [ 'padatt' ]`. Kembalikan. Harapan: `semua baik`.
+- [x] **Langkah 3:** Tulis `tests/workshop.mjs`:
   - Ambil daftar berkas dan hash blob dari `git ls-tree -r 8f1b4b8 -- page src bahasa bengkel rakit gerak padat aset`.
   - Buat folder sementara di dalam WSL (`wsl.exe`; di Linux langsung `bash`), jalankan `setup-workshop.sh` dua kali dengan `LAMA` dan `TANPA_C=1`, lalu hapus folder itu di akhir.
   - Tiap berkas dicari di `$LAMA/zirah/<alamat lama>`. `aset/bagian_asli/` dicari di `$LAMA/bagian_asli/`, dan `aset/gambar/` di `$LAMA/pb/u/`. Isi `aset/` lainnya dilewati, karena tidak pernah ditautkan.
@@ -111,10 +111,10 @@ cek('alamat lama masih ada',hilang.every(f=>PINDAH.includes(f)),hilang);
 cek('isinya sama',beda.every(f=>UBAH.includes(f)),beda);
 ```
 
-- [ ] **Langkah 4:** Jalankan. Harapan: gagal, karena skrip lama tidak mengenal `LAMA`.
-- [ ] **Langkah 5:** Tulis ulang `setup-workshop.sh` dengan fungsi `taut` dan `isi` seperti di Tugas 4, tetapi masih menunjuk ke folder sekarang. Baris pembersih "bekas pemasangan lama" belum ditulis, karena pada tahap ini `page`, `rakit`, dan `gerak` masih satu tautan utuh.
-- [ ] **Langkah 6:** Jalankan `node tests/workshop.mjs`. Harapan: 1.165 diperiksa, 0 hilang, 0 beda.
-- [ ] **Langkah 7:** Commit: `test: guard build sources and workshop paths`
+- [x] **Langkah 4:** Jalankan. Harapan: gagal, karena skrip lama tidak mengenal `LAMA`.
+- [x] **Langkah 5:** Tulis ulang `setup-workshop.sh` dengan fungsi `taut` dan `isi` seperti di Tugas 4, tetapi masih menunjuk ke folder sekarang. Baris pembersih "bekas pemasangan lama" belum ditulis, karena pada tahap ini `page`, `rakit`, dan `gerak` masih satu tautan utuh.
+- [x] **Langkah 6:** Jalankan `node tests/workshop.mjs`. Harapan: 1.165 diperiksa, 0 hilang, 0 beda.
+- [x] **Langkah 7:** Commit: `test: guard build sources and workshop paths`
 
 ---
 
@@ -128,21 +128,21 @@ cek('isinya sama',beda.every(f=>UBAH.includes(f)),beda);
 - Memakai: `node tests/workshop.mjs` dari Tugas 1.
 - Menghasilkan: `aset/bagian_asli/` sebagai satu-satunya tempat bentuk bagian, dan `page/data/manekin_laki.json` sebagai satu-satunya resep manekin ksatria.
 
-- [ ] **Langkah 1:** Pastikan keduanya masih kembar. `diff -rq page/bagian aset/bagian_asli` hanya boleh menyebut `taji-ksatria.json`, dan `cmp aset/manekin_laki.json page/data/manekin_laki.json` harus diam. Kalau tidak, berhenti dan tanyakan pemilik versi mana yang benar.
-- [ ] **Langkah 2:** `git rm -r page/bagian aset/manekin_laki.json`. Jalankan `node tests/workshop.mjs`. Harapan: gagal, 83 alamat `page/bagian/` hilang.
-- [ ] **Langkah 3:** Di `setup-workshop.sh`, `page` menjadi folder berisi tautan (`isi`), ditambah `page/bagian` → `aset/bagian_asli`. Tambahkan juga baris pembersih untuk `page`.
-- [ ] **Langkah 4:** Di `prepare_data.py`, `taji()` membaca `page/data/manekin_laki.json`.
-- [ ] **Langkah 5:** Di `pustaka.py`, lindungi bagian yang dipasang oleh bangunan:
+- [x] **Langkah 1:** Pastikan keduanya masih kembar. `diff -rq page/bagian aset/bagian_asli` hanya boleh menyebut `taji-ksatria.json`, dan `cmp aset/manekin_laki.json page/data/manekin_laki.json` harus diam. Kalau tidak, berhenti dan tanyakan pemilik versi mana yang benar.
+- [x] **Langkah 2:** `git rm -r page/bagian aset/manekin_laki.json`. Jalankan `node tests/workshop.mjs`. Harapan: gagal, 83 alamat `page/bagian/` hilang.
+- [x] **Langkah 3:** Di `setup-workshop.sh`, `page` menjadi folder berisi tautan (`isi`), ditambah `page/bagian` → `aset/bagian_asli`. Tambahkan juga baris pembersih untuk `page`.
+- [x] **Langkah 4:** Di `prepare_data.py`, `taji()` membaca `page/data/manekin_laki.json`.
+- [x] **Langkah 5:** Di `pustaka.py`, lindungi bagian yang dipasang oleh bangunan:
 
 ```python
 TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi tidak ada di resep mana pun
 ```
 
   Pada perintah `bersih`, syarat `n!='rangka' and not P[n]` menjadi `n not in TETAP and not P[n]`. Periksa tanpa menjalankan `bersih`: bagian yang tidak dipakai resep harus tepat `rangka` dan `taji-ksatria`.
-- [ ] **Langkah 6:** Tambahkan `bengkel/pustaka.py` ke `UBAH`. Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
-- [ ] **Langkah 7:** Jalankan `npm run bangun`, lalu `git status --porcelain situs`. Harapan: kosong.
-- [ ] **Langkah 8:** Sesuaikan README (baris `page/` dan `aset/`) dan `bengkel/PANDUAN.md` (bagian "Pustaka bagian").
-- [ ] **Langkah 9:** Commit: `refactor: keep a single copy of shared model parts`
+- [x] **Langkah 6:** Tambahkan `bengkel/pustaka.py` ke `UBAH`. Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
+- [x] **Langkah 7:** Jalankan `npm run bangun`, lalu `git status --porcelain situs`. Harapan: kosong.
+- [x] **Langkah 8:** Sesuaikan README (baris `page/` dan `aset/`) dan `bengkel/PANDUAN.md` (bagian "Pustaka bagian").
+- [x] **Langkah 9:** Commit: `refactor: keep a single copy of shared model parts`
 
 ---
 
@@ -156,7 +156,7 @@ TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi ti
 - Memakai: folder tanpa kembaran dari Tugas 2.
 - Menghasilkan: `SUMBER=['assets','translations','tools/compress','web/src/data/armours.json','tools/prepare_data.py']`
 
-- [ ] **Langkah 1:** Pindahkan dengan `git mv`. Lepaskan dulu isinya, baru induknya:
+- [x] **Langkah 1:** Pindahkan dengan `git mv`. Lepaskan dulu isinya, baru induknya:
 
 | Dari | Ke |
 |---|---|
@@ -171,20 +171,20 @@ TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi ti
 | `padat` | `tools/compress` |
 
   `aset/` dan `src/` harus kosong setelahnya. Kalau tidak, lihat isinya dulu sebelum menghapus.
-- [ ] **Langkah 2:** Jalankan `npm run uji:bangun`. Harapan: gagal, sumber di `fingerprint.mjs` tidak ada.
-- [ ] **Langkah 3:** Ganti alamat di `prepare_data.py`, `dictionary.py`, dan `kumpul.py` menurut tabel, dan `SUMBER` seperti di atas. Di `dasar()`, `'index.html'` dan `'lib'` dikeluarkan dari daftar abai karena sudah tidak ada di sana. `'banding.json'` tetap. Di `tests/build.mjs`, folder contoh `page` menjadi `assets/site` (buat dengan `{recursive:true}`).
-- [ ] **Langkah 4:** Di `kemas19.py` baris 4, `os.makedirs(H19)` menjadi `os.makedirs(H19,exist_ok=True)`. Di `bengkel/kirasir/data.py` baris 106, `bengkel/kirasir/en_kirasir.json` menjadi `bahasa/en_kirasir.json`.
-- [ ] **Langkah 5:** Di `setup-workshop.sh`, `rakit`, `gerak`, dan `gerak/hasil` menjadi folder berisi tautan, dengan `hasil19` dan `situs` menunjuk ke `assets/`. Arahkan juga `page`, `page/bagian`, `page/lib`, `src/buku`, `bahasa`, `padat`, `bagian_asli`, dan `pb/u` ke tempat barunya. Pembersih sekarang mencakup `page src rakit gerak`.
-- [ ] **Langkah 6:** Di `tests/workshop.mjs`:
+- [x] **Langkah 2:** Jalankan `npm run uji:bangun`. Harapan: gagal, sumber di `fingerprint.mjs` tidak ada.
+- [x] **Langkah 3:** Ganti alamat di `prepare_data.py`, `dictionary.py`, dan `kumpul.py` menurut tabel, dan `SUMBER` seperti di atas. Di `dasar()`, `'index.html'` dan `'lib'` dikeluarkan dari daftar abai karena sudah tidak ada di sana. `'banding.json'` tetap. Di `tests/build.mjs`, folder contoh `page` menjadi `assets/site` (buat dengan `{recursive:true}`).
+- [x] **Langkah 4:** Di `kemas19.py` baris 4, `os.makedirs(H19)` menjadi `os.makedirs(H19,exist_ok=True)`. Di `bengkel/kirasir/data.py` baris 106, `bengkel/kirasir/en_kirasir.json` menjadi `bahasa/en_kirasir.json`.
+- [x] **Langkah 5:** Di `setup-workshop.sh`, `rakit`, `gerak`, dan `gerak/hasil` menjadi folder berisi tautan, dengan `hasil19` dan `situs` menunjuk ke `assets/`. Arahkan juga `page`, `page/bagian`, `page/lib`, `src/buku`, `bahasa`, `padat`, `bagian_asli`, dan `pb/u` ke tempat barunya. Pembersih sekarang mencakup `page src rakit gerak`.
+- [x] **Langkah 6:** Di `tests/workshop.mjs`:
   - `PINDAH`: `bengkel/kirasir/en_kirasir.json`.
   - `UBAH`: `bahasa/dictionary.py`, `bahasa/kumpul.py`, `rakit/kemas19.py`, `bengkel/kirasir/data.py`.
   - Sebelum skrip tautan jalan, buat tautan putus bernama `page`, `src`, `rakit`, `gerak`, dan `bengkel` di `$LAMA/zirah/`, sebagai tiruan pemasangan lama.
   - Tambahkan uji bahwa berkas yang ditulis lewat `$LAMA/zirah/rakit/hasil19/` muncul di `assets/assembly/`. Hapus lagi berkas ujinya.
-- [ ] **Langkah 7:** Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
-- [ ] **Langkah 8:** Di `.gitignore`, `gerak/hasil/situs/*0.json` menjadi `assets/motion/*0.json`, dan pengecualiannya menjadi `!assets/motion/z_hospitaller1250.json`. Periksa dengan `git check-ignore`: `assets/motion/z_templar0.json` diabaikan, `assets/motion/z_hospitaller1250.json` tidak.
-- [ ] **Langkah 9:** Jalankan `npm run uji:bangun`, lalu `npm run bangun` dan `git status --porcelain situs`. Harapan: `semua baik`, dan kosong.
-- [ ] **Langkah 10:** Sesuaikan dokumen: tabel folder dan `page/paket/` di README, alamat data zirah di CLAUDE.md, dan alamat di ASET.md yang pindah di tugas ini.
-- [ ] **Langkah 11:** Commit: `refactor: group build inputs under assets`
+- [x] **Langkah 7:** Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
+- [x] **Langkah 8:** Di `.gitignore`, `gerak/hasil/situs/*0.json` menjadi `assets/motion/*0.json`, dan pengecualiannya menjadi `!assets/motion/z_hospitaller1250.json`. Periksa dengan `git check-ignore`: `assets/motion/z_templar0.json` diabaikan, `assets/motion/z_hospitaller1250.json` tidak.
+- [x] **Langkah 9:** Jalankan `npm run uji:bangun`, lalu `npm run bangun` dan `git status --porcelain situs`. Harapan: `semua baik`, dan kosong.
+- [x] **Langkah 10:** Sesuaikan dokumen: tabel folder dan `page/paket/` di README, alamat data zirah di CLAUDE.md, dan alamat di ASET.md yang pindah di tugas ini.
+- [x] **Langkah 11:** Commit: `refactor: group build inputs under assets`
 
 ---
 
@@ -198,9 +198,9 @@ TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi ti
 **Antarmuka:**
 - Memakai: semua hasil tugas sebelumnya. `prepare_data.py` dan `fingerprint.mjs` tidak berubah di tugas ini. Itulah bukti bahwa bangunan tidak bergantung pada bengkel.
 
-- [ ] **Langkah 1:** Pindahkan ketiganya dengan `git mv`. Berkas yang diabaikan Git, seperti `bengkel/kuda/libtutup.so`, harus ikut pindah.
-- [ ] **Langkah 2:** Jalankan `node tests/workshop.mjs`. Harapan: gagal, `tidak ada: ...` untuk folder yang sudah pindah.
-- [ ] **Langkah 3:** Isi akhir `tools/setup-workshop.sh`. Skrip ini sudah dicoba di WSL, dijalankan dua kali dan di atas tautan putus. Bagian `gcc` belum dicoba, karena `gcc` tidak terpasang di sana:
+- [x] **Langkah 1:** Pindahkan ketiganya dengan `git mv`. Berkas yang diabaikan Git, seperti `bengkel/kuda/libtutup.so`, harus ikut pindah.
+- [x] **Langkah 2:** Jalankan `node tests/workshop.mjs`. Harapan: gagal, `tidak ada: ...` untuk folder yang sudah pindah.
+- [x] **Langkah 3:** Tulis `tools/setup-workshop.sh` seperti di bawah. Tinjauan akhir menambah beberapa penanganan, jadi versi yang berlaku adalah berkasnya sendiri. Skrip ini sudah dicoba di WSL, dijalankan dua kali dan di atas tautan putus. Bagian `gcc` belum dicoba, karena `gcc` tidak terpasang di sana:
 
 ```bash
 #!/bin/bash
@@ -226,29 +226,29 @@ taut "$A/workshop/models/helm" "$L/helm"; taut "$A/situs" "$L/uji_b"; taut "$A/s
 echo "siap. Paket Python: numpy scipy trimesh opencv-python-headless Pillow numba"
 ```
 
-- [ ] **Langkah 4:** Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
-- [ ] **Langkah 5:** Pindahkan pola `.gitignore` yang tersisa ke `workshop/motion/`, `workshop/assembly/`, dan `workshop/models/**`. Periksa `workshop/models/kuda/x.npy` dan `workshop/motion/sim_x.pkl` dengan `git check-ignore`. Harapan: keduanya diabaikan.
-- [ ] **Langkah 6:** Sesuaikan dokumen:
+- [x] **Langkah 4:** Jalankan `node tests/workshop.mjs`. Harapan: `semua baik`.
+- [x] **Langkah 5:** Pindahkan pola `.gitignore` yang tersisa ke `workshop/motion/`, `workshop/assembly/`, dan `workshop/models/**`. Periksa `workshop/models/kuda/x.npy` dan `workshop/motion/sim_x.pkl` dengan `git check-ignore`. Harapan: keduanya diabaikan.
+- [x] **Langkah 6:** Sesuaikan dokumen:
   - README dan ASET.md: alamat baru.
   - CLAUDE.md: ganti "Folder lama tidak perlu diganti namanya" dengan aturan pemisah `assets/` dan `workshop/`, dan sebutkan bahwa nama subfolder `assets/site/` adalah alamat di situs.
   - PANDUAN.md: di bagian atas, jelaskan bahwa alamat di dalamnya adalah alamat lama buatan `setup-workshop.sh`, disertai tabel padanannya.
   - PANDUAN.md: berkas baru yang dibuat langsung di `/home/claude/zirah/rakit/`, `gerak/`, atau `page/` hanya ada di WSL, jadi harus disalin ke repo. Berkas di dalam subfoldernya langsung masuk repo.
-- [ ] **Langkah 7:** Pastikan tidak ada alamat lama yang tertinggal. Harapan: tidak ada hasil.
+- [x] **Langkah 7:** Pastikan tidak ada alamat lama yang tertinggal. Harapan: tidak ada hasil.
 
 ```bash
 git grep -nE "(^|[^a-zA-Z/_.-])(page|aset|bahasa|padat|src/buku|bengkel)/" -- tools tests translations README.md CLAUDE.md ASET.md .gitignore
 ```
 
-- [ ] **Langkah 8:** Jalankan `npm run bangun`, lalu `git status --porcelain situs`. Harapan: kosong. Setelah itu `npm run uji:bangun`, `npm run uji:modul`, `npm run uji`, dan `npm run uji:gerak`. Harapan: semua lolos.
-- [ ] **Langkah 9:** Hapus `tests/workshop.mjs`. Uji itu membandingkan dengan `8f1b4b8`, jadi akan gagal begitu ada model yang diubah.
-- [ ] **Langkah 10:** Commit: `refactor: group model sources under workshop`
+- [x] **Langkah 8:** Jalankan `npm run bangun`, lalu `git status --porcelain situs`. Harapan: kosong. Setelah itu `npm run uji:bangun`, `npm run uji:modul`, `npm run uji`, dan `npm run uji:gerak`. Harapan: semua lolos.
+- [x] **Langkah 9:** Hapus `tests/workshop.mjs`. Uji itu membandingkan dengan `8f1b4b8`, jadi akan gagal begitu ada model yang diubah.
+- [x] **Langkah 10:** Commit: `refactor: group model sources under workshop`
 
 ---
 
 ## Yang tidak dibuktikan rencana ini
 
-Uji tautan memastikan tiap skrip bengkel menemukan berkas yang sama di alamat lama. Skripnya sendiri tidak dijalankan, karena paket Python-nya belum terpasang di WSL dan sebagian bahannya memang tidak ada di repo.
+Uji tautan memastikan tiap skrip bengkel menemukan berkas yang sama di alamat lama. Dari skrip itu hanya `urai.py` yang dijalankan. Lainnya tidak, karena paket Python-nya belum terpasang di WSL dan sebagian bahannya memang tidak ada di repo.
 
 ## Cara mundur
 
-Setiap tugas adalah satu commit di `refactor/folder-layout` dan bisa menjadi titik berhenti. Batalkan dari yang terakhir dengan `git revert`. `main` tidak berubah sampai pemilik menyetujui penggabungan.
+Setiap tugas adalah satu commit di `refactor/folder-layout` dan bisa menjadi titik berhenti. Batalkan dari yang terakhir dengan `git revert`. `main` tidak berubah sampai pemilik menyetujui penggabungan. Kalau `setup-workshop.sh` yang baru sudah pernah dijalankan, hapus dulu `page`, `src`, `rakit`, dan `gerak` di `/home/claude/zirah/` sebelum memakai skrip yang lama. Isinya hanya tautan, kecuali berkas baru yang belum disalin ke repo.
