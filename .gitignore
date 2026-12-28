@@ -18,5 +18,6 @@ bengkel/**/*.npy
 .reference/
 # disiapkan ulang oleh skrip bangun
 web/public/
+web/.new/
 web/src/generated/
 .trial/

@@ -1,0 +1,6 @@
+// membandingkan data dua folder situs: himpunan berkas dan isinya harus sama. node tests/data.mjs <acuan> <baru>
+import fs from 'node:fs';import path from 'node:path';import {isDeepStrictEqual} from 'node:util';
+const F=process.argv.slice(2);if(F.length!==2||!fs.existsSync(F[0])){console.error('PAKAI: node tests/data.mjs <acuan> <baru>');process.exit(2)}
+const kode=f=>!f.includes('/')&&/\.(html|js|css)$/.test(f)||f.startsWith('lib/'),daftar=d=>new Set(!fs.existsSync(d)?[]:fs.readdirSync(d,{recursive:true,withFileTypes:true}).filter(e=>e.isFile()).map(e=>path.relative(d,path.join(e.parentPath,e.name)).replaceAll('\\','/')).filter(f=>!kode(f)));
+const [a,b]=F.map(daftar),hilang=[...a].filter(f=>!b.has(f)),lebih=[...b].filter(f=>!a.has(f)),beda=[...a].filter(f=>{if(!b.has(f))return false;const [x,y]=F.map(d=>fs.readFileSync(path.join(d,f)));return !x.equals(y)&&!(f==='data/en.json'&&isDeepStrictEqual(JSON.parse(x),JSON.parse(y)))});   // urutan kunci kamus boleh berbeda
+for(const [n,L] of [['hilang',hilang],['lebih',lebih],['isinya beda',beda]])if(L.length)console.log(n,L.length,L.slice(0,12));console.log(`${a.size} berkas acuan, ${hilang.length+lebih.length+beda.length} masalah`);process.exit(hilang.length+lebih.length+beda.length?1:0);

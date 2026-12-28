@@ -24,10 +24,10 @@ def c(o,ok,k=''):
         else: LAIN[o].add(k)
 fs=[f for f in ['page/data/situs.json','page/data/ksatria-1310.json','page/data/samurai-1300.json','page/data/mamluk-1300.json','src/paket.json','page/data/inventaris.json']+sorted(glob.glob('page/paket/*/zirah.json'))+['page/data/urai.json']]
 for f in fs:
-    try: c(json.load(open(f)),False)
+    try: c(json.load(open(f,encoding='utf-8')),False)
     except FileNotFoundError: print('tidak ada',f)
 L=[(s,k) for s,k in T.items()]
 if __name__=='__main__':
-    json.dump([s for s,_ in L],open('bahasa/id.json','w'),ensure_ascii=False)
+    json.dump([s for s,_ in L],open('bahasa/id.json','w',encoding='utf-8',newline='\n'),ensure_ascii=False)
     print(len(L),sum(len(s) for s,_ in L)); print('bertabrakan:',[(s,T[s],LAIN[s]) for s in T if s in LAIN])
     print(collections.Counter(k for _,k in L))
