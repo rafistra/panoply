@@ -1,0 +1,8 @@
+process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat.mjs');const err=[];const p=await buka(390,844,{bahasa:'en'});p.on('pageerror',e=>err.push(e.message));p.on('console',m=>m.type()==='error'&&err.push(m.text().slice(0,300)));
+const T=()=>p.evaluate(()=>self.__p.st().t.toFixed(2)+' '+document.getElementById('no').textContent+' ['+[...document.querySelectorAll('#tbb button')].map(b=>b.textContent)+']'),K=x=>p.evaluate(x=>[...document.querySelectorAll('#tbb button,#why')].find(b=>(x==='Next'?b.textContent.startsWith(x):b.textContent===x)).click(),x);
+for(const id of ['templar','samurai','milan']){await p.ke('gerak/'+id);await p.siap();await K('Play');const L=[];for(let i=0;i<9;i++){await p.waitForTimeout(700);L.push(await T())}console.log(id,L.join('\n   '))}
+await K('Next');await p.waitForTimeout(5000);console.log('lanjut',await T());
+await K('Play');await p.waitForTimeout(900);await K('Stop');console.log('berhenti',await T());
+await p.evaluate(()=>self.__p.setT(2));await p.evaluate(()=>document.querySelector('#m_bhs').click());await p.waitForTimeout(2500);console.log('bahasa',await T());
+await p.evaluate(()=>[...document.querySelectorAll('#tbb button')][0].click());await p.waitForTimeout(900);await p.evaluate(()=>self.__p.pergi('peta'));await p.waitForTimeout(500);await p.evaluate(()=>self.__p.pergi('zirah/milan'));await p.siap();await p.waitForTimeout(800);console.log('tinggalkan',await T(),await p.evaluate(()=>document.body.dataset.mode));
+await p.ke('gerak/mongol');await p.waitForTimeout(300);console.log('rute salah ->',await p.evaluate(()=>location.hash+' '+self.__p.st().rute));console.log('galat',err);await tutup();

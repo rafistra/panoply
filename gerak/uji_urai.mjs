@@ -1,0 +1,5 @@
+process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat.mjs');import fs from 'fs';import {execFileSync} from 'child_process';
+const A=JSON.parse(fs.readFileSync('page/data/inventaris.json')).alat.filter(a=>a.jala!=='helm'),mau=process.argv.slice(2);let p=await buka(300,650);let n=0,S=[],besar=0;
+for(const a of A){if(mau.length&&!mau.includes(a.zirah))continue;const t0=Date.now();await p.evaluate(r=>self.__p.pergi(r),'urai/'+a.id);await p.waitForTimeout(60);try{await p.siap()}catch(e){console.log('GAGAL',a.id);continue}
+ const r=await p.evaluate(()=>{const b=self.__p.benda();return b&&{n:b.n,l:b.lewat,h:b.hilang}});if(!r||r.l.length||r.h.length)console.log(a.id,JSON.stringify(r));besar=Math.max(besar,Date.now()-t0);await p.waitForTimeout(120);const f=`/tmp/uu_${n++}.jpg`;await p.screenshot({path:f,type:'jpeg',quality:80,clip:{x:0,y:50,width:300,height:310}});S.push([f,a.id])}
+await tutup();console.log(n,'benda, terlama ms',besar);fs.writeFileSync('/tmp/uu.json',JSON.stringify(S));

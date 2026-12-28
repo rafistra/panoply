@@ -1,0 +1,220 @@
+{
+ "topik": [
+  {
+   "id": "semua",
+   "nama": "Semua",
+   "kotak": [
+    -1.72,
+    0.83,
+    0.5
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 13,
+    "samurai": 11,
+    "mamluk": 11
+   },
+   "isi": {
+    "ksatria": "Lapisan lentur yang membungkus hampir seluruh tubuh, dari telapak kaki sampai wajah.",
+    "samurai": "Pelat bersisik yang menggantung di badan, terbuka di wajah dan sela kaki.",
+    "mamluk": "Lempeng berjajar di badan, bahu, dan paha. Tulang kering dan sebagian wajah tetap terbuka."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Dua prajurit berkuda yang sezaman",
+     "Ksatria menerjang dengan tombak lalu bertarung jarak dekat. Samurai masa ini terutama memanah dari atas kuda."
+    ],
+    "ksatria-mamluk": [
+     "Dua lawan di Tanah Suci",
+     "Ksatria mengandalkan serbuan tombak yang rapat. Mamluk dilatih memanah dari atas kuda lalu beralih ke tombak atau pedang, jadi zirahnya harus memberi ruang bergerak."
+    ],
+    "samurai-mamluk": [
+     "Dua pemanah berkuda",
+     "Sama-sama memanah dari atas kuda. Samurai memindahkan perisainya ke bahu, sedangkan Mamluk tetap membawa perisai untuk pertarungan jarak dekat."
+    ]
+   }
+  },
+  {
+   "id": "helm",
+   "nama": "Helm",
+   "kotak": [
+    -0.27,
+    0.37,
+    0.3
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 10,
+    "samurai": 10,
+    "mamluk": 9
+   },
+   "isi": {
+    "ksatria": "Seluruh wajah tertutup. Di model ini celah matanya hanya 13 mm.",
+    "samurai": "Wajah terbuka. Pelindung lehernya lima baris, ujung depannya terlipat keluar.",
+    "mamluk": "Wajah terbuka, dengan pelindung hidung yang bisa digeser. Tirai rantai menutup pipi dan leher."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Wajah tertutup atau terbuka?",
+     "Tombak datang lurus ke wajah. Pemanah harus melihat sasaran dan menarik tali busur sampai ke samping kepala."
+    ],
+    "ksatria-mamluk": [
+     "Wajah tertutup atau terbuka?",
+     "Helm tertutup melindungi dari tombak yang datang lurus, tetapi menyempitkan pandangan. Pemanah berkuda perlu melihat ke segala arah."
+    ],
+    "samurai-mamluk": [
+     "Pelindung leher dari sisik atau rantai?",
+     "Keduanya membiarkan mata terbuka untuk membidik. Baris bersisik melebar seperti atap, sedangkan rantai jatuh mengikuti leher dan lebih ringkas."
+    ]
+   }
+  },
+  {
+   "id": "badan",
+   "nama": "Badan",
+   "kotak": [
+    -1.08,
+    0.16,
+    0.44
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 4,
+    "samurai": 6,
+    "mamluk": 5
+   },
+   "isi": {
+    "ksatria": "Cincin besi saling mengait di atas jaket berisi. Bajunya saja sekitar 13,5 kg.",
+    "samurai": "Sisik kulit dan besi dianyam tali. Contoh di museum Met 17,3 kg bersama helmnya.",
+    "mamluk": "Lempeng kecil diikat tali sutra, dipakai di atas mantel berisi dan baju rantai."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Cincin besi atau sisik beranyam?",
+     "Rantai mengikuti gerak tubuh, bebannya di bahu dan sabuk. Zirah kotak bertumpu di pelana, dan ruang kosongnya memberi jarak kalau panah tembus."
+    ],
+    "ksatria-mamluk": [
+     "Rantai saja atau ditambah lempeng?",
+     "Rantai menahan tebasan, tetapi benturannya masih terasa. Lempeng di atasnya menyebarkan pukulan, dengan imbalan beban dan lapisan yang lebih banyak."
+    ],
+    "samurai-mamluk": [
+     "Sama-sama keping yang diikat tali",
+     "Caranya serupa, tetapi bentuknya berbeda. Zirah samurai berupa kotak yang bertumpu di pelana, sedangkan jawshan mengikuti badan dan ditahan sabuk."
+    ]
+   }
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai",
+   "kotak": [
+    -1.05,
+    0.2,
+    0.5
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 13,
+    "samurai": 7,
+    "mamluk": 11
+   },
+   "isi": {
+    "ksatria": "Satu perisai kayu berlapis kulit di lengan kiri. Bisa diarahkan, tetapi memakai satu tangan.",
+    "samurai": "Dua pelat tujuh baris tergantung di bahu. Kedua tangan tetap bebas.",
+    "mamluk": "Perisai bundar 60 cm di tangan kiri. Bahunya juga ditutup lempeng sampai di atas siku."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Perisai di tangan atau di bahu?",
+     "Memanah butuh dua tangan, jadi perisainya dipindahkan ke bahu."
+    ],
+    "ksatria-mamluk": [
+     "Perisai lancip atau bundar?",
+     "Perisai ksatria menutup sisi kiri badan saat menyerbu lurus. Perisai bundar lebih mudah dipindah ke segala arah dan digantung saat memanah."
+    ],
+    "samurai-mamluk": [
+     "Perisai di tangan atau di bahu?",
+     "Samurai memakai dua tangan untuk memanah, jadi perisainya menempel di bahu. Mamluk menggantung perisainya saat memanah, lalu memegangnya saat memakai pedang."
+    ]
+   }
+  },
+  {
+   "id": "kaki",
+   "nama": "Kaki",
+   "kotak": [
+    -1.73,
+    -0.66,
+    0.36
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 4,
+    "samurai": 6,
+    "mamluk": 5
+   },
+   "isi": {
+    "ksatria": "Rantai menutup dari paha sampai telapak kaki.",
+    "samurai": "Pelat hanya di tulang kering. Paha ditutup rok empat panel.",
+    "mamluk": "Lempeng menutup paha. Di bawah lutut hanya ada bot kulit yang tebal."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Kaki dibungkus atau ditutup sebagian?",
+     "Rok yang terbelah empat bisa jatuh di kiri dan kanan pelana. Di atas kuda, ia ikut melindungi paha."
+    ],
+    "ksatria-mamluk": [
+     "Rantai sampai telapak atau bot kulit?",
+     "Ksatria sering dikepung prajurit pejalan kaki, jadi kakinya ditutup penuh. Kaki yang ringan memudahkan Mamluk mengendalikan kuda dan turun dari pelana."
+    ],
+    "samurai-mamluk": [
+     "Rok terbelah di dua negeri",
+     "Keduanya membelah rok menjadi empat supaya jatuh di sekeliling pelana. Samurai menambah pelat di tulang kering, Mamluk cukup dengan bot tebal."
+    ]
+   }
+  },
+  {
+   "id": "senjata",
+   "nama": "Senjata",
+   "kotak": [
+    -1.72,
+    0.83,
+    0.5
+   ],
+   "keyakinan": "ditafsirkan",
+   "t": {
+    "ksatria": 13,
+    "samurai": 11,
+    "mamluk": 11
+   },
+   "isi": {
+    "ksatria": "Pedang lurus bermata dua, bilah 73,5 cm. Tombaknya belum ada di model ini.",
+    "samurai": "Busur sekitar 2,2 meter. Tachi melengkung tergantung untuk jarak dekat.",
+    "mamluk": "Busur pendek dari tanduk, kayu, dan urat, lalu pedang yang agak melengkung."
+   },
+   "pasang": {
+    "ksatria-samurai": [
+     "Dua-duanya membawa pedang, tetapi bukan yang utama",
+     "Yang membentuk kedua zirah ini adalah senjata pertamanya: tombak untuk ksatria, busur untuk samurai."
+    ],
+    "ksatria-mamluk": [
+     "Tombak atau busur lebih dulu?",
+     "Ksatria mencari benturan langsung. Mamluk melemahkan lawan dengan panah lebih dulu, lalu mendekat."
+    ],
+    "samurai-mamluk": [
+     "Busur panjang atau pendek?",
+     "Bahannya yang menentukan. Kayu dan bambu tidak bisa ditekuk dalam, jadi busurnya panjang. Tanduk dan urat tahan ditekuk, jadi busurnya bisa pendek."
+    ]
+   }
+  }
+ ],
+ "sumber": [
+  {
+   "klaim": "Baju rantai sekitar 13,5 kg, bebannya terutama di bahu dan bisa dikurangi dengan sabuk.",
+   "judul": "World History Encyclopedia, zirah ksatria Inggris",
+   "url": "https://www.worldhistory.org/article/1244/the-armour-of-an-english-medieval-knight/"
+  },
+  {
+   "klaim": "Ō-yoroi dirancang untuk memanah. Zirahnya longgar, jadi ada ruang kosong bila panah menembus.",
+   "judul": "TheCollector, evolusi zirah samurai",
+   "url": "https://www.thecollector.com/samurai-armor-timeline-evolution-japanese-history/"
+  }
+ ]
+}

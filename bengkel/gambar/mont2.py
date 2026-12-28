@@ -1,0 +1,10 @@
+from PIL import Image as I
+m=I.new('RGB',(2560,1600))
+for k,n in enumerate(['L-Tokoh','L-TokohKhas','L-Richard','L-RichardKhas']):m.paste(I.open(f'/tmp/pb_{n}.png').crop((0,0,1280,800)),((k%2)*1280,k//2*800))
+m.save('/tmp/C0.png')
+m=I.new('RGB',(2000,1400),'white')
+for k,n in enumerate(['H-Tokoh','H-TokohKhas','H-Richard','H-RichardKhas','H-Daftar']):m.paste(I.open(f'/tmp/pb_{n}.png').crop((0,0,390,1400)),(k*400,0))
+m.save('/tmp/C1.png')
+m=I.new('RGB',(2560,1650))
+for k,n in enumerate(['Main','L-Eropa','L-Daftar']):m.paste(I.open(f'/tmp/pb_{n}.png').crop((0,0,1280,800)),((k%2)*1280,k//2*800))
+m.paste(I.open('/tmp/pb_H-Eropa.png').crop((0,0,390,844)),(1300,800));m.save('/tmp/C2.png')

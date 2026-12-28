@@ -1,0 +1,13 @@
+// jala disederhanakan di tempat yang rata saja (galat maksimum mm), lalu titik yang tidak dipakai dibuang
+import fs from 'fs';import {MeshoptSimplifier as S} from 'meshoptimizer';await S.ready;S.useExperimentalFeatures=true;
+const d=(b,T)=>{const u=Buffer.from(b,'base64');return new T(u.buffer.slice(u.byteOffset,u.byteOffset+u.length))},e=a=>Buffer.from(a.buffer,a.byteOffset,a.byteLength).toString('base64');
+const D='/home/claude/zirah/gerak/hasil/situs/',GAL=+process.argv[2]/1000;let A=0,B=0;
+for(const f of ['dasar','z_templar','z_sersan','z_hospitaller1250','z_hospitaller','z_teutonik']){const J=JSON.parse(fs.readFileSync(f==='dasar'?D+'../dasar0.json':D+f+'0.json'));for(const n in J.j){const q=J.j[n],P=d(q.p,Int16Array),N=d(q.n,Int8Array),I=new Uint32Array(d(q.i,Uint16Array)),nv=P.length/3;const p=new Float32Array(P.length);for(let i=0;i<p.length;i++)p[i]=P[i]/18000;
+  // atribut: normal, bobot, uv, warna, supaya tampilan dan lenturannya tidak bergeser
+  const cols=[];for(let k=0;k<3;k++)cols.push([i=>N[i*3+k]/127,.25]);if(q.u){const u=d(q.u,Uint16Array);cols.push([i=>u[i*2]/65535,1.5],[i=>u[i*2+1]/65535,1.5])}if(q.c){const c=d(q.c,Uint8Array);for(let k=0;k<3;k++)cols.push([i=>c[i*3+k]/255,.5])}
+  let bw=null;if(q.b){const b=d(q.b,Uint8Array),w=d(q.w,Uint8Array);const tot={};for(let i=0;i<b.length;i++)if(w[i])tot[b[i]]=(tot[b[i]]??0)+w[i];const top=Object.keys(tot).sort((a,c)=>tot[c]-tot[a]).slice(0,Math.min(14,30-cols.length));for(const t of top)cols.push([i=>{let s=0;for(let k=0;k<4;k++)if(b[i*4+k]==t)s+=w[i*4+k];return s/255},.35])}
+  if(q.d){const x=d(q.d,Uint8Array);cols.push([i=>x[i]/255,.1])}const m=cols.length,a=new Float32Array(nv*m);for(let i=0;i<nv;i++)for(let k=0;k<m;k++)a[i*m+k]=cols[k][0](i);const sc=S.getScale(p,3),tgt=Math.floor(I.length/3*.30)*3;
+  const [R]=I.length>900?S.simplifyWithAttributes(I,p,3,a,m,cols.map(c=>c[1]),null,tgt,GAL/sc,['LockBorder']):[I];A+=I.length/3;B+=R.length/3;
+  const mp=new Int32Array(nv).fill(-1);let k=0;const I2=new Uint16Array(R.length);for(let i=0;i<R.length;i++){if(mp[R[i]]<0)mp[R[i]]=k++;I2[i]=mp[R[i]]}const pil=(s,T,c)=>{const x=d(s,T),y=new T(k*c);for(let i=0;i<nv;i++)if(mp[i]>=0)for(let j=0;j<c;j++)y[mp[i]*c+j]=x[i*c+j];return e(y)};
+  q.p=pil(q.p,Int16Array,3);q.n=pil(q.n,Int8Array,3);if(q.u)q.u=pil(q.u,Uint16Array,2);if(q.c)q.c=pil(q.c,Uint8Array,3);if(q.d)q.d=pil(q.d,Uint8Array,1);if(q.b){q.b=pil(q.b,Uint8Array,4);q.w=pil(q.w,Uint8Array,4)}q.i=e(I2);if(process.argv[3])console.log(f,n,I.length/3,'->',R.length/3)}
+  fs.writeFileSync(D+f+'.json',JSON.stringify(J));console.log(f,fs.statSync(D+f+'.json').size>>10,'KB')}console.log('segitiga',A,'->',B);

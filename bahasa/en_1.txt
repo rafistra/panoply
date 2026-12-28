@@ -1,0 +1,389 @@
+0|Templar knight
+1|Europe, around 1300
+2|Dressed from the feet up, because the lower body is hard to reach once the torso is covered.
+3|Mail chausses
+4|Two separate legs that cover the feet, then tie below the knee.
+5|A rider's legs are level with a foot soldier's weapon, so they are fully covered.
+6|Put on the mail chausses
+7|Gambeson
+8|A padded cloth jacket with vertical quilting.
+9|Mail stops a blade, but you still feel the blow. This thick cloth absorbs it.
+10|Put on the gambeson
+11|Mail hauberk
+12|Goes on over the head. It is split front and back for riding.
+13|Interlocking rings stop cuts yet stay flexible and follow the body.
+14|Put on the mail hauberk
+15|Mail mittens
+16|Bag-shaped, with a slit leather palm.
+17|Leather grips a hilt better. The slit lets the hand out without taking the hauberk off.
+18|Put on the mail mittens
+19|Arming cap
+20|A padded cap tied under the chin.
+21|Without this cloth, metal hits the head directly and the helm wobbles.
+22|Put on the arming cap
+23|Steel skullcap
+24|A thin layer of iron over the arming cap.
+25|The head stays protected when the great helm comes off for air and a better view.
+26|Put on the steel skullcap
+27|Mail coif
+28|Covers the head, jaw and neck.
+29|The helm does not reach the neck, but the head still has to turn. That is why this part is mail.
+30|Put on the mail coif
+31|Surcoat and belt
+32|Sleeveless cloth over the mail. White marks a Templar knight.
+33|A tight belt moves part of the mail's weight from the shoulders to the hips.
+34|Put on the surcoat
+35|Sword at the waist
+36|The scabbard hangs at an angle on the left hip.
+37|On the left so the right hand can draw it. The angle keeps it clear of the legs.
+38|Strap on the sword
+39|Closed helm
+40|Goes on almost last and covers the whole face.
+41|It gives up sight and breath to protect the face from lances.
+42|Put on the closed helm
+43|Safety chain
+44|Links the helm to the belt.
+45|Helms were often taken off mid-battle. This chain keeps it from getting lost.
+46|Attach the safety chain
+47|Sword drawn
+48|The right hand crosses to the left and pulls the sword forward.
+49|The sword is a sidearm. On horseback the lance usually came first.
+50|Draw the sword
+51|Shield
+52|Wood covered in leather. The arm goes through short straps behind it.
+53|It is curved so blows glance off and the side of the body is covered too.
+54|Take the shield
+55|Templar knights came from the nobility and had the right to wear a white mantle. Sergeants wore black or brown. Both bore a red cross. The iron hat was part of the order's equipment.
+57|Sergeants did not have to be noble and wore black or brown as a mark of rank.
+59|The order's rule mentions the chapeau de fer, a wide-brimmed iron hat.
+61|White surcoat
+62|White marks the Templar knight and the red cross marks his order. The sleeveless cut here follows the common depiction.
+63|Shield face
+64|Curved so blows tend to glance off and the side of the body is covered too. The red cross marks the Templar Order.
+65|Why is it this narrow?
+66|What is this plate for?
+67|Decoration or useful?
+68|Why chain the helm?
+69|Why was this shape abandoned?
+70|A flat surface does not deflect blows from above. Later helms were made rounded.
+71|Templar sergeant
+72|The base layers are the same as the knight's. The outer clothing and the helmet differ.
+73|Black surcoat and belt
+74|Black cloth with a red cross. Sergeants did not wear the white mantle.
+75|Put on the black surcoat
+76|Iron hat
+77|A wide-brimmed steel hat. The face stays open.
+78|The wide brim turns aside blows from above, and nothing blocks the view.
+79|Put on the iron hat
+80|Black surcoat
+81|Sergeants were not noble, so they did not wear white. Theirs was black or brown, with the same red cross.
+82|The wide brim turns aside blows from above. Hats like this were part of the order's equipment, but giving it only to the sergeant is the modeller's choice.
+83|Mounted knight
+84|Europe, around 1310
+85|Sleeveless cloth over the mail. Left plain here.
+86|Wood covered in leather. The arms on its face are invented.
+87|Ō-yoroi samurai
+88|Japan, around 1300
+89|The great armour of high-ranking samurai, who fought as mounted archers.
+90|Hitatare
+91|A cloth jacket and trousers made to go under armour.
+92|The trouser ends are tied below the knee so they stay out of the way when riding.
+93|Put on the hitatare
+94|Eboshi
+95|A soft cloth cap that stays on inside the helmet.
+96|It is folded low so it fits inside the helmet bowl.
+97|Put on the eboshi
+98|Leg guards
+99|Lacquered iron plates on the shins, plus fur boots.
+100|On horseback the shins are the easiest target. The armour skirt will cover the thighs later.
+101|Put on the leg guards
+102|Arm guards
+103|A cloth sleeve covered with plates, called a kote.
+104|At first it was only for the left arm, which holds the bow. Pairs became common around the 13th century.
+105|Put on the arm guards
+106|Right side plate
+107|A separate plate worn before the cuirass.
+108|The cuirass is open on the right side, and this plate closes it.
+109|Put on the right side plate
+110|Cuirass
+111|Hundreds of leather and iron scales laced into rows.
+112|Its boxy shape lets the weight rest on the saddle.
+113|Put on the cuirass
+114|Shoulder guards
+115|Two seven-row shields hanging from the shoulders.
+116|Archery needs two hands, so the shields moved to the shoulders.
+117|Put on the shoulder guards
+118|Tachi
+119|A curved sword hung with its edge facing down.
+120|Hung rather than tucked in like a katana, so it is comfortable on horseback.
+121|Strap on the tachi
+122|Arrow case
+123|Worn at the right rear of the waist.
+124|The right hand can pull arrows from below.
+125|Strap on the arrow case
+126|Kabuto
+127|A helmet with raised rivets and a five-row neck guard.
+128|The face is open to give a clear aim.
+129|Put on the kabuto
+130|Bow and arrow
+131|A bow of about 2.2 metres, held below its midpoint.
+132|This was the main weapon, not the sword.
+133|Take the bow and arrow
+134|What are the horns for?
+135|Why do the ends fold outward?
+136|Why does it flare like a roof?
+137|Five flaring rows cover the neck and nape, yet the head can still turn while shooting.
+138|Why do the rivets stick out?
+139|Why is there a hole at the top?
+140|The topknot once came out through this hole to steady the helmet. Later it was kept for air.
+141|Mounted Mamluk
+142|Egypt and Syria, around 1300
+143|Europeans called their Muslim opponents Saracens, but that was a general label, not the name of one army.
+144|Linen shirt and trousers
+145|Loose underclothes.
+146|Wide trousers are comfortable for riding and protect the skin from saddle rub.
+147|Put on the linen
+148|Leather boots
+149|Thick knee-high boots, called khuff.
+150|The shins had no armour, so these boots were the protection.
+151|Put on the leather boots
+152|Goes on over the head, then is straightened.
+153|This flexible layer covers the gaps between the plates.
+154|Padded coat
+155|A thick coat that overlaps in front, with gold bands on the sleeves.
+156|The padding absorbs blows between the mail and the plates.
+157|Put on the padded coat
+158|Jawshan
+159|Rows of small plates laced with silk cord.
+160|The plates spread the blow, while the lacing lets the armour follow the body.
+161|Put on the jawshan
+162|Belt and sword
+163|A belt with metal ornaments marks high rank.
+164|The sword hangs on the left so the right hand can draw it.
+165|Put on the belt and sword
+166|A short bow of horn, wood and sinew.
+167|Horn and sinew survive deep bending, so the bow can be short and easy to use on horseback.
+168|Usually yellow or red.
+169|Acts as extra padding under the helmet.
+170|Ribbed helmet
+171|Based on Sultan al-Nasir Muhammad's helmet in a Brussels museum.
+172|The pointed shape makes blows from above slide off, and the face stays open for aiming.
+173|Put on the ribbed helmet
+174|The right hand crosses to the left hip and pulls the hilt.
+175|Arrows came first to weaken the enemy, then the sword for close quarters.
+176|Round shield
+177|60 cm across here, and its design is invented.
+178|Easy to shift from one side of the horse to the other, and it can hang free while shooting.
+179|Take the round shield
+180|Why is it pointed?
+181|Why does it slide?
+182|Why mail and not plate?
+183|Ornament or writing?
+184|On the original helmet this holds the sultan's titles in Arabic. Here it is replaced with scrollwork, so as not to fake the inscription.
+185|Whole
+186|Flexible layers that wrap almost the whole body, from the feet to the face.
+187|Scaled panels hanging on the body, open at the face and between the legs.
+188|Rows of plates on the body, shoulders and thighs. The shins and part of the face stay open.
+189|The base armour is the same as the knight's, without the white surcoat and closed helm.
+190|Two mounted warriors of the same age
+191|The knight charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
+192|Two opponents in the Holy Land
+193|Knights relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
+194|Two mounted archers
+195|Both shoot from horseback. The samurai moved his shields to the shoulders, while the Mamluk still carried one for close combat.
+196|One order, two ranks
+197|Knights came from the nobility and wore white. Sergeants were not noble and wore black or brown.
+198|The sergeant charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
+199|Sergeants relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
+200|Same armour, different emblem
+201|The Templar knight wears his order's red cross. The mounted knight's arms here are invented, in the manner of family arms.
+202|Lances came from the front and swords from every side, so almost the whole body was covered.
+203|His job on the battlefield was the same, but his clothing marked a lower rank.
+204|Made for shooting from horseback, so both hands and the view stay free.
+205|Trained to shoot and to fight up close, so his armour is strong on the body but light on the legs.
+206|Helmet
+207|The whole face is covered. In this model the eye slit is only 13 mm high.
+208|Open face. The neck guard has five rows, with the front ends folded outward.
+209|Open face with a nose guard. A mail curtain covers the cheeks and neck.
+210|A wide-brimmed iron hat. The face is open and a mail coif covers the neck.
+211|Closed face or open?
+212|A lance comes straight at the face. An archer has to see his target and draw the string back beside his head.
+213|A closed helm protects against a lance coming straight in, but narrows the view. A mounted archer needs to see in every direction.
+214|Scales or mail at the neck?
+215|Both leave the eyes open for aiming. Rows of scales flare like a roof, while mail falls along the neck and is more compact.
+216|A closed helm is safest against a lance coming straight in. An iron hat gives a freer view and easier breathing.
+217|Both have an open face
+218|The brim of the iron hat turns aside blows from above. The samurai neck guard flares like a roof.
+219|The iron hat relies on its wide brim. The Mamluk helmet uses a nose guard and a mail curtain.
+220|A lance straight to the face was the main danger when two lines of cavalry met.
+221|Free sight and breath were worth more than a fully covered face.
+222|An archer has to see his target and draw the string back beside his head.
+223|A mounted archer needs to look in every direction, so flexible mail is enough for the neck.
+224|Body
+225|Interlocking iron rings over a padded jacket. The hauberk alone weighs about 13.5 kg.
+226|Leather and iron scales laced together. The example in the Met weighs 17.3 kg with its helmet.
+227|Small plates laced with silk cord, worn over a padded coat and a mail shirt.
+228|Same as the knight: iron rings over a padded jacket.
+229|Iron rings or laced scales?
+230|Mail follows the body and hangs from the shoulders and belt. The boxy armour rests on the saddle, and its empty space keeps a distance if an arrow gets through.
+231|Mail alone or with plates on top?
+232|Mail stops cuts, but the blow still comes through. Plates on top spread it, at the price of more weight and more layers.
+233|Both are small pieces laced together
+234|The method is similar but the shape differs. Samurai armour is a box resting on the saddle, while the jawshan follows the body and is held by a belt.
+235|Here both are the same
+236|Both wear a mail hauberk and padded jacket. Only the outer cloth differs.
+237|Iron rings stop cuts and follow movement, and the jacket below absorbs the blow.
+238|The boxy shape rests on the saddle, and the empty space inside keeps a distance if an arrow gets through.
+239|One wooden shield covered in leather on the left arm. It can be aimed, but it takes up a hand.
+240|Two seven-row panels hang from the shoulders. Both hands stay free.
+241|A 60 cm round shield in the left hand. Plates also cover the shoulders down to above the elbow.
+242|No shield in this example.
+243|Shield in the hand or on the shoulder?
+244|Pointed shield or round?
+245|The knight's shield covers the left side of the body in a straight charge. A round shield moves more easily in any direction and can hang free while shooting.
+246|The samurai needs two hands to shoot, so his shields are fixed to the shoulders. The Mamluk hangs his shield while shooting, then holds it when using the sword.
+247|A shield does not mark rank
+248|Sergeants could carry shields too. This example has none, so that the black surcoat is visible.
+249|This sergeant carries no shield
+250|The samurai moved his shields to the shoulders, because archery needs two hands.
+251|The Mamluk carries a round shield that shifts easily and can hang free while shooting.
+252|Covers the left side of the body in a straight charge with the lance in the right hand.
+253|Sergeants could carry shields too. It is left out here so that the black surcoat is visible.
+254|Round and light, easy to shift from one side of the horse to the other, and it can hang free while shooting.
+255|Legs
+256|Mail covers everything from the thighs to the soles.
+257|Plates only on the shins. A four-panel skirt covers the thighs.
+258|Plates cover the thighs. Below the knee there are only thick leather boots.
+259|Legs wrapped or partly covered?
+260|A skirt split into four can fall on either side of the saddle. On horseback it also protects the thighs.
+261|Mail to the soles or leather boots?
+262|Knights were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
+263|A split skirt in two lands
+264|Both split the skirt into four so it falls around the saddle. The samurai adds shin plates, while the Mamluk makes do with thick boots.
+265|A rider's legs are within easy reach of foot soldiers, so both cover them fully.
+266|Sergeants were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
+267|A rider's legs are within easy reach of foot soldiers, so they are fully covered.
+268|A skirt split into four falls on either side of the saddle, so it also protects the thighs.
+269|Light legs make it easier to control the horse and to dismount.
+270|Weapons
+271|A straight two-edged sword with a 73.5 cm blade. The lance is not in this model yet.
+272|A bow of about 2.2 metres. A curved tachi hangs ready for close quarters.
+273|A short bow of horn, wood and sinew, then a slightly curved sword.
+274|The same one-handed sword as the knight. Here it is still in its scabbard.
+275|Both carry a sword, but not as the main weapon
+276|What shaped these two armours was the first weapon used: the lance for the knight, the bow for the samurai.
+277|Lance first or bow first?
+278|The knight seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
+279|Long bow or short bow?
+280|The material decides. Wood and bamboo cannot bend deeply, so the bow is long. Horn and sinew survive bending, so the bow can be short.
+281|The swords are the same
+282|The sword is a sidearm for both. On horseback the lance came first.
+283|What shaped these two armours was the first weapon used: the lance for the sergeant, the bow for the samurai.
+284|The sergeant seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
+285|The lance came first for the clash, then the sword for close quarters.
+286|Wood and bamboo do not survive deep bending, so the bow has to be long.
+287|Horn and sinew survive deep bending, so the bow can be short and nimble on horseback.
+288|A mail shirt weighs about 13.5 kg, mostly borne by the shoulders, and a belt can ease the load.
+289|World History Encyclopedia, English knight's armour
+290|The ō-yoroi was designed for archery. It fits loosely, leaving empty space if an arrow gets through.
+291|TheCollector, evolution of samurai armour
+292|Date Masamune's black five-plate armour is an Important Cultural Property kept in the Sendai City Museum. The crescent on its helmet is asymmetrical.
+294|He lost the sight in his right eye to smallpox as a child.
+296|The original armour is shown in rotation at the Sendai City Museum.
+298|Knight, around 1310
+299|Mannequin
+300|This knight is dressed from the feet up, because the lower body is hard to reach once the torso is covered. Tap the armour to learn the reason behind each part.
+301|Called chausses. Two separate legs covering the feet, hung from the braies and tied below the knee so they do not slip. Some sources put them on after the gambeson.
+302|A padded cloth jacket. Mail stops a blade, but you still feel the blow. This thick cloth is what absorbs it.
+303|Called a hauberk, it goes on over the head. Splits front and back make riding possible.
+304|Around 1300 it was still a mitten, joined to the hauberk sleeve. The slit leather palm lets the hand out without taking the hauberk off. It is separate here so you can see it.
+305|Padded arming cap
+306|Absorbs blows and keeps metal from rubbing the head. Tied under the chin so it does not shift.
+307|Called a cervelliere. The head stays protected when the great helm comes off. Some wore it over the mail coif, so this order is one possibility.
+308|Covers the neck, which the helm does not reach. For many knights the coif was part of the hauberk. It is separate here so its shape is visible.
+309|The surcoat, sleeveless cloth over the mail. It usually carries the owner's arms, but is left plain here. A tight belt helps carry the mail, so the shoulders do not bear it all.
+310|On the left hip so the right hand can draw it. The belt wraps the scabbard at two points. The blade is 73.5 cm with a wheel pommel, common from about 1270 to 1340.
+312|Goes on last because it limits sight and breath. Knights often took it off again after the first clash of lances.
+313|Its toggle end goes into the cross-shaped hole and locks inside, so a dropped helm is not lost. The other end hooks to the belt. Some hooked it to the body armour instead.
+314|The right hand crosses to the left hip and pulls the sword forward. The sword is a sidearm. On horseback the lance usually came first.
+315|Wood covered in leather, curved around the body. The arm goes through short straps behind it, and the long strap hangs from the neck. The chevron is invented and belongs to no real family.
+316|Whole helm
+317|Drag the slider to see how the maker assembled this helm.
+318|Reinforcing cross
+319|One brass plate covering the face seams. Its rivets go through the plates beneath.
+320|Top plate
+321|Overlaps the outside of the helm's body and is riveted on, like the Dargen and Bolzano helms.
+322|Face plates
+323|These overlap the back plates. The eye slits form where the upper and lower plates meet.
+324|Back plates
+325|Two plates joined by a horizontal row of rivets above the nape.
+326|Lining
+327|Leather bands are riveted inside the helm, and cloth padding is sewn to them. The shape of the padding is an estimate.
+328|Mail chausses cover the feet and tie below the knee. The gambeson goes under the mail and the surcoat over it. The steel cap sits between the arming cap and the mail coif.
+329|University of Wisconsin–Milwaukee, 13th-century English knight's armour
+330|Mail chausses go on first, as two separate legs. A belt takes part of the mail's weight off the shoulders. Mittens are joined to the hauberk, with slit leather palms. Sword on the left. The wood and leather shield has short straps and a neck strap.
+332|Another source puts the gambeson on first, then the mail chausses.
+333|Worcester Polytechnic Institute, armour project
+334|In 1300 the most common hand protection was a mail mitten joined to the sleeve. Separate gauntlets only began to appear in the late 13th century.
+336|The type XIV sword with a wheel pommel is typical of about 1270 to 1340.
+338|From the 13th to the early 14th century, scabbards hung from the belt at two points, with a crossing or Z-shaped tie between them.
+340|The sword's size follows original type XIV examples: a blade of about 74 cm and a guard about 23 cm wide. The guard in this model is 20 cm.
+342|Heater shields were generally thin wood covered in leather. The 72 x 58 cm size here is an estimate. The older Seedorf shield is 87 cm tall.
+344|The steel cap was sometimes worn under the mail coif and sometimes over it.
+346|A padded cap under the great helm, with 13th-century images as examples.
+348|The great helm was often taken off after the first clash of lances, to see and move freely.
+350|Safety chains first appear in images around 1305, hooked to the belt or body armour. The Madeln helm has the cross-shaped hole for the chain's end.
+352|A chain with a toggle end links the helm to the breastplate.
+354|A flat top made helms more vulnerable, and images of the time show helms split by blows. Holes in the face plate helped breathing.
+356|The lining could be adjusted with a cord so the eyes lined up with the slits.
+358|The purpose of the surcoat is uncertain. Many were plain and split front and back.
+359|The surcoat shielded from the sun and displayed arms.
+361|A blade's fuller makes it lighter without weakening it, and has nothing to do with blood.
+363|What the crossguard, pommel and grip do.
+365|The mannequin's body was adapted from the MakeHuman base model, CC0 licence.
+367|Eye slits
+368|Kept narrow so a point can hardly get in. As a result the downward view is almost gone. In this model they are 13 mm high.
+369|Cross-shaped hole
+370|Where the toggle of the safety chain locks. Holes in the face also help breathing, though a helm like this still gets hot fast.
+371|Flat top
+372|A flat surface does not deflect blows from above. Images of the time show split helms, and later shapes were rounded.
+373|Covers the seams of the face plates and thickens the side facing the enemy. Other examples use iron bars for the same purpose.
+374|The front plates overlap the back ones, so the edges of the seams do not face the enemy.
+375|The body of the helm is made of several riveted plates, not a single sheet. Large iron sheets were hard to forge in one piece.
+376|Inner padding
+377|Keeps a gap between steel and head. A lining like this could be adjusted with a cord so the slits sat right in front of the eyes.
+378|Helms were often taken off mid-battle to see. A chain to the belt kept them from getting lost.
+379|Covers the neck and jaw, the gap the helm does not reach. It is mail because the neck still has to turn.
+380|A backup layer. When the great helm comes off for air and a better view, steel still covers the head.
+381|Absorbs blows and steadies the helm. Without this cloth, metal hits the skull directly.
+382|Surcoat split
+383|Open front and back so the cloth falls on either side of the saddle when riding.
+384|Surcoat
+385|Its purpose is still debated. The usual guesses: it kept off heat and rain, and it showed arms because the helm hid the face.
+386|Waist belt
+387|Tightened after raising the arms, so part of the mail's weight moves from the shoulders to the hips.
+388|Sword belt
+389|Wraps the scabbard at two points, so the sword hangs at an angle and stays clear of the legs.
+390|Interlocking rings stop a blade yet stay flexible. Their weakness is that you still feel the blow, so thick cloth is needed underneath.
+391|Absorbs the blows that pass through the mail. Vertical stitching keeps the stuffing from clumping at the bottom.
+392|Leather palm
+393|Leather grips a hilt better than iron rings. The slit lets the hand out without taking the hauberk off.
+394|Mail mitten
+395|The fingers share one bag because that is easier to make than five fingers of iron rings. Fingers held together also protect each other.
+396|A rider's legs are level with a foot soldier's weapon, so they are covered right down to the feet.
+397|Knee tie
+398|Holds the weight of the mail below the knee, so it does not slide to the ankle.
+400|Loose linen drawers with a waist cord. The mail chausses hang from here, as they have no waist of their own.
+401|Blade fuller
+402|The groove down the middle makes the sword lighter without losing much strength. The name "blood groove" is a mistake.
+403|Crossguard
+404|Stops an enemy sword sliding down the blade into the hand.
+405|Wheel pommel
+406|A weight at the end of the grip that balances the blade and makes the sword easier to control.
+407|Grip
+408|Wood wrapped in leather so it does not slip. It is only long enough for one hand, because the other holds the shield.
+409|Scabbard
+410|Two slats of wood covered in leather. Metal at the mouth and tip protects the parts that wear fastest.
+411|Shield straps
+412|Short straps for the arm and hand in battle. The long strap above hangs the shield from the neck.
+413|Curved so blows tend to glance off and the side of the body is covered too. The arms here are invented.

@@ -1,0 +1,33 @@
+# Kumpulkan semua teks tampilan dari data situs -> bahasa/id.json (urut, unik)
+import json,glob,re,collections,sys
+KUNCI={'teks','t','klaim','judul','nama','n','kenapa','isi','bahan','tombol','pembuka','x','sebutan','tempat','sub'  ,'pasang'}
+T=collections.OrderedDict(); LAIN=collections.defaultdict(set)
+LEWAT={'warna','tekstur','peta_uv','normal','orm','jenis','id','url','kena','jala','r','s','lambang'}
+def c(o,ok,k=''):
+    if k in LEWAT or k=='peta' and isinstance(o,dict) and 'w' not in o: return
+    if k=='henti':
+        for h in o:
+            for v in (h[1],h[6] if len(h)>6 else None):
+                if isinstance(v,str): T.setdefault(v,'henti')
+        return
+    if k=='kategori':
+        for h in o: T.setdefault(h[1],k)
+        return
+    if k in('bantu',) and isinstance(o,list):
+        for h in o: T.setdefault(h if isinstance(h,str) else '',k)
+        return
+    if isinstance(o,dict):
+        for q,v in o.items(): c(v,ok or q in KUNCI,q)
+    elif isinstance(o,list): [c(v,ok,k) for v in o]
+    elif isinstance(o,str):
+        if ok and k!='id': T.setdefault(o,k)
+        else: LAIN[o].add(k)
+fs=[f for f in ['page/data/situs.json','page/data/ksatria-1310.json','page/data/samurai-1300.json','page/data/mamluk-1300.json','src/paket.json','page/data/inventaris.json']+sorted(glob.glob('page/paket/*/zirah.json'))+['page/data/urai.json']]
+for f in fs:
+    try: c(json.load(open(f)),False)
+    except FileNotFoundError: print('tidak ada',f)
+L=[(s,k) for s,k in T.items()]
+if __name__=='__main__':
+    json.dump([s for s,_ in L],open('bahasa/id.json','w'),ensure_ascii=False)
+    print(len(L),sum(len(s) for s,_ in L)); print('bertabrakan:',[(s,T[s],LAIN[s]) for s in T if s in LAIN])
+    print(collections.Counter(k for _,k in L))

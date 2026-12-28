@@ -1,0 +1,1 @@
+set -e; cd /home/claude/zirah/bengkel/turkopol; rm -f /tmp/turk_B_*.npz; python3 kaku_a.py | grep "perisai\|kait\|selempang mm"; python3 kaku_b.py | grep "tempel\|genggaman\|ekor"; python3 gerak.py | grep "^t \|jarak terdekat"; python3 ekspor.py | tail -2; python3 data.py; python3 ../cek_paket.py turkopol

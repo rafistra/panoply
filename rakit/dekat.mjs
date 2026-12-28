@@ -1,0 +1,3 @@
+process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat_w.mjs');import fs from 'fs';const J=JSON.parse(process.argv[2]);const p=await buka(900,700);let n=0;
+for(const [z,q,V] of J){await p.ke('rakit/'+z);await p.waitForTimeout(200);const A=await p.evaluate(k=>self.__p.rkA(k),z);await p.evaluate(q=>self.__p.rk(q),{...A,z,...q});for(const v of V){const u=await p.evaluate(v=>self.__p.pose('tetap',...v),v);fs.writeFileSync(`/tmp/dt_${String(n++).padStart(2,'0')}.png`,Buffer.from((Array.isArray(u)?u[0]:u).split(',')[1],'base64'))}}
+console.log(n,p.salah);await tutup();

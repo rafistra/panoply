@@ -1,0 +1,25 @@
+# ---- zirah bergerak, di kedua situs ----
+tk("'tukar','kuda','rakit'].includes(a)||a==='rakit'&&!RKA[b]","'tukar','kuda','rakit','bergerak'].includes(a)||a==='bergerak'&&!GRZ[b]||a==='rakit'&&!RKA[b]")
+tk("'pose','tukar','kuda','rakit'].includes(a);","'pose','tukar','kuda','rakit','bergerak'].includes(a);")
+tk("if(rkO)keluarR(1);sebelum=rute;","if(rkO)keluarR(1);keluarGr();sebelum=rute;")
+tk("if(a==='rakit')bukaRakit(b);","if(a==='rakit')bukaRakit(b);if(a==='bergerak')bukaGr(b);")
+tk("if(mode==='rakit'){tataR();bidik();return}","if(mode==='rakit'){tataR();bidik();return}if(mode==='bergerak'){bidik();return}")
+tk("if(mode==='tukar'||mode==='rakit'){const [r,c]=mode==='rakit'?ruangR():ruangTk();","if(mode==='tukar'||mode==='rakit'||mode==='bergerak'){const [r,c]=mode==='bergerak'?ruangGr():mode==='rakit'?ruangR():ruangTk();")
+tk("mode==='tukar'||mode==='rakit'||","mode==='tukar'||mode==='rakit'||mode==='bergerak'||") if h.count("mode==='tukar'||mode==='rakit'||")==1 else tk("if(didalam||mode==='tukar'||mode==='rakit'||","if(didalam||mode==='tukar'||mode==='rakit'||mode==='bergerak'||")
+tk("if(mode==='rakit')return;","if(mode==='rakit'||mode==='bergerak')return;")
+tk("||a==='rakit'&&(RKA[b]||!b)||","||a==='rakit'&&(RKA[b]||!b)||a==='bergerak'&&GRZ[b]||")
+tk("tukar:'tukar',rakit:'rakit'}[a]","tukar:'tukar',rakit:'rakit',bergerak:'bergerak'}[a]")
+tk("rakit:Dw('Rakit zirah','Build your own')})[bab]","rakit:Dw('Rakit zirah','Build your own'),bergerak:Tb((GRZ[zB]??GRZ.templar).n)})[bab]")
+tk("const FITUR3=['banding','benda','tukar','rakit']","const FITUR3=['banding','benda','tukar','rakit','bergerak']")
+tk("   :bab==='benda'?kepB('inventaris'","   :bab==='bergerak'?kepB((DG[zB]?.pose?'pose/':'siapa/')+zB,Tb((GRZ[zB]??GRZ.templar).n))+`<main id=\"hal\" class=\"tkr rkt grk\"><div id=\"bkF\"></div><div id=\"rkI\"></div><div id=\"bkB\"></div><div id=\"bkK\"><div id=\"bkT\" tabindex=\"-1\" aria-live=\"polite\"></div><div id=\"bkA\"></div></div></main>`+navH()\n   :bab==='benda'?kepB('inventaris'")
+tk("const pil=IS().hanyaKuda||","const pilG=!kd&&GRZ[zB]?`<button class=\"tbk\" data-x=\"r:bergerak/${zB}\" style=\"margin:10px 0 0;width:100%\">${Dw('Lihat ia bergerak','See him move')}</button>`:'',pil=IS().hanyaKuda||")
+tk("if(!lebar())B=pil+B;","B+=pilG;if(!lebar())B=pil+B;")
+tk("if(!self.__uji)renderer.setAnimationLoop(gambar);dariAlamat();",open('src/buku/bergerak.js').read()+"\nif(!self.__uji)renderer.setAnimationLoop(gambar);dariAlamat();")
+i=h.index('</head>');h=h[:i]+"<style>body[data-mode=bergerak] #lantai{display:block!important}.grk #rkI button[aria-pressed=true]{background:var(--bir);color:var(--krem);border-color:var(--ink)}.grzP{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.grzP button{font:inherit;font-size:16px;line-height:1.2;min-height:42px;padding:6px 11px;border:1px solid var(--ink);border-radius:3px;background:none;color:inherit;cursor:pointer}.grzP button[aria-current]{background:var(--bir);color:#fff6e0!important}@media(max-width:899px){.grk #bkB .tabT{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}</style>"+h[i:]
+os.makedirs(O+'/gerak',exist_ok=True)
+for f in os.listdir(O+'/gerak'):os.remove(O+'/gerak/'+f)
+for f in 'dasar gerak z_templar z_sersan z_hospitaller1250 z_hospitaller z_teutonik'.split():shutil.copy(f'gerak/hasil/situs/{f}.json',O+'/gerak/')
+tk("const g=mode==='pose'?poseK().ps??[0,0]:[0,0];","const g=mode==='pose'?poseK().ps??[0,0]:mode==='bergerak'?GRK[grK][4]??[0,0]:[0,0];")
+
+# sersan tidak punya bab Bertempur: tombolnya di halaman siapa dia
+tk("if(bab==='siapa'){const S1=IS().S;","if(bab==='siapa'){const S1=IS().S;if(GRZ[zB]&&!DG[zB]?.pose)B=`<button class=\"tbk\" data-x=\"r:bergerak/${zB}\">${Dw('Lihat ia bergerak','See him move')}</button>`;")

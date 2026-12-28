@@ -1,0 +1,56 @@
+KIRI='<path d="M15 5l-7 7 7 7"/>';KANAN='<path d="M9 5l7 7-7 7"/>';CARI='<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>'
+PETA='<path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14"/>';DAFT='<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>';DUA='<path d="M12 4v16M4 7h5v10H4zM15 7h5v10h-5z"/>';KOTAK='<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'
+HELM='<path d="M5 20V9c0-4 3-6 7-6s7 2 7 6v11zM5 11h5M14 11h5M12 3v17"/>'
+ik=lambda d:f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{d}</svg>'
+# potret bulat: gambar, lebar %, geser kiri %, geser atas % terhadap lingkaran
+M=dict(tk=('h_tkh',207,-63,7),ts=('h_tsh',178,-37,9),k=('h_k1',192,-44,5),s=('h_s1',148,-20,-6),m=('h_m1',163,-26,4),d=('f_dm',100,2,2))
+im=lambda k,z=1:f'<img src="gambar/{M[k][0]}.webp" alt="" style="width:{M[k][1]*z:.0f}%;left:{M[k][2]*z:.0f}%;top:{M[k][3]}%">'
+mk=lambda *k:'<span>'+''.join(f'<span class="muka">{im(x,.87)}</span>' for x in k)+'</span>'
+px=lambda W,H,x,y:f'left:{x/W*100:.2f}%;top:{y/H*100:.2f}%'
+NAV=(('Peta',PETA,'peta'),('Daftar',DAFT,'daftar'),('Bandingkan',DUA,'bandingkan'),('Inventaris',KOTAK,'inventaris'))
+def alas(n,box,ext): # letak gambar peta terhadap kotaknya
+    (bx,by,bw,bh),(x0,y0,x1,y1)=box,ext
+    return f'<img src="gambar/peta_{n}.svg" alt="" style="left:{(x0-bx)/bw*100:.2f}%;top:{(y0-by)/bh*100:.2f}%;width:{(x1-x0)/bw*100:.2f}%">'
+WP=dict(eropa=(73,24),mesir=(124,124),mongol=(222,30),nusantara=(290,166),jepang=(338,66))
+WL=dict(eropa=(196,118,235),mesir=(394,334,235),mongol=(905,118,225),jepang=(1112,184,255),nusantara=(958,452,212))
+MUKA=dict(templar=M['tk'],sersan=M['ts'],ksatria=M['k'],samurai=M['s'],mamluk=M['m'])
+html=f'''
+<script>addEventListener('error',e=>{{if(!self.__p&&!e.target?.src)setTimeout(()=>{{if(!self.__p)for(const m of document.querySelectorAll('.muat p'))m.textContent='Halaman ini perlu WebGL untuk menampilkan model 3D, dan peramban ini tidak menyediakannya. Coba peramban lain atau nyalakan akselerasi perangkat keras.'}},50)}})</script>
+<header id="atas"><a id="merek" href="#peta" data-ke="peta">Belajar Zirah</a><label class="cari">{ik(CARI)}<input id="c1" type="search" aria-label="Cari zirah" placeholder="Cari zirah, faksi, atau tokoh"></label><nav aria-label="Menu utama">{''.join(f'<a href="#{h}" data-ke="{h}">{n}</a>' for n,d,h in NAV)}</nav></header>
+<main>
+<section class="layar" id="peta">
+<div id="pp"><header><h1>Zirah mana yang mau kamu buka?</h1><a class="ikon" href="#daftar" data-ke="daftar" aria-label="Cari zirah">{ik(CARI)}</a></header>
+<div class="wadah"><div class="bola">{alas('hp',(0,54,390,262),(-195,-160,585,560))}
+{''.join(f'<button class="pin" id="w_{k}" style="{px(390,262,x,y)}" hidden></button>' for k,(x,y) in WP.items())}</div></div>
+<div class="tahun"><div><span>1000</span><b>Sekitar <span id="y1">1300</span></b><span>1600</span></div><input id="r1" type="range" min="1000" max="1600" step="50" value="1300" aria-label="Tahun"><div class="tanda" aria-hidden="true"></div></div>
+<div id="kartu" class="putih kosong" aria-live="polite"><div class="muat"><p>Memuat…</p></div></div></div>
+<div id="pl"><div class="wadah"><div class="bola">{alas('lebar',(0,0,1280,732),(-640,-500,1920,1400))}
+{''.join(f'<button class="tegak" id="f_{k}" style="{px(1280,732,x,y)};--t:{h/12.8:.2f}cqw" hidden></button>' for k,(x,y,h) in WL.items())}
+<div id="tengah"><h1>Zirah mana yang mau kamu buka?</h1><div id="kl" aria-live="polite"><div class="muat"><p>Memuat…</p></div></div></div></div></div>
+<div id="skala"><div aria-hidden="true">{''.join(f'<span>{t}</span>' for t in range(1000,1700,100))}</div><input id="r2" type="range" min="1000" max="1600" step="50" value="1300" aria-label="Tahun"><div class="tanda" aria-hidden="true"></div></div></div>
+</section>
+<section class="layar" id="eropa" hidden><div class="wadah"><div class="bola">{alas('eropa',(0,0,390,440),(-390,-160,780,620))}<div id="ep"></div></div></div>
+<div class="tepi"><a class="kembali" href="#peta" data-ke="peta">{ik(KIRI)}Dunia</a><select id="ey" aria-label="Tahun"></select></div>
+<div class="lembar putih" id="el"></div></section>
+<section class="layar biru" id="ordo" hidden><div class="polos"><div class="brO"><a class="teks" href="#eropa" data-ke="eropa">{ik(KIRI)}Eropa</a><a class="kSus" href="#susunan" data-ke="susunan">Lihat susunan ordo</a></div><h1>Ordo Templar</h1><p>Ordo ksatria, sekitar 1119 sampai 1312. Pilih kedudukannya.</p>
+<div class="tiga lebar"><button class="peran" id="o_templar" aria-pressed="true"><img src="gambar/f_tk.webp" alt=""><span><b>Ksatria</b>Berjubah putih</span></button><button class="peran" id="o_sersan" aria-pressed="false"><img src="gambar/f_ts.webp" alt=""><span><b>Sersan</b>Berjubah hitam</span></button><button class="peran" id="o_turkopol" aria-pressed="false"><img src="gambar/f_turkopol.webp" alt=""><span><b>Turkopol</b>Pemanah bayaran</span></button></div></div>
+<div class="lembar putih"><div id="o_masa"><h2>Pilih masanya</h2><div class="empat masa"><button id="v_templar1170" aria-pressed="false"><i><img src="gambar/k_templar1170.webp" alt=""></i>1170</button><button id="v_templar" aria-pressed="true"><i><img src="gambar/f_tk.webp" alt=""></i>1250</button><button id="v_templar1300" aria-pressed="false"><i><img src="gambar/f_templar1300.webp" alt=""></i>1300</button><button id="v_templar1283" aria-pressed="false"><i><img src="gambar/f_templar1283.webp" alt=""></i>Biara</button></div><p id="o_x"></p></div><div id="o_sama" hidden><h2>Dipakai oleh keduanya</h2><div class="empat">{''.join(f'<div><i><span class="at at-templar" style="background-position:{p%5*25}% {p//5*50}%"></span></i>{n}</div>' for n,p in(('Baju rantai',6),('Celana rantai',5),('Topi kain',2),('Pedang',12)))}</div><p>Yang berbeda adalah helm, warna pakaian, dan tangan yang dibiarkan terbuka.</p></div><div id="o_turk" hidden><h2>Kavaleri ringan bayaran</h2><div class="empat">{''.join(f'<div><i><span class="at at-turkopol" style="background-position:{p%5*25}% {p//5*50}%"></span></i>{n}</div>' for n,p in(('Busur',5),('Tabung panah',6),('Rantai pendek',3),('Bot tinggi',1)))}</div><p>Direkrut dan dibayar di Timur, bukan saudara ordo. Zirahnya ringan karena ia mengintai dan memanah.</p><p class="kdO"><a id="o_kudaT" href="#kuda/turkopol" data-ke="kuda/turkopol">Lihat turkopol di atas kuda</a></p></div><div class="baris"><a class="tb gr" id="o_banding" href="#bandingkan" data-ke="bandingkan" data-duo="templar,sersan">Bandingkan</a><a class="tb mr" id="o_pakai" href="#zirah/templar" data-ke="zirah/templar">Pakaikan ksatria</a></div></div></section>
+<section class="layar biru" id="susunan" hidden><div class="polos"><div class="brO"><a class="teks" id="susK" href="#ordo-templar" data-ke="ordo-templar">{ik(KIRI)}Ordo</a></div><h1 id="susJ"></h1><p id="susT"></p></div><div id="susL"></div><aside id="susD"></aside></section>
+<section class="layar" id="tokoh" hidden><div class="gbr"><i></i><img src="gambar/f_masamune.webp" alt="Zirah hitam Date Masamune dengan bulan sabit emas besar di helmnya"></div><div class="tepi"><a class="teks" href="#peta" data-ke="peta">{ik(KIRI)}Peta</a><span>Zirah tokoh</span></div>
+<div class="lembar putih"><h1>Date Masamune</h1><div id="tz"><p>Zirah hitam lima pelat milik penguasa Sendai. Yang dipakainya sendiri masih tersimpan sampai sekarang.</p><dl class="fakta"><div><dt>Klan</dt><dd>Date</dd></div><div><dt>Hidup</dt><dd>1567–1636</dd></div><div><dt>Zirah asli</dt><dd>Museum Kota Sendai</dd></div></dl></div><p id="tkh" hidden>Saat kecil ia kehilangan penglihatan mata kanannya karena cacar, dan kelak dijuluki Naga Bermata Satu. Bulan sabit di helmnya tidak simetris, satu ujungnya lebih pendek dari ujung yang lain.</p><p class="kecilabu">Beberapa bagian model ini tafsiran. <button id="tsb" style="text-decoration:underline;font-weight:600;min-height:32px">Lihat sumber</button></p><div class="baris"><button class="tb gr" id="tkb">Kisahnya</button><a class="tb mr" href="#zirah/masamune" data-ke="zirah/masamune">Pakaikan zirah</a></div></div></section>
+<section class="layar" id="daftar" hidden><div class="polos"><h1 id="dj" aria-live="polite"></h1><label class="cari">{ik(CARI)}<input id="c2" type="search" aria-label="Cari zirah" placeholder="Cari zirah, faksi, atau tokoh"></label><div class="chip" id="ds" role="group" aria-label="Saring wilayah"></div></div><div id="dl" class="putih"></div></section>
+<section class="layar" id="rak" hidden><div class="polos"><div><h1>Inventaris</h1><select id="rz" aria-label="Zirah"></select></div><div class="tab" id="rk" role="group" aria-label="Jenis peralatan"></div></div><div id="kisi"></div><div id="rinci" class="putih" aria-live="polite"></div></section>
+<div id="belah" hidden aria-hidden="true"><i></i><i></i></div><div id="bulat" hidden aria-hidden="true"></div><div id="lantai" hidden aria-hidden="true"></div>
+<section class="layar" id="ruang" hidden aria-label="Ruang 3D">
+<div id="bar"><div><a id="kb" aria-label="Kembali">{ik(KIRI)}</a><h1 id="jr"></h1></div><div id="kanan"><button id="auto">Pasang otomatis</button><button id="mn" aria-expanded="false" aria-controls="menu">{ik(HELM)}Helm</button></div><div id="versi" role="group" aria-label="Pilih masanya" hidden></div><div id="menu" hidden><button id="m_sus" hidden>Lihat susunan ordo</button><button id="m_tur">Tur helm</button><button id="m_bongkar">Bongkar helm</button><button id="m_dalam">Lihat dari dalam helm</button><button id="m_putar" aria-pressed="false">Putar pelan</button><button id="m_sumber">Sumber</button></div></div>
+<div id="duo" hidden><select id="n0" aria-label="Zirah kiri"></select><select id="n1" aria-label="Zirah kanan"></select></div>
+<div id="panggung"><div id="tunggu" hidden role="status"><img id="tg" alt=""><p id="msg"></p></div><p id="petunjuk" aria-hidden="true" hidden>Ketuk zirahnya untuk tahu alasannya</p></div>
+<div id="slot" role="group" aria-label="Peralatan, urut dari yang dipakai pertama"></div>
+<div id="geser" hidden><input id="t" type="range" min="0" step="0.01" value="0" aria-label="Bongkar"></div>
+<div id="lembar" class="putih"><label id="pilihz">Zirah yang dipakaikan<select id="zs"></select><span id="zt"></span></label><a id="zsus" href="#susunan" data-ke="susunan" hidden>Lihat susunan ordo</a><div id="titikan" hidden></div><div id="lb"><span id="no"></span><button id="why"></button></div><h2 id="jd"></h2><div id="isi" aria-live="polite"></div><div id="tb"><button class="tb kn" id="auto2">Pasang otomatis</button><div class="baris" id="tbb"></div></div></div>
+<div id="bd" class="putih" hidden><div id="tp" role="group" aria-label="Bagian yang dibandingkan"></div><div id="kol" aria-live="polite"><p id="i0"></p><p id="i1"></p></div><div id="beda" aria-live="polite"></div></div>
+</section></main>
+<div id="titik" hidden aria-hidden="true"></div>
+<nav id="bawah" aria-label="Menu utama">{''.join(f'<a href="#{h}" data-ke="{h}">{ik(d)}{n}</a>' for n,d,h in NAV)}</nav>
+<dialog id="sumber" aria-labelledby="sj"><h2 id="sj">Sumber</h2><ul id="ls"></ul><p><b>Terbukti</b> berarti ada benda atau gambar sezaman yang mendukung. <b>Ditafsirkan</b> berarti sumbernya berbeda pendapat atau tidak lengkap. <b>Perkiraan</b> berarti diisi oleh pembuat model.</p><button class="tb mr" id="tutupd" style="width:100%">Tutup</button></dialog>
+'''

@@ -1,0 +1,424 @@
+0|t|uwm|Celana linen yang longgar, dipakai paling dalam.
+2|d|uwk|
+3|p||
+5|d|myq,walt|Meredam pukulan, dipakai di bawah rantai atau sendirian. Tebal isinya di model ini perkiraan.
+6|t|myq|Dua lapis linen mengapit isian wol, kapas, kain bekas, atau rambut hewan, lalu dijahit berjalur. Ada juga yang hanya berupa banyak lapis kain.
+7|p||
+9|d|cam|
+10|d|hau,pen|
+10@zirh|p||Dari bahu sampai paha. Panjang dan belahannya di sini perkiraan.
+11|t|walt,lond,cam|Umumnya tiap cincin mengait empat cincin lain, lalu dikunci paku kecil. Satu baju rata-rata butuh sekitar 28.000 sampai 30.000 cincin.
+12|t|uwk|Diikat di bawah lutut supaya rantai tidak melorot.
+14|t|uwk|Rantainya menyambung ke bawah sampai menutup telapak kaki.
+16|t|han,uwk|Kiri dan kanan terpisah. Celana rantai dipasang sebelum baju rantai.
+17|p||
+18|t|han|Telapaknya kulit dengan celah, jadi tangan bisa dikeluarkan tanpa melepas sarung tangan.
+19|t|hour,han|Pada zirah asli sekitar 1300, sarung tangan biasanya menyatu dengan lengan baju rantai. Di sini dibuat terpisah.
+19@richard_mitten|d|han|Pada masa ini sarung tangan biasanya menyatu dengan lengan baju rantai. Di sini dibuat terpisah.
+20|t|hour|
+21|d|lomac|
+22|t|uwk|
+22@norman_tudung|d|pen,bib|
+23|t|uwk,lomac|Duduk di atas topi kain berisi dan di bawah tudung rantai.
+24|p||
+25|t|whk|Terbelah di tengah, seperti banyak jubah luar pada masa itu.
+27|t|whk,surw|Tanpa lengan. Gunanya masih diperdebatkan: menampilkan lambang atau menahan panas matahari.
+28|p||
+29|t|han|
+30|t|mwt|
+31|t|va,myg|
+32|t|mwt|
+33|t|usc,pj|Satu batang baja. Ekornya menembus silang, gagang, dan hulu, lalu ujungnya dipukul sampai mengunci.
+34|d|war|
+35|p||
+36|t|chp|Melindungi ujung sarung, bagian yang paling mudah rusak.
+37|t|war|Sarung tergantung di dua titik, dengan tali menyilang di antaranya.
+38|d|oak|Kayu tipis dibungkus kulit, cara yang sudah dikenal sejak awal abad pertengahan.
+39|p||
+40|p||Penguat pinggiran. Kami belum menemukan bukti kuat untuk pita tepi terpisah seperti ini.
+41|t|b30,see|Kulit atau perkamen, lapisan kapur, lalu cat lambang pemiliknya.
+42|t|han|
+43|t|b30,see|Beberapa papan kayu tipis dilem dan dibuat sedikit melengkung. Contoh asli banyak memakai kayu linden.
+44|t|gh,roy|Ujungnya masuk ke lubang berbentuk salib di helm.
+45|t|gh,ghw|Menahan helm supaya tidak jatuh saat dilepas. Rantai seperti ini baru muncul di gambar sekitar 1305.
+46|t|gh,roy|Mengaitkan rantai ke sabuk atau zirah badan.
+47|d|ket|
+48|t|ket|Ada yang dari satu lembar besi, ada yang dirakit dari beberapa lempeng dengan pita besi.
+49|d|kost|
+50|p||
+51|p||
+52|p||
+54|d|kost|
+55|p||
+56|d|rom,kost|Kain yang dikeraskan dengan pernis. Rambut berbalut eboshi dulu keluar lewat lubang puncak helm.
+57|p||
+58|p||
+59|t|tco|Bot berbulu, umumnya dari kulit beruang.
+60|p||
+61|p||
+62|p||
+63|d|myj|Menutup tulang kering. Pelindung betis dibuat dari besi atau kulit berpernis.
+64|t|suw|Pelat dipasang pada kain ini, jadi besi tidak langsung menggesek kaki.
+65|p||
+66|p||
+67|p||
+68|p||
+69|p||
+70|t|myj,sta|Semua pelat dipasang pada lengan kain ini. Awalnya hanya ada di tangan kiri, untuk menahan hentakan tali busur.
+71|t|tac,sta|Diikat sendiri di badan, sebelum badan zirah dipasang.
+72|p||
+73|t|jaa,b24|Menutup sisi kanan badan zirah yang terbuka. Mukanya dilapisi kulit bergambar.
+74|t|jaa|Satu dari empat panel rok, menutup paha kanan.
+75|t|kyo|Sisik besi atau kulit ditumpuk, diikat tali kulit, lalu dipernis. Antarbaris disambung tali sutra atau kulit rusa. Satu zirah bisa memakai ribuan sisik.
+76|t|kyo,sag|Tali bahu, tali penutup, dan simpul agemaki di punggung, tempat pelindung bahu ditambatkan.
+77|p||
+78|t|jaa,b24|Kulit rusa bergambar yang licin, supaya tali busur tidak tersangkut di sisik.
+79|d|kyo|
+80|t|jaa,jwk|Terbagi menjadi empat panel bersama waidate, umumnya lima baris.
+81|t|jaa|Dua baris di dada, tiga di punggung, empat di pinggang. Sisi kanan dibiarkan terbuka untuk waidate.
+82|t|kyo|Diikat ke belakang lewat cincin di tali bahu, supaya tidak terayun ke depan.
+83|p||
+84|d|kyo|
+85|t|jaa,smo|Tujuh baris yang menggantung lentur. Bekerja seperti perisai, karena kedua tangan memegang busur.
+86|d|tac|
+87|t|jwk,b24|Pelat besi utuh di sisi kiri, melindungi dada saat memanah.
+88|d|b24|
+89|t|jwk,b24|Baris sisik di sisi kanan, supaya lengan kanan bebas menekuk saat menarik busur.
+90|t|smb|
+91|p||
+92|p||
+93|p||
+94|p||
+95|t|tac|
+96|p||
+97|t|yum|Batangnya dari bambu.
+98|p||
+99|p||
+100|p||
+101|t|yum,rct|Memperkuat busur berlapis dan menjaga lapisannya tetap menyatu.
+102|t|prmy,rct|Sekitar sepertiga dari bawah, jadi busur panjang ini bisa dipakai di atas kuda. Bentuknya sendiri sudah ada sebelum pemanah berkuda.
+103|t|yum,rct|Kayu yang dilapisi bambu, panjangnya sekitar 212 sampai 245 sentimeter. Di sini dipernis hitam.
+104|p||
+105|p||
+106|p||
+107|p||
+107@mongol_panah|d|mbw|Kayu birka lazim dipakai untuk batang panah Mongol.
+108|p||
+109|p||
+110|p||
+111|p||
+112|d|hea1|Kuning, warna bot musim dingin dalam uraian tentang prajurit Mamluk. Tingginya perkiraan.
+113|d|hea1|Pita hias keemasan disebut dalam uraian tentang prajurit Mamluk. Letak dan motifnya di sini perkiraan.
+114|t|tir|Kain tirāz berpita tulisan yang menyebut nama penguasa atau gelar kehormatan.
+115|p||
+116|d|fari|
+117|d|hea1,walk|Bulatan logam pada sabuk. Pakaian resmi Mamluk diatur menurut pangkat, tetapi kami belum menemukan aturan pasti untuk sabuk ini.
+118|p||
+119|p||
+120|d|hea1|Topi kuning atau merah khas prajurit Mamluk. Pemakaiannya sebagai alas helm adalah tafsiran kami.
+121|p||
+122|p||
+123|p||
+124|d|fari|Bagian bawah jawshan yang menutup paha. Pembagian menjadi empat di sini tafsiran.
+125|t|wwm,hama|Lempeng berjajar yang diikat tali. Sisa dua zirah seperti ini, dari kulit mentah, ditemukan di Benteng Damaskus.
+126|t|carp,hama|Lempeng berlubang untuk tali. Barisnya saling menumpuk, jadi senjata bertemu lebih dari satu lapis.
+127|p||
+128|t|fari|Diikat di atas siku. Pelindung bahu seperti ini tidak menutup ketiak.
+129|p||
+130|d|fari|
+131|p||
+132|p||
+133|p||
+134|d|hea2|Bilah lengkung untuk menyabet. Di tangan Mamluk bentuk ini baru muncul awal abad ke-14, kebanyakan pedang yang tersisa lurus.
+134@mongol_pedang|t|carp|Melengkung dan tajam di satu sisi, seperti pedang yang dicatat Carpini.
+135|d|wwm|Mulut, cincin gantungan, dan ujung sarung dari logam yang dipoles atau disepuh.
+136|t|wwm|Kayu dibungkus kulit.
+137|p||
+138|p||
+139|p||
+140|t|cit,rums|Urat yang direkatkan di sisi luar, menahan tarikan. Pernis merahnya di sini perkiraan.
+141|t|cit,rums|Tanduk di sisi dalam, menahan tekanan saat busur ditarik.
+142|p||
+143|p||
+144|p||
+145|p||
+146|p||
+147|p||
+148|p||
+149|p||
+150|p||
+151|p||
+152|p||
+153|p||
+154|p||
+155|p||
+156|d|hea1|Bundar. Uraian tentang Mamluk menyebut perisai kayu atau besi, jadi bahan kulit di sini tafsiran.
+157|p||
+158|p||
+159|p||
+160|t|uwm|
+161|p||
+162|t|win|Pita wol selebar 7,5 sampai 11 sentimeter, dililit dari mata kaki ke atas.
+164|p||
+165|t|soc|Satu lapis kulit di bawah kaki. Beberapa sol dari penggalian menunjukkan bekas ditambal.
+166|t|taf,tur|Dijahit dalam keadaan terbalik, lalu dibalik supaya jahitannya terlindung di dalam.
+167|p||
+168|p||
+169|p||
+170|p||
+171|t|pen|Lengannya pendek, seperti di Permadani Bayeux, jadi lengan bawah bebas bergerak.
+172|t|pen,hau|Terbelah supaya mudah berkuda. Rantainya jatuh di dua sisi pelana.
+174|t|pen,bro|Cincin besi berpaku yang saling mengait. Sebagian peneliti ragu semua zirah di Permadani Bayeux adalah rantai.
+175|d|bib|
+176|p||
+177|d|bib|
+178|t|x10|Berbentuk seperti kacang brazil, bentuk yang umum pada pedang masa ini.
+179|t|eh|Ujung besi untuk menusuk.
+180|p||
+181|t|eh|Bisa dijepit di ketiak, tetapi di Permadani Bayeux tombak lebih sering diayun dari atas bahu.
+182|d|wfh|Kayu pinus atau ash. Panjang tombak ksatria sekitar 2 sampai 2,7 meter.
+183|t|kite|Banyak perisai layang-layang masih memakai kubah besi di tengah.
+184|p||
+185|p||
+186|t|vik|Beberapa perisai Norman di Permadani Bayeux bergambar hewan, ada juga yang bersalib.
+187|t|kite|
+188|t|szc,pen|Papan abad ke-12 dari Szczecin hanya setebal 4 sampai 7 milimeter. Bentuk panjangnya ikut melindungi kaki.
+189|t|hew|Satu ujung runcing, jenis taji yang terlihat di stempel tahun 1198.
+190|p||
+191|p||
+192|t|iti|Memeluk tumit. Catatan dari Siprus menyebut taji emas.
+193|p||
+194|p||
+195|p||
+196|t|hew|
+197|p||
+198|p||
+199|p||
+200|p||
+201|p||
+202|p||
+203|t|iti|
+204|p||
+205|p||
+206|t|hew,ebl|
+207|d|han|
+208|t|b30|Kayu melengkung berlapis kulit, seperti perisai ksatria yang masih tersisa.
+209|d|otto|
+210|t|iti|
+211|t|iti|
+212|d|b30|Kulit atau perkamen yang dicat. Ukuran lambang di sini perkiraan.
+213|p||
+214|d|han|
+215|t|teu,hos|Aturan ordo menyebut salib pada baju luar. Ukuran dan cara menjahitnya di sini perkiraan.
+216|t|whk|Terbelah di tengah, seperti banyak jubah luar pada masa itu.
+217|d|surw|
+218|p||
+219|p||
+220|t|teu|Setiap saudara membawa salib hitam pada mantelnya. Letaknya di bahu kiri di sini tafsiran.
+221|p||
+222|t|teu|Putih, warna mantel saudara ksatria menurut aturan ordo.
+223|p||
+224|t|pol|Mengikat pelat di atas celana rantai.
+225|t|uwk,pol,dau|Termasuk pelat pertama yang dipakai di badan. Sudah digambar sekitar tahun 1230.
+226|p||
+227|p||
+228|p||
+229|p||
+230|p||
+231|p||
+232|t|mcs,m337|Mengait tali busur, lalu pemanah berdiri dari jongkok. Tenaganya datang dari kaki, bukan lengan.
+233|p||
+234|p||
+235|p||
+236|p||
+237|d|mcs|Tabung asli sering melebar di bawah, tetapi contohnya baru dari akhir abad ke-14.
+238|p||
+239|d|mwt|
+240|d|myg|
+241|d|wst|Pedang termasuk senjata wajib bagi sebagian rakyat Inggris tahun 1285. Panjang bilah di sini perkiraan.
+242|p||
+243|p||
+244|d|i33|
+245|p||
+246|d|i33|
+247|p||
+248|t|m233,xwi|Lapisan tanduk, kayu, dan urat yang dilem. Pendek tetapi sangat kaku.
+249|t|m233|Tali rami.
+250|p||
+251|t|mcs|Diinjak saat menarik tali. Pada 1307 Raja Edward I memesan seratus busur silang bersanggurdi.
+252|t|mmj|Batang besi panjang di bawah gagang. Saat ditekan, tali busur terlepas.
+253|p||
+254|t|m337,xwi|Kacang pelepas dari tanduk rusa atau tulang. Ia berputar dan melepas tali saat pelatuk ditekan.
+255|t|mmj|Disandarkan di pipi atau bahu kanan saat membidik.
+256|p||
+257|p||
+258|p||
+259|t|ffo|
+260|p||
+261|t|ffo|Kain fustian berlapis satin, dipakai tanpa kemeja. Pelat zirah diikat ke baju ini.
+262|d|ffo|
+263|p||
+264|p||
+265|p||
+266|p||
+267|p||
+268|p||
+269|d|khm|Menutup celah di atas kaki. Zirah Milan di Wina juga memakai rantai di bagian kaki.
+270|p||
+271|p||
+272|p||
+273|p||
+274|p||
+275|p||
+276|p||
+277|p||
+278|t|aoa|Menutup depan dan samping. Belakang paha dibiarkan terbuka.
+279|t|ffo|Rok rantai yang menutup selangkangan dan paha atas.
+280|p||
+281|p||
+283|t|aoa|Menyatukan pelat depan dan belakang. Pada zirah Avant, sisi kiri memakai engsel dan sisi kanan gesper.
+284|p||
+285|p||
+286|p||
+287|p||
+288|t|ava,fit|Dibuat dari dua bagian. Pelat perut menumpuk di atas pelat dada dan diikat satu tali di tengah.
+289|p||
+290|p||
+291|p||
+292|t|ava,aoa|Lengan kiri dilindungi lebih kuat, karena lawan umumnya bertangan kanan. Lengan kanan lebih ringan supaya lincah.
+293|p||
+294|d|f164|Menggantungkan pelat bahu ke kerah. Contoh yang kami temukan berasal dari zirah yang lebih muda.
+295|p||
+296|t|aoa,khm|Menutup bahu sampai punggung. Bahu kanan diberi lekukan supaya tombak bisa dijepit di ketiak.
+297|p||
+298|p||
+299|p||
+300|p||
+301|p||
+302|p||
+303|t|poll|Mata kapak, palu, dan ujung tusuk. Kepala kapak asli di museum dirakit dari beberapa bagian yang dipaku.
+304|p||
+305|p||
+306|d|whe,wwg|Kemeja sutra disebut untuk prajurit Mongol. Cerita bahwa sutra membantu mencabut panah belum pasti.
+307|t|whe|Celana musim dingin bisa dari bulu hewan, atau berisi wol, katun, atau sutra.
+308|p||
+309|t|whe|Sol dari wol kempa.
+310|t|whe|Prajurit umumnya memakai bot kulit yang tebal.
+311|p||
+312|t|ong|Jubah sutra berbenang emas dari abad ke-13 sampai ke-14 pernah ditemukan di sebuah makam.
+313|t|whe|Sisi kiri ditumpuk di atas sisi kanan, lalu diikat di bawah ketiak kanan.
+314|t|whe|Deel, pakaian luar khas yang dipakai laki-laki dan perempuan Mongol.
+315|p||
+316|p||
+317|p||
+318|t|carp,cit|Lempeng berlubang yang diikat tali kulit. Di model ini ada lebih dari delapan ratus lempeng.
+319|p||
+320|p||
+321|p||
+322|d|carp|
+323|p||
+324|d|whe|
+325|p||
+326|p||
+327|d|cit|
+328|p||
+329|t|nav|Tabung panah asli dari Rusia selatan menyimpan panah dengan mata di atas.
+330|d|mbw|Kayu birka lazim dipakai untuk batang panah Mongol.
+331|t|cit|Tabung panah Mongol yang tersisa memakai kulit kayu birka, kayu, dan tulang.
+332|p||
+333|t|nav,alt|
+334|p||
+335|t|whe|Topi kempa termasuk pakaian umum orang Mongol.
+336|d|mbw|Mata logam yang lebar dipakai untuk berburu hewan besar atau berperang.
+337|p||
+338|p||
+339|p||
+340|p||
+341|d|jak|Prajurit bercawat terlihat di relief Krishnayana. Cara melilitnya di sini perkiraan.
+342|p||
+343|d|rel3|Kain polos terlihat di relief Penataran. Cara melilitnya di sini perkiraan.
+344|p||
+345|d|rel3|
+346|t|rel1,mah|Sabuk bersimpul terlihat di relief. Ma Huan mencatat belati diselipkan di ikat pinggang.
+347|d|jak|Peneliti Jiří Jákl menafsirkan rompi prajurit Jawa dihias dan diperkuat keping kerang.
+348|p||
+349|d|jak,sip|
+350|p||
+351|p||
+352|d|jak|Jákl menafsirkan siping-siping sebagai rompi dari kulit kerbau, bukan logam.
+353|p||
+354|d|rel1|Gelang terlihat di relief Penataran. Bahan emasnya di sini perkiraan.
+355|d|rel1|Anting terlihat di relief Penataran. Bentuk persisnya di sini perkiraan.
+356|p||
+357|p||
+358|d|rel1|Prajurit berikat kepala terlihat di relief Penataran. Warna nilanya perkiraan.
+359|t|rel1|Prajurit bergelung terlihat di relief Penataran.
+360|p||
+361|d|rel1,rel3|Hiasan kepala berbentuk daun terlihat di relief. Bahan lontar adalah tafsiran kami.
+362|p||
+363|t|horn|Mendak, cincin di pangkal gagang.
+364|t|mah|Ma Huan mencatat gagang belati Jawa dari emas, cula badak, atau gading. Tanduk di sini tafsiran.
+365|t|prmg|Bagian tambahan yang melebar di pangkal bilah.
+366|t|liv,kna|Besi dan nikel ditempa berlapis sampai muncul motif pamor.
+367|d|rel4|
+368|p||
+369|t|rel4|Perisai bundar di lengan terlihat di relief Penataran.
+370|p||Bahan rotan adalah perkiraan kami. Relief tidak menunjukkan bahan perisainya.
+371|p||
+372|d|spr|Ditempa berpamor seperti keris. Acuannya tombak Jawa yang lebih muda.
+373|p||
+374|p||
+375|d|spr|
+376|p||
+377|d|prmg|
+378|d|prmg|
+379|p||
+380|p||
+381|p||
+382|p||
+383|p||
+384|p||
+385|p||
+386|p||
+387|p||
+388|p||
+389|t|piva,suw|Kulit di sisi dalam betis, supaya tidak lecet oleh tali sanggurdi.
+390|p||
+391|t|suw,bun|Pelat tegak berengsel yang memeluk tulang kering.
+392|t|suw|
+393|t|piva|Keping besi persegi kecil dalam baris. Namanya berarti rakit.
+394|p||
+395|t|suw|Haidate berbentuk celemek kain yang diberi pelindung, menutup paha.
+396|p||
+397|p||
+398|d|bun|
+399|d|bun|
+400|t|jobj|
+401|t|jobj,suw|
+402|t|bun|Tali penggantung papan rok, yang tersusun enam tingkat.
+403|d|bun|Tali penutup badan zirah. Kelima pelatnya sendiri disambung engsel, bukan tali.
+404|t|bun|Papan berpernis dalam sembilan panel, masing-masing enam tingkat.
+405|t|bun,yuk|Engsel menyambung lima pelat, jadi badan zirah bisa dibuka.
+406|t|yuk|Satu dari lima pelat logam. Bentuk ini dinamai dari Yukinoshita, tempat tinggal pembuatnya.
+407|d|m639|Pelat besi utuh. Museum di New York mengaitkan pelat dada seperti ini dengan kebutuhan menahan peluru.
+408|d|bun|Pelat di sisi badan dan tali bahu berpernis.
+409|p||
+410|p||
+411|p||
+412|p||
+413|p||
+414|p||
+415|p||
+416|p||
+417|p||
+418|t|bun|Kumis dari serat palem.
+419|p||
+420|p||
+421|d|bun|
+422|p||
+423|p||
+424|d|bun|
+425|p||
+426|p||
+427|p||
+428|p||

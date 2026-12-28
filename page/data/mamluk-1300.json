@@ -1,0 +1,495 @@
+{
+ "judul": "Mamluk, sekitar 1300",
+ "info": "Penunggang kuda, disebut Saracen di Eropa",
+ "wilayah": "Mesir dan Suriah",
+ "langkah": [
+  {
+   "nama": "Manekin",
+   "teks": "Ini penunggang kuda Mamluk, tentara inti Kesultanan Mesir dan Suriah. Orang Eropa zaman itu menyebut lawan Muslimnya Saracen, tetapi itu sebutan umum, bukan nama satu pasukan.",
+   "keyakinan": null
+  },
+  {
+   "nama": "Baju dan celana linen",
+   "lapis": "linen",
+   "teks": "Pakaian dalam yang longgar. Celana lebar disebut sirwal, enak dipakai berkuda dan melindungi kulit dari gesekan pelana.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "lapis": "khuff",
+   "teks": "Disebut khuff. Zirah Mamluk masa ini biasanya tidak menutup tulang kering, jadi bot tebal inilah pelindung kaki bawahnya. Kuning dipakai saat musim dingin, putih saat musim panas.",
+   "keyakinan": "terbukti",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Baju rantai",
+   "lapis": "zirh",
+   "teks": "Dipakai lewat kepala, lalu dirapikan. Panjang lengannya di sini perkiraan, karena sebagian besar tertutup lapisan di atasnya.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Mantel berisi",
+   "lapis": "qaba",
+   "teks": "Mantel tebal berisi yang menumpuk di depan. Pita emas di lengan atas disebut tiraz. Buku latihan Mamluk menyebut lapisan berisi di antara rantai dan zirah lempeng; warna dan potongannya di sini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Jawshan",
+   "lapis": "jawshan",
+   "teks": "Zirah dari lempeng kecil berjajar yang diikat tali sutra. Dibuka di depan, lalu dikunci dengan tali kulit. Lempengnya bisa besi, tanduk, atau kulit yang dikeraskan.",
+   "keyakinan": "terbukti",
+   "bantu": "Prajurit dilatih memakainya sendiri dengan cepat"
+  },
+  {
+   "nama": "Sabuk dan pedang",
+   "lapis": "pedang",
+   "teks": "Sabuk berhias bulatan logam menandai pangkat tinggi. Pedang tergantung di kiri. Kebanyakan pedang masa ini masih lurus; bentuk agak melengkung seperti ini mulai muncul pada awal abad ke-14.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Busur dan tabung panah",
+   "lapis": "tabung",
+   "teks": "Busur pendek ini tersusun dari tanduk, kayu, dan urat. Wadah busur di kiri dan panah di kanan. Bentuk kedua wadahnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Topi kain",
+   "lapis": "topi",
+   "teks": "Disebut kalautah, biasanya kuning atau merah. Di dalam helm sendiri ada lapisan empuk, jadi topi ini bantalan tambahan.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Helm berusuk",
+   "lapis": "helm",
+   "teks": "Mengikuti helm Sultan al-Nasir Muhammad di museum Brussel, buatan antara 1310 dan 1341. Kerucutnya dua belas rusuk, pelindung hidungnya bisa digeser, dan tirai rantai menutup leher.",
+   "keyakinan": "terbukti",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Mencabut pedang",
+   "lapis": "cabut",
+   "teks": "Tangan kanan menyilang ke pinggang kiri dan menarik gagangnya ke depan. Buku latihan Mamluk juga menempatkan pedang di kiri.",
+   "keyakinan": "ditafsirkan",
+   "bantu": null
+  },
+  {
+   "nama": "Perisai bundar",
+   "lapis": "perisai",
+   "teks": "Disebut turs, dari kayu atau besi. Lengan kiri masuk ke tali, tangan memegang tali kedua di dekat tepi. Garis tengahnya di sini 60 cm, dan gambarnya rekaan.",
+   "keyakinan": "ditafsirkan",
+   "bantu": null
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser slider untuk melihat susunan helm ini dari luar ke dalam.",
+   "keyakinan": null
+  },
+  {
+   "nama": "Tempat bulu",
+   "teks": "Dua tabung kecil di depan untuk menancapkan bulu hias. Bulunya sendiri sudah tidak ada, jadi tidak dimodelkan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung hidung",
+   "teks": "Batang baja yang bisa digeser naik dan turun lewat penjepit di dahi. Ujung bawahnya melebar seperti perisai kecil.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Tergantung di tepi helm dan menutup pipi, leher, dan tengkuk. Umur rantai pada helm aslinya belum pasti.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Batok dan lapisan dalam",
+   "teks": "Batok baja dengan pita bertulisan Arab berlapis emas pada aslinya. Di sini pitanya hanya sulur hias. Bentuk lapisan kainnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "sumber": [
+  {
+   "klaim": "Urutan pakai: baju rantai, lapisan berisi, lalu jawshan. Lempeng bahu tidak menutup ketiak dan diikat di atas siku. Prajurit dilatih memakainya sendiri. Pedang dan perisai di kiri.",
+   "judul": "The Mamluk Faris, terjemahan buku latihan",
+   "url": "http://the-mamluk-faris.blogspot.com/2005/06/know-your-weapons-know-your-enemy.html"
+  },
+  {
+   "klaim": "Zirah lempeng berjajar berpusat di badan. Baskom Baptistère de Saint Louis memperlihatkan zirah ini bersama helm bertirai rantai.",
+   "judul": "HAMA Association, zirah Mamluk",
+   "url": "https://hamaassociation.wordpress.com/2021/03/28/"
+  },
+  {
+   "klaim": "Helm al-Nasir Muhammad: dua belas rusuk, pelindung hidung geser, dua tempat bulu, tinggi 19 cm, 1,92 kg bersama rantainya.",
+   "judul": "Koregos, Mieke Van Raemdonck",
+   "url": "https://koregos.org/fr/mieke-van-raemdonck-un-casque-mamelouk-d-exception/"
+  },
+  {
+   "klaim": "Topi kuning atau merah, tiraz emas, bot kuning di musim dingin, sabuk bulatan logam, perisai kayu atau besi.",
+   "judul": "Ian Heath, prajurit Mamluk",
+   "url": "http://warfare.x10host.com/WRG/Middle_Ages_2-16-Mamluk-1366.htm"
+  },
+  {
+   "klaim": "Tulang kering tidak berzirah. Kebanyakan pedang yang tersisa lurus, yang melengkung muncul sejak awal abad ke-14.",
+   "judul": "Ian Heath, Mamluk berzirah",
+   "url": "http://warfare.6te.net/WRG/Middle_Ages_2-17-18-Mamluks_in_armour.htm"
+  },
+  {
+   "klaim": "Saracen adalah sebutan orang Eropa abad pertengahan untuk orang Muslim.",
+   "judul": "Wordorigins, Saracen",
+   "url": "https://www.wordorigins.org/big-list-entries/saracen"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "bulu",
+   "nama": "Tempat bulu",
+   "teks": "Bulu hias membuat pemakainya mudah dikenali di tengah debu dan keramaian.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_bulu"
+    ]
+   ]
+  },
+  {
+   "id": "hidung",
+   "nama": "Pelindung hidung",
+   "teks": "Menahan tebasan mendatar ke wajah. Bisa dinaikkan, jadi pandangan tetap lapang saat memanah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hidung"
+    ]
+   ]
+  },
+  {
+   "id": "puncak",
+   "nama": "Kancing puncak",
+   "teks": "Menutup titik temu semua rusuk di puncak helm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_batok__emas"
+    ]
+   ]
+  },
+  {
+   "id": "pita",
+   "nama": "Pita berhias",
+   "teks": "Pada helm aslinya berisi gelar sultan dalam tulisan Arab. Di model ini diganti sulur hias supaya tidak memalsukan tulisannya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_batok__pita"
+    ]
+   ]
+  },
+  {
+   "id": "batok",
+   "nama": "Batok kerucut",
+   "teks": "Bentuk runcing membuat pukulan dari atas tergelincir. Rusuknya menambah kaku tanpa menebalkan baja.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_batok"
+    ]
+   ]
+  },
+  {
+   "id": "lapisan",
+   "nama": "Lapisan dalam",
+   "teks": "Memberi jarak antara baja dan kepala. Bentuknya di sini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam"
+    ]
+   ]
+  },
+  {
+   "id": "tirai",
+   "nama": "Tirai rantai",
+   "teks": "Melindungi leher tanpa mengunci kepala. Pemanah berkuda perlu menoleh ke samping dan ke belakang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tirai"
+    ]
+   ]
+  },
+  {
+   "id": "topi",
+   "nama": "Topi kain",
+   "teks": "Menyerap keringat dan menjadi bantalan tambahan di bawah helm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^topi"
+    ]
+   ]
+  },
+  {
+   "id": "tali_jawshan",
+   "nama": "Tali penutup",
+   "teks": "Zirahnya terbuka di depan, sehingga bisa dipakai tanpa bantuan orang lain.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jawshan__(kulit|emas)",
+     {
+      "z": [
+       0.05,
+       1
+      ],
+      "ax": [
+       0,
+       0.085
+      ],
+      "y": [
+       -0.64,
+       -0.29
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "tali_bahu",
+   "nama": "Tali bahu",
+   "teks": "Menggantung badan zirah di pundak. Setelah sabuk dikencangkan, sebagian bebannya pindah ke pinggang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jawshan__(kulit|emas)"
+    ]
+   ]
+  },
+  {
+   "id": "lempeng_paha",
+   "nama": "Lempeng paha",
+   "teks": "Terbelah empat supaya bisa jatuh di kiri dan kanan pelana, dan menutup paha serta pinggul.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jawshan__(jawshan|merah)",
+     {
+      "y": [
+       -2,
+       -0.645
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "jawshan",
+   "nama": "Lempeng berjajar",
+   "teks": "Tiap lempeng menindih tetangganya, jadi pukulan ditahan dua lapis. Kalau ada yang rusak, cukup lempeng itu yang diganti.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jawshan"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Lempeng bahu",
+   "teks": "Menggantung dari bahu dan diikat di atas siku. Ketiaknya tetap terbuka, supaya lengan bebas saat memanah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bahu_"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk bulatan logam",
+   "teks": "Disebut hiyasa. Bahan dan hiasannya menunjukkan pangkat, sedangkan prajurit biasa memakai selempang kain.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^hiyasa"
+    ]
+   ]
+  },
+  {
+   "id": "gantungan",
+   "nama": "Tali gantungan",
+   "teks": "Dua tali membuat pedang tergantung miring di samping kuda, dan tidak terayun ke kaki.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^gantungan"
+    ]
+   ]
+  },
+  {
+   "id": "bilah",
+   "nama": "Bilah melengkung",
+   "teks": "Lengkungnya membantu mata pedang mengiris saat ditebaskan dari kuda yang berlari.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__baja"
+    ]
+   ]
+  },
+  {
+   "id": "palang",
+   "nama": "Palang pendek",
+   "teks": "Menahan pedang lawan supaya tidak meluncur ke tangan, tetapi cukup kecil agar tidak tersangkut.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__emas",
+     {
+      "y": [
+       0.03,
+       1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "gagang",
+   "nama": "Gagang",
+   "teks": "Kayu berbalut kulit untuk satu tangan, karena tangan lain memegang kendali atau perisai.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung pedang",
+   "teks": "Kayu berlapis kulit. Logam di mulut dan ujungnya menahan bagian yang paling cepat aus.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarung"
+    ]
+   ]
+  },
+  {
+   "id": "busur",
+   "nama": "Busur komposit",
+   "teks": "Tanduk menahan tekanan, urat menahan tarikan. Hasilnya busur pendek yang tetap kuat, dan mudah dipakai dari atas kuda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^busur"
+    ]
+   ]
+  },
+  {
+   "id": "wadah",
+   "nama": "Wadah busur",
+   "teks": "Busurnya disimpan siap pakai, dengan tali terpasang. Bentuk wadah ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^wadah"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Tabung panah",
+   "teks": "Di pinggang kanan supaya mudah dijangkau tangan yang menarik tali busur. Bentuk dan jumlah panahnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tabung"
+    ]
+   ]
+  },
+  {
+   "id": "tiraz",
+   "nama": "Pita tiraz",
+   "teks": "Pita bertenun emas di lengan atas. Kain seperti ini diberikan penguasa, jadi menandai kedudukan pemakainya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^(qaba__tiraz|tirazlengan)"
+    ]
+   ]
+  },
+  {
+   "id": "qaba",
+   "nama": "Mantel berisi",
+   "teks": "Lapisan tebal ini meredam benturan yang diteruskan lempeng, sekaligus memberi ganjalan supaya zirahnya tidak menekan badan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^qaba"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Menutup celah yang tidak dijangkau lempeng, terutama ketiak dan lengan bawah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirh"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Bot kulit",
+   "teks": "Kakinya dibiarkan ringan supaya leluasa mengendalikan kuda. Kekurangannya, tulang kering tidak terlindung logam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^khuff"
+    ]
+   ]
+  },
+  {
+   "id": "linen",
+   "nama": "Pakaian linen",
+   "teks": "Menyerap keringat dan mencegah rantai menggesek kulit.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^(sirwal|qamis)"
+    ]
+   ]
+  },
+  {
+   "id": "tali_perisai",
+   "nama": "Tali pegangan",
+   "teks": "Satu tali untuk lengan, satu untuk tangan. Tali panjang di atasnya untuk menggantung perisai saat memanah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__(tali|kulit)"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar",
+   "teks": "Bulat dan ringan supaya mudah dipindah dari sisi ke sisi kuda. Mukanya cembung agar panah dan pukulan tergelincir.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+cd /home/claude/zirah/bengkel/norman; (timeout 280 python3 kaku.py; timeout 280 python3 ekspor.py) 2>&1 | grep "Err\|line\|EKSPOR\|tali lengan\|perisai \[\|dagu\|puntir\|jarak mm"; python3 data.py; python3 ../cek_paket.py norman | tail -3

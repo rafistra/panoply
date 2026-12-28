@@ -1,0 +1,110 @@
+uwk=https://sites.uwm.edu/carlin/clothing-armor-and-weapons-of-a-mid-thirteenth-century-english-knight/
+uwm=https://sites.uwm.edu/carlin/?p=1028|Celana dalam dari linen yang longgar. Kaus kaki dipotong miring dari kain supaya lentur.|University of Wisconsin-Milwaukee, Mid Thirteenth-Century English Knight
+walt=https://art.thewalters.org/detail/24747|Baju rantai umumnya terdiri dari sekitar 30.000 cincin berpaku, dan dipakai di atas baju berisi.|The Walters Art Museum, baju rantai
+lond=https://collections.museumoflondon.org.uk/online/object/36460.html|Rata-rata baju rantai memakai sekitar 28.000 cincin, kebanyakan ditutup paku besi. Pembuatannya lama dan mahal.|Museum of London, baju rantai 36460
+cam=|Pola yang paling umum: satu cincin mengait empat cincin lain.|European Mail Armour (buku), bab tentang pola anyaman
+myq=https://myarmoury.com/feature_spot_quilted.html
+hau=https://en.wikipedia.org/wiki/Hauberk
+pen=https://penelope.uchicago.edu/~grout/encyclopaedia_romana/Britannia/anglo-saxon/hastings/hauberk.html|Baju rantai Norman dari cincin besi berpaku, berlengan pendek dan terbelah untuk berkuda. Perisai layang-layang melindungi kaki tanpa menggesek kuda.|University of Chicago, Encyclopaedia Romana: Hauberk
+han=https://catherinehanley.co.uk/historical-background/arming-a-knight-in-the-13th-century/
+hour=https://myarmoury.com/review_jk_gaunthg.html
+lomac=https://en.wikipedia.org/wiki/List_of_medieval_armour_components
+whk=https://www.worldhistory.org/article/1244/the-armour-of-an-english-medieval-knight/
+surw=https://en.wikipedia.org/wiki/Surcoat
+mwt=https://worldtreasures.org/assets/uploads/documents/Parts_of_a_Medieval_Sword.pdf
+va=https://collections.vam.ac.uk/item/O67956/sword-unknown|Gagang aslinya kayu yang dibalut kulit atau tali. Kini hanya ekor bilahnya yang tersisa.|Victoria and Albert Museum, pedang O67956
+myg=https://myarmoury.com/feature_oakeshott4.php|Inti gagang biasanya kayu, tulang, atau tanduk, lalu dilapisi kulit atau kain dan sering dililit tali atau kawat.|myArmoury, warisan Ewart Oakeshott bagian 4
+usc=https://scalar.usc.edu/works/crusades-and-chertsey-tiles-at-holy-cross/media/tang.3|Ekor bilah menembus gagang dan hulu, lalu ujungnya dipukul sampai mengunci.|Bringing the Holy Land Home, konstruksi pedang
+pj=https://myarmoury.com/review_pj_bj.php|Pedang tiruan abad ke-13 dengan ujung ekor bilah yang dipukul panas di atas hulu. Cara ini disebut paling umum pada pedang abad pertengahan.|myArmoury, pedang tipe X karya Peter Johnsson
+war=https://www.patreon.com/posts/german-sword-31891225
+chp=https://warhistory.org/fr/@msw/article/medieval-sword|Logam di ujung sarung melindungi bagian yang rapuh, dan mungkin membantu saat mencabut pedang.|WarHistory.org, ringkasan tipologi pedang Oakeshott
+oak=https://weaponsandwarfare.com/?p=20581|Sarung pedang Sutton Hoo dari awal abad pertengahan terbuat dari kayu dan kulit.|Weapons and Warfare, ringkasan tipologi pedang Oakeshott
+b30=|Perisai ksatria abad ke-12 sampai ke-14 dari kayu berlapis kulit. Contoh yang tersisa memakai kulit atau perkamen, lapisan kapur, dan cat.|Metropolitan Museum Journal 30 (1995), tentang perisai keluarga Behaim
+see=https://arth.sjsu.edu/image_db/work.php?w_id=67255
+gh=https://www.academia.edu/5758293/Some_Notes_on_Great_Helms_Crests_and_Early_Tournament_Reinforces
+roy=https://collections.royalarmouries.org/object/rac-object-507.html
+ghw=https://en.wikipedia.org/wiki/Great_helm
+ket=https://en.wikipedia.org/wiki/Kettle_hat
+kost=https://www.iz2.or.jp/english/fukusyoku/wayou/36.htm
+rom=https://romanceofmen.com/pages/tenpen-no-ana-of-samurai-armor
+tco=https://www.thecollector.com/samurai-armor-timeline-evolution-japanese-history/|Kegutsu, bot samurai, umumnya dari kulit beruang.|TheCollector, evolusi zirah samurai
+myj=https://myarmoury.com/feature_jpn_armour.php|Sampai pertengahan abad ke-12 lengan pelindung hanya ada di kiri, untuk menahan tali busur. Pelindung betis dari besi atau kulit berpernis.|myArmoury, The Evolution of Japanese Armour
+suw=https://en.wikipedia.org/wiki/Sangu_(armour)|Pelindung lengan, paha, dan betis berupa kain yang dipasangi pelat atau rantai. Sisi dalam betis biasanya diberi kulit di tempat yang bersentuhan dengan sanggurdi.|Wikipedia, Sangu
+sta=https://sengokudaimyo.com/katchu-katchuch01
+tac=https://artsandculture.google.com/story/7AUh4opQZe6gJA
+jaa=https://projects.mcah.columbia.edu/jaanus/node/1856
+jwk=https://www.japanesewiki.com/culture/Oyoroi%20(Large%20Armor).html
+b24=|Waidate adalah pelat sisi kanan yang terpisah. Muka badan zirah dilapisi kulit rusa bergambar. Pelat dada kanan bersisik, pelat dada kiri besi utuh.|Metropolitan Museum Journal 24 (1989), tentang ō-yoroi
+kyo=https://www.kyohaku.go.jp/eng/learn/assets/guides/2025_armor_guide_en.pdf|Sisik dari besi atau kulit sapi diikat tali kulit lalu dipernis. Antarbaris disambung tali sutra atau kulit rusa. Satu zirah memakai beberapa ratus sampai beberapa ribu sisik.|Museum Nasional Kyoto, panduan zirah
+sag=https://samurai-armor.com/?p=3812|Agemaki adalah simpul besar di punggung, bagian dari ikatan pelindung bahu.|Samurai Armor, daftar istilah
+smo=|Ōsode bekerja seperti perisai saat samurai memanah.|Samurai Museum Berlin, tentang ōsode
+smb=https://samuraimuseum.de/en/?p=52602
+yum=https://en.wikipedia.org/wiki/Yumi|Busur dari kayu berlapis bambu, diperkuat lilitan rotan, panjang 212 sampai 245 cm. Catatan tua menyebut panah bambu.|Wikipedia, Yumi
+rct=https://www.rct.uk/collection/79906|Pegangan sepertiga dari bawah memudahkan pemanah berkuda, tetapi bentuk ini sudah menguntungkan sebelum ada prajurit berkuda di Jepang.|Royal Collection Trust, yumi 79906
+prmy=https://weapons.prm.ox.ac.uk/index.php/tour-by-region/asia/asia/arms-and-armour-asia-145/index.html|Pegangan sekitar sepertiga dari ujung bawah membuat yumi bisa dipakai berdiri atau berkuda.|Pitt Rivers Museum, yumi
+hea1=http://warfare.x10host.com/WRG/Middle_Ages_2-16-Mamluk-1366.htm
+hea2=http://warfare.6te.net/WRG/Middle_Ages_2-17-18-Mamluks_in_armour.htm
+fari=http://the-mamluk-faris.blogspot.com/2005/06/know-your-weapons-know-your-enemy.html
+hama=https://hamaassociation.wordpress.com/2021/03/28/
+tir=https://www.ancient-history-sites.com/?p=138732|Kain tirāz berpita sulam atau tenun yang menyebut nama penguasa atau gelar kehormatan.|Clothing and Appearance in Mamluk Cairo
+walk=https://knowledge.uchicago.edu/record/1015/files/MSR_IV_2000-Walker_18MB.pdf|Pada masa al-Nasir Muhammad, upacara resmi berkembang dan pakaian diatur menurut pangkat.|Bethany J. Walker, Rethinking Mamluk Textiles (2000)
+wwm=https://weaponsandwarfare.com/?p=22775|Dua zirah lempeng kulit mentah ditemukan di menara Benteng Damaskus. Sarung pedang dari kayu berlapis kulit dengan logam sepuhan.|Weapons and Warfare, rekonstruksi prajurit Mamluk
+carp=https://deremilitari.org/2016/09/description-of-mongol-warfare-from-friar-john-of-plano-carpini/
+cit=https://www.cityu.edu.hk/en/bg/exhibitions/hunters-warriors-spirits/warriors|Busur Mongol abad ke-13 sampai ke-14 dari kayu, tanduk, kulit birka, urat, dan lem ikan. Tabung panahnya dari kulit birka, kayu, dan tulang. Zirahnya dari lapisan lempeng kulit atau besi.|City University of Hong Kong, pameran prajurit padang rumput
+rums=https://edspace.american.edu/silkroadjournal/v16_2018_rumschlag/
+win=https://wiki.vikingsonline.org.uk/Winingas
+soc=https://journals.socantscot.org/index.php/sair/article/download/10124/10087/10091|Semua sepatu temuan ini dijahit terbalik dengan satu sol, lalu dibalik. Tujuh solnya punya bekas jahitan tambalan.|Society of Antiquaries of Scotland, temuan sepatu abad ke-12 sampai ke-14
+taf=https://www.tafac.org.uk/wp-content/uploads/2023/11/Fasc-3-p149-260.shoes_.pdf|Sepatu dibuat dalam keadaan terbalik, sehingga sambungannya berada di dalam setelah dibalik.|The Archaeology of York, laporan temuan kulit
+tur=https://en.wikipedia.org/wiki/Turnshoe|Sepatu balik menyembunyikan sambungan sol, jadi lebih awet dan lebih tahan air.|Wikipedia, Turnshoe
+bro=https://www.medievalists.net/2026/09/the-broigne-what-armour-do-you-see-in-the-bayeux-tapestry/
+bib=https://www.geocities.ws/egfrothos/Bib2.html
+x10=https://myarmoury.com/feature_spotx.html
+eh=https://www.english-heritage.org.uk/learn/1066-and-the-norman-conquest/the-weaponry-of-1066/
+wfh=https://warfarehistorynetwork.com/?p=2218|Tombak ksatria abad ke-12 sepanjang 7 sampai 9 kaki, dari kayu pinus atau ash.|Warfare History Network, ksatria Anglo-Norman
+kite=https://en.wikipedia.org/wiki/Kite_shield
+vik=https://www.vikingage.org/wiki/wiki/Kite_Shields
+szc=https://www.patreon.com/posts/39960305
+hew=https://www.gutenberg.org/files/46342/46342-h/46342-h.htm
+iti=https://www.yorku.ca/inpar/richard_of_holy_trinity.pdf
+ebl=https://www.earlyblazon.com
+otto=https://www.khm.at/en/object/100441
+teu=https://the-orb.arlima.net/encyclop/religion/monastic/tk_rule.html
+hos=https://erenow.org/ww/knight-hospitaller-1/6.php
+pol=https://en.wikipedia.org/wiki/Poleyn
+dau=https://gutenberg.org/ebooks/78728.txt.utf-8
+i33=https://en.wikipedia.org/wiki/Royal_Armouries_Ms._I.33
+wst=https://statutes.org.uk/site/the-statutes/thirteenth-century/1285-13-edward-1-the-statute-of-winchester/
+mmj=https://resources.metmuseum.org/resources/metpublications/pdf/The_Crossbow_of_Count_Ulrich_V_of_Wurttemberg_The_Metropolitan_Museum_Journal_v_44_2009.pdf
+mcs=https://www.themcs.org/weaponry/crossbows/crossbows.htm
+m233=https://www.metmuseum.org/art/collection/search/23336
+xwi=https://en.wikipedia.org/wiki/Crossbow
+m337=https://www.metmuseum.org/art/collection/search/33739|Kacang pelepas dari tulang berputar dengan takik untuk tali. Dengan kait sabuk, pemanah jongkok lalu berdiri, memakai tenaga paha.|The Metropolitan Museum of Art, busur silang 33739
+ffo=https://gutenberg.org/files/60767/60767-h/60767-h.htm
+khm=https://www.khm.at/en/artworks/field-armour-372283
+aoa=https://www.ageofarmour.com/milanese_armour.php
+ava=https://en.wikipedia.org/wiki/Avant_armour
+fit=https://data.fitzmuseum.cam.ac.uk/id/object/18570|Pelat dada dari dua bagian: pelat atas untuk dada, dan pelat perut yang menumpuk ke atas.|Fitzwilliam Museum, pelat dada 18570
+f164=https://data.fitzmuseum.cam.ac.uk/id/object/18164|Pelat bahu disambungkan ke kerah dengan tali kulit dan gesper.|Fitzwilliam Museum, pelindung lengan 18164
+poll=https://www.metmuseum.org/art/collection/search/26720
+whe=https://www.worldhistory.org/article/1455/clothing-in-the-mongol-empire/|Jubah deel ditutup dengan sisi kiri di atas sisi kanan dan diikat di bawah ketiak kanan. Ada topi kempa, bot kulit, dan kemeja sutra prajurit.|World History Encyclopedia, Clothing in the Mongol Empire
+wwg=https://weaponsandwarfare.com/?p=6743|Kemeja sutra disebut dipakai prajurit bila ada. Perlindungannya terhadap panah hanya berupa klaim.|Weapons and Warfare, prajurit Mongol
+ong=https://depts.washington.edu/silkroad/exhibit/mongols/fig_104.html|Jubah sutra berbenang emas dari abad ke-13 sampai ke-14, ditemukan di makam Onggut di Mongolia Dalam.|University of Washington, Silk Road: jubah Mongol
+mbw=https://en.wikipedia.org/wiki/Mongol_bow|Birka lazim untuk batang panah. Mata logam lebar dipakai untuk hewan besar atau perang, mata tulang dan kayu untuk burung.|Wikipedia, Mongol bow
+nav=https://nav.shm.ru/en/exhibits/1451/
+alt=https://archaeology.org/issues/march-april-2017/digs-discoveries/trenches-siberia-medieval-quiver
+jak=https://core.ac.uk/download/223526993.pdf
+sip=https://en.wikipedia.org/wiki/Siping-siping
+rel1=https://en.wikipedia.org/wiki/File:Close-up_of_KITLV_87835_-_Isidore_van_Kinsbergen_-_Relief_on_Tjandi_Panataran_near_Blitar_-_Before_1900.jpg
+rel3=https://en.wikipedia.org/wiki/File:231_Krishnayana_Reliefs_(40388020252).jpg
+rel4=https://commons.wikimedia.org/wiki/File:Close-up_of_KITLV_28301_-_Isidore_van_Kinsbergen_-_Relief_with_part_of_the_Ramayana_epic_on_the_south_side_of_Panataran,_Kediri_-_1867-02-1867-06_warrior_and_horse_archer.jpg
+mah=https://en.wikipedia.org/wiki/Majapahit
+kna=https://www.artoftheancestors.com/blog/charles-knauds-keris-david-van-duuren
+spr=https://www.metmuseum.org/art/collection/search/30688
+horn=https://www.horniman.ac.uk/object/nn12740|Mendak adalah cincin di pangkal gagang keris. Pada keris ini ganja menyatu dengan bilah.|Horniman Museum, keris nn12740
+liv=https://livrustkammaren.se/en/royal-history/royal-histories/arms-and-armour/three-keris-in-detail/|Bilah dari campuran besi dan nikel yang dilipat dan ditempa berulang sampai muncul pamor.|Livrustkammaren Stockholm, Three Keris in Detail
+prmg=https://odp-test.prm.ox.ac.uk/item/prm-object-124006/wavy-bladed-damascened-keris-1-with-carved-wooden-hilt-of-jawa-demam-type-also-called-garuda-with-wooden-sheath-2-chape-missing-lm-6-3-2007|Istilah bagian keris: bilah, ganja sebagai tambahan di pangkal bilah, gagang, dan warangka yang mulutnya melebar.|Pitt Rivers Museum, keris 124006
+bun=https://online.bunka.go.jp/heritages/detail/210479
+yuk=https://knmdb.kyohaku.go.jp/eng/4226.html|Badan zirah lima pelat logam karya Hisaie, pandai zirah dari Yukinoshita, Kamakura. Date Masamune mengundangnya bekerja di Sendai.|Museum Nasional Kyoto, Yukinoshita Cuirass
+m639=https://metmuseum.org/art/collection/search/639928|Pelat besi besar menggantikan sisik karena pengaruh Eropa dan datangnya senjata api. Contoh ini bukan zirah Masamune.|The Metropolitan Museum of Art, gusoku 639928
+piva=https://www.giuseppepiva.com/?p=8056|Ikada adalah keping persegi kecil di antara rantai. Kulit di sisi dalam betis mencegah gesekan tali sanggurdi.|Giuseppe Piva, istilah zirah samurai
+jobj=https://japanobjects.com/features/samurai-armor|Kote berupa lengan kain yang diperkuat rantai dan pelat.|Japan Objects, bagian zirah samurai

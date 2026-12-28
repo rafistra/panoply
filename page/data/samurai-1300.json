@@ -1,0 +1,707 @@
+{
+ "judul": "Samurai, sekitar 1300",
+ "info": "Pemanah berkuda, akhir zaman Kamakura",
+ "wilayah": "Jepang",
+ "langkah": [
+  {
+   "nama": "Manekin",
+   "teks": "Ini ō-yoroi dari akhir zaman Kamakura, zirah besar samurai berpangkat tinggi yang bertempur sebagai pemanah berkuda. Ketuk zirahnya untuk tahu alasan tiap bagian.",
+   "keyakinan": null
+  },
+  {
+   "nama": "Hitatare zirah",
+   "lapis": "hitatare",
+   "teks": "Baju dan celana kain yang memang dibuat untuk dipakai di bawah zirah. Ujung celananya diikat di bawah lutut supaya tidak mengganggu saat berkuda. Warna nila di sini pilihan pembuat model.",
+   "keyakinan": "terbukti",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Eboshi",
+   "lapis": "eboshi",
+   "teks": "Topi kain lunak yang tetap dipakai di dalam helm, ditahan ikat kepala putih. Bentuknya dilipat rendah supaya muat di batok helm.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Pelindung kaki",
+   "lapis": "kaki",
+   "teks": "Suneate, pelat besi berpernis di depan tulang kering, dan sepatu bulu. Kaki kiri biasanya didahulukan. Lutut dan pahanya belum terlindung pelat sendiri.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Pelindung lengan",
+   "lapis": "kote",
+   "teks": "Kote, lengan kain berlapis pelat. Awalnya hanya dipakai di lengan kiri yang memegang busur. Sepasang mulai umum sekitar abad ke-13, jadi di sini dibuat dua.",
+   "keyakinan": "terbukti",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Waidate",
+   "lapis": "waidate",
+   "teks": "Pelat terpisah untuk sisi kanan, dipakai sebelum badan zirah. Badan ō-yoroi berbentuk huruf C yang terbuka di kanan, dan pelat inilah yang menutupnya.",
+   "keyakinan": "terbukti",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Badan zirah",
+   "lapis": "do",
+   "teks": "Dō, ratusan sisik kulit dan besi berpernis yang dianyam tali menjadi baris. Kulit halus di depan menjaga tali busur tidak tersangkut. Bentuk kotaknya membuat beban bertumpu di pelana.",
+   "keyakinan": "terbukti",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Pelindung bahu dan dada",
+   "lapis": "sode",
+   "teks": "Ōsode, dua perisai tujuh baris yang tergantung di bahu, karena tangan pemanah tidak bisa memegang perisai. Dua pelat kecil menutup celah ketiak saat lengan terangkat.",
+   "keyakinan": "terbukti",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Tachi",
+   "lapis": "tachi",
+   "teks": "Pedang melengkung yang digantung dengan sisi tajam ke bawah, berbeda dari katana yang diselipkan dengan sisi tajam ke atas. Bilah masa ini umumnya 70 sampai 80 cm.",
+   "keyakinan": "terbukti",
+   "bantu": "Bisa dipakai sendiri"
+  },
+  {
+   "nama": "Ebira",
+   "lapis": "ebira",
+   "teks": "Wadah panah di pinggang kanan belakang, supaya tangan kanan bisa mencabut panah dari bawah. Jumlah panah dan bentuk wadahnya di sini disederhanakan.",
+   "keyakinan": "ditafsirkan",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Kabuto",
+   "lapis": "helm",
+   "teks": "Helm berpaku menonjol. Lima baris pelindung lehernya melebar, dan ujung depannya dilipat keluar untuk melindungi tali anyamannya. Wajahnya terbuka supaya leluasa membidik.",
+   "keyakinan": "terbukti",
+   "bantu": "Dibantu pembantu"
+  },
+  {
+   "nama": "Busur dan panah",
+   "lapis": "yumi",
+   "teks": "Yumi, busur sekitar 2,2 meter yang dipegang di bawah titik tengah. Bagian bawahnya pendek, tetapi alasannya masih diperdebatkan. Inilah senjata utamanya, bukan pedang.",
+   "keyakinan": "terbukti",
+   "bantu": "Diserahkan pembantu"
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser slider untuk melihat susunan helm ini dari luar ke dalam.",
+   "keyakinan": null
+  },
+  {
+   "nama": "Tanduk kuwagata",
+   "teks": "Hiasan tipis berlapis emas di dahi, penanda perwira. Helm Takauji di museum Met lebih baru, jadi bentuk tanduk ini mengikuti gaya umumnya.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung dahi",
+   "teks": "Mabisashi, pelat miring yang dipaku ke tepi batok dan dilapisi kulit bermotif.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung leher",
+   "teks": "Shikoro, lima baris sisik beranyam. Lipatan di ujung depannya disebut fukigaeshi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Hiasan batok",
+   "teks": "Bilah emas di depan dan cincin di puncak. Di puncaknya ada lubang udara.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Batok dan lapisan dalam",
+   "teks": "Batok dari pelat besi yang disambung paku. Kepala pakunya sengaja menonjol, sehingga disebut helm bintang. Lapisan kain di dalamnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "sumber": [
+  {
+   "klaim": "Badan zirah: dua baris di dada, tiga di punggung, empat di pinggang. Waidate terpisah di kanan. Rok empat panel. Ōsode tujuh baris. Tsurubashiri memberi muka halus untuk menarik busur.",
+   "judul": "JAANUS, ōyoroi",
+   "url": "https://projects.mcah.columbia.edu/jaanus/node/1856"
+  },
+  {
+   "klaim": "Rok umumnya lima baris. Pelat dada kiri dari besi melindungi dada saat memanah, pelat kanan bersisik supaya bisa menekuk.",
+   "judul": "Japanese Wiki Corpus, Ōyoroi",
+   "url": "https://www.japanesewiki.com/culture/Oyoroi%20(Large%20Armor).html"
+  },
+  {
+   "klaim": "Contoh asli: zirah Ashikaga Takauji, awal abad ke-14, 17,3 kg bersama helmnya.",
+   "judul": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/35694"
+  },
+  {
+   "klaim": "Kote dipakai sebelum badan zirah, lalu waidate. Awalnya hanya lengan kiri, sepasang mulai umum sekitar abad ke-13.",
+   "judul": "Anthony Bryant, Sengoku Daimyo",
+   "url": "https://sengokudaimyo.com/katchu-katchuch01"
+  },
+  {
+   "klaim": "Daftar perlengkapan jenderal berzirah ō-yoroi, dari eboshi sampai busur berlilit rotan.",
+   "judul": "Museum Kostum Kyoto",
+   "url": "https://www.iz2.or.jp/english/fukusyoku/wayou/36.htm"
+  },
+  {
+   "klaim": "Ōsode dan dua pelat dada dipasang setelah badan zirah. Tidak ada sabuk luar. Wadah panah di kanan belakang, busur di tangan kiri.",
+   "judul": "Museum Tachibana",
+   "url": "https://artsandculture.google.com/story/7AUh4opQZe6gJA"
+  },
+  {
+   "klaim": "Kaki dan lengan kiri didahulukan. Sumber ini umum untuk zirah Jepang, tidak khusus tahun 1300.",
+   "judul": "Samurai History and Culture, O-yoroi",
+   "url": "https://samuraihistoryculture.substack.com/p/o-yoroi"
+  },
+  {
+   "klaim": "Jumlah sisik badan zirah sekitar 83 per baris pada pertengahan Kamakura. Pemakaian ō-yoroi mulai menurun akhir abad ke-13.",
+   "judul": "Gunbai, O'Yoroi",
+   "url": "https://gunbai-militaryhistory.blogspot.com/2018/12/oyoroi-classical-samurai-armor.html"
+  },
+  {
+   "klaim": "Tachi digantung dengan sisi tajam ke bawah, bilah sekitar 70 sampai 80 cm.",
+   "judul": "Samurai Museum Berlin",
+   "url": "https://samuraimuseum.de/en/?p=52602"
+  },
+  {
+   "klaim": "Panjang yumi 212 sampai 245 cm, dipegang di bawah titik tengah.",
+   "judul": "Wikipedia, Yumi",
+   "url": "https://en.wikipedia.org/wiki/Yumi"
+  },
+  {
+   "klaim": "Fukigaeshi melindungi tali anyaman dari tebasan ke bawah.",
+   "judul": "Anthony Bryant, Sengoku Daimyo, bab helm",
+   "url": "https://www.sengokudaimyo.com/katchu-katchuch08"
+  },
+  {
+   "klaim": "Lubang puncak dulu untuk gelung rambut berbalut eboshi, kemudian untuk udara.",
+   "judul": "Romance of Men, Tenpen no Ana",
+   "url": "https://romanceofmen.com/pages/tenpen-no-ana-of-samurai-armor"
+  },
+  {
+   "klaim": "Sisik besi dan kulit diselang-seling untuk menyeimbangkan ringan dan kuat, lalu dilapisi pernis. Tali belakang pelindung bahu melewati cincin di tali bahu.",
+   "judul": "Museum Nasional Kyoto, panduan zirah",
+   "url": "https://www.kyohaku.go.jp/eng/learn/assets/guides/2025_armor_guide_en.pdf"
+  },
+  {
+   "klaim": "Rotan memperkuat busur berlapis. Pegangan di bawah tengah sudah tercatat sejak abad ke-3.",
+   "judul": "Wikipedia, Yumi",
+   "url": "https://en.wikipedia.org/wiki/Yumi"
+  },
+  {
+   "klaim": "Beberapa teori tentang bentuk yumi yang tidak simetris.",
+   "judul": "Bow International, Building the yumi bow",
+   "url": "https://bow-international.com/?p=6776"
+  },
+  {
+   "klaim": "Kayu dan bambu tidak bisa ditekuk dalam, jadi busur kuat harus panjang.",
+   "judul": "Gunbai, Yumi",
+   "url": "https://gunbai-militaryhistory.blogspot.com/2017/07/yumi-japanese-bow.html"
+  },
+  {
+   "klaim": "Bentuk tubuh manekin diolah dari model dasar MakeHuman, lisensi CC0.",
+   "judul": "MakeHuman",
+   "url": "https://github.com/makehumancommunity/makehuman"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tanduk",
+   "nama": "Tanduk kuwagata",
+   "teks": "Membuat pemakainya terlihat dan dikenali dari jauh, terutama perwira. Tipis dan ringan, bukan untuk menahan pukulan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tanduk"
+    ]
+   ]
+  },
+  {
+   "id": "tehen",
+   "nama": "Lubang puncak",
+   "teks": "Dulu gelung rambut berbalut eboshi dikeluarkan lewat lubang ini supaya helm tidak goyah. Kemudian lubangnya dipertahankan untuk udara.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias",
+     {
+      "y": [
+       0.168,
+       1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "shinodare",
+   "nama": "Bilah hias batok",
+   "teks": "Bilah berlapis emas di sisi depan. Terutama hiasan, dan menandai arah muka helm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias"
+    ]
+   ]
+  },
+  {
+   "id": "batok",
+   "nama": "Batok berpaku",
+   "teks": "Paku menyatukan pelat-pelat besi menjadi satu batok. Kepalanya dibiarkan menonjol, sehingga disebut helm bintang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_batok"
+    ]
+   ]
+  },
+  {
+   "id": "visor",
+   "nama": "Pelindung dahi",
+   "teks": "Menahan tebasan ke dahi dan menaungi mata, tanpa menutup wajah yang dipakai membidik.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_visor"
+    ]
+   ]
+  },
+  {
+   "id": "fukigaeshi",
+   "nama": "Lipatan fukigaeshi",
+   "teks": "Ujung pelindung leher dilipat keluar untuk melindungi tali anyamannya dari tebasan ke bawah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_shikoro__(egawa|emas)"
+    ]
+   ]
+  },
+  {
+   "id": "shikoro",
+   "nama": "Pelindung leher",
+   "teks": "Lima baris yang melebar menutup leher dan tengkuk. Karena tidak menempel, kepala tetap bisa menoleh saat memanah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_shikoro"
+    ]
+   ]
+  },
+  {
+   "id": "tali_dagu",
+   "nama": "Tali dagu",
+   "teks": "Menahan helm yang berat supaya tidak bergeser saat kuda berlari dan kepala menoleh.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dalam__tali"
+    ]
+   ]
+  },
+  {
+   "id": "lapisan",
+   "nama": "Lapisan dalam",
+   "teks": "Kain yang memberi jarak antara besi dan kepala. Bentuknya di model ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam"
+    ]
+   ]
+  },
+  {
+   "id": "eboshi",
+   "nama": "Eboshi",
+   "teks": "Topi kain yang wajib dipakai pria dewasa saat itu, juga di bawah helm. Ikat kepala putih menahannya dan menyerap keringat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^eboshi"
+    ]
+   ]
+  },
+  {
+   "id": "shoji",
+   "nama": "Pelat tegak bahu",
+   "teks": "Berdiri di tali bahu supaya tepi pelindung bahu tidak membentur leher saat lengan bergerak.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^do__(egawa|emas)",
+     {
+      "y": [
+       -0.135,
+       1
+      ],
+      "ax": [
+       0,
+       0.092
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "tsurubashiri",
+   "nama": "Kulit muka zirah",
+   "teks": "Disebut tsurubashiri. Permukaan sisik kasar bisa menyangkut tali busur, jadi muka zirah ditutup kulit halus.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^do__(egawa|emas)",
+     {
+      "y": [
+       -1,
+       -0.288
+      ],
+      "z": [
+       0,
+       1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "dada_atas",
+   "nama": "Pelat dada dan punggung",
+   "teks": "Pelat utuh di tepi atas. Bagian ini menerima tarikan tali bahu, jadi tidak dibuat dari sisik.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^do__(egawa|emas)",
+     {
+      "y": [
+       -0.288,
+       -0.225
+      ]
+     }
+    ],
+    [
+     "^do__(egawa|emas)",
+     {
+      "y": [
+       -0.27,
+       -0.17
+      ],
+      "z": [
+       -1,
+       -0.13
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "tali_bahu",
+   "nama": "Tali bahu",
+   "teks": "Menggantung badan zirah di pundak. Saat berkuda, sebagian besar bebannya pindah ke pelana.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^do__(egawa|emas)"
+    ]
+   ]
+  },
+  {
+   "id": "agemaki",
+   "nama": "Simpul punggung",
+   "teks": "Disebut agemaki. Tali belakang pelindung bahu diikat di sini supaya pelatnya tidak terlempar ke depan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^do__tali",
+     {
+      "z": [
+       -1,
+       -0.1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "pengikat",
+   "nama": "Pengikat bahu",
+   "teks": "Tali dan kancing yang menyambung tali bahu ke pelat dada, supaya zirah bisa dibuka saat dipakai.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^do__tali"
+    ]
+   ]
+  },
+  {
+   "id": "hishinui",
+   "nama": "Jahitan silang merah",
+   "teks": "Baris terbawah tidak menggantung baris lain. Talinya dikunci dengan jahitan silang supaya tidak terurai.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^(do|waidate)__sane",
+     {
+      "y": [
+       -2,
+       -0.946
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Rok empat panel",
+   "teks": "Terbelah empat supaya bisa jatuh di sekeliling pelana dan menutup paha. Saat berjalan, celah di antaranya menjadi titik lemah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^(do|waidate)__sane",
+     {
+      "y": [
+       -2,
+       -0.605
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sisik",
+   "nama": "Sisik beranyam",
+   "teks": "Sisik besi dan kulit bisa diselang-seling: kuat tetapi tidak terlalu berat. Pernisnya melindungi dari udara lembap.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^do__sane"
+    ]
+   ]
+  },
+  {
+   "id": "waidate",
+   "nama": "Waidate",
+   "teks": "Badan zirah berbentuk huruf C yang terbuka di kanan. Pelat terpisah ini menutup celahnya, dan dipakai lebih dulu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^waidate"
+    ]
+   ]
+  },
+  {
+   "id": "sode",
+   "nama": "Pelindung bahu",
+   "teks": "Disebut ōsode. Pemanah tidak bisa memegang perisai, jadi perisainya digantung di bahu dan kedua tangan bebas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sode_"
+    ]
+   ]
+  },
+  {
+   "id": "sendan",
+   "nama": "Pelat dada kanan",
+   "teks": "Disebut sendan-no-ita. Bersisik supaya bisa menekuk saat lengan kanan menarik tali busur.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada",
+     {
+      "x": [
+       -1,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kyubi",
+   "nama": "Pelat dada kiri",
+   "teks": "Disebut kyūbi-no-ita. Pelat utuh, karena sisi kiri menghadap lawan dan terbuka saat memanah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada"
+    ]
+   ]
+  },
+  {
+   "id": "kote",
+   "nama": "Pelindung lengan",
+   "teks": "Pelat dijahit pada lengan kain supaya siku tetap lentur. Lengan kiri didahulukan karena memegang busur dan menghadap lawan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kote"
+    ]
+   ]
+  },
+  {
+   "id": "suneate",
+   "nama": "Pelindung tulang kering",
+   "teks": "Tiga pelat besi di sisi depan saja. Betis dibiarkan terbuka karena menempel ke badan kuda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^suneate"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu bulu",
+   "teks": "Sepatu kulit berbulu untuk penunggang kuda, dipakai samurai berpangkat. Zaman berikutnya orang lebih memilih sandal jerami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu"
+    ]
+   ]
+  },
+  {
+   "id": "kerah",
+   "nama": "Hitatare zirah",
+   "teks": "Baju kain yang dibuat khusus untuk di bawah zirah. Lengannya ramping dan celananya diikat supaya tidak tersangkut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^hitatare"
+    ]
+   ]
+  },
+  {
+   "id": "braies",
+   "nama": "Kain dalam",
+   "teks": "Manekin memakai kain dalam yang sama dengan ksatria supaya mudah dibandingkan. Samurai memakai pakaian dalam yang berbeda.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^braies"
+    ]
+   ]
+  },
+  {
+   "id": "gantungan",
+   "nama": "Tali gantungan",
+   "teks": "Tachi digantung pada dua tali di pinggang, bukan diselipkan ke sabuk, supaya bebas berayun saat berkuda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tachi__tali",
+     {
+      "z": [
+       -1,
+       0.155
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "gagang",
+   "nama": "Gagang tachi",
+   "teks": "Dililit tali supaya tidak licin. Di atas kuda, tachi biasanya diayunkan dengan satu tangan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tachi__(tali|putih)"
+    ],
+    [
+     "^tachi__emas",
+     {
+      "z": [
+       0.17,
+       1
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "tachi",
+   "nama": "Tachi",
+   "teks": "Tergantung dengan sisi tajam ke bawah. Lengkungnya mengikuti gerak menarik pedang ke atas dari sisi pinggang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tachi"
+    ]
+   ]
+  },
+  {
+   "id": "bulu",
+   "nama": "Bulu panah",
+   "teks": "Tiga helai bulu membuat panah tetap lurus saat terbang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "__bulu_panah"
+    ]
+   ]
+  },
+  {
+   "id": "ebira",
+   "nama": "Ebira",
+   "teks": "Panah berdiri dengan bulu di atas, di sisi kanan belakang. Tangan kanan mengambilnya tanpa melewati pelindung bahu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^ebira"
+    ]
+   ]
+  },
+  {
+   "id": "pegangan",
+   "nama": "Pegangan di bawah tengah",
+   "teks": "Alasannya diperdebatkan: untuk di atas kuda, menembak sambil berlutut, atau mengurangi getaran. Bentuk ini sudah ada sejak abad ke-3.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^yumi",
+     {
+      "y": [
+       -0.09,
+       0.09
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "rotan",
+   "nama": "Lilitan rotan",
+   "teks": "Busurnya lapisan kayu dan bambu yang direkatkan. Lilitan rotan memperkuatnya supaya tidak terlepas saat ditarik.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^yumi__rotan"
+    ]
+   ]
+  },
+  {
+   "id": "yumi",
+   "nama": "Yumi",
+   "teks": "Kayu dan bambu tidak bisa ditekuk terlalu dalam. Supaya kuat tanpa patah, busurnya dibuat panjang, lebih dari dua meter.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^yumi"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Panah",
+   "teks": "Batang bambu ringan dan lurus. Panjangnya mengikuti tarikan yumi yang melewati telinga.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^panah"
+    ]
+   ]
+  }
+ ]
+}

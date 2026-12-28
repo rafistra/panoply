@@ -1,0 +1,6 @@
+process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat.mjs');import fs from 'fs';
+const G='/home/claude/rd/g/',r=Math.PI/180,p=await buka(600,500,{uji:true});p.on('pageerror',e=>console.log('PE',e.message));
+const S=(n,u)=>fs.writeFileSync(G+n+'.png',Buffer.from(u.split(',')[1],'base64')),uji=process.argv[2]==='uji',N0=uji?500:1400;
+const pose=async(z,sub,L)=>{await p.ke('zirah/'+z);await p.evaluate(s=>self.__p.sub(s),sub);for(const [i,nm,az,el,y,h,W=1,H=1,x=0,zz=0] of L){try{await p.evaluate(i=>self.__p.baku(i),i);await p.waitForTimeout(500);const N=Math.round(N0*W),M=Math.round(N0*H);const u=await p.evaluate(a=>{const d=self.__p.org().d,v=d.visible;d.visible=false;const q=self.__p.pose(...a)[0];d.visible=v;return q},['tetap',az*r,el*r,y,h,N,M,x,zz]);S(nm,u);console.log(nm)}catch(e){console.log('GAGAL',nm,e.message.slice(0,200))}}await p.evaluate(()=>self.__p.sub(''))};
+const J=JSON.parse(fs.readFileSync(process.argv[3]));for(const j of J){if(j.sub!=null)await pose(j.z,j.sub,j.L);else{await p.ke('zirah/'+j.z);for(const [nm,t,az,el,y,h,o={},x=0] of j.L){const n=await p.evaluate(()=>self.__p.D().langkah.length-1);const N=o.N?Math.round(o.N*(uji?.4:1)):N0;S(nm,await p.evaluate(a=>self.__p.lihat(...a),[t<0?n:t,az*r,el*r,y,h,x,{...o,N,M:o.M?Math.round(o.M*(uji?.4:1)):N,tanpaAlas:true}]));console.log(nm)}}}
+await tutup();

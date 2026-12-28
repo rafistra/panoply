@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+situs_baru/
+.DS_Store
+# hasil sementara pembuatan model
+gerak/sim_*.pkl
+gerak/hasil/z0_*.json
+gerak/hasil/dasar0.json
+gerak/hasil/situs/*0.json
+!gerak/hasil/situs/z_hospitaller1250.json
+rakit/mentah/
+rakit/tenang/
+bengkel/**/*.npz
+bengkel/**/*.npy
+*.so

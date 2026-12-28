@@ -1,0 +1,358 @@
+{
+ "az": -0.6,
+ "ruang": [
+  0.8,
+  0.45
+ ],
+ "pose": [
+  {
+   "id": "atas",
+   "pinggul": [
+    0,
+    -0.06,
+    0,
+    -22
+   ],
+   "dada": [
+    -16,
+    6,
+    0
+   ],
+   "kepala": [
+    0,
+    0,
+    1
+   ],
+   "kaki": {
+    "ki": [
+     0.12,
+     0.28,
+     8
+    ],
+    "ka": [
+     -0.14,
+     -0.24,
+     -55
+    ]
+   },
+   "p": [
+    -0.18,
+    0.15,
+    0.04
+   ],
+   "d": [
+    0.4,
+    -0.35,
+    -1
+   ],
+   "e": [
+    0,
+    -1,
+    0
+   ],
+   "ka": [
+    -0.7,
+    -0.4,
+    0.8
+   ],
+   "bahu_ka": [
+    0,
+    0.04,
+    0
+   ],
+   "ki": [
+    0.1,
+    -0.52,
+    0.42
+   ],
+   "kutub_ki": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "perisai": [
+    0.25,
+    0.05,
+    1
+   ],
+   "n": [
+    "Mengangkat pedang",
+    "Raised sword"
+   ],
+   "j": [
+    "Menyerang",
+    "Attacking"
+   ],
+   "t": [
+    "Penunggang kuda di naskah 1371 mengangkat gagang pedang ke atas kepala, dengan bilah jatuh ke belakang.",
+    "A rider in the 1371 manuscript lifts his hilt above his head, with the blade falling behind."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mk_kuda"
+   ],
+   "r_ka": 5,
+   "srg": [
+    0.99027,
+    0.13917,
+    0.0,
+    0.0,
+    -0.13917,
+    0.99027,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.08651,
+    -0.02289,
+    0.0,
+    1.0
+   ],
+   "g": [
+    "mamluk_atas",
+    [
+     "Naskah Nihāyat al-suʾl, lembar 140 depan, 1371, British Library Add MS 18866 (domain publik, dipotong)",
+     "Nihāyat al-suʾl manuscript, folio 140 recto, 1371, British Library Add MS 18866 (public domain, cropped)"
+    ]
+   ],
+   "az": -1.2
+  },
+  {
+   "id": "tebas",
+   "pinggul": [
+    0,
+    -0.11,
+    0.05,
+    12
+   ],
+   "dada": [
+    24,
+    14,
+    0
+   ],
+   "kepala": [
+    0,
+    0.02,
+    1
+   ],
+   "kaki": {
+    "ka": [
+     -0.1,
+     0.38,
+     -5
+    ],
+    "ki": [
+     0.14,
+     -0.34,
+     52,
+     16
+    ]
+   },
+   "p": [
+    -0.05,
+    -0.45,
+    0.62
+   ],
+   "d": [
+    0.4,
+    0.75,
+    0.7
+   ],
+   "e": [
+    -0.5,
+    1,
+    0
+   ],
+   "ka": [
+    -1,
+    -0.6,
+    -0.1
+   ],
+   "ki": [
+    0.2,
+    -0.5,
+    0.32
+   ],
+   "kutub_ki": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "perisai": [
+    0.5,
+    0.05,
+    0.9
+   ],
+   "n": [
+    "Menebas",
+    "Cut"
+   ],
+   "j": [
+    "Menyerang",
+    "Attacking"
+   ],
+   "t": [
+    "Tengah ayunan ke arah bawah. Kakinya kami tafsirkan karena naskahnya hanya melukis penunggang kuda.",
+    "Halfway through a downward swing. We interpreted the feet, because the manuscript only shows riders."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mk_kuda",
+    "mk_latih"
+   ],
+   "r_ka": -15,
+   "srg": [
+    0.99027,
+    0.13917,
+    0.0,
+    0.0,
+    -0.13917,
+    0.99027,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.07786,
+    -0.03206,
+    0.0,
+    1.0
+   ],
+   "g": [
+    "mamluk_tebas",
+    [
+     "Naskah Nihāyat al-suʾl, lembar 125, 1371, British Library Add MS 18866 (domain publik, dipotong)",
+     "Nihāyat al-suʾl manuscript, folio 125, 1371, British Library Add MS 18866 (public domain, cropped)"
+    ]
+   ],
+   "az": -0.95
+  },
+  {
+   "id": "panah",
+   "tarik9": 1,
+   "pinggul": [
+    0,
+    -0.04,
+    0,
+    0
+   ],
+   "dada": [
+    0,
+    0,
+    0
+   ],
+   "kepala": [
+    0.95,
+    0.0,
+    0.3
+   ],
+   "kaki": {
+    "ki": [
+     0.26,
+     0.02,
+     40
+    ],
+    "ka": [
+     -0.26,
+     -0.02,
+     -25
+    ]
+   },
+   "p": [
+    0.62,
+    -0.17,
+    0.24
+   ],
+   "d": [
+    0,
+    1,
+    0
+   ],
+   "e": [
+    0,
+    0,
+    -1
+   ],
+   "ki": [
+    0.1,
+    -1,
+    -0.2
+   ],
+   "ka": [
+    -1,
+    0.1,
+    -0.3
+   ],
+   "n_ka": [
+    -0.03,
+    0,
+    -0.57
+   ],
+   "az": 0.15,
+   "n": [
+    "Tarik penuh",
+    "Full draw"
+   ],
+   "j": [
+    "Memanah",
+    "Shooting"
+   ],
+   "t": [
+    "Busur ditarik penuh. Perisai dilepas karena kedua tangannya terpakai.",
+    "The bow at full draw. The shield is set aside because both hands are busy."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mk_latih",
+    "mk_baskom"
+   ],
+   "srg": [
+    0.99027,
+    0.13917,
+    0.0,
+    0.0,
+    -0.13917,
+    0.99027,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.06827,
+    -0.02921,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "_s": {
+  "mk_kuda": {
+   "klaim": [
+    "Buku latihan berkuda Nihāyat al-suʾl, disalin 1371. Gambarnya memperlihatkan penunggang kuda berpedang dan berperisai.",
+    "The horsemanship manual Nihāyat al-suʾl, copied in 1371. Its pictures show riders with swords and shields."
+   ],
+   "judul": "British Library, Add MS 18866",
+   "url": "https://britishlibrary.typepad.co.uk/asian-and-african/2015/02/a-mamluk-manuscript-on-horsemanship.html"
+  },
+  "mk_latih": {
+   "klaim": [
+    "Urutan latihan pedang dan panah: sasaran setinggi dada dari jarak dekat, lima busur bertahap.",
+    "The order of sword and bow training: a chest-high target at close range, and five bows of rising strength."
+   ],
+   "judul": "Rabie, The Training of the Mamluk Faris",
+   "url": "https://the-mamluk-faris.blogspot.com/2005/06/training-of-mamluk-faris.html"
+  },
+  "mk_baskom": {
+   "klaim": [
+    "Baskom kuningan Mamluk di Louvre, abad ke-14, dengan penunggang kuda yang memanah.",
+    "A 14th-century Mamluk brass basin in the Louvre, with a mounted archer."
+   ],
+   "judul": "Baptistère de Saint Louis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Baptist%C3%A8re_de_Saint_Louis"
+  }
+ }
+}

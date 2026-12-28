@@ -1,0 +1,374 @@
+884|Breastplate, plackart, backplate, plate skirt and four tassets.
+885|Arm harness
+887|A pair, but not twins: the left elbow guard is larger.
+888|Pauldrons
+890|The left one is large with a reinforcing plate, the right one is cut away for the lance.
+891|Steel gauntlets
+893|A plated mitten with a wide cuff. Its shape is interpreted, because the one mounted on the Avant armour is not its original partner.
+896|Steel, leather, linen
+897|A helmet with hinged cheek pieces. A visored armet of this time in New York weighs 3.6 kg and its wrapper 1.8 kg.
+898|Pollaxe
+900|Steel, wood
+901|A two-handed weapon for fighting on foot. An example from about 1450 in New York is 208 cm long and weighs 2.5 kg.
+902|Silk shirt and trousers
+903|Silk, wool
+904|An inner layer that warms the body and is said to help when pulling an arrowhead from a wound.
+905|Boots
+907|Leather, felt
+908|Tall boots with thick felt soles, good for riding in the cold.
+909|Robe and sash
+911|Silk, gold thread
+912|A crossover robe that closes on the right, with a wide skirt for riding.
+913|Long lamellar coat
+915|Iron, leather
+916|Small plates tied with leather cord. Split front and back so it works in the saddle.
+917|A pair of lamellar panels that hang from the shoulders and follow the arms.
+918|Decorated belt
+919|Leather, bronze
+920|Takes some of the armour's weight and carries all the weapons.
+921|Curved sword
+922|Steel, leather, bronze
+923|A single-edged sword for close combat, usually owned by wealthier warriors.
+924|Composite bow
+925|Wood, horn, sinew
+926|A short bow made from several materials. Small, but powerful and easy to use on horseback.
+927|Birch bark, bone
+928|A quiver with a wide base. The feathers are protected below, and the arrowheads above are ready to choose from.
+929|Felt cap
+930|Dense wool felt
+931|A soft layer under the helmet. Its shape is an estimate because few survive.
+932|Helmet with lamellar neck guard
+933|Iron, leather, horsehair
+934|A pointed helmet with a plume and a curtain of plates at the neck. The face stays open for aiming.
+935|Arrow
+936|Wood, feathers, iron
+937|A three-feathered arrow with an iron head sharp on both sides.
+938|A flat case that holds half the bow with its string on.
+939|Linen shirt
+941|A long undershirt worn against the skin.
+942|Wool hose
+943|Wool
+944|Two separate legs from the thigh to the foot.
+945|Leg wraps
+947|Wool, bronze
+948|Long herringbone cloth wound from the ankle to below the knee.
+949|Ankle-high shoes with leather soles.
+950|Wool tunic
+952|A knee-length garment with coloured borders.
+953|Padded garment
+954|Padded linen
+955|A cushioning layer under the mail. A guess, because the evidence is weak.
+957|Loose, knee-length, split front and back. The sleeves reach below the elbow.
+958|Linen cap
+960|A layer under the mail coif.
+962|A hood for the head and neck, with a square of mail hanging at the chest.
+963|Steel, iron, wood, leather
+964|A wide 77.5 cm blade, a straight guard and a brazil-nut pommel.
+965|Conical helmet
+967|Iron, leather, linen
+968|A single sheet of iron with a nose guard. Modelled on the Olomouc helmet in Vienna.
+969|Spear
+970|Ash wood, iron
+971|2.2 metres long, for thrusting and throwing.
+972|Kite shield
+973|Wood, leather, iron
+974|1.1 metres tall, 56 cm wide, curved, with an iron boss.
+975|Two separate legs from the thigh to the foot, tied to the braies.
+976|Ankle-high shoes with thin soles, sewn inside out.
+977|A loose undershirt down to the thighs.
+980|Linen stuffed with wool or cotton
+981|Cloth armour. Vertical stitching holds the stuffing in place. Ordinary soldiers wore it without mail.
+982|A thin cap with a chin tie, worn under the hood and iron hat.
+983|Wool hood
+985|A hood with a shoulder cape and a short tail.
+986|Belt with hook
+988|Leather, iron
+989|A belt with a two-pronged hook for drawing the crossbow string.
+990|Bolt quiver
+991|Leather, wood, iron
+992|Holds 12 bolts, points up. It widens at the bottom.
+993|Short sword
+994|Steel, iron, leather
+995|A straight 56 cm blade with a round pommel. A backup weapon.
+996|Small shield
+998|Round, 27 cm, with an iron boss in the middle that protects the hand.
+1000|Four iron plates, crossed bands and a riveted wide brim.
+1001|Crossbow
+1003|Wood, horn, sinew, iron
+1004|A composite bow at the end of a wooden stock, with a stirrup and a long trigger.
+1005|Bolt
+1007|Wood, iron, leather
+1008|About 35 cm long, with two fins and a socketed iron head.
+1009|Two mail legs covering the feet, tied below the knee.
+1010|Gold spurs
+1012|Gilded metal, leather
+1013|Tipped with one short spike. An account of 1191 mentions the king's gold spurs.
+1014|Samite tunic
+1015|Heavy silk
+1016|The rose colour is recorded in Cyprus. Its length follows the image on the seal of 1198.
+1017|Padded cloth, quilted in channels
+1018|Absorbs blows beneath the mail. An estimate, because it is not visible on the seal.
+1019|The main protection. On the seal no cloth covers it.
+1021|They cover the hands to the fingertips, with leather palms.
+1022|Gold-hilted sword
+1023|Steel, gold, silk
+1024|A straight two-edged sword. Its gold hilt is mentioned in an account of 1191.
+1025|Covers the head, neck and shoulders under the helm.
+1026|Moon and sun mantle
+1027|Cloth, silver ornament
+1028|A display mantle from the meeting in Cyprus. The blue is our choice.
+1029|Lion-crested helm
+1030|Iron, gilded metal
+1031|Built from the image on the seal of 1198. The original helm was never found.
+1032|Three-lion shield
+1033|Wood, leather, gold ornament
+1034|The earliest evidence of England's three lions. The colours come from a later time.
+1035|Scaled scabbard
+1036|Wood, silver, gold
+1037|Decorated like scales with a silver edge, as described in Cyprus.
+1038|Teutonic surcoat
+1039|White with a black cross on the chest, as the order's rule required.
+1040|White mantle of the order
+1041|The mark of a knight-brother. The black cross is on the left shoulder, as in the picture of Tannhäuser.
+1042|Plain great helm
+1044|No ornament. The horned helms often pictured belong more to noble tournaments.
+1045|Shield with a black cross
+1046|White with a black cross, the emblem of the whole order.
+1047|Knight Hospitaller
+1048|Cyprus, around 1300
+1049|Cyprus, around 1300, after the fall of Acre. A red surcoat with a straight white cross.
+1050|This order began as a hospital in Jerusalem. Let's arm one of its knights from around 1300.
+1053|Two separate mail legs covering the feet, tied below the knee.
+1054|The tie below the knee holds the weight of the mail so it does not slip when walking.
+1055|An iron cup over the mail chausses, called a poleyn, strapped behind the knee.
+1056|Knees are easily struck when riding. This is one of the first iron plates knights wore on the body.
+1057|Put on the knee guards
+1058|Called a gambeson, a thick cloth jacket with vertical quilting.
+1059|Mail stops a blade, but you still feel the blow. This cloth is what absorbs it.
+1060|Put on the padded jacket
+1061|A shirt of interlocking iron rings that goes on over the head.
+1062|It flexes with the body, and its splits let the knight sit in the saddle.
+1063|Bag-shaped, with a slit leather palm.
+1064|The hand can come out through the slit. Originals were joined to the sleeve; it is separate here so you can see it.
+1065|Put on the mittens
+1066|Head padding tied under the chin.
+1067|Keeps iron from rubbing the head and steadies the helm.
+1068|Covers the head, neck and upper shoulders.
+1069|The helm does not reach the neck, so it needs its own protection.
+1070|Red surcoat
+1071|Sleeveless red cloth over the mail, called a surcoat, with a straight white cross.
+1072|In 1259 the pope allowed red cloth for war. Everyday dress in this order was black. The length of the cloth and size of the cross are estimates.
+1073|Put on the surcoat
+1074|A one-handed sword in a leather scabbard, hung on the left hip.
+1075|On the left so the right hand can draw it easily. The metal is plain iron, because the order repeatedly banned decorated equipment.
+1076|Hang the sword
+1077|A closed helm with a tapered top, often called a sugarloaf.
+1078|Blows from above slide off a sloping top more easily. This shape was often pictured between 1295 and 1330.
+1079|Put on the helm
+1080|The right hand crosses to the left hip, then pulls the sword forward.
+1081|The sword is for close range. On horseback the lance usually came first.
+1082|Red shield
+1083|A wooden shield covered in leather, red with a white cross reaching the edges.
+1084|Red with a white cross is this order's emblem, so friend and foe knew it from afar.
+1085|Drag to see how this helm is built, from the outside in.
+1086|A cross-shaped iron plate covers the face seams and strengthens the edges of the eye slits. Its shape is an estimate.
+1087|Conical top
+1088|One plate forged to a taper, overlapping the outside of the helm and riveted all around.
+1089|Two front plates. The eye slits form where they meet, and breathing holes are cut in the lower plate.
+1090|Two back plates joined by a row of rivets above the nape.
+1091|Leather bands are riveted inside, and cloth padding is sewn to them. The shape of the padding is an estimate.
+1092|Straight white cross
+1093|Around 1300 the cross was still straight. The eight-pointed Maltese cross first appears on early 14th-century coins, was required by a rule of 1489, and got its sharp shape only in the 16th century.
+1094|Pope Alexander IV allowed red for war in 1259. Before that, and outside war, this order wore black. It is knee-length here, which is an estimate.
+1095|Tightened so part of the mail's weight moves from the shoulders to the hips. The buckle is plain iron.
+1096|Poleyns were first tied over mail chausses. The brass of Sir John Daubernon in England, 1277, already shows them. This plain cup shape is interpreted.
+1097|Knee straps
+1098|Two buckled leather straps run behind the knee, so the iron cup stays in place when the knee bends. Their number and position are estimates.
+1099|Why is it tapered?
+1100|On a flat top, a blow from above lands squarely. On a conical top it slides off more easily. The Madeln helm from Switzerland already began to taper like this.
+1101|Made as narrow as possible so a lance point cannot get in. The cross plate strengthens the edges.
+1102|Breathing slits and holes
+1103|They let air into the stuffy helm. The pattern of vertical slits and round holes here is an estimate.
+1104|Helm rivets
+1105|Each plate is overlapped and then riveted. Some rivets also hold the leather bands inside.
+1106|Protects the nape. The upper and lower plates meet at the rivet line.
+1107|Leather bands and cloth padding keep a gap between iron and head.
+1108|Covers the neck and upper shoulders. For many knights the coif was part of the hauberk.
+1109|The main protection for the body and arms. It weighs over ten kilograms, partly carried by the belt.
+1110|Layered cloth with vertical stitching so the stuffing does not shift.
+1111|Mail covers the back of the hand, and the palm is leather so the grip does not slip.
+1112|Tied below the knee so its weight does not drag it down.
+1113|A two-edged blade of about 73 cm with a wheel pommel, a common shape from about 1270 to 1340.
+1114|The belt wraps the scabbard at two points so the sword hangs at an angle and does not trip the legs.
+1115|Thin wooden boards covered in leather. The white cross on red is the emblem of the whole order, not of the owner's family.
+1116|Shield straps
+1117|The forearm goes through the short strap and the hand grips the second one.
+1118|Why is the top pointed?
+1119|Where is the Maltese cross?
+1120|Why are the knees plated?
+1121|Mail from head to foot, iron knee guards, and red cloth with a white cross.
+1122|Red was worn only for war. In the monastery, Hospitaller brothers wore black.
+1123|A closed helm with a conical top.
+1124|The sloping top makes blows from above slide off more easily.
+1125|A mail hauberk over a padded jacket, covered by a red surcoat.
+1126|Mail stops cuts, the jacket absorbs blows, and the cloth marks his order.
+1127|A wooden shield tapering downward, red with a white cross.
+1128|Covers the body and left thigh when riding, and also shows his order.
+1129|Mail chausses with iron cups at the knees.
+1130|A rider's knees were often struck, so they were plated first.
+1131|A one-handed sword with a wheel pommel.
+1132|Used after the lance charge, at close range.
+1133|In 1248 the pope allowed a wide surcoat with a cross in dangerous areas. In 1259 Alexander IV set a black mantle for everyday wear and a red surcoat with a white cross for war. Decoration on equipment was repeatedly banned.
+1134|Knight Hospitaller, chapter on dress and arms (erenow)
+1135|During the Crusades the order wore a plain Latin cross. The eight-pointed cross appears on coins of Foulques de Villaret (1305 to 1319), is written into a rule of 1489, and took its modern form in the 1560s.
+1137|The typical Maltese cross seems to date only from the 16th century. The order's arms are a white cross on red.
+1139|Knee guards were first tied over mail chausses, and Villard de Honnecourt drew them around 1230.
+1141|The tomb brass of Sir John Daubernon (1277) shows decorated knee guards over mail, perhaps first of leather and later of plate.
+1143|Knee guards were among the first iron plates worn on the body. Mail chausses tie below the knee.
+1145|Sugarloaf helms were pictured most between 1295 and 1330. The second Madeln helm already begins to taper at the top.
+1147|Inside great helms, riveted leather bands held the padding, and the face plates had breathing holes.
+1148|Majapahit warrior
+1149|East Java, around 1350
+1150|East Java, around 1350. A warrior with short chest armour, a round shield, a short spear and a keris.
+1151|Almost no original Majapahit armour survives. This set is an interpretation based on the Penataran temple reliefs (1347) and Old Javanese texts.
+1152|A narrow cloth passed between the legs and wound at the waist. Its ends fall in front and behind.
+1153|In the Penataran reliefs some warriors fight in loincloths. Old Javanese texts call a warrior's lower garment lañcingan.
+1154|Put on the loincloth
+1155|A length of cloth wrapped at the waist down to above the knee. Its end is folded into stacked pleats in front, called wiru.
+1156|The warriors' cloth on the reliefs looks plain, so there is no pattern here. The morinda red and the edge stripe are estimates.
+1157|Wrap the cloth
+1158|A wide cloth wound at the waist and tied in a large knot in front.
+1159|A large knot with short cloth tongues is clearly visible on the reliefs. This sash also holds the keris.
+1160|Tie the sash
+1161|A short sleeveless vest of plate rows, with thick tongues at the arm openings.
+1162|Its shape follows the Penataran reliefs. The material is a scholar's proposal: buffalo hide reinforced with shell pieces, not metal.
+1163|Put on the chest armour
+1164|Earrings and bracelets
+1165|Round earrings and wide-edged bracelets at the wrists.
+1166|Armoured warriors on the reliefs wear both. Their upper arms are bare. Stone does not tell us the material; brass here is an estimate.
+1167|Put on the earrings and bracelets
+1168|Long hair is tied in a bun at the back, then cloth is wound at the brow and knotted at the nape.
+1169|Some warriors on the same reliefs have hair buns and headbands. The way of winding and the colour of the cloth are interpreted.
+1170|Flat blades tucked into the headband, their tips curving outward.
+1171|This is not a king's crown. Many armoured warriors in the Penataran reliefs wear it. The material is unknown; here it is lontar palm leaf.
+1172|Tuck in the headdress
+1173|This stabbing dagger is tucked at an angle into the back of the sash. Rotate the model to see it.
+1174|A blade that is wide at the base and then tapers suits stabbing. Wearing it at the back follows a Javanese custom known from later times.
+1175|Tuck in the keris
+1176|A strap on the forearm holds the shield, and the hand grips a handle near its edge.
+1177|A small round shield with a raised rim appears on the reliefs. The rattan and the position of the handle are estimates.
+1178|A wooden shaft with a leaf-shaped iron head, about 1.8 metres.
+1179|Armoured warriors on the reliefs carry short spears with round shields. The exact size is an estimate.
+1180|Take the spear
+1181|Shell pieces
+1182|Old Javanese scholar Jiří Jákl suggests that the name siping-siping comes from a shell whose pieces were sewn onto the vest. Their size and layout here are estimates.
+1183|Tongues at the arm openings
+1184|The reliefs show a row of thick shapes from shoulder to hem. Perhaps thick leather stacked to stop cuts to the shoulder. This reading is uncertain.
+1185|Fastening cords
+1186|The reliefs show only the front, so how this armour closed is unknown. The crossed cords at the side and their small knots are the modeller's filling.
+1187|Leather base
+1188|The plates have to be attached to something. The leather vest beneath is an estimate, because the reliefs do not show it.
+1189|Chest plates
+1190|The reliefs show rows of plates, but not their material. Texts mention siping-siping of leather, shell or brass. The Kidung Sunda even mentions gold-decorated ones.
+1191|Wiru pleats
+1192|Stacked folds give room to stride, so the cloth does not hold back the legs. The number of folds is an estimate.
+1193|Plain cloth
+1194|The circular kawung pattern appears on statues of deified Majapahit kings and queens. There is no evidence of such patterns for warriors, so the cloth is plain.
+1195|Sash knot and tongues
+1196|Warriors in the Penataran reliefs wear a large knot right in front of the belly, with folded cloth tongues that have rounded ends.
+1197|Curved cloth at the hips
+1198|Curved cloth like this appears on some figures in the same reliefs. Colour and length are estimates.
+1199|Holds the wrap and clamps the keris sheath. On the reliefs the warriors' sashes look thick and folded.
+1200|This cloth is wound innermost. In the Penataran reliefs some warriors also wear it as outer clothing.
+1201|Its edges flare like a funnel, just as at the warriors' wrists on the reliefs.
+1202|Large round earrings are clear on the warriors' ears in the relief photos used as references for this model.
+1203|Hair bun
+1204|The warriors' hair on the reliefs is gathered into a bun at the back of the head. The twist and its cord are simplified.
+1205|One warrior on the reliefs wears a smooth brow covering with a bun showing behind. Here it is read as wound cloth.
+1206|These flat, jointed blades resemble the jamang of wayang puppets. They could be leaf, feather, leather or thin metal. The shape comes from the reliefs; the lontar leaf here is an estimate.
+1207|Blade and ganja
+1208|The ganja is the crosspiece at the base of the blade. Old keris were generally straight. The scholar Pigeaud judged that the warriors' daggers on the reliefs did not yet resemble the modern Javanese keris, so this shape is interpreted.
+1209|Keris hilt
+1210|Ma Huan, interpreter of the Chinese fleet, recorded Javanese dagger hilts of gold, rhinoceros horn or carved ivory. The plain hilt here is an estimate.
+1211|A wooden sheath with a flared head so it does not slip through the sash. The shape of 14th-century sheaths is unknown, so this is an estimate.
+1212|Shield strap and handle
+1213|One strap for the forearm and one handle for the hand. In one relief a warrior with a shield also holds a dagger in that hand. The shape of the strap and handle is an estimate.
+1214|Rattan shield
+1215|About 48 cm across, worked out by comparison with the warriors' bodies on the reliefs. Its face is plain and its rim is raised. The rattan weave is a guess.
+1216|Spearhead
+1217|Leaf-shaped with a central ridge so it does not bend easily. The leaf shape is visible on the reliefs, the size is an estimate.
+1218|Spear shaft
+1219|Hardwood with a metal ring at the base of the head. The ring, cord wrapping and butt are estimates.
+1220|Light and open. Only the chest is armoured, with a small shield and a short spear.
+1221|The reliefs also show warriors without body armour. Apparently not everyone wore chest armour.
+1222|No helmet. Only a headband and a leaf headdress.
+1223|The Old Javanese word rukuh means helmet, but its shape is unknown. The armoured warriors on these reliefs wear headdresses.
+1224|A short plated vest. The belly and arms are open.
+1225|Protects the heart and lungs, yet stays light. Its material is still debated: leather, shell or brass.
+1226|A small round shield, about 48 cm.
+1227|Tied to the forearm, so it moves easily. Texts also mention the dadap, a large heavy shield.
+1228|Cloth to above the knee. The calves and feet are bare.
+1229|The reliefs show no leg armour. Old Javanese texts also rarely mention protection for the lower body.
+1230|A short spear in hand, a keris in the sash.
+1231|The spear keeps the distance. The keris is for stabbing once the enemy is too close.
+1232|Warriors and riders in short chest armour, with leaf headdresses, knotted sashes, earrings and bracelets. Other warriors have hair buns and headbands. The main temple bears the Saka year 1269 (1347).
+1233|Penataran temple relief, photo by Isidore van Kinsbergen (KITLV 87835)
+1234|In the Krishnayana reliefs some pursuers wear headdresses like the wayang jamang and chest armour, armed with short spears and round shields or daggers not yet like the modern keris. Their opponents have hair buns.
+1235|Krishnayana relief 239 at Penataran temple, with notes by Th. Pigeaud, Java in the 14th Century
+1236|An armoured warrior with jointed headdress blades, a sash knot with tongues, and plain cloth.
+1237|Krishnayana relief 231 at Penataran temple, photo by Anandajoti Bhikkhu
+1238|A warrior in a leaf headdress with a round shield on the arm, a dagger in the same hand, and a hafted weapon on the shoulder.
+1239|Ramayana relief at Penataran temple, 1867 photo (KITLV 28301)
+1240|Siping-siping is interpreted as a foot soldier's protective vest of buffalo hide, reinforced and decorated with shell pieces, not metal. Warriors in loincloths appear in the Krishnayana reliefs. Texts mention a helmet, rukuh, and almost never lower-body armour.
+1241|Jiří Jákl, Archipel 91 (2016), on loincloths and trousers in Java
+1242|Almost no metal armour of ancient Javanese warriors survives. Some texts mention brass siping-siping, and the Kidung Sunda mentions Majapahit soldiers in gold siping-siping.
+1243|Wikipedia: Siping-siping (summarising Jákl 2014 and Berg 1927)
+1244|The karambalangan, a chest guard or ornament, is said to be worn by high figures such as Raden Wijaya, Rangga Lawe and Gajah Mada. It is therefore not used for this warrior.
+1246|The kawung pattern appears on eight Majapahit statues of deified kings and queens.
+1247|Lesley Pullen, Patterned Splendour, chapter on Majapahit statues
+1248|The warriors' daggers in the mid-14th-century Penataran reliefs closely resemble the Knaud Keris from East Java.
+1250|The Knaud Keris bears the Saka year 1264 (1342). Old keris generally have straight blades. The Javanese wear the keris at the back.
+1252|Ma Huan recorded that Javanese men tucked daggers into the waist sash, with hilts of gold, rhinoceros horn or ivory.
+1253|Wikipedia: Majapahit (quoting Yingya Shenglan)
+1254|Old Javanese poems mention the heavy dadap, a large shield, and shield bearers advancing with spearmen.
+1255|Jiří Jákl, Wacana (2017), on gandi and tulup
+1256|Javanese spears of the 16th to 19th centuries in this museum are about one and a half metres long with a 38 cm head. Used for comparison, not as a template.
+1257|The Metropolitan Museum of Art, Spear, Java
+1262|What is this armour made of?
+1263|Why are there shell pieces?
+1264|Why no helmet?
+1265|This is a headdress, not a helmet and not a king's crown. Old Javanese does have a word for helmet, rukuh, but its shape is unknown. The warriors at Penataran are shown like this.
+1266|Why is the knot so big?
+1267|Where is the keris?
+1268|Tucked at the back, hilt to the right. The oldest dated keris was made around 1342, contemporary with this warrior. Wearing it at the back is recorded only much later.
+1270|Sendai, Japan, around 1600
+1271|Lord of Sendai around 1600, with black five-plate armour and a gold crescent longer on one side.
+1272|This armour belonged to a man whose name we know: Date Masamune, lord of Sendai. The original is still in the Sendai City Museum.
+1274|A long-sleeved shirt and loose trousers gathered below the knee.
+1275|Cloth keeps iron from rubbing. These clothes of Masamune's do not survive, so their shape and colour are our estimates.
+1276|Put on the underclothes
+1277|Cloth shin wraps, split-toe socks and straw sandals.
+1278|The sandals are tied up to the ankle so they do not come off in mud. This part follows the custom of the time, not an original object.
+1279|Tie the sandals
+1280|Suneate: two black lacquered iron plates tied in the middle with dark blue cord.
+1281|Shins are easy to cut from below. The upper part rises over the knee, as in photos of the original.
+1282|Put on the shin guards
+1283|Haidate: a cloth apron with small black boards, six rows and eleven columns.
+1284|The thighs are exposed when sitting or riding. This apron covers only the front, so the legs stay free.
+1285|Tie on the thigh guards
+1286|Kote: a cloth sleeve covered in iron mail, black splints and hand plates.
+1287|The elbow has to bend, so it uses mail. The forearm is struck more often, so iron splints are added.
+1288|Put on the sleeves
+1289|Dō: five black lacquered iron plates joined by hinges, with a panelled skirt.
+1290|Wide, smooth plates make points glance off. Split into five and hinged, the armour is easier to carry.
+1291|Close the cuirass
+1292|A blue cord wound twice around the waist, then tied in front.
+1293|This tie moves part of the armour's load from the shoulders to the hips. The blue cord is visible in the museum photo.
+1294|Tie the waist cord
+1295|A pair of swords
+1296|The katana and wakizashi are tucked into the sash, edges facing up.
+1297|These swords are not part of the armour in the museum. We added them using common shapes from around 1600.
+1298|Tuck in the swords
+1299|Cloth wound at the brow as padding for the helmet.
+1300|The cloth soaks up sweat and holds the helmet. Masamune was blind in his right eye, but there is no record that he wore an eyepatch.
+1301|Tie the headcloth

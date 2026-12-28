@@ -1,0 +1,324 @@
+{
+ "az": -0.6,
+ "ruang": [
+  0.8,
+  0.45
+ ],
+ "pose": [
+  {
+   "id": "siaga",
+   "pinggul": [
+    0,
+    -0.012,
+    0,
+    -12
+   ],
+   "dada": [
+    -10,
+    2,
+    0
+   ],
+   "kepala": [
+    0.12,
+    0,
+    1
+   ],
+   "kaki": {
+    "ki": [
+     0.11,
+     0.1,
+     8
+    ],
+    "ka": [
+     -0.13,
+     -0.09,
+     -32
+    ]
+   },
+   "p": [
+    -0.231,
+    -0.423,
+    0.182
+   ],
+   "d": [
+    0.093,
+    0.3,
+    -0.2465
+   ],
+   "e": [
+    1,
+    0,
+    0
+   ],
+   "ka": [
+    -0.6,
+    -1,
+    -0.1
+   ],
+   "ki": [
+    0.06,
+    -0.47,
+    0.36
+   ],
+   "kutub_ki": [
+    1,
+    -0.4,
+    0
+   ],
+   "perisai": [
+    0.35,
+    0.05,
+    1
+   ],
+   "pegang": -0.72,
+   "n": [
+    "Tombak di bahu",
+    "Spear on the shoulder"
+   ],
+   "j": [
+    "Bersiap",
+    "Preparing"
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "pn_bahu",
+    "pn_perang"
+   ],
+   "t": [
+    "Seorang prajurit di relief Ramayana Penataran berdiri seperti ini: senjata bertongkat di bahu kanan, perisai bundar di lengan kiri.",
+    "A warrior in the Ramayana relief at Penataran stands like this: a long-handled weapon on the right shoulder and a round shield on the left arm."
+   ],
+   "g": [
+    "maja_siaga",
+    [
+     "Relief Ramayana, Candi Penataran, foto Isidore van Kinsbergen, 1867 (KITLV 28301)",
+     "Ramayana relief, Candi Penataran, photo Isidore van Kinsbergen, 1867 (KITLV 28301)"
+    ]
+   ],
+   "bahu_ka": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tusuk",
+   "pinggul": [
+    0,
+    -0.1,
+    0.06,
+    -18
+   ],
+   "dada": [
+    8,
+    14,
+    0
+   ],
+   "kepala": [
+    0.05,
+    0.02,
+    1
+   ],
+   "kaki": {
+    "ki": [
+     0.12,
+     0.42,
+     6
+    ],
+    "ka": [
+     -0.13,
+     -0.36,
+     -50,
+     14
+    ]
+   },
+   "p": [
+    -0.2,
+    -0.24,
+    0.46
+   ],
+   "d": [
+    0.1,
+    -0.02,
+    1
+   ],
+   "e": [
+    1,
+    0,
+    0
+   ],
+   "ka": [
+    -0.6,
+    -1,
+    -0.2
+   ],
+   "ki": [
+    0.12,
+    -0.55,
+    0.38
+   ],
+   "kutub_ki": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "perisai": [
+    0.2,
+    0.05,
+    1
+   ],
+   "pegang": -0.35,
+   "n": [
+    "Menusuk dengan tombak",
+    "Spear thrust"
+   ],
+   "j": [
+    "Menyerang",
+    "Attack"
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "pn_perang",
+    "pn_bambu"
+   ],
+   "t": [
+    "Kaki melangkah lebar, tombak mendatar di sisi atas perisai. Sikapnya dari relief Krishnayana. Letak tangan kanannya kami simpulkan.",
+    "A wide step, with the spear level along the top of the shield. The stance comes from the Krishnayana relief. We worked out where the right hand goes."
+   ],
+   "g": [
+    "maja_tusuk",
+    [
+     "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
+     "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
+    ]
+   ],
+   "balik": true
+  },
+  {
+   "id": "tikam",
+   "keris": 1,
+   "pinggul": [
+    0,
+    -0.12,
+    0.05,
+    14
+   ],
+   "dada": [
+    22,
+    16,
+    0
+   ],
+   "kepala": [
+    0,
+    0.02,
+    1
+   ],
+   "kaki": {
+    "ka": [
+     -0.12,
+     0.38,
+     -4
+    ],
+    "ki": [
+     0.14,
+     -0.36,
+     48,
+     16
+    ]
+   },
+   "p": [
+    -0.15,
+    -0.6,
+    0.47
+   ],
+   "d": [
+    0.08,
+    0.85,
+    0.55
+   ],
+   "e": [
+    1,
+    0,
+    0
+   ],
+   "ka": [
+    -1,
+    -0.7,
+    -0.2
+   ],
+   "ki": [
+    0.14,
+    -0.53,
+    0.36
+   ],
+   "kutub_ki": [
+    1,
+    -0.4,
+    0.1
+   ],
+   "perisai": [
+    0.3,
+    0.05,
+    1
+   ],
+   "n": [
+    "Menikam dengan belati",
+    "Dagger thrust"
+   ],
+   "j": [
+    "Menyerang",
+    "Attack"
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "pn_perang",
+    "pn_belati"
+   ],
+   "t": [
+    "Di relief yang sama, prajurit berzirah menggenggam belati setinggi pinggang, ujungnya ke atas. Langkahnya tafsiran.",
+    "In the same relief, an armoured warrior grips a dagger at waist height with the point up. The step is our reading."
+   ],
+   "g": [
+    "maja_tikam",
+    [
+     "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
+     "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
+    ]
+   ]
+  }
+ ],
+ "_s": {
+  "pn_bahu": {
+   "klaim": [
+    "Prajurit berhiasan kepala daun, senjata bertongkat di bahu, perisai bundar dan belati di tangan lain. Candi induknya bertarikh 1347.",
+    "A warrior with a leaf headdress, a long-handled weapon on his shoulder, and a round shield and dagger in the other hand. The main temple is dated 1347."
+   ],
+   "judul": "KITLV 28301, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_KITLV_28301_-_Isidore_van_Kinsbergen_-_Relief_with_part_of_the_Ramayana_epic_on_the_south_side_of_Panataran,_Kediri_-_1867-02-1867-06_warrior_and_horse_archer.jpg"
+  },
+  "pn_perang": {
+   "klaim": [
+    "Adegan perang di relief Krishnayana: tombak pendek, perisai bundar, dan belati, sekitar 1347.",
+    "A battle scene in the Krishnayana relief: short pikes, round shields and daggers, about 1347."
+   ],
+   "judul": "Relief Krishnayana 239, Wikimedia Commons",
+   "url": "https://en.wikipedia.org/wiki/File:239_Krishnayana_Reliefs_(25560173967).jpg"
+  },
+  "pn_bambu": {
+   "klaim": [
+    "Pertandingan tombak bambu tahunan di Jawa, dicatat Ma Huan pada awal abad ke-15.",
+    "The yearly bamboo-spear contest in Java, recorded by Ma Huan in the early 15th century."
+   ],
+   "judul": "Ma Huan, Yingyai Shenglan",
+   "url": "https://faculty.washington.edu/qing/huan_ying-yai_sheng-lan[1].pdf"
+  },
+  "pn_belati": {
+   "klaim": [
+    "Tiga catatan Tiongkok abad ke-15 menyebut laki-laki Jawa menyelipkan belati di pinggang.",
+    "Three 15th-century Chinese accounts say Javanese men carried daggers at the waist."
+   ],
+   "judul": "Suzuki dkk., AMERTA (2025)",
+   "url": "https://ejournal.brin.go.id/amerta/article/download/9000/11552/43698"
+  }
+ }
+}

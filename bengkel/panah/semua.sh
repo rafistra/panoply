@@ -1,0 +1,1 @@
+cd /home/claude/zirah/bengkel/panah; python3 kaku.py > /tmp/pk.log 2>&1 || tail -5 /tmp/pk.log; python3 ekspor.py 2>&1 | grep "Error\|Trace\|EKSPOR\|biaya"; python3 data.py; python3 ../cek_paket.py panah

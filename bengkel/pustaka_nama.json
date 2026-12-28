@@ -1,0 +1,21 @@
+{
+ "manekin|hospitaller+hospitaller1250+templar1170+templar1300+teutonik": "manekin-kepala-sarung",
+ "tangan|hospitaller+hospitaller1250+templar1170+templar1300+teutonik": "tangan-sarung",
+ "tangan|ksatria+templar1283+turkopol": "tangan-terbuka",
+ "braies|hospitaller+hospitaller1250+ksatria+templar1170+templar1283+templar1300+teutonik": "braies",
+ "celana|templar1170+templar1300": "celana-rantai-ringkas",
+ "celana|hospitaller+hospitaller1250+ksatria+teutonik": "celana-rantai",
+ "celana|hospitaller+hospitaller1250+ksatria+templar1170+templar1300+teutonik": "celana-tali-lutut",
+ "mitten|hospitaller+hospitaller1250+ksatria+templar1170+templar1300+teutonik": "mitten-rantai",
+ "sarung|hospitaller+hospitaller1250+ksatria+templar1170+templar1300+teutonik": "sarung-pedang",
+ "pedang|hospitaller+hospitaller1250+templar1170+templar1300+teutonik": "pedang-bilah",
+ "pedang|hospitaller+hospitaller1250+ksatria+templar1170+templar1300+teutonik": "pedang-gagang",
+ "baju|hospitaller+hospitaller1250+ksatria+templar1300+teutonik": "baju-rantai",
+ "perisai|hospitaller+hospitaller1250+ksatria+templar1300+teutonik": "perisai-heater",
+ "perisai|hospitaller+hospitaller1250+templar1300+teutonik": "perisai-heater-muka",
+ "helm|hospitaller+templar1300": "helm-kerucut",
+ "helm|hospitaller1250+teutonik": "helm-datar",
+ "gambeson|hospitaller+hospitaller1250+ksatria+teutonik": "gambeson",
+ "topi|hospitaller+hospitaller1250+ksatria+teutonik": "topi-berlapis",
+ "tudung|hospitaller+hospitaller1250+ksatria+teutonik": "tudung-rantai"
+}

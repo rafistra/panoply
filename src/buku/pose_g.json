@@ -1,0 +1,393 @@
+{
+ "az": 0.3,
+ "ruang": [
+  0.8,
+  0.42
+ ],
+ "pose": [
+  {
+   "id": "pasang",
+   "pasang": 1,
+   "pinggul": [
+    0,
+    -0.05,
+    0,
+    25
+   ],
+   "dada": [
+    22,
+    6,
+    0
+   ],
+   "kepala": [
+    0.7,
+    -0.25,
+    0.7
+   ],
+   "kaki": {
+    "ki": [
+     0.2,
+     0.16,
+     45
+    ],
+    "ka": [
+     -0.18,
+     -0.14,
+     -20
+    ]
+   },
+   "p": [
+    0.46,
+    -0.41,
+    0.4
+   ],
+   "d": [
+    0.339,
+    0.9394,
+    0.0501
+   ],
+   "e": [
+    0.5441,
+    -0.1524,
+    -0.8251
+   ],
+   "ki": [
+    0.6,
+    -0.8,
+    -0.1
+   ],
+   "ka": [
+    -1,
+    -0.05,
+    -0.3
+   ],
+   "az": 0.25,
+   "n": [
+    "Memasang anak panah",
+    "Nocking an arrow"
+   ],
+   "j": [
+    "Bersiap",
+    "Preparing"
+   ],
+   "t": [
+    "Busur turun, anak panah terpasang di tali, mata mengikuti sasaran.",
+    "Bow lowered, arrow on the string, eyes on the target."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mg_carpini",
+    "mg_1299"
+   ],
+   "srg": [
+    0.99027,
+    0.13917,
+    0.0,
+    0.0,
+    -0.13917,
+    0.99027,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.08891,
+    -0.03248,
+    0.0,
+    1.0
+   ],
+   "trg": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0298,
+    0.0,
+    -0.00346,
+    1.0
+   ]
+  },
+  {
+   "id": "tarik",
+   "pinggul": [
+    0,
+    -0.05,
+    0,
+    0
+   ],
+   "dada": [
+    0,
+    0,
+    0
+   ],
+   "kepala": [
+    0.95,
+    0.03,
+    0.3
+   ],
+   "kaki": {
+    "ki": [
+     0.27,
+     0.02,
+     42
+    ],
+    "ka": [
+     -0.27,
+     -0.02,
+     -25
+    ]
+   },
+   "p": [
+    0.68,
+    -0.24,
+    0.22
+   ],
+   "d": [
+    -0.0496,
+    0.9916,
+    0.1193
+   ],
+   "e": [
+    -0.006,
+    0.1191,
+    -0.9929
+   ],
+   "ki": [
+    0.1,
+    -1,
+    -0.2
+   ],
+   "ka": [
+    -1,
+    -0.1,
+    -0.3
+   ],
+   "az": 0.1,
+   "n": [
+    "Tarik penuh",
+    "Full draw"
+   ],
+   "j": [
+    "Memanah",
+    "Shooting"
+   ],
+   "t": [
+    "Lengan kiri lurus, tali ditarik sampai ke bahu.",
+    "Left arm straight, string drawn to the shoulder."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mg_pemanah"
+   ],
+   "srg": [
+    0.96126,
+    0.27564,
+    0.0,
+    0.0,
+    -0.27564,
+    0.96126,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.17363,
+    -0.06854,
+    -0.0,
+    1.0
+   ],
+   "trg": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.01294,
+    0.0,
+    -0.00759,
+    1.0
+   ],
+   "g": [
+    "mongol_tarik",
+    [
+     "Lukisan Persia dari Album Diez, fol. 70 hlm. 60, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
+     "Persian painting in the Diez Albums, fol. 70 p. 60, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "pedang": 1,
+   "pinggul": [
+    0,
+    -0.08,
+    0.02,
+    -10
+   ],
+   "dada": [
+    -6,
+    8,
+    0
+   ],
+   "kepala": [
+    0.05,
+    0,
+    1
+   ],
+   "kaki": {
+    "ki": [
+     0.15,
+     0.3,
+     8
+    ],
+    "ka": [
+     -0.15,
+     -0.28,
+     -50
+    ]
+   },
+   "p": [
+    -0.27,
+    0.09,
+    0.09
+   ],
+   "d": [
+    0.35,
+    0.72,
+    0.6
+   ],
+   "e": [
+    -0.6,
+    0.3,
+    -0.7
+   ],
+   "ka": [
+    -0.6,
+    -1,
+    0.15
+   ],
+   "ki": [
+    1,
+    -0.3,
+    -0.5
+   ],
+   "az": -1.0,
+   "n": [
+    "Mengangkat pedang",
+    "Raised sword"
+   ],
+   "j": [
+    "Menyerang",
+    "Attacking"
+   ],
+   "t": [
+    "Pedang lengkung terangkat di samping helm, condong ke depan.",
+    "The curved sword is raised beside the helmet, leaning forward."
+   ],
+   "k": "ditafsirkan",
+   "s": [
+    "mg_kejar"
+   ],
+   "r_ka": 15,
+   "g_ki": 0.13,
+   "srg": [
+    0.96126,
+    0.27564,
+    0.0,
+    0.0,
+    -0.27564,
+    0.96126,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.18272,
+    -0.06389,
+    -0.0,
+    1.0
+   ],
+   "trg": [
+    0.99745,
+    -0.07133,
+    -0.00179,
+    0.0,
+    0.07133,
+    0.99619,
+    0.05008,
+    0.0,
+    -0.00179,
+    -0.05008,
+    0.99874,
+    0.0,
+    0.03535,
+    -0.01964,
+    0.02482,
+    1.0
+   ],
+   "g": [
+    "mongol_pedang",
+    [
+     "Lukisan Persia dari Album Diez, fol. 70 hlm. 59, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
+     "Persian painting in the Diez Albums, fol. 70 p. 59, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
+    ]
+   ],
+   "ruang": [
+    0.8,
+    0.8
+   ]
+  }
+ ],
+ "_s": {
+  "mg_pemanah": {
+   "klaim": [
+    "Pemanah berkuda berzirah lempeng dengan pelindung bahu, sekitar 1300 sampai 1325.",
+    "Horse archers in plated armour with shoulder flaps, about 1300 to 1325."
+   ],
+   "judul": "Album Diez, Staatsbibliothek Berlin, fol. 70, hlm. 60",
+   "url": "https://commons.wikimedia.org/wiki/File:DiezAlbumsMountedArchers.jpg"
+  },
+  "mg_kejar": {
+   "klaim": [
+    "Penunggang mengejar lawan dengan pedang lengkung terangkat, sekitar 1300 sampai 1325.",
+    "Riders chase an enemy, one with a raised curved sword, about 1300 to 1325."
+   ],
+   "judul": "Album Diez, Staatsbibliothek Berlin, fol. 70, hlm. 59",
+   "url": "https://commons.wikimedia.org/wiki/File:DiezAlbumsArmedRiders_II.jpg"
+  },
+  "mg_carpini": {
+   "klaim": [
+    "Peringatan bahwa orang Mongol memanah dengan kuat saat berjalan kaki.",
+    "A warning that Mongols shoot strongly on foot."
+   ],
+   "judul": "Giovanni da Pian del Carpine, De Re Militari",
+   "url": "https://deremilitari.org/2016/09/description-of-mongol-warfare-from-friar-john-of-plano-carpini/"
+  },
+  "mg_1299": {
+   "klaim": [
+    "Pertempuran 1299: pemanah Mongol berdiri di balik kuda mereka.",
+    "The battle of 1299: Mongol archers stood behind their horses."
+   ],
+   "judul": "Wadi al-Khaznadar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wadi_al-Khaznadar"
+  }
+ }
+}

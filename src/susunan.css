@@ -1,0 +1,22 @@
+.brO{display:flex;align-items:center;justify-content:space-between;gap:10px}.kSus{min-height:46px;display:flex;align-items:center;padding:0 14px;border-radius:10px;background:var(--kuning);color:var(--tua);font-weight:800;text-decoration:none;white-space:nowrap}
+.tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tiga .peran span{min-height:72px;padding:6px 9px;font-size:15px;line-height:1.2}.tiga .peran b{font-size:19px}.tiga .peran{border-radius:16px}.tiga .peran img{height:calc(100% - 78px)}#o_templar img[src*="k_"]{height:calc(100% - 68px)}
+#ordo .polos>p{margin-bottom:10px}#o_turk[hidden]{display:none}
+#susunan{color:#fff;overflow-y:auto;background:var(--biru)}#susunan .polos{padding:12px 16px 0}#susunan h1{font-size:34px;margin:4px 4px 8px}#susT{margin:0 4px 20px;line-height:1.35;max-width:46ch}
+.sg{margin:0 16px 26px;--rel:#fff}.sg.gh{--rel:#0f1626}.sg.gl{--rel:var(--kuning)}
+.sk{position:relative;min-height:96px;border-radius:18px;overflow:hidden;background:var(--rel);color:var(--tua);padding:16px 118px 14px 16px;display:flex;align-items:center}.gh .sk{color:#fff}.sk h2{font-size:22px}.sk p{margin-top:4px;line-height:1.25;font-size:16px}.sk img{position:absolute;right:8px;top:7px;height:225px;width:104px;object-fit:cover;object-position:50% 0}.gp .sk img{object-position:88% 0}
+.sg ol{list-style:none;margin:0 0 0 22px;padding:6px 0 0;border-left:5px solid var(--rel)}
+.sg li>button{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:60px;padding:8px 2px 8px 24px;text-align:left;line-height:1.25}
+.sg li>button::before{content:"";position:absolute;left:-12px;top:50%;width:19px;height:19px;margin-top:-10px;border-radius:50%;background:var(--biru);border:5px solid var(--rel);box-sizing:border-box}.sg li>button[aria-expanded=true]::before{background:var(--merah);border-color:#fff;width:23px;height:23px;margin:-12px 0 0 -2px}
+.sn{font-size:16px;color:#dbe5f5}.sn b{display:block;font-size:19px;font-weight:800;color:#fff;line-height:1.15;margin-bottom:2px}
+.sd{flex:none;display:flex;gap:1px}.sd svg{width:23px;height:23px;fill:var(--kuning)}
+.sr{background:#fff;color:var(--tua);border-radius:16px;padding:14px 16px 16px;margin:2px 0 12px 16px;line-height:1.35}.sr .tb{margin-top:14px}.sr h2{font-size:30px;margin-bottom:10px}
+.sb{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:11px 0 0}.sb li{background:var(--muda);border-radius:8px;padding:4px 10px;font-weight:600;font-size:15.5px}.sz{margin-top:12px;padding-top:11px;border-top:1px solid var(--garis)}.sz b{display:block;font-weight:800}
+#susunan :focus-visible{outline-color:#fff}.sr :focus-visible{outline-color:var(--tua)!important}
+@media(min-width:900px){.tiga{flex:1;gap:16px;max-width:820px}.tiga .peran span{font-size:18px;padding:8px 14px}.tiga .peran b{font-size:26px}.kSus{font-size:18px}
+#susunan{display:grid;grid-template:auto auto/minmax(0,1fr) 380px;gap:0 28px;padding:96px 36px 36px;align-content:start}#susunan .polos{padding:0;grid-column:1/3}#susunan h1{font-size:46px}#susT{font-size:19px;max-width:none}#susL{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.sg{margin:0}.sg ol{margin-left:16px}.sg li>button{min-height:54px;padding-left:20px}.sn{font-size:15px}.sn b{font-size:17px}.sd svg{width:19px;height:19px}.sk{padding-right:96px}.sk h2{font-size:20px}.sk p{font-size:15px}.sk img{width:88px;right:4px}#susD{position:sticky;top:0;align-self:start}.sr{margin:0;padding:24px;border-radius:20px;font-size:19px}.sb li{font-size:17px}}
+@media(min-width:900px) and (max-width:1180px){#susL{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:899px) and (max-height:740px){.tiga .peran{height:clamp(190px,calc(100dvh - 420px),380px)}.tiga .peran span{min-height:64px;font-size:14px}}
+#o_turk p,#o_sama p{line-height:1.3;margin:0 0 14px}
+@media(max-width:374px){.tiga{gap:6px}.tiga .peran b{font-size:17px}.tiga .peran span{padding:6px 7px}}
+#zsus{display:none}#eropa #el>.duaT{display:flex;flex:none;margin-top:14px}#eropa .duaT .tb{margin-top:0;flex:1 1 0}
+@media(min-width:900px){#zsus:not([hidden]){display:flex;align-items:center;min-height:42px;margin-top:10px;padding:0 14px;border-radius:10px;background:var(--kuning);font-weight:800;text-decoration:none;align-self:flex-start;width:max-content}}

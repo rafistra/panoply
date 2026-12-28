@@ -1,0 +1,4 @@
+#!/bin/bash
+# semua.sh [mulai]: jalankan ulang bagian kaku berurutan lalu ekspor
+cd /home/claude/zirah/bengkel/milan; set -e
+for s in ${1:-kaki badan lengan bahu tangan helm kapak ekspor data}; do python3 $s.py > /tmp/milan/log_$s.txt 2>&1 || { echo GAGAL $s; tail -5 /tmp/milan/log_$s.txt; exit 1; }; done; grep EKSPOR /tmp/milan/log_ekspor.txt

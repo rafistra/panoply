@@ -1,0 +1,5 @@
+process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat.mjs');
+const p=await buka(390,844);const go=async(id,t)=>{await p.evaluate(r=>self.__p.pergi(r),'urai/'+id);await p.waitForTimeout(150);await p.siap();await p.evaluate(t=>self.__p.setT(t),t);await p.waitForTimeout(400)};
+const baca=()=>p.evaluate(()=>{document.querySelector('.yakin')?.click();const L=[...document.querySelectorAll('#ls li')].slice(0,5).map(l=>(l.className||'-')+': '+l.textContent.slice(0,110)+(l.querySelector('a')?' ['+l.querySelector('a').href.slice(0,60)+']':''));return[document.getElementById('jd').textContent,document.querySelector('.yakin')?.textContent,document.getElementById('sumber').open,...L]});
+let n=0;for(const [id,t] of [['yumi',3],['masamune_suneate',2],['perisai',2],['milan_bahu',1],['baju',4]]){await go(id,t);await p.screenshot({path:`/tmp/sb_${n}.png`});console.log(id,JSON.stringify(await baca(),null,1));await p.waitForTimeout(200);await p.screenshot({path:`/tmp/sb_${n}d.png`});await p.evaluate(()=>document.getElementById('sumber').close());n++}
+console.log(p.salah??'');await tutup();

@@ -1,0 +1,904 @@
+{
+ "id": "hospitaller",
+ "nama": "Ksatria Hospitaller",
+ "tahun": 1300,
+ "tempat": "Siprus, sekitar 1300",
+ "peta": {
+  "w": "eropa",
+  "x": "Siprus, sekitar 1300, sesudah Akko jatuh. Baju luar merah dengan salib putih lurus."
+ },
+ "lambang": "hospitaller santo yohanes yerusalem malta rodos siprus akko ordo salib putih baju merah helm kerucut",
+ "pembuka": "Ordo ini bermula dari rumah sakit di Yerusalem. Mari pasang zirah ksatrianya, sekitar tahun 1300.",
+ "urut": [
+  "celana",
+  "lutut",
+  "gambeson",
+  "baju",
+  "mitten",
+  "topi",
+  "tudung",
+  "jubah",
+  "sarung",
+  "helm",
+  "cabut",
+  "perisai"
+ ],
+ "ikut": {
+  "pedang": "sarung",
+  "sarung_sabuk": "sarung"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.05,
+   0.12,
+   1.06
+  ],
+  "lutut": [
+   0,
+   0.02,
+   0.22,
+   1.03
+  ],
+  "gambeson": [
+   0,
+   0.05,
+   0.1,
+   1.16
+  ],
+  "baju": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "mitten": [
+   0,
+   -0.24,
+   0.05,
+   1
+  ],
+  "topi": [
+   0,
+   0.2,
+   0,
+   1.05
+  ],
+  "tudung": [
+   0,
+   0.26,
+   0,
+   1.22
+  ],
+  "jubah": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "pedang": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung_sabuk": [
+   0,
+   0,
+   0.06,
+   1.35
+  ],
+  "helm": [
+   0,
+   0.34,
+   0,
+   1
+  ],
+  "perisai": [
+   0.41,
+   -0.05,
+   0.29,
+   1
+  ]
+ },
+ "sembunyi": {
+  "gambeson": [
+   7.96,
+   99
+  ],
+  "tangan": [
+   5,
+   99
+  ],
+  "topi": [
+   9.99,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   7.02
+  ],
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.38,
+   0.14
+  ],
+  [
+   9,
+   0.4,
+   0.18
+  ],
+  [
+   10.2,
+   0.46,
+   0.24
+  ],
+  [
+   10.8,
+   0.5,
+   0.34
+  ]
+ ],
+ "lambat": [
+  10,
+  11
+ ],
+ "bahan": {
+  "wol": {
+   "jenis": "anyam",
+   "tekstur": "tenun",
+   "ubin": 0.055,
+   "kuat": 0.8,
+   "warna": "#7c2a24",
+   "kasar": 0.95,
+   "dua": true,
+   "warnaTitik": true
+  },
+  "lambang": {
+   "jenis": "anyam",
+   "tekstur": "tenun",
+   "ubin": 0.06,
+   "kuat": 0.6,
+   "warna": "#e9e2d2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#bca684",
+   "kasar": 0.92
+  },
+  "sabuk": {
+   "jenis": "polos",
+   "warna": "#5f3a22",
+   "kasar": 0.62
+  },
+  "tali": {
+   "jenis": "polos",
+   "warna": "#d9cdb2",
+   "kasar": 0.9
+  },
+  "besi": {
+   "jenis": "polos",
+   "warna": "#a2a5aa",
+   "logam": 1,
+   "kasar": 0.36
+  },
+  "bilah": {
+   "jenis": "polos",
+   "warna": "#d6d9de",
+   "logam": 1,
+   "kasar": 0.2
+  },
+  "gagang": {
+   "jenis": "polos",
+   "warna": "#3d2416",
+   "kasar": 0.7
+  },
+  "kulit": {
+   "jenis": "polos",
+   "warna": "#4a2d1b",
+   "kasar": 0.6
+  },
+  "logam": {
+   "jenis": "polos",
+   "warna": "#9da0a4",
+   "logam": 1,
+   "kasar": 0.4
+  },
+  "helm": {
+   "jenis": "ubin",
+   "peta": "helm_w.jpg",
+   "normal": "helm_n.jpg",
+   "orm": "helm_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "kuat": 1
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "perisai.jpg",
+   "kasar": 0.62
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#a08159",
+   "kasar": 0.85
+  },
+  "tepi": {
+   "jenis": "polos",
+   "warna": "#6b4a32",
+   "kasar": 0.75
+  },
+  "paku": {
+   "jenis": "polos",
+   "warna": "#8d9298",
+   "logam": 1,
+   "kasar": 0.4
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "baja",
+   "ubin": 0.11,
+   "kuat": 0.3,
+   "warna": "#b2b5ba",
+   "logam": 1,
+   "kasar": 0.33
+  }
+ },
+ "langkah": [
+  {
+   "nama": "Celana rantai",
+   "petak": 0,
+   "teks": "Dua kaki rantai terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "kenapa": "Ikatan di bawah lutut menahan berat rantai supaya kain besi ini tidak melorot saat berjalan.",
+   "tombol": "Pasang celana rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung lutut",
+   "petak": 1,
+   "teks": "Mangkuk besi di atas celana rantai, namanya poleyn, diikat sabuk ke belakang lutut.",
+   "kenapa": "Lutut mudah terpukul saat menunggang kuda. Ini salah satu pelat besi pertama yang dipakai ksatria di badannya.",
+   "tombol": "Pasang pelindung lutut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket berisi",
+   "petak": 2,
+   "teks": "Namanya gambeson, jaket kain tebal yang dijahit tegak berjalur.",
+   "kenapa": "Rantai menahan mata pedang, tetapi benturannya tetap terasa. Kain inilah yang meredamnya.",
+   "tombol": "Pasang jaket berisi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Baju dari cincin besi yang saling mengait, dipakai lewat kepala.",
+   "kenapa": "Lentur mengikuti gerak badan, dan belahannya membuat ksatria bisa duduk di pelana.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan rantai",
+   "petak": 4,
+   "teks": "Bentuknya kantong, dengan telapak kulit yang bercelah.",
+   "kenapa": "Lewat celah itu tangan bisa keluar. Aslinya menyatu dengan lengan baju, di sini dipisah supaya terlihat.",
+   "tombol": "Pasang sarung tangan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi kain berisi",
+   "petak": 5,
+   "teks": "Bantalan kepala yang diikat di bawah dagu.",
+   "kenapa": "Mencegah besi menggesek kepala dan menahan helm supaya tidak goyah.",
+   "tombol": "Pasang topi kain",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tudung rantai",
+   "petak": 6,
+   "teks": "Menutup kepala, leher, dan bahu bagian atas.",
+   "kenapa": "Leher tidak terjangkau helm, jadi harus dilindungi sendiri.",
+   "tombol": "Pasang tudung rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju luar merah",
+   "petak": 7,
+   "teks": "Kain merah tanpa lengan di atas rantai, namanya surcoat, dengan salib putih lurus.",
+   "kenapa": "Tahun 1259 paus mengizinkan kain merah untuk perang. Sehari-hari jubah ordo ini hitam. Panjang kain dan besar salibnya perkiraan.",
+   "tombol": "Pasang baju luar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang di pinggang",
+   "petak": 8,
+   "teks": "Pedang satu tangan dalam sarung kulit, digantung di pinggang kiri.",
+   "kenapa": "Di kiri supaya mudah dicabut tangan kanan. Logamnya besi polos, karena ordo berulang kali melarang perlengkapan berhias.",
+   "tombol": "Gantung pedang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm berpuncak kerucut",
+   "petak": 9,
+   "teks": "Helm tertutup dengan puncak meruncing, sering disebut sugarloaf, artinya kerucut gula.",
+   "kenapa": "Pukulan dari atas lebih mudah tergelincir di puncak miring. Bentuk ini banyak digambar antara 1295 dan 1330.",
+   "tombol": "Pasang helm",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang dicabut",
+   "petak": 8,
+   "teks": "Tangan kanan menyilang ke pinggang kiri, lalu menarik pedang ke depan.",
+   "kenapa": "Pedang dipakai saat jarak sudah dekat. Di atas kuda, tombak biasanya dipakai lebih dulu.",
+   "tombol": "Cabut pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai merah",
+   "petak": 10,
+   "teks": "Perisai kayu berlapis kulit, merah dengan salib putih sampai ke tepi.",
+   "kenapa": "Merah bersalib putih adalah lambang ordo ini, jadi kawan dan lawan mengenalinya dari jauh.",
+   "tombol": "Pasang perisai",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Salib penguat",
+   "teks": "Pelat besi berbentuk salib menutup sambungan muka dan menguatkan tepi celah mata. Bentuknya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Puncak kerucut",
+   "teks": "Satu pelat yang ditempa meruncing, menumpang di luar badan helm, lalu dipaku keliling.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelat muka",
+   "teks": "Dua pelat depan. Celah mata terbentuk di pertemuannya, dan lubang napas dibuat di pelat bawah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat belakang",
+   "teks": "Dua pelat belakang disatukan sebaris paku di atas tengkuk.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dipaku di dalam, lalu bantalan kain dijahit padanya. Bentuk bantalannya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "salib_dada",
+   "nama": "Salib putih lurus",
+   "teks": "Sekitar 1300 salibnya masih lurus. Salib Malta berujung delapan mulai muncul di koin awal abad ke-14, diwajibkan aturan tahun 1489, dan bentuk tajamnya baru dari abad ke-16.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__lambang"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Baju luar merah",
+   "teks": "Paus Aleksander IV mengizinkan warna merah untuk perang pada 1259. Sebelum itu dan di luar perang, pakaian ordo ini hitam. Panjangnya di sini setinggi lutut, sebuah perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__wol"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pinggang",
+   "teks": "Dikencangkan supaya sebagian berat baju rantai pindah dari bahu ke pinggul. Gespernya besi polos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__(sabuk|besi)"
+    ]
+   ]
+  },
+  {
+   "id": "lutut",
+   "nama": "Pelindung lutut",
+   "teks": "Poleyn mula-mula diikatkan di atas celana rantai. Batu nisan logam Sir John Daubernon di Inggris, 1277, sudah memperlihatkannya. Bentuk mangkuk polos ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lutut__(baja|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk_lutut",
+   "nama": "Sabuk lutut",
+   "teks": "Dua sabuk kulit bergesper melingkar ke belakang lutut, jadi mangkuk besinya tetap di tempat saat lutut ditekuk. Jumlah dan letaknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^lutut__(sabuk|logam)"
+    ]
+   ]
+  },
+  {
+   "id": "puncak",
+   "nama": "Kenapa meruncing?",
+   "teks": "Pada puncak datar, pukulan dari atas jatuh telak. Pada puncak kerucut, pukulan lebih mudah tergelincir. Helm Madeln dari Swiss sudah mulai meruncing seperti ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(tutup|paku_tutup)"
+    ]
+   ]
+  },
+  {
+   "id": "celah",
+   "nama": "Celah mata",
+   "teks": "Dibuat sesempit mungkin supaya ujung tombak tidak masuk. Tepinya dikuatkan pelat salib.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(salib|paku_list|muka_atas)"
+    ]
+   ]
+  },
+  {
+   "id": "lubang",
+   "nama": "Celah dan lubang napas",
+   "teks": "Memberi udara di dalam helm yang pengap. Pola celah tegak dan lubang bulat di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_muka_bawah"
+    ]
+   ]
+  },
+  {
+   "id": "paku_helm",
+   "nama": "Paku helm",
+   "teks": "Setiap pelat ditindihkan lalu dipaku. Sebagian paku juga memegang pita kulit di dalam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(strip_samping|paku_samping|paku_sabuk|paku_lapisan)"
+    ]
+   ]
+  },
+  {
+   "id": "belakang",
+   "nama": "Pelat belakang",
+   "teks": "Melindungi tengkuk. Pelat atas dan bawah bertemu di garis paku.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_belakang"
+    ]
+   ]
+  },
+  {
+   "id": "dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dan bantalan kain menjaga jarak antara besi dan kepala.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_(pita_kulit|bantalan)"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung rantai",
+   "teks": "Menutup leher dan bahu atas. Pada banyak ksatria tudung ini menyatu dengan baju rantai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tudung"
+    ]
+   ]
+  },
+  {
+   "id": "topi",
+   "nama": "Topi kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^topi"
+    ]
+   ]
+  },
+  {
+   "id": "baju",
+   "nama": "Baju rantai",
+   "teks": "Pelindung utama badan dan lengan. Beratnya belasan kilogram, sebagian ditopang sabuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^baju"
+    ]
+   ]
+  },
+  {
+   "id": "gambeson",
+   "nama": "Jaket berisi",
+   "teks": "Kain berlapis yang dijahit tegak supaya isinya tidak bergeser.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gambeson"
+    ]
+   ]
+  },
+  {
+   "id": "mitten",
+   "nama": "Sarung tangan rantai",
+   "teks": "Punggung tangan tertutup rantai, telapaknya kulit supaya genggaman tidak licin.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^mitten"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana rantai",
+   "teks": "Diikat di bawah lutut supaya beratnya tidak menarik ke bawah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Bilah dua mata sekitar 73 cm dengan hulu berbentuk roda, bentuk yang umum sekitar 1270 sampai 1340.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung dan sabuk pedang",
+   "teks": "Sabuk melilit sarung di dua titik supaya pedang menggantung miring dan tidak menyandung kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarung"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai",
+   "teks": "Papan kayu tipis berlapis kulit. Salib putih di atas merah adalah lambang seluruh ordo, bukan lambang keluarga pemiliknya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__(muka|tepi|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "perisai_dalam",
+   "nama": "Tali perisai",
+   "teks": "Lengan bawah masuk ke tali pendek, dan tangan menggenggam tali kedua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__(kayu|sabuk)"
+    ]
+   ]
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "puncak",
+    "Kenapa puncaknya runcing?",
+    [
+     0,
+     0.2,
+     0.02
+    ],
+    0.5,
+    0.18,
+    1.0
+   ],
+   [
+    "celah",
+    "Kenapa sesempit ini?",
+    [
+     0.045,
+     0.004,
+     0.15
+    ],
+    0.42,
+    0.05,
+    0.66
+   ],
+   [
+    "salib_dada",
+    "Mana salib Maltanya?",
+    [
+     0,
+     -0.4,
+     0.12
+    ],
+    0.2,
+    0.05,
+    1.0
+   ],
+   [
+    "lutut",
+    "Kenapa lututnya berpelat?",
+    [
+     0.15,
+     -1.135,
+     0.05
+    ],
+    0.45,
+    0.05,
+    0.75
+   ]
+  ]
+ },
+ "inventaris": [
+  {
+   "id": "hospitaller_celana",
+   "kat": "zirah",
+   "nama": "Celana rantai",
+   "sebutan": "chausses",
+   "jala": "^celana",
+   "langkah": 1,
+   "bahan": "Cincin besi, tali kulit",
+   "teks": "Dua kaki terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "hospitaller_lutut",
+   "kat": "zirah",
+   "nama": "Pelindung lutut",
+   "sebutan": "poleyn",
+   "jala": "^lutut",
+   "langkah": 2,
+   "bahan": "Besi, sabuk kulit",
+   "teks": "Mangkuk besi di atas rantai. Salah satu pelat pertama yang dipakai di badan ksatria.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.5,
+   "el": 0.08
+  },
+  {
+   "id": "hospitaller_gambeson",
+   "kat": "pakaian",
+   "nama": "Jaket berisi",
+   "sebutan": "gambeson",
+   "jala": "^gambeson",
+   "langkah": 3,
+   "bahan": "Kain berisi, dijahit tegak",
+   "teks": "Meredam benturan yang tetap terasa menembus baju rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "hospitaller_baju",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "hauberk",
+   "jala": "^baju",
+   "langkah": 4,
+   "bahan": "Cincin besi",
+   "teks": "Pelindung utama badan dan lengan, dengan belahan depan dan belakang untuk berkuda.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "hospitaller_mitten",
+   "kat": "zirah",
+   "nama": "Sarung tangan rantai",
+   "sebutan": "mitten",
+   "jala": "^mitten",
+   "langkah": 5,
+   "bahan": "Cincin besi, kulit",
+   "teks": "Kantong rantai dengan telapak kulit bercelah.",
+   "keyakinan": "terbukti",
+   "az": 0.6,
+   "el": 0.1
+  },
+  {
+   "id": "hospitaller_topi",
+   "kat": "pakaian",
+   "nama": "Topi kain berisi",
+   "sebutan": "",
+   "jala": "^topi",
+   "langkah": 6,
+   "bahan": "Kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "hospitaller_tudung",
+   "kat": "zirah",
+   "nama": "Tudung rantai",
+   "sebutan": "coif",
+   "jala": "^tudung",
+   "langkah": 7,
+   "bahan": "Cincin besi",
+   "teks": "Menutup kepala, leher, dan bahu atas.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "hospitaller_jubah",
+   "kat": "pakaian",
+   "nama": "Baju luar Hospitaller",
+   "sebutan": "surcoat",
+   "jala": "^jubah",
+   "langkah": 8,
+   "bahan": "Wol atau linen",
+   "teks": "Merah dengan salib putih lurus, khusus untuk perang sejak 1259.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.4,
+   "el": 0.06
+  },
+  {
+   "id": "hospitaller_pedang",
+   "kat": "senjata",
+   "nama": "Pedang satu tangan",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 9,
+   "bahan": "Baja, kayu, kulit",
+   "teks": "Senjata sampingan saat tombak sudah patah atau tertinggal.",
+   "keyakinan": "terbukti",
+   "az": 0.3,
+   "el": 0.1,
+   "gulir": -0.75
+  },
+  {
+   "id": "hospitaller_helm",
+   "kat": "helm",
+   "nama": "Helm berpuncak kerucut",
+   "sebutan": "sugarloaf",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Pelat besi, kulit, kain",
+   "teks": "Puncaknya meruncing supaya pukulan dari atas tergelincir.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "hospitaller_perisai",
+   "kat": "senjata",
+   "nama": "Perisai merah bersalib putih",
+   "sebutan": "",
+   "jala": "^perisai",
+   "langkah": 12,
+   "bahan": "Kayu, kulit, cat",
+   "teks": "Warna dan salibnya adalah lambang ordo.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.45,
+   "el": 0.05
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Rantai dari kepala sampai kaki, pelindung lutut besi, dan kain merah bersalib putih.",
+   "kenapa": "Warna merah dipakai khusus untuk perang. Di biara, saudara Hospitaller berjubah hitam.",
+   "t": 12
+  },
+  "helm": {
+   "isi": "Helm tertutup dengan puncak kerucut.",
+   "kenapa": "Puncak miring membuat pukulan dari atas lebih mudah tergelincir.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Baju rantai di atas jaket berisi, ditutup baju luar merah.",
+   "kenapa": "Rantai menahan sayatan, jaket meredam benturan, kain menandai ordonya.",
+   "t": 8
+  },
+  "perisai": {
+   "isi": "Perisai kayu runcing ke bawah, merah bersalib putih.",
+   "kenapa": "Menutup badan dan paha kiri saat berkuda, sekaligus menunjukkan ordonya.",
+   "t": 12
+  },
+  "kaki": {
+   "isi": "Celana rantai dengan mangkuk besi di lutut.",
+   "kenapa": "Lutut penunggang kuda sering terkena pukulan, jadi diberi pelat lebih dulu.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang satu tangan berhulu roda.",
+   "kenapa": "Dipakai setelah serbuan tombak, saat jarak sudah dekat.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pada 1248 paus mengizinkan baju luar lebar bersalib di daerah berbahaya. Pada 1259 Aleksander IV menetapkan mantel hitam sehari-hari, dan baju luar merah bersalib putih untuk perang. Hiasan pada perlengkapan berulang kali dilarang.",
+   "judul": "Knight Hospitaller, bab pakaian dan senjata (erenow)",
+   "url": "https://erenow.org/ww/knight-hospitaller-1/6.php"
+  },
+  {
+   "klaim": "Pada masa Perang Salib ordo memakai salib Latin polos. Salib berujung delapan muncul di koin Foulques de Villaret (1305 sampai 1319), tertulis dalam aturan 1489, dan bentuk modernnya dari tahun 1560-an.",
+   "judul": "Wikipedia, Maltese cross",
+   "url": "https://en.wikipedia.org/wiki/Maltese_cross"
+  },
+  {
+   "klaim": "Bentuk khas salib Malta tampaknya baru dari abad ke-16. Lambang ordo adalah salib putih di atas merah.",
+   "judul": "Heraldica, The Order of Malta",
+   "url": "https://heraldica.org/topics/orders/malta"
+  },
+  {
+   "klaim": "Pelindung lutut mula-mula diikat di atas celana rantai, dan sudah digambar Villard de Honnecourt sekitar 1230.",
+   "judul": "Wikipedia, Poleyn",
+   "url": "https://en.wikipedia.org/wiki/Poleyn"
+  },
+  {
+   "klaim": "Kuningan makam Sir John Daubernon (1277) memperlihatkan pelindung lutut berhias di atas rantai, mungkin mula-mula dari kulit lalu dari pelat.",
+   "judul": "J. S. M. Ward, Brasses (Project Gutenberg)",
+   "url": "https://gutenberg.org/ebooks/78728.txt.utf-8"
+  },
+  {
+   "klaim": "Pelindung lutut termasuk pelat besi pertama yang dipakai di badan. Celana rantai diikat di bawah lutut.",
+   "judul": "University of Wisconsin-Milwaukee, Mid Thirteenth-Century English Knight",
+   "url": "https://sites.uwm.edu/carlin/?p=1028"
+  },
+  {
+   "klaim": "Helm sugarloaf paling banyak digambar antara 1295 dan 1330. Helm Madeln kedua sudah mulai meruncing di puncaknya.",
+   "judul": "Modern Chivalry, Great Helms",
+   "url": "https://modernchivalry.org/greathelms"
+  },
+  {
+   "klaim": "Di dalam helm besar ada pita kulit yang dipaku sebagai tempat bantalan, dan pelat mukanya berlubang napas.",
+   "judul": "myArmoury, The Great Helm",
+   "url": "https://myarmoury.com/feature_spot_ghelm.html"
+  }
+ ]
+}
