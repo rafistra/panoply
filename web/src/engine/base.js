@@ -30,6 +30,11 @@ const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(28,1,.05,60);
 const kontrol=new OrbitControls(camera,renderer.domElement);
 Object.assign(kontrol,{enableDamping:true,enablePan:false,minDistance:.35,maxDistance:5,maxPolarAngle:2.1,autoRotateSpeed:1.2});
 
+// compileAsync terus memeriksa semua bahan di scene sampai siap. Bahan yang dibuang di tengahnya membuatnya galat dan tidak pernah selesai, jadi pembuangan ditunda sampai tidak ada penyusunan yang berjalan
+let nSusun=0;const tundaB=new Set();
+const susunBahan=k=>{const p=renderer.compileAsync(scene,k);nSusun++;return p.finally(()=>{if(--nSusun)return;for(const m of tundaB)m.dispose();tundaB.clear()})};
+const buangBahan=m=>{if(nSusun)tundaB.add(m);else m.dispose()};
+
 // ---- cahaya studio ----
 function studio(){const s=new THREE.Scene();
   s.add(new THREE.Mesh(new THREE.SphereGeometry(10,32,16),new THREE.MeshBasicMaterial({color:0x35302e,side:THREE.BackSide})));
@@ -108,4 +113,4 @@ async function tambahan(o,k){if(k!=='ksatria'&&!BERJANGGUT.has(k))return;const [
 function aturTambahan(o,Z,t,br){if(o.sepatu)o.sepatu.visible=!br&&Z===aksi.ZIRAH.sersan;const j=o.janggut;if(!j)return;const U=Z.URUT,h=Z.paket==='templar1300'?U.indexOf('helm'):Z===aksi.ZIRAH.templar?U.indexOf('helm'):99,i=U.findIndex(n=>n==='tudung'||n==='tudung_rantai');
   j.visible=!br&&(!!Z.paket||Z===aksi.ZIRAH.templar||Z===aksi.ZIRAH.sersan)&&(mode!=='pose'||Z.paket==='templar1170')&&t<h+.98;const w=i<0?0:aksi.halus((t-i-.45)/.40),k=U.findIndex(n=>n==='topi'||n==='topi_kain'),v=i<0?0:aksi.halus((t-k-.35)/.4);j.morphTargetInfluences[0]=v*(1-w);j.morphTargetInfluences[1]=w}
 
-export {$,V3,BHS,Dw,KAMUS,muatKamus,daftarkan,statis,pinB,gantiBahasa,tenang,renderer,tarikan,scene,camera,kontrol,env,kunci,bayang,berbayang,HPr,LODR,tl,kas,tunggu,tex,bahan,B,S_,ubin,buka64,tambahan,aturTambahan};
+export {$,V3,BHS,Dw,KAMUS,muatKamus,daftarkan,statis,pinB,gantiBahasa,tenang,renderer,tarikan,scene,camera,kontrol,susunBahan,buangBahan,env,kunci,bayang,berbayang,HPr,LODR,tl,kas,tunggu,tex,bahan,B,S_,ubin,buka64,tambahan,aturTambahan};

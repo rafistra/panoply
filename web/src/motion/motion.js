@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {aksi} from '../actions.js';
 import {D,u_D,Z,u_Z,org,u_org,mode,t,tuju,u_tuju,jarak,u_zum,u_kotor,u_Dt,kz,u_kz,terpilih,benda,subK,u_subK,tkS,rute,bab,kunciB_,u_kunciB_,grK,u_grK} from '../state.js';
-import {$,V3,BHS,Dw,tenang,renderer,scene,camera,kontrol,bayang,tunggu} from '../engine/base.js';
+import {$,V3,BHS,Dw,tenang,renderer,scene,camera,kontrol,buangBahan,bayang,tunggu} from '../engine/base.js';
 import {dandan,ZIRAH,orang,muat,sumbuY} from '../engine/wear.js';
 import {tata} from '../engine/dressing.js';
 import {lebar,situs} from '../ui/collection.js';
@@ -29,7 +29,7 @@ let grZ='templar',grZA=null;u_grK(0);let grT=0,grMain=!tenang,grPel=false,grTul=
 // lapisan di balik jubah digambar paling jauh 3 cm lebih ke belakang, jadi rantai tidak menembus kain saat badan menekuk
 const bahanD=m=>{const k=m.clone(),f=m.onBeforeCompile;k.onBeforeCompile=function(s,r){f?.call(m,s,r);s.vertexShader=s.vertexShader.replace('void main() {','attribute float dalam;\nvoid main() {').replace('#include <project_vertex>','#include <project_vertex>\n{vec4 q=projectionMatrix*vec4(mvPosition.xy,mvPosition.z-.03*dalam,1.);gl_Position.z=q.z/q.w*gl_Position.w;}')};const c=m.customProgramCacheKey?.()??'';k.customProgramCacheKey=()=>c+'dalam';return k};aksi.bahanD=bahanD;
 const ambilGr=n=>fetch(`gerak/${n}.json`).then(r=>{if(!r.ok)throw new Error('gerak '+r.status);return r.json()});
-const buangGr=x=>{x.G.removeFromParent();x.G.traverse(m=>m.isMesh&&m.geometry.dispose());x.R.dispose();x.R.material.dispose();x.sk.dispose()};
+const buangGr=x=>{x.G.removeFromParent();x.G.traverse(m=>m.isMesh&&m.geometry.dispose());x.R.dispose();buangBahan(x.R.material);x.sk.dispose()};
 const muatGr=z=>{if(grZA?.z===z)return grZA.p;grZA?.p.then(buangGr,()=>{});const isi={z};grZA=isi;return isi.p=(async()=>{grAda??=Promise.all(['dasar','gerak'].map(ambilGr)).catch(e=>{grAda=null;throw e});const [[J,K],I]=await Promise.all([grAda,ambilGr('z_'+z)]),o=org,W={};o.g.traverse(m=>{if(m.isMesh&&(!W[m.name]||m.visible&&!W[m.name].visible))W[m.name]=m});const JJ={...J.j,...I.j};
   const T=J.tulang,Bn=T.map(([n,i,x,y,z])=>{const b=new THREE.Bone();b.name=n;const p=i>=0?T[i]:[0,0,0,0,0];b.position.set(x-p[2],y-p[3],z-p[4]);return b});T.forEach(([,i],j)=>{if(i>=0)Bn[i].add(Bn[j])});const G=new THREE.Group();G.name='bergerak';G.add(Bn[0]);
   const sk=new THREE.Skeleton(Bn,T.map(([,,x,y,z])=>new THREE.Matrix4().makeTranslation(-x,-y,-z))),pd=new THREE.Group(),pr=new THREE.Group();

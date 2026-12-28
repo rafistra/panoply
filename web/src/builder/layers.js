@@ -3,7 +3,7 @@ import {pilihan as HTT} from '../data/helmets.json';
 import {ISI} from '../data/content.js';
 import {aksi} from '../actions.js';
 import {u_D,Z,u_Z,helmAsal,u_helmAsal,u_org,u_tuju,jarak,u_zum,IV,u_IV,u_Dt,u_kz,u_kunciTulis,rute,u_rute,bab,u_bkR,kunciB_,u_kunciB_,ttK,u_ttK,rkMasuk,u_rkMasuk,rkS,u_rkS,rkTab,u_rkTab,rkLp,u_rkLp,rkO,u_rkO,rkPesan,u_rkPesan} from '../state.js';
-import {$,V3,BHS,Dw,scene,camera,kontrol,bayang,tunggu,B,buka64} from '../engine/base.js';
+import {$,V3,BHS,Dw,scene,camera,kontrol,buangBahan,bayang,tunggu,B,buka64} from '../engine/base.js';
 import {usU,jenisP,jenisUsang,usang,BV,topiBesi,dandan,ambil,urai,ZIRAH,bahanP,orang,muat} from '../engine/wear.js';
 import {tata} from '../engine/dressing.js';
 import {lebar,situs,KET} from '../ui/collection.js';
@@ -134,7 +134,7 @@ const KSG=()=>bacaBd([0,0,0]),noKep=()=>rkS.tudung==='panah.tudung'?52:45,tumpuk
 // memuat semua yang diperlukan, dipanggil sebelum menata
 const kunciL=()=>rkS.z+SLB.map(s=>rkS[s]).join();
 // jala yang lama tidak dipakai dilepas, supaya memori HP tidak penuh
-const urutL=[];function buangL(simpan){for(const k of urutL.splice(0,Math.max(0,urutL.length-simpan))){const p=lapM[k];delete lapM[k];p?.then?.(q=>{lapG?.remove(q.g);setTimeout(()=>q.g.traverse(m=>{if(m.isMesh){m.geometry.dispose();for(const x of [m.material].flat())x.dispose()}}),12000)},()=>{})}}
+const urutL=[];function buangL(simpan){for(const k of urutL.splice(0,Math.max(0,urutL.length-simpan))){const p=lapM[k];delete lapM[k];p?.then?.(q=>{lapG?.remove(q.g);setTimeout(()=>q.g.traverse(m=>{if(m.isMesh){m.geometry.dispose();for(const x of [m.material].flat())buangBahan(x)}}),12000)},()=>{})}}
 function habisL(){rkL_=null;lapK=null;buangL(0);for(const k in kasL)delete kasL[k];for(const k in medL)delete medL[k]}
 async function siapkanL(z){const kc=kunciL();if(!lapG){lapG=new THREE.Group();lapG.name='lapis';rkG.add(lapG)}
   lapK??=await(async()=>{const [d,k]=await Promise.all([paketL('dasar'),fetch('rakit/b_kepala.json').then(r=>{if(!r.ok)throw new Error('b_kepala '+r.status);return r.json()})]);return{kulit:bacaBd(d.kulit.f),kep:k,o:await muatL('dasar.kulit','ksatria')}})();

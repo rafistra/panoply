@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {pilihan as HTT} from '../data/helmets.json';
 import {aksi} from '../actions.js';
 import {D,u_D,Z,u_Z,org,u_org,mode,u_mode,t,u_t,tuju,u_tuju,jarak,u_jarak,zum,u_zum,dekat,u_dekat,u_kotor,u_daftarSumber,IV,u_IV,alat,u_alat,u_Dt,kz,u_kz,dariS,u_dariS,slotKe,u_slotKe,kunciTulis,u_kunciTulis,u_tMau,otomatis,u_otomatis,terpilih,u_terpilih,pernahKetuk,u_pernahKetuk,kam,u_kam,duo,u_duo,benda,u_benda,iP,subK,tkS,tkT,didalam,tanpa,rute,sebelum,grK} from '../state.js';
-import {$,V3,BHS,Dw,pinB,tenang,renderer,scene,camera,kontrol,bayang,berbayang,kas,B} from './base.js';
+import {$,V3,BHS,Dw,pinB,tenang,renderer,scene,camera,kontrol,bayang,berbayang,kas,B,buangBahan} from './base.js';
 import {usangBenda,BV,dandan,ambil,ZIRAH,halus,bahanP,orang,muat} from './wear.js';
 import {lega,tata} from './dressing.js';
 import {kapital,lebar,el,letak,S,situs,lencana,tombol,bukaSumber,KET,VT,lwn,pasangan,fig,pendek,tandaiVersi,rata,NZ,pilihan} from '../ui/collection.js';
@@ -15,7 +15,7 @@ const jadiD={};aksi.jadiD=jadiD;function dataZ(k,o){return jadiD[k]??=(()=>{cons
 function muatan(x){$('msg').textContent=x}aksi.muatan=muatan;
 async function siapkan(k,ini){await situs();const d=ZIRAH[k].dasar??k,o=await muat(d);if(ini!==rute)return null;await aksi.pasangHt(o,k);if(ini!==rute)return null;hemat(d);return o}
 // HP punya memori terbatas: hanya tiga zirah terakhir yang disimpan, sisanya dilepas dan dimuat lagi bila dibuka
-let baru=[];function hemat(d){baru=[d,...baru.filter(k=>k!==d)];for(const k of baru.slice(3)){if(k==='ksatria')continue;baru=baru.filter(x=>x!==k);const p=orang[k];delete orang[k];p?.then(o=>{if(o===org)u_org(null);const buang=g=>{scene.remove(g);g.traverse(n=>{if(!n.isMesh)return;n.geometry.dispose();n.skeleton?.dispose();setTimeout(()=>{for(const m of [n.material].flat())m.dispose()},12000)})};buang(o.g);
+let baru=[];function hemat(d){baru=[d,...baru.filter(k=>k!==d)];for(const k of baru.slice(3)){if(k==='ksatria')continue;baru=baru.filter(x=>x!==k);const p=orang[k];delete orang[k];p?.then(o=>{if(o===org)u_org(null);const buang=g=>{scene.remove(g);g.traverse(n=>{if(!n.isMesh)return;n.geometry.dispose();n.skeleton?.dispose();setTimeout(()=>{for(const m of [n.material].flat())buangBahan(m)},12000)})};buang(o.g);
   for(const i in aksi.jadiU)if(aksi.jadiU[i].zirah===k){if(benda===aksi.jadiU[i])u_benda(null);buang(aksi.jadiU[i].G);delete aksi.jadiU[i]}for(const i in jadi)if(jadi[i].zirah===k){if(benda===jadi[i])u_benda(null);buang(jadi[i].G);delete jadi[i]}for(const f in kas)if(f.startsWith(`../paket/${k}/`)){kas[f].dispose();delete kas[f]}},()=>{})}}
 function tunggu3D(k){$('tg').src=fig(k);muatan(Dw('Memuat zirah…','Loading armour…'));$('tunggu').hidden=false}
 function gagal(e){$('tunggu').hidden=false;$('tg').removeAttribute('src');muatan(Dw('Zirah gagal dimuat. Muat ulang halaman ini.','The armour failed to load. Reload this page.'));console.error(e)}

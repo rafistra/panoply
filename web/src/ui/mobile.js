@@ -1,6 +1,6 @@
 import {aksi} from '../actions.js';
 import {org,mode,kotor,u_kotor,kz,didalam,bkR} from '../state.js';
-import {renderer,scene,camera,kontrol,kunci,HPr} from '../engine/base.js';
+import {renderer,scene,camera,susunBahan,kontrol,kunci,HPr} from '../engine/base.js';
 import {kamB,sisiB} from '../engine/stage.js';
 import {rt} from '../engine/helmet-view.js';
 
@@ -16,7 +16,7 @@ const urutkanR=()=>{for(const o of [org,...(sisiB??[]).map(s=>s.o)])if(o?.lap&&!
 const gambar1=aksi.gambar;aksi.gambar=k=>{
   if(susunB)return;
   if(kotor&&org&&!didalam&&mode!=='layar'){urutkanR();const L=bahanBaru();if(L.length){const s=bkR+'|'+(org===null?'':kz);if(s!==lihatR){renderer.setScissorTest(false);renderer.clear();document.body.classList.add('susun')}
-    susunB=Promise.race([renderer.compileAsync(scene,mode==='banding'?kamB:camera),new Promise(r=>setTimeout(r,9000))]).catch(()=>{}).then(()=>{for(const m of L)matS.set(m,m.version);susunB=null;u_kotor(true);document.body.classList.remove('susun')});return}lihatR=bkR+'|'+kz}
+    susunB=Promise.race([susunBahan(mode==='banding'?kamB:camera),new Promise(r=>setTimeout(r,9000))]).catch(()=>{}).then(()=>{for(const m of L)matS.set(m,m.version);susunB=null;u_kotor(true);document.body.classList.remove('susun')});return}lihatR=bkR+'|'+kz}
   if(runR>1&&prN!==prK&&!didalam)aturPr(prK);else if(!runR&&prN!==prB&&k-laluR>200&&!didalam)aturPr(prB);
   for(const o of [org,...(sisiB??[]).map(s=>s.o)])if(o?.lap?.tarik05)for(const n in o.lap)if(n.startsWith('tarik')){const t=o.kel[n].position.y>-50;for(const m of o.lap[n].children)m.visible=t}
   const f=renderer.info.render.frame;gambar1(k);if(renderer.info.render.frame===f){if(++diamR>3)runR=0;return}
