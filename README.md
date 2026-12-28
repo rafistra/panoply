@@ -23,7 +23,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 4. `npm run uji` membuka 51 halaman di ukuran laptop dan HP. `npm run uji:gerak` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
 5. Untuk memastikan tampilan tidak berubah: `npm run acuan` sekali, lalu `npm run uji:rupa`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run acuan -- <commit>`.
 
-`npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run uji:bangun` memeriksa perintah bangunnya sendiri.
+`npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run uji:bangun` memeriksa perintah bangunnya sendiri, dan `npm run uji:modul` memeriksa susunan modul kodenya.
 
 | Folder | Isi |
 |---|---|
@@ -51,7 +51,19 @@ Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap
 | `armours.json` | Daftar zirah yang datanya di `page/paket/` |
 | `page/paket/<id>/zirah.json` | Nama, tahun, tempat, bahan, langkah, bagian, dan sumber zirah itu |
 
-Teks tombol dan menu, serta data Rakit zirah, masih di `web/src/main.js`.
+Teks tombol dan menu ada di kodenya, dan data Rakit zirah di `web/src/builder/`.
+
+Kode situs di `web/src/`:
+
+| Folder | Isi |
+|---|---|
+| `main.js` | Titik masuk: mengimpor semua modul menurut urutan jalannya |
+| `engine/` | Mesin 3D, bahan, gerakan memakai, kamera, halaman, dan bahasa |
+| `ui/` | Tampilan halaman, daftar, peta, dan penyesuaian untuk HP |
+| `horse/`, `pose/`, `helmet/`, `swap/` | Kuda, pose bertempur, pilihan helm, dan tukar bagian |
+| `builder/` | Rakit zirah: bagian, lapisan, tautan bagikan, dan tantangan |
+| `motion/` | Zirah bergerak |
+| `state.js`, `actions.js` | Variabel dan fungsi yang dipakai bersama antarmodul |
 
 ## Memasang ke GitHub
 

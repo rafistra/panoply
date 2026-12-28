@@ -15,6 +15,7 @@
     "uji": "node tests/pages.mjs",
     "uji:gerak": "node tests/motion.mjs",
     "uji:bangun": "node tests/build.mjs",
+    "uji:modul": "node tests/modules.mjs",
     "acuan": "node tools/reference.mjs",
     "uji:rupa": "node tests/visual.mjs .reference/situs situs"
   },

@@ -54,7 +54,7 @@ Bahan bawaan: kain kerah tali bulu kulit besi(hitam lak) emas baja(polos terang)
  "sumber":[{"klaim":"Fakta yang diambil, dengan kata-katamu sendiri.","judul":"Museum …","url":"https://…"}]}
 ```
 - `sub` (boleh kosong): keterangan tempat yang singkat untuk kartu, misalnya "Italia Utara". Tanpa `sub`, `tempat` yang dipakai.
-- Zirah baru tampil setelah id-nya ada di `web/src/data/armours.json`, di daftar `GD` di `web/src/main.js`, dan punya isi di `ISI` di `web/src/data/content.js`.
+- Zirah baru tampil setelah id-nya ada di `web/src/data/armours.json`, di daftar `GD` di `web/src/ui/lists.js`, dan punya isi di `ISI` di `web/src/data/content.js`.
 - Situs memakai `zirah.json` apa adanya. Sebagian isinya (`sub`, `sembunyi`, serta `bahan` di milan, kirasir, teutonik, hospitaller, dan hospitaller1250) sudah disunting setelah dibuat `data.py`, jadi menjalankan `data.py` lagi menghapus suntingan itu. `data.py` milik templar1170 dan templar1300 menyalin `bahan` dari hospitaller, jadi warna bajanya juga ikut berubah. Bandingkan dengan `git diff` dulu.
 - `urut[i]` dipasang pada langkah i+1; jumlahnya = `langkah`. Entri tanpa jala boleh (mis. `cabut` = gerakan). 8 sampai 13 langkah. Urutannya sesuai urutan pakai sebenarnya. `ikut`: grup lain yang datang bersama. `tunda`: muncul di 40% akhir langkah itu (perisai sesudah lengan siap, tali sesudah pelat).
 - `datang`: arah datang [x,y,z, pembesaran awal]. Dari samping .3, dari atas .3–.55, kain lewat kepala [0,.55,0,1.12].

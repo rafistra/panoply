@@ -1,4 +1,4 @@
-# jangan ubah akhir baris: skrip bangun mencocokkan teks persis
+# semua berkas LF: jangan ubah akhir baris
 * -text
 *.json linguist-generated
 # data yang disunting tangan
