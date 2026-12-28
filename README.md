@@ -33,8 +33,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `tools/`, `tests/` | Skrip bangun dan uji. `tools/compress/` memadatkan berkas model |
 | `assets/` | Bahan yang dibaca `npm run bangun`: model, tekstur, gambar, huruf. Rinciannya di bawah |
 | `translations/` | Terjemahan Inggris |
-| `rakit/`, `gerak/` | Skrip pembuat data 19 slot dan gerak |
-| `bengkel/` | Skrip Python pembuat model 3D tiap zirah, dan panduannya (`PANDUAN.md`) |
+| `workshop/` | Pembuat model, tidak dibaca `npm run bangun`: `models/` untuk model 3D tiap zirah dan panduannya (`PANDUAN.md`), `assembly/` untuk data 19 slot, `motion/` untuk gerak |
 
 Isi `assets/`:
 
@@ -88,4 +87,4 @@ GitHub Pages: buka Settings, Pages, lalu pilih Source: **GitHub Actions**. Alurn
 
 ## Membuat model baru
 
-Skrip di `bengkel/`, `rakit/`, dan `gerak/` dibuat di Linux dan masih memakai alamat folder lama. Di Windows, pakai WSL lalu jalankan `bash tools/setup-workshop.sh`. Bagian ini belum diuji di luar lingkungan asalnya. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.
+Skrip di `workshop/` dibuat di Linux dan masih memakai alamat folder lama (`/home/claude/...`). Di Windows, pakai WSL lalu jalankan `bash tools/setup-workshop.sh`, yang menyusun alamat itu dari tautan. Padanannya ada di awal `workshop/models/PANDUAN.md`. Tautannya sudah diuji, tetapi skripnya sendiri belum dijalankan di luar lingkungan asalnya. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.

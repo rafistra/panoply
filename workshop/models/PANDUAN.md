@@ -2,6 +2,23 @@
 
 Situs "Belajar Zirah" (bahasa Indonesia, untuk orang awam) menampilkan manekin laki-laki yang dipakaikan zirah langkah demi langkah dalam 3D (Three.js). Setiap zirah = satu folder `page/paket/<id>/` berisi `model.json` + `zirah.json` + tekstur. Kamu membuat satu atau dua paket. Akar proyek: `/home/claude/zirah`.
 
+## Alamat di panduan ini
+Skrip dan panduan ini memakai alamat lama. `bash tools/setup-workshop.sh` menyusunnya di Linux atau WSL dari tautan ke repo:
+
+| Di `/home/claude/zirah/` | Di repo |
+|---|---|
+| `page/` | `assets/site/` |
+| `page/bagian/` | `assets/parts/` |
+| `page/lib/` | `workshop/models/halaman/lib/` |
+| `src/buku/` | `assets/book/` |
+| `bengkel/` | `workshop/models/` |
+| `rakit/`, dan `rakit/hasil19/` | `workshop/assembly/`, dan `assets/assembly/` |
+| `gerak/`, dan `gerak/hasil/situs/` | `workshop/motion/`, dan `assets/motion/` |
+| `bahasa/` | `translations/` |
+| `padat/` | `tools/compress/` |
+
+`page/`, `rakit/`, `gerak/`, dan `gerak/hasil/` adalah folder biasa yang isinya ditautkan satu per satu. Berkas atau folder baru yang dibuat langsung di dalamnya hanya ada di WSL, jadi salin sendiri ke repo, lalu jalankan lagi skripnya. Yang dibuat di subfoldernya langsung masuk repo.
+
 ## Aturan utama
 1. **Seakurat mungkin.** Riset dulu (WebSearch/WebFetch; koleksi museum, literatur, reenactor serius), tetapkan satu contoh dan tahun, catat ukuran nyata (tinggi, lebar, berat, jumlah lempeng) dan urutan pakai. Bentuk harus bisa dikenali ahli. Apa yang tidak punya bukti ditandai, bukan ditebak diam-diam: `terbukti` (ada benda/gambar sezaman), `ditafsirkan` (sumber berbeda atau tak lengkap), `perkiraan` (diisi pembuat model). Simpan catatan di `bengkel/<id>/catatan.md`. Paling banyak kira-kira 20 panggilan web.
 2. **Tidak ada yang mengambang dan tidak ada yang tembus.** Pemilik situs sudah tiga kali mengeluhkan bagian mengambang. Tiap bagian harus menempel atau tergantung pada tali yang terlihat. Lapisan dalam tidak boleh menyembul keluar lapisan luar, juga saat lengan bergerak. Senjata benar-benar digenggam.
@@ -78,7 +95,7 @@ Indonesia sederhana dan akrab, kalimat pendek, untuk orang awam. Jelaskan istila
 Id paket, contoh rujukan dan tahun, apa yang terbukti/ditafsirkan/perkiraan, hasil cek_apung dan cek_paket, hal yang masih kurang, sudut `lihat` terbaik untuk gambar badan utuh. Jujur soal kekurangan.
 
 ## Pustaka bagian (Templar, Hospitaller, Teutonik, Ksatria berkuda)
-- `page/bagian/*.json` = bentuk (di repo: `assets/parts/`, satu-satunya salinan); `model.json` = resep `isi:[[nama jala, bagian, jala di bagian]]` + gerak + benda. Warna/lambang di zirah.json; lusuh di `web/src/data/wear.json`.
+- `page/bagian/*.json` = bentuk; `model.json` = resep `isi:[[nama jala, bagian, jala di bagian]]` + gerak + benda. Warna/lambang di zirah.json; lusuh di `web/src/data/wear.json`.
 - `ekspor()` tetap menulis model utuh; sesudahnya `python3 bengkel/pustaka.py pecah <id>` menjadikannya resep dan memakai bagian yang sudah ada. `buka_glb()` membaca keduanya.
 - Perintah lain: `daftar`, `baru <id> dari <id> jenis=bagian`, `ganti <bagian> dari <id>`, `bersih`. Nama bagian bersama: `bengkel/pustaka_nama.json`.
 - Zirah yang belum dipecah tetap jalan sebagai model utuh. Syarat ikut pustaka: rangka badan sama (dicek otomatis).

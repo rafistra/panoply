@@ -4,12 +4,12 @@ Periksa bagian "Perlu dicek" sebelum repositori ini dibuat publik.
 
 | Aset | Asal | Lisensi |
 |---|---|---|
-| three.js, OrbitControls, GLTFLoader (paket npm `three`, dan `bengkel/halaman/lib/` untuk penampil bengkel) | threejs.org | MIT |
+| three.js, OrbitControls, GLTFLoader (paket npm `three`, dan `workshop/models/halaman/lib/` untuk penampil bengkel) | threejs.org | MIT |
 | Pembuka data (`tools/compress/buka.js`) | meshoptimizer | MIT |
 | Huruf Grenze dan Grenze Gotisch (`assets/fonts/`) | Omnibus-Type, lewat Fontsource | SIL OFL 1.1, teksnya ada di tiap folder |
 | Badan manekin | Bentuk dasar MakeHuman, diubah | CC0 untuk asetnya |
-| Rekaman gerak (`gerak/bvh/`) | CMU Graphics Lab Motion Capture Database, konversi BVH oleh B. Hahne | Bebas dipakai menurut CMU. Keterangannya di `gerak/READMEFIRST.txt` |
-| Garis pantai di peta (`bengkel/peta/`) | Natural Earth, lewat paket world-atlas | Domain publik (paketnya ISC) |
+| Rekaman gerak (`workshop/motion/bvh/`) | CMU Graphics Lab Motion Capture Database, konversi BVH oleh B. Hahne | Bebas dipakai menurut CMU. Keterangannya di `workshop/motion/READMEFIRST.txt` |
+| Garis pantai di peta (`workshop/models/peta/`) | Natural Earth, lewat paket world-atlas | Domain publik (paketnya ISC) |
 | Zirah, senjata, kuda, tekstur, gambar peta, dan gambar halaman | Dibuat untuk situs ini | Milik proyek |
 
 ## Perlu dicek

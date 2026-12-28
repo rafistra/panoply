@@ -5,15 +5,15 @@ __pycache__/
 .build-old/
 .DS_Store
 # hasil sementara pembuatan model
-gerak/sim_*.pkl
-gerak/hasil/z0_*.json
-gerak/hasil/dasar0.json
+workshop/motion/sim_*.pkl
+workshop/motion/hasil/z0_*.json
+workshop/motion/hasil/dasar0.json
 assets/motion/*0.json
 !assets/motion/z_hospitaller1250.json
-rakit/mentah/
-rakit/tenang/
-bengkel/**/*.npz
-bengkel/**/*.npy
+workshop/assembly/mentah/
+workshop/assembly/tenang/
+workshop/models/**/*.npz
+workshop/models/**/*.npy
 *.so
 # acuan rupa dan hasil bandingannya
 .reference/
