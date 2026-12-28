@@ -33,8 +33,8 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `tools/`, `tests/` | Skrip bangun dan uji |
 | `src/` | Bahan untuk data situs (gambar, kain tiap pose, dan helm di `src/buku/`) |
 | `bahasa/` | Terjemahan Inggris |
-| `page/` | Model, tekstur, dan data tiap zirah sebelum dipadatkan |
-| `aset/` | Bagian model bersama, gambar halaman, huruf |
+| `page/` | Resep model, tekstur, dan data tiap zirah sebelum dipadatkan |
+| `aset/` | Bentuk tiap bagian model (`bagian_asli/`), gambar halaman, huruf |
 | `rakit/`, `gerak/` | Data 19 slot dan gerak, beserta skrip pembuatnya |
 | `bengkel/` | Skrip Python pembuat model 3D tiap zirah, dan panduannya (`PANDUAN.md`) |
 | `padat/` | Pemadat berkas model |

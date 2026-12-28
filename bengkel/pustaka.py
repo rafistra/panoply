@@ -8,6 +8,7 @@ Resep (model.json): {"resep":1,"isi":[[nama jala di zirah, bagian, jala di bagia
 import json,base64,struct,hashlib,os,sys,glob,re,collections
 import numpy as np
 AKAR='/home/claude/zirah';BG=AKAR+'/page/bagian';_CT={5126:'<f4',5120:'i1',5121:'u1',5122:'<i2',5123:'<u2',5125:'<u4'};_NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
+TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi tidak ada di resep mana pun
 NAMA=AKAR+'/bengkel/pustaka_nama.json'
 berkas=lambda id_:AKAR+'/page/data/manekin_laki.json' if id_=='ksatria' else f'{AKAR}/page/paket/{id_}/model.json'
 def semua():return ['ksatria']+[os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob(AKAR+'/page/paket/*/model.json'))]
@@ -134,4 +135,4 @@ if __name__=='__main__':
         P=pemakai()
         for f in glob.glob(BG+'/*.json'):
             n=os.path.basename(f)[:-5]
-            if n!='rangka' and not P[n]:os.remove(f);print('dihapus',n)
+            if n not in TETAP and not P[n]:os.remove(f);print('dihapus',n)

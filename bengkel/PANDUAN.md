@@ -78,7 +78,7 @@ Indonesia sederhana dan akrab, kalimat pendek, untuk orang awam. Jelaskan istila
 Id paket, contoh rujukan dan tahun, apa yang terbukti/ditafsirkan/perkiraan, hasil cek_apung dan cek_paket, hal yang masih kurang, sudut `lihat` terbaik untuk gambar badan utuh. Jujur soal kekurangan.
 
 ## Pustaka bagian (Templar, Hospitaller, Teutonik, Ksatria berkuda)
-- `page/bagian/*.json` = bentuk; `model.json` = resep `isi:[[nama jala, bagian, jala di bagian]]` + gerak + benda. Warna/lambang di zirah.json; lusuh di `web/src/data/wear.json`.
+- `page/bagian/*.json` = bentuk (di repo: `aset/bagian_asli/`, satu-satunya salinan); `model.json` = resep `isi:[[nama jala, bagian, jala di bagian]]` + gerak + benda. Warna/lambang di zirah.json; lusuh di `web/src/data/wear.json`.
 - `ekspor()` tetap menulis model utuh; sesudahnya `python3 bengkel/pustaka.py pecah <id>` menjadikannya resep dan memakai bagian yang sudah ada. `buka_glb()` membaca keduanya.
 - Perintah lain: `daftar`, `baru <id> dari <id> jenis=bagian`, `ganti <bagian> dari <id>`, `bersih`. Nama bagian bersama: `bengkel/pustaka_nama.json`.
 - Zirah yang belum dipecah tetap jalan sebagai model utuh. Syarat ikut pustaka: rangka badan sama (dicek otomatis).

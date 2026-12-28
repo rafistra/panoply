@@ -1,7 +1,7 @@
 // memastikan skrip bengkel masih menemukan semua berkas di alamat lamanya, sesudah folder dipindah: node tests/workshop.mjs   (sekitar setengah menit)
 // Perlu WSL di Windows. Pembandingnya susunan folder di 8f1b4b8. Sekali pakai: dihapus setelah semua folder pindah
 import {spawnSync} from 'node:child_process';import {AKAR} from '../tools/serve.mjs';
-const PINDAH=[],UBAH=[];   // alamat lama yang sengaja hilang, dan berkas yang isinya sengaja berubah
+const PINDAH=[],UBAH=['bengkel/pustaka.py','bengkel/PANDUAN.md'];   // alamat lama yang sengaja hilang, dan berkas yang isinya sengaja berubah
 let buruk=0;const cek=(apa,ok,rinci='')=>{console.log(ok?'baik ':'SALAH',apa,ok?'':rinci);if(!ok)buruk++};
 const git=spawnSync('git',['ls-tree','-r','8f1b4b8','--','page','src','bahasa','bengkel','rakit','gerak','padat','aset'],{cwd:AKAR,encoding:'utf8',maxBuffer:1<<26});
 const L=git.stdout.trim().split('\n').map(b=>{const [m,f]=b.split('\t');return [f,m.split(' ')[2]]}).filter(([f])=>!/^aset\/(?!bagian_asli\/|gambar\/)/.test(f));

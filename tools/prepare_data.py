@@ -23,7 +23,7 @@ def dasar():
 
 def taji():
     """Taji untuk Ksatria 1310: masuk ke resep manekin, teks bagian, dan benda celana."""
-    m=baca('aset/manekin_laki.json');m['isi']=[x for x in m['isi'] if not x[0].startswith('taji')];k=[x[0] for x in m['isi']].index('ikat_lutut')+1
+    m=baca('page/data/manekin_laki.json');m['isi']=[x for x in m['isi'] if not x[0].startswith('taji')];k=[x[0] for x in m['isi']].index('ikat_lutut')+1
     m['isi'][k:k]=[['taji_emas','taji-ksatria','taji_emas'],['taji_kulit','taji-ksatria','taji_kulit']];Path(O/'data/manekin_laki.json').write_text(json.dumps(m,separators=(',',':')),newline='\n')
     d=baca('page/data/ksatria-1310.json');d['bagian'].insert(0,{'id':'taji','nama':'Taji','teks':TAJI[0],'keyakinan':'ditafsirkan','kena':[['^taji']]});tulis(O/'data/ksatria-1310.json',d)
 
