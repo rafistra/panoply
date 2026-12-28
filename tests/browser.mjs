@@ -1,5 +1,5 @@
 // membuka situs/ di Chrome tanpa jendela. PAKAI: CHROME=/alamat/chrome bila Chrome tidak ditemukan sendiri
-import {chromium} from 'playwright';import path from 'node:path';import {server,AKAR} from '../alat/layani.mjs';
+import {chromium} from 'playwright';import path from 'node:path';import {server,AKAR} from '../tools/serve.mjs';
 export const hilang=new Set(),s=server(process.env.SITUS??path.join(AKAR,'situs'),hilang);await new Promise(r=>s.listen(0,'127.0.0.1',r));export const url=`http://localhost:${s.address().port}/`;
 const args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'],coba=[process.env.CHROME&&{executablePath:process.env.CHROME},{channel:'chrome'},{channel:'msedge'},{}].filter(Boolean);
 export let b;for(const o of coba){try{b=await chromium.launch({...o,args});break}catch{}}if(!b){console.error('Chrome tidak ditemukan. Jalankan: npx playwright install chromium');process.exit(1)}

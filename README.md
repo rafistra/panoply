@@ -51,4 +51,4 @@ GitHub Pages: buka Settings, Pages, lalu pilih Source: **GitHub Actions**. Alurn
 
 ## Membuat model baru
 
-Skrip di `bengkel/`, `rakit/`, dan `gerak/` dibuat di Linux dan masih memakai alamat folder lama. Di Windows, pakai WSL lalu jalankan `bash alat/siapkan-bengkel.sh`. Bagian ini belum diuji di luar lingkungan asalnya. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.
+Skrip di `bengkel/`, `rakit/`, dan `gerak/` dibuat di Linux dan masih memakai alamat folder lama. Di Windows, pakai WSL lalu jalankan `bash tools/setup-workshop.sh`. Bagian ini belum diuji di luar lingkungan asalnya. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.
