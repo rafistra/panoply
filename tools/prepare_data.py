@@ -1,6 +1,6 @@
 """Menyiapkan web/public/ (model, tekstur, gambar) dan web/src/generated/ (JSON untuk kode). Jalankan lewat `npm run bangun:data`.
 Keduanya ditulis ke folder sementara dulu, dan baru ditukar setelah semua langkah berhasil."""
-import collections,json,os,shutil,subprocess,sys
+import collections,json,os,shutil,subprocess,sys,time
 from pathlib import Path
 from PIL import Image
 
@@ -80,12 +80,32 @@ def gambar():
         for s in('latin-ext','latin'):salin(f'aset/huruf/{d}/{d}-{s}-{w}-{g}.woff2',O/'buku'/f'{d}-{s}-{w}-{g}.woff2')
     for f in Path('page/tekstur').glob('*_n.png'):Image.open(f).convert('RGB').save(O/'tekstur'/f'{f.stem}.webp',quality=96,method=6)
 
+def pindah(a,b,sabar):
+    """Windows kadang masih mengunci folder sesaat setelah isinya ditulis, jadi dicoba lagi selama `sabar` detik."""
+    batas=time.monotonic()+sabar
+    while True:
+        try:return a.rename(b)
+        except PermissionError:
+            if time.monotonic()>batas:raise
+            time.sleep(.25)
+
+def tukar(baru,lama,sabar=15):
+    """Memasang folder baru. Kalau ada berkas yang terkunci, folder lama tetap utuh."""
+    tua=lama.with_name('.old-'+lama.name);shutil.rmtree(tua,ignore_errors=True)
+    if lama.exists():pindah(lama,tua,sabar)
+    try:pindah(baru,lama,sabar)
+    except OSError:
+        if tua.exists():pindah(tua,lama,sabar)
+        raise
+    shutil.rmtree(tua,ignore_errors=True)
+
 def main():
     shutil.rmtree(BARU,ignore_errors=True);dasar();taji();inventaris();gabung=bagian();polos=pose();berkas();gambar()
     kamus,awal,belum=susun_kamus();tulis(O/'data/en.json',kamus);print('belum diterjemahkan:',len(belum),belum[:12])
     for n,x in(('merged-parts',gabung),('empty-poses',polos),('initial-dictionary',awal)):tulis(HASIL/f'{n}.json',x)
     subprocess.run([sys.executable,'padat/gambar_glb.py',str(O/'data/helm_salib_kuningan.json')],check=True);subprocess.run(['node','padat/padat.mjs',str(O)],check=True)
-    for baru,lama in((O,WEB/'public'),(HASIL,WEB/'src/generated')):shutil.rmtree(lama,ignore_errors=True);baru.rename(lama)
+    # tanpa cap, data dianggap belum lengkap. tools/build.mjs menulisnya lagi setelah semuanya selesai
+    (WEB/'.stamp').unlink(missing_ok=True);tukar(O,WEB/'public');tukar(HASIL,WEB/'src/generated')
     shutil.rmtree(BARU);print('selesai: web/public/ dan web/src/generated/')
 
 if __name__=='__main__':main()

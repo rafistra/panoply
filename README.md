@@ -19,11 +19,11 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 
 1. Ubah sumbernya (lihat tabel di bawah), bukan isi `situs/`.
 2. `npm run dev` membuka situs yang memuat ulang sendiri setiap kali kode disimpan.
-3. `npm run bangun` menyusun `situs/`. Kalau yang diubah adalah model, gambar, data, atau terjemahan, pakai `npm run bangun:data`.
+3. `npm run bangun` menyusun `situs/`. Kalau model, gambar, data, atau terjemahannya berubah (juga sesudah `git pull`), datanya disiapkan ulang dulu, sekitar satu menit. `npm run bangun:data` memaksanya.
 4. `npm run uji` membuka 51 halaman di ukuran laptop dan HP. `npm run uji:gerak` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
 5. Untuk memastikan tampilan tidak berubah: `npm run acuan` sekali, lalu `npm run uji:rupa`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run acuan -- <commit>`.
 
-Pertama kali dijalankan di salinan baru, `npm run dev` dan `npm run bangun` menyiapkan data dulu, sekitar satu menit.
+`npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run uji:bangun` memeriksa perintah bangunnya sendiri.
 
 | Folder | Isi |
 |---|---|

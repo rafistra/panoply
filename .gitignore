@@ -2,6 +2,7 @@ node_modules/
 __pycache__/
 *.pyc
 .build/
+.build-old/
 .DS_Store
 # hasil sementara pembuatan model
 gerak/sim_*.pkl
@@ -19,5 +20,8 @@ bengkel/**/*.npy
 # disiapkan ulang oleh skrip bangun
 web/public/
 web/.new/
+web/.old-*
+web/src/.old-*
+web/.stamp
 web/src/generated/
 .trial/
