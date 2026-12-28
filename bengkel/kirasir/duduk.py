@@ -4,7 +4,7 @@ import sys,json,base64,os; sys.path[:0]=['/home/claude/zirah/bengkel/kuda']; imp
 from scipy.spatial import cKDTree; from scipy.spatial.transform import Rotation as Ro, Slerp; from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
 D='/home/claude/zirah/bengkel/kirasir/tmp/'; LR,DZ=.775,.279; R=np.radians; u_=lambda a:a/(np.linalg.norm(a,axis=-1,keepdims=True)+1e-12)
 ss=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((np.asarray(x,float)-a)/(b-a),0,1)); b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode()
-exec(open('/home/claude/zirah/kirasir_isi.py').read()); Q={q['id']:q for q in POSEKK['pose']}
+exec(open('/home/claude/zirah/bengkel/kirasir/riding_poses.py').read()); Q={q['id']:q for q in POSEKK['pose']}
 def baca(id):
     H={}
     for m in json.load(open(D+f'duduk_{id}.json')): g=lambda k,t:np.frombuffer(base64.b64decode(m[k]),t); H[m['nama']]=dict(r=g('rest',np.float32).reshape(-1,3).astype(float),p=g('pos',np.float32).reshape(-1,3).astype(float).copy(),t=g('idx',np.uint32).astype(int).reshape(-1,3))

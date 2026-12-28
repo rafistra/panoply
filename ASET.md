@@ -4,7 +4,7 @@ Periksa bagian "Perlu dicek" sebelum repositori ini dibuat publik.
 
 | Aset | Asal | Lisensi |
 |---|---|---|
-| three.js, OrbitControls, GLTFLoader (`page/lib/`) | threejs.org | MIT |
+| three.js, OrbitControls, GLTFLoader (paket npm `three`, dan `page/lib/` untuk penampil bengkel) | threejs.org | MIT |
 | Pembuka data (`padat/buka.js`) | meshoptimizer | MIT |
 | Huruf Grenze dan Grenze Gotisch (`aset/huruf/`) | Omnibus-Type, lewat Fontsource | SIL OFL 1.1, teksnya ada di tiap folder |
 | Badan manekin | Bentuk dasar MakeHuman, diubah | CC0 untuk asetnya |

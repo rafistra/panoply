@@ -1,7 +1,7 @@
 node_modules/
 __pycache__/
 *.pyc
-situs_baru/
+.build/
 .DS_Store
 # hasil sementara pembuatan model
 gerak/sim_*.pkl

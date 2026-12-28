@@ -4,7 +4,7 @@ Situs untuk belajar zirah bersejarah dalam 3D. Dua bahasa (Inggris dan Indonesia
 
 ## Membuka situs di komputer sendiri
 
-Perlu [Node.js](https://nodejs.org) 20 ke atas.
+Perlu [Node.js](https://nodejs.org) versi 20 (20.19 ke atas) atau 22.12 ke atas.
 
 ```
 npm install
@@ -18,14 +18,20 @@ Buka http://localhost:8080. Membuka `situs/index.html` langsung dengan klik dua 
 Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r requirements.txt`.
 
 1. Ubah sumbernya (lihat tabel di bawah), bukan isi `situs/`.
-2. `npm run bangun`, atau `npm run bangun:mesin` bila yang diubah ada di `src/` (di luar `src/buku/`) atau `bahasa/`.
-3. `npm run uji` membuka 51 halaman di ukuran laptop dan HP. `npm run uji:gerak` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
+2. `npm run dev` membuka situs yang memuat ulang sendiri setiap kali kode disimpan.
+3. `npm run bangun` menyusun `situs/`. Kalau yang diubah adalah model, gambar, data, atau terjemahan, pakai `npm run bangun:data`.
+4. `npm run uji` membuka 51 halaman di ukuran laptop dan HP. `npm run uji:gerak` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
+5. Untuk memastikan tampilan tidak berubah: `npm run acuan` sekali, lalu `npm run uji:rupa`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run acuan -- <commit>`.
+
+Pertama kali dijalankan di salinan baru, `npm run dev` dan `npm run bangun` menyiapkan data dulu, sekitar satu menit.
 
 | Folder | Isi |
 |---|---|
 | `situs/` | Hasil jadi yang dipasang ke internet. Dibuat ulang oleh `npm run bangun`. |
-| `src/buku/` | Tampilan: teks, tata letak, Rakit zirah (`r19/`), zirah bergerak (`bergerak.js`) |
-| `src/` | Mesin 3D, cara memakai zirah, pose, bahan |
+| `web/index.html`, `web/src/` | Kode situs: mesin 3D, tampilan, teks, Rakit zirah, zirah bergerak |
+| `web/public/`, `web/src/generated/` | Data siap pakai buatan `npm run bangun:data`. Tidak masuk Git, jangan diubah langsung. |
+| `tools/`, `tests/` | Skrip bangun dan uji |
+| `src/` | Bahan untuk data situs (gambar, pose, helm di `src/buku/`) dan untuk skrip pembuat model (`src/*.json`) |
 | `bahasa/` | Terjemahan Inggris |
 | `page/` | Model, tekstur, dan data tiap zirah sebelum dipadatkan |
 | `aset/` | Bagian model bersama, gambar halaman, huruf |
@@ -33,7 +39,10 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `bengkel/` | Skrip Python pembuat model 3D tiap zirah, dan panduannya (`PANDUAN.md`) |
 | `padat/` | Pemadat berkas model |
 
-`bangun_uji.py` menyusun `situs/index.html` dengan mengganti potongan teks yang harus cocok persis. Kalau muncul `AssertionError`, potongan yang dicari sudah berubah di sumbernya.
+Sebagian data masih punya dua salinan, dan yang tampil di situs adalah salinan di `web/src/main.js`. Kalau mengubah salah satunya, ubah juga di sana:
+
+- `src/*.json`, `rakit/kunci.json`, dan `src/buku/pose_{b,c,g,m}.json`: seluruh isinya.
+- `page/paket/*/zirah.json`: hanya ringkasannya (`nama`, `tahun`, `tempat`, `peta`, `lambang`, `urut`, `bahan`, dan sejenisnya). Sisanya dibaca langsung.
 
 ## Memasang ke GitHub
 
