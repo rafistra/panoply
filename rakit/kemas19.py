@@ -1,7 +1,7 @@
 """rakit 19 slot (halaman uji): hasil19/b_<z>.json. kepala, lengan, kaki, dan sabuk dipecah menjadi bagian sendiri"""
 import kemas_badan as K; from kemas_badan import *; import shutil,glob
 from scipy.spatial.transform import Rotation as Ro
-H19=D+'hasil19/'; shutil.rmtree(H19,ignore_errors=True); os.makedirs(H19)
+H19=D+'hasil19/'; shutil.rmtree(H19,ignore_errors=True); os.makedirs(H19,exist_ok=True)
 # ---- bidang tiap kaki: 48 sudut x 146 baris 8 mm, mulai y -0.50. kiri dan kanan dicerminkan ----
 KA,KB=48,146; TY=np.array([-1.573,-1.139,-.725]); TX=np.array([.198,.151,.108]); TZ=np.array([-.035,-.024,-.058])
 def kk(p,s):

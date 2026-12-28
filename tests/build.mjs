@@ -21,7 +21,7 @@ try{
   const cap=fs.existsSync(P('web/.stamp'))?fs.readFileSync(P('web/.stamp')):'';for(const [apa,f] of [['basi',()=>fs.writeFileSync(P('web/.stamp'),'lain')],['tanpa cap',()=>fs.rmSync(P('web/.stamp'),{force:true})]]){f();r=bangun([],tanpaPython);cek('data '+apa+' disiapkan ulang, tidak dipakai',r.kode!==0&&r.teks.includes('Python 3 tidak ditemukan')&&sidik('situs')===jadi,r.teks.slice(-800));fs.writeFileSync(P('web/.stamp'),cap)}
 
   const T=fs.mkdtempSync(path.join(os.tmpdir(),'panoply-'));try{
-    fs.mkdirSync(path.join(T,'page'));const q=path.join(T,'page/a.json');fs.writeFileSync(q,'1');const s1=sidikData(T);fs.utimesSync(q,1,1);const s2=sidikData(T);fs.writeFileSync(q,'2');cek('sidik mengikuti isi berkas, bukan waktunya',s1===s2&&s1!==sidikData(T));
+    fs.mkdirSync(path.join(T,'assets/site'),{recursive:true});const q=path.join(T,'assets/site/a.json');fs.writeFileSync(q,'1');const s1=sidikData(T);fs.utimesSync(q,1,1);const s2=sidikData(T);fs.writeFileSync(q,'2');cek('sidik mengikuti isi berkas, bukan waktunya',s1===s2&&s1!==sidikData(T));
     const s3=sidikData(T);fs.mkdirSync(path.join(T,'web/src/data'),{recursive:true});fs.writeFileSync(path.join(T,'web/src/data/armours.json'),'[]');cek('daftar zirah ikut dihitung di sidik',s3!==sidikData(T));
     // berkas yang sedang dibuka: folder lama harus utuh, atau yang baru sudah terpasang penuh
     const py=['python3','python','py'].find(c=>spawnSync(c,['--version']).status===0),kode=`import sys;from pathlib import Path;sys.path.insert(0,'tools');T=Path(sys.argv[1])

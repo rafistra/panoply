@@ -30,14 +30,21 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `situs/` | Hasil jadi yang dipasang ke internet. Dibuat ulang oleh `npm run bangun`. |
 | `web/index.html`, `web/src/` | Kode situs: mesin 3D, tampilan, Rakit zirah, zirah bergerak. Isinya di `web/src/data/` |
 | `web/public/`, `web/src/generated/` | Data siap pakai buatan `npm run bangun:data`. Tidak masuk Git, jangan diubah langsung. |
-| `tools/`, `tests/` | Skrip bangun dan uji |
-| `src/` | Bahan untuk data situs (gambar, kain tiap pose, dan helm di `src/buku/`) |
-| `bahasa/` | Terjemahan Inggris |
-| `page/` | Resep model, tekstur, dan data tiap zirah sebelum dipadatkan |
-| `aset/` | Bentuk tiap bagian model (`bagian_asli/`), gambar halaman, huruf |
-| `rakit/`, `gerak/` | Data 19 slot dan gerak, beserta skrip pembuatnya |
+| `tools/`, `tests/` | Skrip bangun dan uji. `tools/compress/` memadatkan berkas model |
+| `assets/` | Bahan yang dibaca `npm run bangun`: model, tekstur, gambar, huruf. Rinciannya di bawah |
+| `translations/` | Terjemahan Inggris |
+| `rakit/`, `gerak/` | Skrip pembuat data 19 slot dan gerak |
 | `bengkel/` | Skrip Python pembuat model 3D tiap zirah, dan panduannya (`PANDUAN.md`) |
-| `padat/` | Pemadat berkas model |
+
+Isi `assets/`:
+
+| Folder | Isi |
+|---|---|
+| `site/` | Resep model, tekstur, dan data tiap zirah. Disalin apa adanya, jadi nama subfoldernya adalah alamat di situs |
+| `parts/` | Bentuk tiap bagian model |
+| `images/`, `fonts/` | Gambar halaman dan huruf |
+| `book/` | Kain tiap pose, helm, gambar kecil inventaris, dan gambar rujukan pose |
+| `assembly/`, `motion/` | Data 19 slot Rakit zirah, dan data gerak |
 
 Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap zirah:
 
@@ -48,8 +55,8 @@ Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap
 | `poses.json`, `sources.json` | Pose bertempur, dan sumber yang dirujuknya |
 | `horse-parts.json`, `helmets.json` | Bagian kuda, dan pilihan helm Teutonik dan Kirasir |
 | `dressing.json`, `wear.json` | Cara tiap lapisan dipakai, dan seberapa lusuh tiap zirah |
-| `armours.json` | Daftar zirah yang datanya di `page/paket/` |
-| `page/paket/<id>/zirah.json` | Nama, tahun, tempat, bahan, langkah, bagian, dan sumber zirah itu |
+| `armours.json` | Daftar zirah yang datanya di `assets/site/paket/` |
+| `assets/site/paket/<id>/zirah.json` | Nama, tahun, tempat, bahan, langkah, bagian, dan sumber zirah itu |
 
 Teks tombol dan menu ada di kodenya, dan data Rakit zirah di `web/src/builder/`.
 

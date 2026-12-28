@@ -8,8 +8,8 @@ __pycache__/
 gerak/sim_*.pkl
 gerak/hasil/z0_*.json
 gerak/hasil/dasar0.json
-gerak/hasil/situs/*0.json
-!gerak/hasil/situs/z_hospitaller1250.json
+assets/motion/*0.json
+!assets/motion/z_hospitaller1250.json
 rakit/mentah/
 rakit/tenang/
 bengkel/**/*.npz

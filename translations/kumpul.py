@@ -1,4 +1,4 @@
-# Kumpulkan semua teks tampilan dari data situs -> bahasa/id.json (urut, unik)
+# Kumpulkan semua teks tampilan dari data situs -> translations/id.json (urut, unik)
 import json,glob,re,collections,sys
 KUNCI={'teks','t','klaim','judul','nama','n','kenapa','isi','bahan','tombol','pembuka','x','sebutan','tempat','sub'  ,'pasang'}
 T=collections.OrderedDict(); LAIN=collections.defaultdict(set)
@@ -22,13 +22,13 @@ def c(o,ok,k=''):
     elif isinstance(o,str):
         if ok and k!='id': T.setdefault(o,k)
         else: LAIN[o].add(k)
-fs=[f for f in ['page/data/situs.json','page/data/ksatria-1310.json','page/data/samurai-1300.json','page/data/mamluk-1300.json','web/src/data/armours.json','page/data/inventaris.json']+sorted(glob.glob('page/paket/*/zirah.json'))+['page/data/urai.json']]
+fs=[f for f in ['assets/site/data/situs.json','assets/site/data/ksatria-1310.json','assets/site/data/samurai-1300.json','assets/site/data/mamluk-1300.json','web/src/data/armours.json','assets/site/data/inventaris.json']+sorted(glob.glob('assets/site/paket/*/zirah.json'))+['assets/site/data/urai.json']]
 for f in fs:
     try: c(json.load(open(f,encoding='utf-8')),False)
     except FileNotFoundError: print('tidak ada',f)
     except json.JSONDecodeError as e: raise SystemExit(f'{f} bukan JSON yang benar: {e}')
 L=[(s,k) for s,k in T.items()]
 if __name__=='__main__':
-    json.dump([s for s,_ in L],open('bahasa/id.json','w',encoding='utf-8',newline='\n'),ensure_ascii=False)
+    json.dump([s for s,_ in L],open('translations/id.json','w',encoding='utf-8',newline='\n'),ensure_ascii=False)
     print(len(L),sum(len(s) for s,_ in L)); print('bertabrakan:',[(s,T[s],LAIN[s]) for s in T if s in LAIN])
     print(collections.Counter(k for _,k in L))
