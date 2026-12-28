@@ -13,14 +13,15 @@ async function sisi(folder,[W,H,bahasa]){const hilang=new Set(),galat=[],s=serve
 async function potret(p){await p.waitForFunction(()=>self.__p,null,{timeout:60000});await lama(400);await p.waitForFunction(()=>document.getElementById('tunggu').hidden,null,{timeout:90000});
   await p.waitForFunction(()=>document.fonts.status==='loaded'&&[...document.images].every(i=>i.loading==='lazy'||i.complete),null,{timeout:30000});
   let g=await p.screenshot({animations:'disabled',timeout:90000}),sama=1;for(let n=0;n<20;n++){await lama(400);const s=await p.screenshot({animations:'disabled',timeout:90000});sama=s.equals(g)?sama+1:1;g=s;if(sama===3)return PNG.sync.read(g)}throw new Error('tidak pernah diam')}
-async function bandingkan(nama,P){jumlah++;let x,y;const f=path.join(BEDA,nama.replace(/[^\w-]+/g,'_'));for(const s of ['a','b','beda'])fs.rmSync(`${f}.${s}.png`,{force:true});for(let k=0;k<3;k++){if(k)await lama(3000);try{[x,y]=await Promise.all(P.map(potret))}catch(e){if(k<2)continue;buruk++;console.log('BEDA',nama,e.message.split('\n')[0]);return}if(x.data.equals(y.data))return}
+// bukaUlang: situs lama kadang menggambar kunjungan pertama sebuah halaman 3D sedikit berbeda dari kunjungan berikutnya, jadi beda diperiksa lagi setelah halaman dibuka ulang. Selalu dicetak sebagai ULANG
+async function bandingkan(nama,P,bukaUlang){jumlah++;let x,y;const f=path.join(BEDA,nama.replace(/[^\w-]+/g,'_'));for(const s of ['a','b','beda'])fs.rmSync(`${f}.${s}.png`,{force:true});for(let k=0;k<3;k++){if(k){await lama(3000);await bukaUlang?.()}try{[x,y]=await Promise.all(P.map(potret))}catch(e){if(k<2)continue;buruk++;console.log('BEDA',nama,e.message.split('\n')[0]);return}if(x.data.equals(y.data)){if(k)console.log('ULANG',nama,'sama pada percobaan ke-'+(k+1));return}}
   const d=new PNG({width:x.width,height:x.height}),n=pixelmatch(x.data,y.data,d.data,x.width,x.height,{threshold:0,includeAA:true});buruk++;fs.mkdirSync(BEDA,{recursive:true});for(const [q,s] of [[x,'a'],[y,'b'],[d,'beda']])fs.writeFileSync(`${f}.${s}.png`,PNG.sync.write(q));console.log('BEDA',nama,n,'piksel')}
 const harus=async(nama,P,f,mau)=>{for(const [i,p] of P.entries()){const v=await p.evaluate(f);if(v!==mau){buruk++;console.log('SALAH',nama,i?'baru':'acuan',{dapat:v,harus:mau})}}};
 const HASH=()=>location.hash,BHS=()=>document.documentElement.lang;
 
 for(const u of UKURAN.filter(u=>!lebar||u[0]===lebar)){const [W,,bhs]=u,S=await Promise.all(F.map(f=>sisi(f,u))),tiap=f=>Promise.all(S.map(f)),semuaP=(P,f)=>Promise.all(P.map(f)),t0=Date.now();
   const R=(semua?SEMUA:RINGKAS).filter((_,i)=>i%bn===bi-1);let P=await tiap(async s=>{const p=await s.konteks(bhs);await p.goto(s.url);await p.waitForFunction(()=>self.__p,null,{timeout:60000});return p});
-  for(const r of R){await semuaP(P,p=>p.evaluate(r=>self.__p.pergi(r),r));await bandingkan(W+' '+r,P)}
+  for(const r of R){await semuaP(P,p=>p.evaluate(r=>self.__p.pergi(r),r));await bandingkan(W+' '+r,P,async()=>{for(const q of ['peta',r]){await semuaP(P,p=>p.evaluate(q=>self.__p.pergi(q),q));await semuaP(P,potret)}})}
   await semuaP(P,p=>p.context().close());
   if(bi===1){   // tautan lama, susunan tersimpan, ganti bahasa, dan tombol kembali
     P=await tiap(async s=>{const p=await s.konteks();await p.goto(s.url+'#rakit-templar-h09');await potret(p);
