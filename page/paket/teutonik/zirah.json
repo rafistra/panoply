@@ -3,6 +3,7 @@
  "nama": "Ksatria Teutonik",
  "tahun": 1300,
  "tempat": "Prusia dan Baltik, sekitar 1300",
+ "sub": "Eropa, Ordo Teutonik",
  "peta": {
   "w": "eropa",
   "x": "Prusia dan Baltik, sekitar 1300. Mantel putih bersalib hitam di bahu kiri menandai ordonya."
@@ -224,7 +225,7 @@
    "jenis": "polos",
    "warna": "#d6d9de",
    "logam": 1,
-   "kasar": 0.2
+   "kasar": 0.3
   },
   "gagang": {
    "jenis": "polos",

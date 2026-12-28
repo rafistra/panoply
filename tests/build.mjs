@@ -11,6 +11,9 @@ const awal=sidik('situs'),ada=DATA.filter(f=>fs.existsSync(P(f)));fs.mkdirSync(S
 try{
   let r=bangun([],tanpaPython);cek('tanpa data dan tanpa Python: gagal dengan pesan jelas',r.kode!==0&&r.teks.includes('Python 3 tidak ditemukan'),r);cek('situs/ tidak tersentuh saat gagal',sidik('situs')===awal);
   r=bangun();cek('tanpa data: data disiapkan sendiri lalu dibangun',r.kode===0&&DATA.every(f=>fs.existsSync(P(f))),r.teks.slice(-1500));cek('situs/ berisi kode dan data',['index.html','.nojekyll','data/en.json','paket/kirasir/model.json'].every(f=>fs.existsSync(P('situs/'+f))));
+  // teks kartu tampil sebelum en.json dimuat, jadi terjemahannya harus ikut di kode
+  const J=q=>JSON.parse(fs.readFileSync(P(q),'utf8')),en=J('web/public/data/en.json'),dini=J('web/src/generated/initial-dictionary.json'),R=J('web/src/generated/armours.json'),tanpa=R.flatMap(z=>[z.nama,z.tempat,z.sub,z.peta.x]).filter(t=>en[t]&&!dini[t]);
+  cek(`terjemahan kartu ${R.length} zirah ikut di kode`,R.length>=15&&!tanpa.length,tanpa);
   const js=()=>fs.readdirSync(P('situs')).filter(f=>f.endsWith('.js')).map(f=>fs.readFileSync(P('situs/'+f),'utf8')).join();cek('hasil biasa tidak memuat eksporP',js().length>1e5&&!js().includes('eksporP'));cek('keterangan lisensi three.js ikut terbawa',js().includes('Three.js Authors')&&js().includes('SPDX-License-Identifier: MIT'));
   const jadi=sidik('situs');r=bangun([],tanpaPython);cek('dengan data: Python tidak diperlukan, dan hasilnya sama',r.kode===0&&sidik('situs')===jadi,r.teks.slice(-1500));
   // data basi (sumber berubah, misalnya sesudah git pull) atau terpotong (penyiapan terputus) tidak boleh dipakai diam-diam
@@ -18,6 +21,7 @@ try{
 
   const T=fs.mkdtempSync(path.join(os.tmpdir(),'panoply-'));try{
     fs.mkdirSync(path.join(T,'page'));const q=path.join(T,'page/a.json');fs.writeFileSync(q,'1');const s1=sidikData(T);fs.utimesSync(q,1,1);const s2=sidikData(T);fs.writeFileSync(q,'2');cek('sidik mengikuti isi berkas, bukan waktunya',s1===s2&&s1!==sidikData(T));
+    const s3=sidikData(T);fs.mkdirSync(path.join(T,'web/src/data'),{recursive:true});fs.writeFileSync(path.join(T,'web/src/data/armours.json'),'[]');cek('daftar zirah ikut dihitung di sidik',s3!==sidikData(T));
     // berkas yang sedang dibuka: folder lama harus utuh, atau yang baru sudah terpasang penuh
     const py=['python3','python','py'].find(c=>spawnSync(c,['--version']).status===0),kode=`import sys;from pathlib import Path;sys.path.insert(0,'tools');T=Path(sys.argv[1])
 from prepare_data import tukar

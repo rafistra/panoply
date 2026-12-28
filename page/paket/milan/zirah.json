@@ -3,6 +3,7 @@
 "nama": "Zirah pelat Milan",
 "tahun": 1450,
 "tempat": "Milan, Italia, sekitar 1450",
+"sub": "Italia Utara",
 "peta": {
 "w": "eropa",
 "x": "Milan, sekitar 1450. Seluruh badan tertutup baja mengilap, bahu kiri lebih besar dari kanan, helmnya armet."
@@ -14,29 +15,32 @@
 "jenis": "anyam",
 "tekstur": "baja",
 "ubin": 0.22,
-"kuat": 0.12,
-"warna": "#dde0e4",
+"kuat": 0.34,
+"warna": "#b4b7bb",
 "logam": 1,
-"kasar": 0.27,
+"kasar": 0.41,
 "dua": true,
-"warnaTitik": true
+"warnaTitik": true,
+"usang": "pelat"
 },
 "baja2": {
 "jenis": "anyam",
 "tekstur": "baja",
 "ubin": 0.22,
-"kuat": 0.12,
-"warna": "#d2d5da",
+"kuat": 0.36,
+"warna": "#acafb4",
 "logam": 1,
-"kasar": 0.3,
+"kasar": 0.43,
 "dua": true,
-"warnaTitik": true
+"warnaTitik": true,
+"usang": "pelat"
 },
 "dalam": {
 "jenis": "polos",
 "warna": "#4a4c50",
 "logam": 0.7,
-"kasar": 0.6
+"kasar": 0.75,
+"usang": "pelat"
 },
 "fustian": {
 "jenis": "anyam",
@@ -61,10 +65,11 @@
 "tekstur": "rantai",
 "ubin": 0.036,
 "kuat": 1.25,
-"warna": "#a9adb4",
+"warna": "#9a9ea5",
 "logam": 0.9,
-"kasar": 0.42,
-"dua": true
+"kasar": 0.5,
+"dua": true,
+"usang": "rantaiM"
 },
 "kulit": {
 "jenis": "anyam",
@@ -91,9 +96,10 @@
 },
 "kuningan": {
 "jenis": "polos",
-"warna": "#c39a4e",
+"warna": "#a27f3f",
 "logam": 1,
-"kasar": 0.28
+"kasar": 0.46,
+"usang": "cat"
 },
 "linen": {
 "jenis": "anyam",
@@ -110,7 +116,8 @@
 "ubin": 0.14,
 "kuat": 0.4,
 "warna": "#7a5533",
-"kasar": 0.6
+"kasar": 0.6,
+"usang": "kayu"
 }
 },
 "urut": [

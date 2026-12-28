@@ -3,6 +3,7 @@
  "nama": "Hospitaller, awal",
  "tahun": 1250,
  "tempat": "Tanah Suci, sekitar 1250",
+ "sub": "Eropa, Ordo Hospitaller",
  "peta": {
   "w": "eropa",
   "x": "Tanah Suci, sekitar 1250. Kain hitam bersalib putih, sebelum ordo ini memakai merah."
@@ -201,7 +202,7 @@
    "jenis": "polos",
    "warna": "#d6d9de",
    "logam": 1,
-   "kasar": 0.2
+   "kasar": 0.3
   },
   "gagang": {
    "jenis": "polos",
@@ -254,9 +255,9 @@
    "tekstur": "baja",
    "ubin": 0.11,
    "kuat": 0.3,
-   "warna": "#b2b5ba",
+   "warna": "#a3a6ab",
    "logam": 1,
-   "kasar": 0.33
+   "kasar": 0.45
   }
  },
  "langkah": [

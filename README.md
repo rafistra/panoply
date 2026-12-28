@@ -28,10 +28,10 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | Folder | Isi |
 |---|---|
 | `situs/` | Hasil jadi yang dipasang ke internet. Dibuat ulang oleh `npm run bangun`. |
-| `web/index.html`, `web/src/` | Kode situs: mesin 3D, tampilan, teks, Rakit zirah, zirah bergerak |
+| `web/index.html`, `web/src/` | Kode situs: mesin 3D, tampilan, Rakit zirah, zirah bergerak. Isinya di `web/src/data/` |
 | `web/public/`, `web/src/generated/` | Data siap pakai buatan `npm run bangun:data`. Tidak masuk Git, jangan diubah langsung. |
 | `tools/`, `tests/` | Skrip bangun dan uji |
-| `src/` | Bahan untuk data situs (gambar, pose, helm di `src/buku/`) dan untuk skrip pembuat model (`src/*.json`) |
+| `src/` | Bahan untuk data situs (gambar, kain tiap pose, dan helm di `src/buku/`) |
 | `bahasa/` | Terjemahan Inggris |
 | `page/` | Model, tekstur, dan data tiap zirah sebelum dipadatkan |
 | `aset/` | Bagian model bersama, gambar halaman, huruf |
@@ -39,10 +39,19 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `bengkel/` | Skrip Python pembuat model 3D tiap zirah, dan panduannya (`PANDUAN.md`) |
 | `padat/` | Pemadat berkas model |
 
-Sebagian data masih punya dua salinan, dan yang tampil di situs adalah salinan di `web/src/main.js`. Kalau mengubah salah satunya, ubah juga di sana:
+Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap zirah:
 
-- `src/*.json`, `rakit/kunci.json`, dan `src/buku/pose_{b,c,g,m}.json`: seluruh isinya.
-- `page/paket/*/zirah.json`: hanya ringkasannya (`nama`, `tahun`, `tempat`, `peta`, `lambang`, `urut`, `bahan`, dan sejenisnya). Sisanya dibaca langsung.
+| Berkas | Isi |
+|---|---|
+| `content.js` | Tanya jawab, titik ketuk, dan keterangan di halaman tiap zirah |
+| `stories.json` | Kisah pendek beserta sumbernya |
+| `poses.json`, `sources.json` | Pose bertempur, dan sumber yang dirujuknya |
+| `horse-parts.json`, `helmets.json` | Bagian kuda, dan pilihan helm Teutonik dan Kirasir |
+| `dressing.json`, `wear.json` | Cara tiap lapisan dipakai, dan seberapa lusuh tiap zirah |
+| `armours.json` | Daftar zirah yang datanya di `page/paket/` |
+| `page/paket/<id>/zirah.json` | Nama, tahun, tempat, bahan, langkah, bagian, dan sumber zirah itu |
+
+Teks tombol dan menu, serta data Rakit zirah, masih di `web/src/main.js`.
 
 ## Memasang ke GitHub
 

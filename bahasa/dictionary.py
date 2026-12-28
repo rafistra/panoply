@@ -21,6 +21,8 @@ def susun_kamus():
     kamus.update({'Taji':'Spurs',TAJI[0]:TAJI[1],**kirasir,**EN2,SUB_KIRASIR[0]:SUB_KIRASIR[1]})
     muka={z[k]:kirasir.get(z[k],z[k]) for k in('nama','tempat','pembuka')}
     muka|={z['peta']['x']:kirasir[z['peta']['x']],SUB_KIRASIR[0]:SUB_KIRASIR[1]}
-    muka|={s:semua[s] for p in json.load(buka('bahasa/paket_awal.json')) for s in p if s in semua}|awal
+    # teks kartu tiap zirah tampil sebelum en.json dimuat
+    kartu=[s for i in json.load(buka('web/src/data/armours.json')) for z in [json.load(buka(f'page/paket/{i}/zirah.json'))] for s in (z['nama'],z['tempat'],z.get('sub'),z['peta']['x'])]
+    muka|={s:semua[s] for s in kartu if s in semua}|awal
     sama=set(buka('bahasa/sama.txt').read().split('\n'))
     return kamus,muka,[s for s in teks if s and s not in semua and s not in kamus and s not in sama and not s.endswith('.jpg')]

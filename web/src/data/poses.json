@@ -1,0 +1,2465 @@
+{
+ "templar": {
+  "pose": [
+   {
+    "id": "bahu",
+    "jenis": 0,
+    "pinggul": [0, -0.11, 0, -35],
+    "dada": [-28, 16, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.4, 8], "ka": [-0.12, -0.4, -70]},
+    "p": [-0.27, -0.2, 0.12],
+    "d": [0.06, 0.22, -1],
+    "e": [0, 1, 0.22],
+    "ka": [-0.35, -1, 0.15],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Pedang di bahu", "Sword at the shoulder"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Penjagaan kedua naskah I.33, sekitar 1300. Naskahnya memakai perisai kecil. Untuk perisai ini, lengan kirinya menekuk siku-siku.",
+     "The second ward of manuscript I.33, about 1300. The book uses a small buckler. With this shield, the left arm bends at a right angle."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "siku", "heater"],
+    "az": -0.55,
+    "ruang": [0.86, 0.34],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "kepala",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.02, -30],
+    "dada": [-25, 16, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.42, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.14, 0.14, 0.12],
+    "d": [0.1, 0.1, -1],
+    "e": [0, 1, 0.1],
+    "ka": [-0.6, -1, 0.3],
+    "bahu_ka": [0, 0.05, 0],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Pedang di atas kepala", "Sword overhead"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Penjagaan keempat I.33. Lukisan perang abad ke-13 juga sering menggambar lengan terangkat tinggi seperti ini sebelum menebas.",
+     "The fourth ward of I.33. Battle scenes of the 13th century often show the arm raised high like this before a cut."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "maci", "siku"],
+    "az": -0.75,
+    "ruang": [0.86, 0.42],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "dada",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.02, -35],
+    "dada": [-30, 18, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.44, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.29, -0.5, 0.06],
+    "d": [0.03, 0.04, 1],
+    "e": [0, -1, 0.05],
+    "ka": [-1, 0, -0.5],
+    "ki": [0.02, -0.53, 0.44],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.2, 0, 1],
+    "n": ["Siap menusuk", "Ready to thrust"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Penjagaan keenam I.33. Gagang di dada kanan, siku ke belakang, ujung pedang ke lawan. Bilahnya lewat di sisi perisai.",
+     "The sixth ward of I.33. Hilt at the right breast, elbow back, point at the opponent. The blade passes beside the shield."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "siku", "heater"],
+    "az": -0.8,
+    "ruang": [0.92, 0.34],
+    "ps": [0, 0.12]
+   },
+   {
+    "id": "tebas",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.06, 15],
+    "dada": [22, 16, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ka": [-0.08, 0.42, -5], "ki": [0.12, -0.4, 60, 20]},
+    "p": [-0.12, -0.32, 0.72],
+    "d": [0.06, 0.5, 0.86],
+    "e": [0, -0.86, 0.5],
+    "ka": [-0.5, -0.5, -0.8],
+    "ki": [0.04, -0.53, 0.4],
+    "kutub_ki": [1, 0, 0],
+    "perisai": [0.45, 0, 0.9],
+    "n": ["Menebas", "Cutting"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kaki kanan maju dan lengan terjulur. Lukisan abad ke-13 menggambar helm dipukul dengan bagian depan bilah, bukan pangkalnya.",
+     "The right foot steps in and the arm reaches out. Scenes from the 13th century show helmets struck with the forward part of the blade."
+    ],
+    "k": "ditafsirkan",
+    "s": ["maci", "heater"],
+    "az": -0.95,
+    "ruang": [1.02, 0.42],
+    "ps": [0, 0.25]
+   }
+  ],
+  "az": -0.75,
+  "ruang": [0.8, 0.5]
+ },
+ "milan": {
+  "pose": [
+   {
+    "id": "donna",
+    "jenis": 1,
+    "pinggul": [0, -0.14, -0.08, -50],
+    "dada": [-62, 4, 0],
+    "kepala": [0.05, -0.04, 1],
+    "kaki": {"ki": [0.06, 0.41, 12], "ka": [-0.1, -0.38, -80]},
+    "p": [-0.085, -0.17, -0.24],
+    "d": [0.75, 0.42, 0.32],
+    "e": [-0.3, 0.8, -0.4],
+    "g_ka": 0,
+    "g_ki": -0.16,
+    "ka": [-0.6, -1, -0.3],
+    "ki": [0, -1, 0.4],
+    "bahu_ki": [-0.03, 0, 0.05],
+    "n": ["Posta di donna", "Posta di donna"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Siap memukul. Kapak di belakang kepala, berat badan di kaki belakang. Dari sini ia melangkah dan memukul ke kepala lawan.",
+     "Ready to strike. The axe rests behind the head, weight on the back leg. From here he steps in and strikes at the head."
+    ],
+    "k": "terbukti",
+    "s": ["fiore", "getty"],
+    "g": ["donna", ["Fiore dei Liberi, sekitar 1410 (J. Paul Getty Museum)", "Fiore dei Liberi, about 1410 (J. Paul Getty Museum)"]],
+    "az": -1,
+    "ruang": [1.08, 0.62],
+    "ps": [-0.16, -0.16]
+   },
+   {
+    "id": "serpentina",
+    "jenis": 1,
+    "pinggul": [0, -0.14, 0.04, -45],
+    "dada": [-40, 8, 0],
+    "kepala": [0, -0.05, 1],
+    "kaki": {"ki": [0.05, 0.44, 6], "ka": [-0.1, -0.42, -75, 12]},
+    "p": [-0.04, -0.6, 0.52],
+    "d": [0.28, 0.13, 0.62],
+    "e": [0, -1, 0.2],
+    "g_ki": 0,
+    "g_ka": -0.62,
+    "ki": [0.7, -1, -0.2],
+    "ka": [-0.7, 0.1, -1],
+    "n": ["Breve la serpentina", "Breve la serpentina"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Siap menusuk. Kapak setinggi pinggang, ujungnya ke lawan. Menurut Fiore, tusukan ini bisa menembus pelat dada.",
+     "Ready to thrust. The axe is held at the waist with its point at the opponent. Fiore says this thrust can pierce a breastplate."
+    ],
+    "k": "terbukti",
+    "s": ["fiore", "getty"],
+    "g": ["serpentina", ["Fiore dei Liberi, sekitar 1410 (J. Paul Getty Museum)", "Fiore dei Liberi, about 1410 (J. Paul Getty Museum)"]],
+    "az": -1.2,
+    "ruang": [1.08, 0.34],
+    "ps": [0, 0.18]
+   },
+   {
+    "id": "coda",
+    "jenis": 0,
+    "pinggul": [0, -0.16, -0.1, -50],
+    "dada": [-55, 8, 0],
+    "kepala": [0.02, -0.05, 1],
+    "kaki": {"ki": [0.08, 0.41, 15], "ka": [-0.1, -0.36, -80]},
+    "p": [-0.4, -0.93, -0.66],
+    "d": [-0.08, -0.34, -0.9],
+    "e": [-1, 0, 0],
+    "g_ka": -0.36,
+    "g_ki": -0.58,
+    "ka": [-0.8, -0.3, -0.6],
+    "ki": [0.2, -1, 0.6],
+    "bahu_ki": [-0.03, 0, 0.04],
+    "n": ["Coda longa", "Coda longa"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kapak terjulur ke belakang seperti ekor. Menurut Fiore, pukulan dari sini bisa menjatuhkan senjata lawan ke tanah.",
+     "The axe trails behind like a tail. Fiore says a blow from here can beat the opponent’s weapon to the ground."
+    ],
+    "k": "terbukti",
+    "s": ["fiore", "getty"],
+    "g": ["coda", ["Fiore dei Liberi, sekitar 1410 (J. Paul Getty Museum)", "Fiore dei Liberi, about 1410 (J. Paul Getty Museum)"]],
+    "az": -1.25,
+    "ruang": [1.16, 0.34],
+    "ps": [-0.05, -0.38]
+   },
+   {
+    "id": "croce",
+    "jenis": 0,
+    "pinggul": [0, -0.16, 0.05, 40],
+    "dada": [42, 4, 0],
+    "kepala": [0, -0.05, 1],
+    "kaki": {"ka": [-0.05, 0.44, -6], "ki": [0.1, -0.44, 72, 15]},
+    "p": [0.36, -0.74, -0.09],
+    "d": [0.34, -0.07, -0.42],
+    "e": [0, -1, 0],
+    "g_ki": 0,
+    "g_ka": -0.52,
+    "ki": [0.8, -0.3, -0.8],
+    "ka": [-0.8, -0.8, -0.2],
+    "n": ["Vera croce", "Vera croce"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Kaki kanan di depan, pangkal gagang ke lawan. Ia menunggu serangan, lalu menangkis dengan menyilangkan gagangnya.",
+     "Right foot forward, butt of the shaft towards the opponent. He waits for the attack and parries by crossing weapons."
+    ],
+    "k": "terbukti",
+    "s": ["fiore", "getty"],
+    "g": ["croce", ["Fiore dei Liberi, sekitar 1410 (J. Paul Getty Museum)", "Fiore dei Liberi, about 1410 (J. Paul Getty Museum)"]],
+    "az": 1.2,
+    "ruang": [1.12, 0.34],
+    "ps": [0.1, -0.1]
+   },
+   {
+    "id": "mezana",
+    "jenis": 0,
+    "pinggul": [0, -0.18, 0.08, 28],
+    "dada": [32, 12, 0],
+    "kepala": [0, -0.08, 1],
+    "kaki": {"ka": [-0.03, 0.46, -4], "ki": [0.1, -0.46, 55, 30]},
+    "p": [-0.04, -0.9, 0.48],
+    "d": [-0.35, -0.24, 0.43],
+    "e": [0, -0.8, -0.6],
+    "g_ka": 0,
+    "g_ki": -0.604,
+    "ka": [-0.8, -0.5, -0.6],
+    "ki": [0.8, -0.3, -0.7],
+    "n": ["Porta di ferro mezana", "Porta di ferro mezana"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Kapak rendah di depan, gagang menyilang perut. Kuda-kuda ini dipakai melawan posta di donna, dengan memukul dari bawah.",
+     "The axe is low in front, the shaft across the belly. This guard answers posta di donna by striking up from below."
+    ],
+    "k": "terbukti",
+    "s": ["fiore", "getty"],
+    "g": ["mezana", ["Fiore dei Liberi, sekitar 1410 (J. Paul Getty Museum)", "Fiore dei Liberi, about 1410 (J. Paul Getty Museum)"]],
+    "az": 1.15,
+    "ruang": [1.12, 0.34],
+    "ps": [0, 0.18]
+   }
+  ],
+  "az": -1,
+  "ruang": [1, 0.55]
+ },
+ "samurai": {
+  "pose": [
+   {
+    "id": "yugamae",
+    "jenis": 2,
+    "pinggul": [0, -0.07, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.95, -0.03, 0.32],
+    "kaki": {"ki": [0.42, 0, 30], "ka": [-0.42, 0, -30]},
+    "p": [0.24, -0.56, 0.42],
+    "d": [0.06, 1, 0],
+    "e": [0.85, 0, 0.5],
+    "tarik": 0.18,
+    "ki": [1, -0.5, 0.1],
+    "ka": [-1, -0.5, 0.1],
+    "s_ki": [0, -6, 0.012, 0],
+    "s_ka": [0, -4, 0.012, 0],
+    "n": ["Busur siap", "Bow ready"],
+    "j": ["Bersiap", "Preparing"],
+    "t": [
+     "Kaki selebar panjang tarikan, telapaknya membentuk sudut 60 derajat. Anak panah di tali, muka ke arah sasaran.",
+     "Feet one draw length apart, at a 60-degree angle. The arrow is on the string and the face is turned to the target."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kaki", "tahap"],
+    "sode": {"ki": [0, 0, 0.17365, 0.98481, -0.06832, -0.0755, 0.00015], "ka": [0, 0, 0.25882, 0.96593, -0.19838, 0.07513, -0.0019]}
+   },
+   {
+    "id": "uchi",
+    "jenis": 2,
+    "pinggul": [0, -0.07, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.95, 0.03, 0.32],
+    "kaki": {"ki": [0.42, 0, 30], "ka": [-0.42, 0, -30]},
+    "p": [0.24, 0.08, 0.38],
+    "d": [0, 1, 0],
+    "e": [1, 0, 0],
+    "tarik": 0.19,
+    "ki": [1, -0.6, 0.2],
+    "ka": [-1, -0.6, 0.2],
+    "bahu_ki": [0, 0.04, 0.02],
+    "bahu_ka": [0, 0.04, 0.02],
+    "s_ki": [15, 0, 0, 0],
+    "s_ka": [15, 0, 0, 0],
+    "n": ["Mengangkat busur", "Raising the bow"],
+    "j": ["Bersiap", "Preparing"],
+    "t": [
+     "Kedua tangan naik bersama sebelum tali ditarik. Mengangkat busur setinggi ini mungkin kebiasaan yang lebih muda dari zirahnya.",
+     "Both hands rise together before the draw. Raising the bow this high may be a later habit than the armour itself."
+    ],
+    "k": "ditafsirkan",
+    "s": ["tahap", "edo"],
+    "az": 0.12,
+    "ruang": [0.98, 1.62],
+    "sode": {"ki": [-0.10527, 0.39288, -0.23644, 0.88242, 0.19769, 0.05, -0.05014], "ka": [0, 0, 0.25882, 0.96593, -0.20778, 0.07852, -0.00212]}
+   },
+   {
+    "id": "kai",
+    "jenis": 1,
+    "pinggul": [0, -0.07, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.96, 0, 0.27],
+    "kaki": {"ki": [0.42, 0, 30], "ka": [-0.42, 0, -30]},
+    "p": [0.765, -0.15, 0.11],
+    "d": [0, 1, 0],
+    "e": [1, 0, 0],
+    "tarik": 0.89,
+    "ki": [0.2, -1, -0.1],
+    "ka": [-1, -0.1, -0.6],
+    "s_ki": [65, -30, 0.05, -0.08],
+    "s_ka": [0, 34, 0, 0],
+    "n": ["Tarikan penuh", "Full draw"],
+    "j": ["Menembak", "Shooting"],
+    "t": [
+     "Tali ditarik ke belakang telinga, anak panah setinggi mulut. Pelindung bahu kiri jatuh ke belakang, yang kanan terdorong siku.",
+     "The string comes behind the ear, the arrow level with the mouth. The left shoulder guard falls back and the elbow pushes up the right one."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kyudo", "telinga", "kaki", "heiji"],
+    "g": ["kai", ["Heiji Monogatari, abad ke-13 (Museum of Fine Arts, Boston)", "Heiji Monogatari, 13th century (Museum of Fine Arts, Boston)"]],
+    "sode": {
+     "ki": [-0.15213, 0.56776, -0.20939, 0.78145, 0.19355, 0.05205, -0.10039],
+     "ka": [-0.1522, -0.13137, -0.18795, 0.96138, 0.01582, 0.07427, -0.06603]
+    }
+   },
+   {
+    "id": "zanshin",
+    "jenis": 1,
+    "pinggul": [0, -0.07, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.96, 0, 0.27],
+    "kaki": {"ki": [0.42, 0, 30], "ka": [-0.42, 0, -30]},
+    "p": [0.775, -0.17, 0.05],
+    "d": [0, 1, 0],
+    "e": [1, 0, 0],
+    "tangan": [-0.8, -0.27, -0.04],
+    "ki": [0.2, -1, -0.1],
+    "ka": [-0.1, -0.6, -1],
+    "s_ki": [65, -30, 0.05, -0.08],
+    "s_ka": [45, -20, 0.04, -0.06],
+    "rk": 150,
+    "n": ["Setelah melepas", "After the release"],
+    "j": ["Menembak", "Shooting"],
+    "t": [
+     "Kedua lengan terbuka dan mata tetap ke sasaran. Tahap ini dari panahan Jepang yang lebih muda, jadi untuk sekitar 1300 masih tafsiran.",
+     "Both arms are open and the eyes stay on the target. This stage comes from later Japanese archery, so for about 1300 it is interpretation."
+    ],
+    "k": "ditafsirkan",
+    "s": ["tahap", "kaki"],
+    "sode": {
+     "ki": [-0.15213, 0.56776, -0.20939, 0.78145, 0.19355, 0.05205, -0.10039],
+     "ka": [-0.12941, -0.48296, 0.22414, 0.83652, -0.22515, 0.09891, -0.12425]
+    }
+   }
+  ],
+  "az": 0.12,
+  "ruang": [0.98, 1.42]
+ },
+ "templar1170": {
+  "az": -0.7,
+  "ruang": [0.95, 0.62],
+  "pose": [
+   {
+    "id": "lutut",
+    "jenis": 0,
+    "pinggul": [0, -0.41, -0.02, -14],
+    "dada": [-8, 8, 0],
+    "kepala": [0, 0.02, 1],
+    "kaki": {"ki": [0.13, 0.31, 6], "ka": [-0.13, -0.4, -12, 72]},
+    "p": [-0.33, -1, 0.22],
+    "d": [0.08, 0.85, 1],
+    "e": [1, 0, 0],
+    "ka": [-0.8, -0.6, -0.5],
+    "ki": [0.05, -0.8, 0.47],
+    "kutub_ki": [1, -0.3, 0.1],
+    "perisai": [0.05, 0, 1],
+    "n": ["Berlutut menahan serbuan", "Kneeling against a charge"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Dipakai pasukan Richard I di Jaffa, 1192: satu lutut dan pangkal tombak di tanah, perisai tegak. Catatannya tidak menyebut Templar.",
+     "Used by Richard I’s men at Jaffa, 1192: one knee down, shield upright, lance butt in the ground. The accounts do not name Templars."
+    ],
+    "k": "ditafsirkan",
+    "s": ["jaffa"],
+    "az": -0.8,
+    "ruang": [1.3, 0.2],
+    "ps": [0, 0.35],
+    "pegang": 0.985
+   },
+   {
+    "id": "jepit",
+    "jenis": 0,
+    "pinggul": [0, -0.1, 0.02, -34],
+    "dada": [-30, 8, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ki": [0.1, 0.4, 6], "ka": [-0.13, -0.38, -62]},
+    "p": [-0.24, -0.45, 0.26],
+    "d": [0.02, -0.03, 1],
+    "e": [1, 0, 0],
+    "ka": [-0.3, -1, -0.3],
+    "ki": [0, -0.45, 0.44],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Tombak dijepit lengan", "Lance under the arm"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Tombak dijepit di ketiak supaya tenaga kuda ikut mendorong. Ini cara di atas kuda, tetapi di sini ksatrianya berdiri agar jelas.",
+     "Clamped under the armpit, the lance is driven by the horse’s weight. This is a mounted technique, shown standing for clarity."
+    ],
+    "k": "ditafsirkan",
+    "s": ["jepit"],
+    "az": -0.8,
+    "ruang": [1.3, 0.2],
+    "ps": [0, 0.4],
+    "pegang": 0.8
+   },
+   {
+    "id": "atas",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.04, -28],
+    "dada": [-22, 14, 0],
+    "kepala": [0, -0.05, 1],
+    "kaki": {"ki": [0.1, 0.42, 6], "ka": [-0.13, -0.38, -62]},
+    "p": [-0.26, -0.03, 0.06],
+    "d": [0.06, -0.16, 1],
+    "balik": true,
+    "e": [1, 0, 0],
+    "ka": [-1, -0.3, -0.1],
+    "bahu_ka": [0, 0.04, 0],
+    "ki": [-0.06, -0.47, 0.44],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Menusuk dari atas bahu", "Overhand thrust"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Cara yang lebih tua: tombak di atas bahu, ditusukkan ke bawah. Pada 1066 masih dipakai. Untuk Templar ±1170 ini perkiraan.",
+     "The older way: lance above the shoulder, thrust downwards. Still in use in 1066. For a Templar of about 1170 it is an estimate."
+    ],
+    "k": "perkiraan",
+    "s": ["atas"],
+    "az": -0.8,
+    "ruang": [1.3, 0.3],
+    "ps": [0, 0.3],
+    "pegang": 1.2
+   }
+  ]
+ },
+ "templar1300": {
+  "az": -0.75,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "bahu",
+    "jenis": 0,
+    "pinggul": [0, -0.11, 0, -35],
+    "dada": [-28, 12, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.4, 8], "ka": [-0.12, -0.4, -70]},
+    "p": [-0.27, -0.24, 0.12],
+    "d": [-0.1, 0.75, -0.62],
+    "e": [0, 1, 0.22],
+    "ka": [-0.35, -1, 0.15],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Gada siap di bahu", "Mace ready at the shoulder"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Kepala gada berat, jadi pukulannya dimulai dari dekat bahu. Letak tangan dan kakinya tafsiran, karena tidak ada buku latihannya.",
+     "The mace head is heavy, so the blow starts near the shoulder. Hands and feet are interpreted, as no training book survives."
+    ],
+    "k": "ditafsirkan",
+    "s": ["maci2", "siku", "heater"],
+    "az": -0.6,
+    "ruang": [0.75, 0.4],
+    "ps": [0, 0]
+   },
+   {
+    "id": "angkat",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.02, -30],
+    "dada": [-25, 12, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.42, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.2, 0.17, 0.04],
+    "d": [-0.05, 0.62, -0.78],
+    "e": [0, 1, 0.1],
+    "ka": [-0.8, -0.6, 0.3],
+    "bahu_ka": [0, 0.05, 0],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Gada diangkat", "Mace raised"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Lengan terangkat tinggi sebelum memukul, seperti pada lukisan perang abad ke-13. Perisai tetap di depan karena ketiak kanan terbuka.",
+     "The arm goes up high before the blow, as in 13th-century battle scenes. The shield stays in front because the right armpit is exposed."
+    ],
+    "k": "ditafsirkan",
+    "s": ["maci2", "siku"],
+    "az": -0.75,
+    "ruang": [0.8, 0.75],
+    "ps": [0, 0]
+   },
+   {
+    "id": "pukul",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.06, 15],
+    "dada": [22, 14, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ka": [-0.08, 0.42, -5], "ki": [0.12, -0.4, 60, 20]},
+    "p": [-0.12, -0.2, 0.58],
+    "d": [0.08, 0.8, 0.62],
+    "e": [0, -0.86, 0.5],
+    "ka": [-0.5, -0.5, -0.8],
+    "ki": [0.04, -0.53, 0.4],
+    "kutub_ki": [1, 0, 0],
+    "perisai": [0.45, 0, 0.9],
+    "n": ["Gada memukul", "Mace strike"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kaki kanan maju dan kepala gada jatuh ke arah helm. Gada tidak perlu menembus baja, karena benturannya saja sudah melukai.",
+     "The right foot steps in and the mace head comes down towards the helmet. A mace need not pierce steel, because the shock alone does harm."
+    ],
+    "k": "ditafsirkan",
+    "s": ["maci2"],
+    "az": -0.95,
+    "ruang": [1, 0.4],
+    "ps": [0, 0.2]
+   }
+  ]
+ },
+ "templar1170_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Kuda jantan terlatih untuk perang. Tingginya 150 cm di gumba, mendekati temuan tertinggi masa Norman. Warna cokelatnya pilihan kami.",
+     "A stallion trained for war. At 150 cm at the withers it is close to the tallest Norman-period find. The brown coat is our choice."
+    ],
+    "k": "ditafsirkan",
+    "s": ["ukuran", "jantan", "tiga"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Rangka kayu berlapis kulit. Papan depan dan belakangnya tinggi supaya ksatria tidak terdorong jatuh saat tombaknya kena.",
+     "A wooden frame covered in leather. The tall front and back keep the knight in place when his lance hits."
+    ],
+    "k": "ditafsirkan",
+    "s": ["pelana", "kokpit"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+   },
+   {
+    "id": "tali",
+    "jenis": 0,
+    "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Dua tali perut menahan pelana supaya tidak bergeser ke depan atau ke belakang. Tali sanggurdinya panjang, jadi kaki hampir lurus.",
+     "Two girths stop the saddle sliding forwards or back. The stirrup leathers are long, so the leg is almost straight."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kokpit", "panjang"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "kekang",
+    "jenis": 0,
+    "n": ["Kekang dan tali kendali", "Bridle and reins"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Kulit dan besi polos. Aturan Templar melarang emas dan perak pada kekang, sanggurdi, dan taji. Bentuk besi mulutnya perkiraan.",
+     "Plain leather and iron. The Templar Rule forbids gold and silver on bridle, stirrups and spurs. The shape of the bit is an estimate."
+    ],
+    "k": "ditafsirkan",
+    "s": ["polos"],
+    "az": -0.6,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "zirah",
+    "jenis": 0,
+    "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
+    "j": ["Pilihan", "Optional"],
+    "t": ["", ""],
+    "k": "ditafsirkan",
+    "s": ["zk_perugia", "zk_met", "zk_awal", "zk_berat", "zk_kulit", "zk_aturan", "zk_pelat"],
+    "az": -0.95,
+    "ruang": [1.25, 0.6],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0],
+     "zk": true
+    }
+   },
+   {
+    "id": "naik",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, -3, 0],
+    "kepala": [-0.18, -0.02, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.455, -0.62, 0.2],
+    "d": [0, 1, 0.05],
+    "pegang": 0.98,
+    "e": [1, 0, 0],
+    "ka": [-0.9, -0.7, -0.4],
+    "ki": [0.32, -0.5, 0.24],
+    "kutub_ki": [1, -0.5, -0.1],
+    "perisai": [1, 0.04, 0.2],
+    "n": ["Ksatria di pelana", "In the saddle"],
+    "j": ["Siap", "Ready"],
+    "t": [
+     "Kaki terjulur ke depan di sanggurdi. Jubahnya terbelah, jadi jatuh di kedua sisi pelana. Tangan kiri memegang perisai dan tali kendali.",
+     "Legs reach forward into the stirrups. The robe is split front and back, so it falls on both sides. The left hand holds shield and reins together."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kokpit", "cressac"],
+    "az": -0.75,
+    "ruang": [1.3, 1.12],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   },
+   {
+    "id": "serbu",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [-14, 9, 0],
+    "kepala": [0.03, -0.05, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.25, -0.44, 0.24],
+    "d": [0.03, -0.03, 1],
+    "e": [1, 0, 0],
+    "ka": [-0.3, -1, -0.3],
+    "ki": [0.2, -0.46, 0.37],
+    "kutub_ki": [1, -0.3, 0.1],
+    "perisai": [0.8, 0, 0.62],
+    "n": ["Menyerbu", "The charge"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Tombak dijepit di ketiak dan punggung ditahan papan belakang pelana, jadi tenaga kuda dan ksatria menyatu di ujung tombak. Kudanya berderap.",
+     "The lance is clamped under the arm and the saddle back braces the knight, so horse and rider strike as one. The horse is cantering."
+    ],
+    "k": "ditafsirkan",
+    "s": ["jepit", "kokpit", "cressac"],
+    "az": -0.8,
+    "ruang": [1.55, 0.52],
+    "ps": [0, 0.35],
+    "pegang": 0.8,
+    "kuda": {
+     "m": "serbu",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   }
+  ]
+ },
+ "templar_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Kuda jantan terlatih untuk perang. Tingginya 150 cm di gumba, mendekati temuan tertinggi masa Norman. Warna cokelatnya pilihan kami.",
+     "A stallion trained for war. At 150 cm at the withers it is close to the tallest Norman-period find. The brown coat is our choice."
+    ],
+    "k": "ditafsirkan",
+    "s": ["ukuran", "jantan", "tiga"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Rangka kayu berlapis kulit. Papan depan dan belakangnya tinggi supaya ksatria tidak terdorong jatuh saat tombaknya kena.",
+     "A wooden frame covered in leather. The tall front and back keep the knight in place when his lance hits."
+    ],
+    "k": "ditafsirkan",
+    "s": ["pelana", "kokpit"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+   },
+   {
+    "id": "tali",
+    "jenis": 0,
+    "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Dua tali perut menahan pelana supaya tidak bergeser ke depan atau ke belakang. Tali sanggurdinya panjang, jadi kaki hampir lurus.",
+     "Two girths stop the saddle sliding forwards or back. The stirrup leathers are long, so the leg is almost straight."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kokpit", "panjang"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "kekang",
+    "jenis": 0,
+    "n": ["Kekang dan tali kendali", "Bridle and reins"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Kulit dan besi polos. Aturan Templar melarang emas dan perak pada kekang, sanggurdi, dan taji. Bentuk besi mulutnya perkiraan.",
+     "Plain leather and iron. The Templar Rule forbids gold and silver on bridle, stirrups and spurs. The shape of the bit is an estimate."
+    ],
+    "k": "ditafsirkan",
+    "s": ["polos"],
+    "az": -0.6,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "zirah",
+    "jenis": 0,
+    "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
+    "j": ["Pilihan", "Optional"],
+    "t": ["", ""],
+    "k": "ditafsirkan",
+    "s": ["zk_perugia", "zk_met", "zk_awal", "zk_berat", "zk_kulit", "zk_aturan", "zk_pelat"],
+    "az": -0.95,
+    "ruang": [1.25, 0.6],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0],
+     "zk": true
+    }
+   },
+   {
+    "id": "naik",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, -2, 0],
+    "kepala": [-0.18, -0.02, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.42, -0.5, 0.24],
+    "d": [0.1, 1, 0.1],
+    "e": [0, -0.1, 1],
+    "ka": [-0.7, -1, -0.3],
+    "ki": [0.32, -0.5, 0.24],
+    "kutub_ki": [1, -0.5, -0.1],
+    "perisai": [1, 0.04, 0.2],
+    "n": ["Ksatria di pelana", "In the saddle"],
+    "j": ["Siap", "Ready"],
+    "t": [
+     "Tombak biasanya patah pada serbuan pertama, jadi pedang siap di tangan. Baju luarnya terbelah dan jatuh di kedua sisi pelana.",
+     "The lance usually broke in the first charge, so the sword is ready in hand. The surcoat is split and falls on both sides of the saddle."
+    ],
+    "k": "ditafsirkan",
+    "s": ["patah", "kokpit"],
+    "az": -0.75,
+    "ruang": [1.3, 0.62],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   },
+   {
+    "id": "serbu",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [-22, 12, 0],
+    "kepala": [0.03, -0.05, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.26, 0.12, 0.02],
+    "d": [-0.12, 0.75, -0.62],
+    "e": [0, 1, 0.1],
+    "ka": [-0.8, -0.7, 0.3],
+    "ki": [0.2, -0.46, 0.37],
+    "kutub_ki": [1, -0.3, 0.1],
+    "perisai": [0.8, 0, 0.62],
+    "n": ["Menyerbu dengan pedang", "Charging with the sword"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Pedang diangkat tinggi untuk menebas dari atas pelana, seperti digambar sekitar 1250. Papan belakang pelana menahan badannya.",
+     "The sword is raised high to cut down from the saddle, as drawn around 1250. The saddle back steadies the body."
+    ],
+    "k": "ditafsirkan",
+    "s": ["patah", "maci", "kokpit"],
+    "az": -0.8,
+    "ruang": [1.55, 0.86],
+    "ps": [0, 0.35],
+    "kuda": {
+     "m": "serbu",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   }
+  ]
+ },
+ "templar1300_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Kuda jantan terlatih untuk perang. Tingginya 150 cm di gumba, mendekati temuan tertinggi masa Norman. Warna cokelatnya pilihan kami.",
+     "A stallion trained for war. At 150 cm at the withers it is close to the tallest Norman-period find. The brown coat is our choice."
+    ],
+    "k": "ditafsirkan",
+    "s": ["ukuran", "jantan", "tiga"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Rangka kayu berlapis kulit. Papan depan dan belakangnya tinggi supaya ksatria tidak terdorong jatuh saat tombaknya kena.",
+     "A wooden frame covered in leather. The tall front and back keep the knight in place when his lance hits."
+    ],
+    "k": "ditafsirkan",
+    "s": ["pelana", "kokpit"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+   },
+   {
+    "id": "tali",
+    "jenis": 0,
+    "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Dua tali perut menahan pelana supaya tidak bergeser ke depan atau ke belakang. Tali sanggurdinya panjang, jadi kaki hampir lurus.",
+     "Two girths stop the saddle sliding forwards or back. The stirrup leathers are long, so the leg is almost straight."
+    ],
+    "k": "ditafsirkan",
+    "s": ["kokpit", "panjang"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "kekang",
+    "jenis": 0,
+    "n": ["Kekang dan tali kendali", "Bridle and reins"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Kulit dan besi polos. Aturan Templar melarang emas dan perak pada kekang, sanggurdi, dan taji. Bentuk besi mulutnya perkiraan.",
+     "Plain leather and iron. The Templar Rule forbids gold and silver on bridle, stirrups and spurs. The shape of the bit is an estimate."
+    ],
+    "k": "ditafsirkan",
+    "s": ["polos"],
+    "az": -0.6,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "zirah",
+    "jenis": 0,
+    "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
+    "j": ["Pilihan", "Optional"],
+    "t": ["", ""],
+    "k": "ditafsirkan",
+    "s": ["zk_perugia", "zk_met", "zk_awal", "zk_berat", "zk_kulit", "zk_aturan", "zk_pelat"],
+    "az": -0.95,
+    "ruang": [1.25, 0.6],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0],
+     "zk": true
+    }
+   },
+   {
+    "id": "naik",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, -2, 0],
+    "kepala": [-0.18, -0.02, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.42, -0.46, 0.24],
+    "d": [0.06, 1, 0.06],
+    "e": [0, -0.1, 1],
+    "ka": [-0.7, -1, -0.3],
+    "ki": [0.32, -0.5, 0.24],
+    "kutub_ki": [1, -0.5, -0.1],
+    "perisai": [1, 0.04, 0.2],
+    "n": ["Ksatria di pelana", "In the saddle"],
+    "j": ["Siap", "Ready"],
+    "t": [
+     "Gada Turki tercantum dalam aturan ordo dan berguna sesudah tombak patah. Baju luarnya terbelah dan jatuh di kedua sisi pelana.",
+     "The Turkish mace is listed in the order’s rule and served once the lance broke. The surcoat is split and falls on both sides of the saddle."
+    ],
+    "k": "ditafsirkan",
+    "s": ["tkgada", "patah", "kokpit"],
+    "az": -0.75,
+    "ruang": [1.3, 0.55],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   },
+   {
+    "id": "serbu",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [-22, 12, 0],
+    "kepala": [0.03, -0.05, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.26, 0.14, 0.03],
+    "d": [-0.1, 0.8, -0.55],
+    "e": [0, 1, 0.1],
+    "ka": [-0.8, -0.7, 0.3],
+    "ki": [0.2, -0.46, 0.37],
+    "kutub_ki": [1, -0.3, 0.1],
+    "perisai": [0.8, 0, 0.62],
+    "n": ["Menyerbu dengan gada", "Charging with the mace"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Gada diangkat untuk memukul helm lawan dari atas pelana. Pukulan seperti ini digambar sekitar 1250.",
+     "The mace is raised to strike an enemy’s helmet from the saddle. Blows like this were drawn around 1250."
+    ],
+    "k": "ditafsirkan",
+    "s": ["maci2", "patah", "kokpit"],
+    "az": -0.8,
+    "ruang": [1.55, 0.72],
+    "ps": [0, 0.35],
+    "kuda": {
+     "m": "serbu",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   }
+  ]
+ },
+ "turkopol_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Kuda ringan, 147 cm", "Light horse, 147 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Lebih rendah dan ramping daripada kuda ksatria. Tingginya mengikuti tapal dari Kerajaan Yerusalem. Seberapa ringan kudanya tidak tercatat.",
+     "Lower and slimmer than the knight’s horse. Its height follows horseshoes from the Kingdom of Jerusalem. How light it really was is not recorded."
+    ],
+    "k": "ditafsirkan",
+    "s": ["q_tinggi", "q_ikon"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "r_diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": 1.47, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Pelana tinggi", "High saddle"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Pelananya bertipe Barat, seperti di ikon Sinai. Tali sanggurdinya lebih pendek daripada milik ksatria, jadi lututnya menekuk.",
+     "A Western type of saddle, as in the Sinai icon. The stirrup leathers are shorter than a knight’s, so the knees bend."
+    ],
+    "k": "ditafsirkan",
+    "s": ["q_ikon", "kokpit"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "r_diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_n", "sanggurdi_n", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "tombak",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, -3, 0],
+    "kepala": [-0.12, -0.02, 1],
+    "kaki": {"ki": [0.325, 0.13, 10, -4, 0.235, 30], "ka": [-0.325, 0.13, -10, -4, 0.235, -30]},
+    "p": [-0.44, -0.6, 0.2],
+    "d": [0, 1, 0.05],
+    "e": [1, 0, 0],
+    "pegang": 1,
+    "ka": [-0.9, -0.7, -0.4],
+    "p_ki": [0.07, -0.6, 0.33],
+    "d_ki": [-0.25, 1, 0.35],
+    "ki": [1, -0.6, -0.4],
+    "n": ["Tombak di tangan", "Lance in hand"],
+    "j": ["Siap", "Ready"],
+    "t": [
+     "Tangan kiri memegang kendali, busurnya masih di wadah. Tunik dan baju rantainya terbelah supaya jatuh di kedua sisi pelana.",
+     "The left hand holds the reins and the bow stays in its case. Tunic and mail are split so they fall on both sides of the saddle."
+    ],
+    "k": "ditafsirkan",
+    "s": ["q_ikon", "q_heath"],
+    "az": -0.75,
+    "ruang": [1.3, 1.12],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "r_diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.722,
+     "di": [0, 0.268]
+    }
+   },
+   {
+    "id": "panah",
+    "jenis": 0,
+    "busur": true,
+    "pinggul": [0, 0.045, 0, 0],
+    "dada": [-6, 9, 0],
+    "kepala": [0.72, 0, 0.7],
+    "kaki": {"ki": [0.325, 0.13, 10, -4, 0.235, 30], "ka": [-0.325, 0.13, -10, -4, 0.235, -30]},
+    "p": [0, 0, 0],
+    "d": [0, 1, 0],
+    "e": [1, 0, 0],
+    "n": ["Menarik busur", "Drawing the bow"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kendali dilepas dan simpulnya dikaitkan ke pelana, lalu ia setengah berdiri di sanggurdi. Cara ini dari naskah Mamluk yang lebih muda.",
+     "He drops the reins with their knot over the saddle and half stands in the stirrups. The method comes from a later Mamluk manual."
+    ],
+    "k": "ditafsirkan",
+    "s": ["q_lepas", "q_simpul", "q_heath"],
+    "az": -0.62,
+    "ruang": [1.35, 0.7],
+    "ps": [0, 0.1],
+    "kuda": {
+     "m": "r_serbu",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.722,
+     "di": [0, 0.268]
+    }
+   }
+  ]
+ },
+ "hospitaller": {
+  "az": -0.75,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "tahan",
+    "jenis": 0,
+    "pinggul": [0, -0.11, 0, -35],
+    "dada": [-28, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ki": [0.08, 0.4, 8], "ka": [-0.12, -0.4, -70]},
+    "p": [-0.27, -0.2, 0.12],
+    "d": [0.06, 0.22, -1],
+    "e": [0, 1, 0.22],
+    "ka": [-0.35, -1, 0.15],
+    "ki": [-0.06, -0.42, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.1, 0.05, 1],
+    "n": ["Di balik perisai", "Behind the shield"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Perisai menutup dari dagu sampai pinggul, pedang menunggu di bahu. Letak pedangnya dari naskah I.33, sekitar 1300, yang memakai perisai kecil.",
+     "The shield covers chin to hip and the sword waits at the shoulder. The sword position is from manuscript I.33, about 1300, which uses a small buckler."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "siku", "heater"],
+    "az": -0.55,
+    "ruang": [0.86, 0.34],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "siap",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.02, -30],
+    "dada": [-25, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ki": [0.08, 0.42, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.14, 0.14, 0.12],
+    "d": [0.1, 0.1, -1],
+    "e": [0, 1, 0.1],
+    "ka": [-0.6, -1, 0.3],
+    "bahu_ka": [0, 0.05, 0],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Siap menebas", "Ready to cut"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Pedang diangkat di atas helm, perisai tetap di depan. Lengan setinggi ini sering digambar pada lukisan perang abad ke-13.",
+     "The sword goes up above the helmet while the shield stays in front. Battle scenes of the 13th century often show the arm this high."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "maci", "siku"],
+    "az": -0.75,
+    "ruang": [0.86, 0.42],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "tebas",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.06, 15],
+    "dada": [22, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ka": [-0.08, 0.42, -5], "ki": [0.12, -0.4, 60, 20]},
+    "p": [-0.17, -0.31, 0.72],
+    "d": [0.06, 0.5, 0.86],
+    "e": [0, -0.86, 0.5],
+    "ka": [-0.5, -0.5, -0.8],
+    "ki": [0.09, -0.53, 0.4],
+    "kutub_ki": [1, 0, 0],
+    "perisai": [0.45, 0, 0.9],
+    "n": ["Menebas", "Cutting"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kaki kanan maju dan lengan terjulur. Naskah awal abad ke-14 menggambar tebasan ke helm tertutup, walau baja jarang benar-benar terbelah.",
+     "The right foot steps in and the arm reaches out. Early 14th-century manuscripts show cuts at closed helmets, though steel was rarely split."
+    ],
+    "k": "ditafsirkan",
+    "s": ["h_manesse", "h_kesatuan", "maci"],
+    "az": -0.95,
+    "ruang": [1.02, 0.42],
+    "ps": [0, 0.25]
+   }
+  ]
+ },
+ "hospitaller1250": {
+  "az": -0.75,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "tahan",
+    "jenis": 0,
+    "pinggul": [0, -0.11, 0, -35],
+    "dada": [-28, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ki": [0.08, 0.4, 8], "ka": [-0.12, -0.4, -70]},
+    "p": [-0.27, -0.2, 0.12],
+    "d": [0.06, 0.22, -1],
+    "e": [0, 1, 0.22],
+    "ka": [-0.35, -1, 0.15],
+    "ki": [-0.06, -0.42, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.1, 0.05, 1],
+    "n": ["Di balik perisai", "Behind the shield"],
+    "j": ["Bertahan", "Defence"],
+    "t": [
+     "Perisai menutup dari dagu sampai pinggul, pedang menunggu di bahu. Letak pedangnya dari naskah I.33, sekitar 1300, yang memakai perisai kecil.",
+     "The shield covers chin to hip and the sword waits at the shoulder. The sword position is from manuscript I.33, about 1300, which uses a small buckler."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "siku", "heater"],
+    "az": -0.55,
+    "ruang": [0.86, 0.34],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "siap",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.02, -30],
+    "dada": [-25, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ki": [0.08, 0.42, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.2, 0.17, 0.12],
+    "d": [0.04, 0.12, -1],
+    "e": [0, 1, 0.1],
+    "ka": [-0.6, -1, 0.3],
+    "bahu_ka": [0, 0.05, 0],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Siap menebas", "Ready to cut"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Pedang diangkat di atas helm, perisai tetap di depan. Lengan setinggi ini sering digambar pada lukisan perang abad ke-13.",
+     "The sword goes up above the helmet while the shield stays in front. Battle scenes of the 13th century often show the arm this high."
+    ],
+    "k": "ditafsirkan",
+    "s": ["i33", "maci", "siku"],
+    "az": -0.75,
+    "ruang": [0.86, 0.42],
+    "ps": [0, -0.05]
+   },
+   {
+    "id": "tebas",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.06, 15],
+    "dada": [22, 16, 0],
+    "kepala": [0, 0.03, 1],
+    "kaki": {"ka": [-0.08, 0.42, -5], "ki": [0.12, -0.4, 60, 20]},
+    "p": [-0.17, -0.31, 0.72],
+    "d": [0.06, 0.5, 0.86],
+    "e": [0, -0.86, 0.5],
+    "ka": [-0.5, -0.5, -0.8],
+    "ki": [0.09, -0.53, 0.4],
+    "kutub_ki": [1, 0, 0],
+    "perisai": [0.45, 0, 0.9],
+    "n": ["Menebas", "Cutting"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Kaki kanan maju dan lengan terjulur. Naskah awal abad ke-14 menggambar tebasan ke helm tertutup, walau baja jarang benar-benar terbelah.",
+     "The right foot steps in and the arm reaches out. Early 14th-century manuscripts show cuts at closed helmets, though steel was rarely split."
+    ],
+    "k": "ditafsirkan",
+    "s": ["h_manesse", "h_kesatuan", "maci"],
+    "az": -0.95,
+    "ruang": [1.02, 0.42],
+    "ps": [0, 0.25]
+   }
+  ]
+ },
+ "majapahit": {
+  "az": -0.6,
+  "ruang": [0.8, 0.45],
+  "pose": [
+   {
+    "id": "siaga",
+    "pinggul": [0, -0.012, 0, -12],
+    "dada": [-10, 2, 0],
+    "kepala": [0.12, 0, 1],
+    "kaki": {"ki": [0.11, 0.1, 8], "ka": [-0.13, -0.09, -32]},
+    "p": [-0.231, -0.423, 0.182],
+    "d": [0.093, 0.3, -0.2465],
+    "e": [1, 0, 0],
+    "ka": [-0.6, -1, -0.1],
+    "ki": [0.06, -0.47, 0.36],
+    "kutub_ki": [1, -0.4, 0],
+    "perisai": [0.35, 0.05, 1],
+    "pegang": -0.72,
+    "n": ["Tombak di bahu", "Spear on the shoulder"],
+    "j": ["Bersiap", "Preparing"],
+    "k": "ditafsirkan",
+    "s": ["pn_bahu", "pn_perang"],
+    "t": [
+     "Seorang prajurit di relief Ramayana Penataran berdiri seperti ini: senjata bertongkat di bahu kanan, perisai bundar di lengan kiri.",
+     "A warrior in the Ramayana relief at Penataran stands like this: a long-handled weapon on the right shoulder and a round shield on the left arm."
+    ],
+    "g": [
+     "maja_siaga",
+     [
+      "Relief Ramayana, Candi Penataran, foto Isidore van Kinsbergen, 1867 (KITLV 28301)",
+      "Ramayana relief, Candi Penataran, photo Isidore van Kinsbergen, 1867 (KITLV 28301)"
+     ]
+    ],
+    "bahu_ka": [0, 0, 0]
+   },
+   {
+    "id": "tusuk",
+    "pinggul": [0, -0.1, 0.06, -18],
+    "dada": [8, 14, 0],
+    "kepala": [0.05, 0.02, 1],
+    "kaki": {"ki": [0.12, 0.42, 6], "ka": [-0.13, -0.36, -50, 14]},
+    "p": [-0.2, -0.24, 0.46],
+    "d": [0.1, -0.02, 1],
+    "e": [1, 0, 0],
+    "ka": [-0.6, -1, -0.2],
+    "ki": [0.12, -0.55, 0.38],
+    "kutub_ki": [1, -0.4, 0.1],
+    "perisai": [0.2, 0.05, 1],
+    "pegang": -0.35,
+    "n": ["Menusuk dengan tombak", "Spear thrust"],
+    "j": ["Menyerang", "Attack"],
+    "k": "ditafsirkan",
+    "s": ["pn_perang", "pn_bambu"],
+    "t": [
+     "Kaki melangkah lebar, tombak mendatar di sisi atas perisai. Sikapnya dari relief Krishnayana. Letak tangan kanannya kami simpulkan.",
+     "A wide step, with the spear level along the top of the shield. The stance comes from the Krishnayana relief. We worked out where the right hand goes."
+    ],
+    "g": [
+     "maja_tusuk",
+     [
+      "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
+      "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
+     ]
+    ],
+    "balik": true
+   },
+   {
+    "id": "tikam",
+    "keris": 1,
+    "pinggul": [0, -0.12, 0.05, 14],
+    "dada": [22, 16, 0],
+    "kepala": [0, 0.02, 1],
+    "kaki": {"ka": [-0.12, 0.38, -4], "ki": [0.14, -0.36, 48, 16]},
+    "p": [-0.15, -0.6, 0.47],
+    "d": [0.08, 0.85, 0.55],
+    "e": [1, 0, 0],
+    "ka": [-1, -0.7, -0.2],
+    "ki": [0.14, -0.53, 0.36],
+    "kutub_ki": [1, -0.4, 0.1],
+    "perisai": [0.3, 0.05, 1],
+    "n": ["Menikam dengan belati", "Dagger thrust"],
+    "j": ["Menyerang", "Attack"],
+    "k": "ditafsirkan",
+    "s": ["pn_perang", "pn_belati"],
+    "t": [
+     "Di relief yang sama, prajurit berzirah menggenggam belati setinggi pinggang, ujungnya ke atas. Langkahnya tafsiran.",
+     "In the same relief, an armoured warrior grips a dagger at waist height with the point up. The step is our reading."
+    ],
+    "g": [
+     "maja_tikam",
+     [
+      "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
+      "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
+     ]
+    ]
+   }
+  ]
+ },
+ "mamluk": {
+  "az": -0.6,
+  "ruang": [0.8, 0.45],
+  "pose": [
+   {
+    "id": "atas",
+    "pinggul": [0, -0.06, 0, -22],
+    "dada": [-16, 6, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.12, 0.28, 8], "ka": [-0.14, -0.24, -55]},
+    "p": [-0.18, 0.15, 0.04],
+    "d": [0.4, -0.35, -1],
+    "e": [0, -1, 0],
+    "ka": [-0.7, -0.4, 0.8],
+    "bahu_ka": [0, 0.04, 0],
+    "ki": [0.1, -0.52, 0.42],
+    "kutub_ki": [1, -0.4, 0.1],
+    "perisai": [0.25, 0.05, 1],
+    "n": ["Mengangkat pedang", "Raised sword"],
+    "j": ["Menyerang", "Attacking"],
+    "t": [
+     "Penunggang kuda di naskah 1371 mengangkat gagang pedang ke atas kepala, dengan bilah jatuh ke belakang.",
+     "A rider in the 1371 manuscript lifts his hilt above his head, with the blade falling behind."
+    ],
+    "k": "ditafsirkan",
+    "s": ["mk_kuda"],
+    "r_ka": 5,
+    "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.08651, -0.02289, 0, 1],
+    "g": [
+     "mamluk_atas",
+     [
+      "Naskah Nihāyat al-suʾl, lembar 140 depan, 1371, British Library Add MS 18866 (domain publik, dipotong)",
+      "Nihāyat al-suʾl manuscript, folio 140 recto, 1371, British Library Add MS 18866 (public domain, cropped)"
+     ]
+    ],
+    "az": -1.2
+   },
+   {
+    "id": "tebas",
+    "pinggul": [0, -0.11, 0.05, 12],
+    "dada": [24, 14, 0],
+    "kepala": [0, 0.02, 1],
+    "kaki": {"ka": [-0.1, 0.38, -5], "ki": [0.14, -0.34, 52, 16]},
+    "p": [-0.05, -0.45, 0.62],
+    "d": [0.4, 0.75, 0.7],
+    "e": [-0.5, 1, 0],
+    "ka": [-1, -0.6, -0.1],
+    "ki": [0.2, -0.5, 0.32],
+    "kutub_ki": [1, -0.4, 0.1],
+    "perisai": [0.5, 0.05, 0.9],
+    "n": ["Menebas", "Cut"],
+    "j": ["Menyerang", "Attacking"],
+    "t": [
+     "Tengah ayunan ke arah bawah. Kakinya kami tafsirkan karena naskahnya hanya melukis penunggang kuda.",
+     "Halfway through a downward swing. We interpreted the feet, because the manuscript only shows riders."
+    ],
+    "k": "ditafsirkan",
+    "s": ["mk_kuda", "mk_latih"],
+    "r_ka": -15,
+    "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.07786, -0.03206, 0, 1],
+    "g": [
+     "mamluk_tebas",
+     [
+      "Naskah Nihāyat al-suʾl, lembar 125, 1371, British Library Add MS 18866 (domain publik, dipotong)",
+      "Nihāyat al-suʾl manuscript, folio 125, 1371, British Library Add MS 18866 (public domain, cropped)"
+     ]
+    ],
+    "az": -0.95
+   },
+   {
+    "id": "panah",
+    "tarik9": 1,
+    "pinggul": [0, -0.04, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.95, 0, 0.3],
+    "kaki": {"ki": [0.26, 0.02, 40], "ka": [-0.26, -0.02, -25]},
+    "p": [0.62, -0.17, 0.24],
+    "d": [0, 1, 0],
+    "e": [0, 0, -1],
+    "ki": [0.1, -1, -0.2],
+    "ka": [-1, 0.1, -0.3],
+    "n_ka": [-0.03, 0, -0.57],
+    "az": 0.15,
+    "n": ["Tarik penuh", "Full draw"],
+    "j": ["Memanah", "Shooting"],
+    "t": [
+     "Busur ditarik penuh. Perisai dilepas karena kedua tangannya terpakai.",
+     "The bow at full draw. The shield is set aside because both hands are busy."
+    ],
+    "k": "ditafsirkan",
+    "s": ["mk_latih", "mk_baskom"],
+    "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.06827, -0.02921, 0, 1]
+   }
+  ]
+ },
+ "mongol": {
+  "az": 0.3,
+  "ruang": [0.8, 0.42],
+  "pose": [
+   {
+    "id": "pasang",
+    "pasang": 1,
+    "pinggul": [0, -0.05, 0, 25],
+    "dada": [22, 6, 0],
+    "kepala": [0.7, -0.25, 0.7],
+    "kaki": {"ki": [0.2, 0.16, 45], "ka": [-0.18, -0.14, -20]},
+    "p": [0.46, -0.41, 0.4],
+    "d": [0.339, 0.9394, 0.0501],
+    "e": [0.5441, -0.1524, -0.8251],
+    "ki": [0.6, -0.8, -0.1],
+    "ka": [-1, -0.05, -0.3],
+    "az": 0.25,
+    "n": ["Memasang anak panah", "Nocking an arrow"],
+    "j": ["Bersiap", "Preparing"],
+    "t": ["Busur turun, anak panah terpasang di tali, mata mengikuti sasaran.", "Bow lowered, arrow on the string, eyes on the target."],
+    "k": "ditafsirkan",
+    "s": ["mg_carpini", "mg_1299"],
+    "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.08891, -0.03248, 0, 1],
+    "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.0298, 0, -0.00346, 1]
+   },
+   {
+    "id": "tarik",
+    "pinggul": [0, -0.05, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0.95, 0.03, 0.3],
+    "kaki": {"ki": [0.27, 0.02, 42], "ka": [-0.27, -0.02, -25]},
+    "p": [0.68, -0.24, 0.22],
+    "d": [-0.0496, 0.9916, 0.1193],
+    "e": [-0.006, 0.1191, -0.9929],
+    "ki": [0.1, -1, -0.2],
+    "ka": [-1, -0.1, -0.3],
+    "az": 0.1,
+    "n": ["Tarik penuh", "Full draw"],
+    "j": ["Memanah", "Shooting"],
+    "t": ["Lengan kiri lurus, tali ditarik sampai ke bahu.", "Left arm straight, string drawn to the shoulder."],
+    "k": "ditafsirkan",
+    "s": ["mg_pemanah"],
+    "srg": [0.96126, 0.27564, 0, 0, -0.27564, 0.96126, 0, 0, 0, 0, 1, 0, -0.17363, -0.06854, -0, 1],
+    "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.01294, 0, -0.00759, 1],
+    "g": [
+     "mongol_tarik",
+     [
+      "Lukisan Persia dari Album Diez, fol. 70 hlm. 60, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
+      "Persian painting in the Diez Albums, fol. 70 p. 60, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
+     ]
+    ]
+   },
+   {
+    "id": "pedang",
+    "pedang": 1,
+    "pinggul": [0, -0.08, 0.02, -10],
+    "dada": [-6, 8, 0],
+    "kepala": [0.05, 0, 1],
+    "kaki": {"ki": [0.15, 0.3, 8], "ka": [-0.15, -0.28, -50]},
+    "p": [-0.27, 0.09, 0.09],
+    "d": [0.35, 0.72, 0.6],
+    "e": [-0.6, 0.3, -0.7],
+    "ka": [-0.6, -1, 0.15],
+    "ki": [1, -0.3, -0.5],
+    "az": -1,
+    "n": ["Mengangkat pedang", "Raised sword"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Pedang lengkung terangkat di samping helm, condong ke depan.", "The curved sword is raised beside the helmet, leaning forward."],
+    "k": "ditafsirkan",
+    "s": ["mg_kejar"],
+    "r_ka": 15,
+    "g_ki": 0.13,
+    "srg": [0.96126, 0.27564, 0, 0, -0.27564, 0.96126, 0, 0, 0, 0, 1, 0, -0.18272, -0.06389, -0, 1],
+    "trg": [0.99745, -0.07133, -0.00179, 0, 0.07133, 0.99619, 0.05008, 0, -0.00179, -0.05008, 0.99874, 0, 0.03535, -0.01964, 0.02482, 1],
+    "g": [
+     "mongol_pedang",
+     [
+      "Lukisan Persia dari Album Diez, fol. 70 hlm. 59, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
+      "Persian painting in the Diez Albums, fol. 70 p. 59, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
+     ]
+    ],
+    "ruang": [0.8, 0.8]
+   }
+  ]
+ },
+ "panah": {
+  "az": 0.2,
+  "ruang": [0.8, 0.35],
+  "pose": [
+   {
+    "id": "pasang",
+    "pinggul": [0, -0.16, -0.17, 0, 42],
+    "dada": [0, 74, 0],
+    "kepala": [0.12, -0.93, 0.35],
+    "kaki": {"ki": [0.03, 0.24, 4], "ka": [-0.2, -0.02, -20]},
+    "p": [0.03, -1.262, 0.335],
+    "d": [0, -1, -0.03],
+    "e": [1, 0, 0],
+    "ka": [-1, 0.2, -0.4],
+    "ki": [1, 0.2, -0.4],
+    "az": -1,
+    "n": ["Menarik tali", "Spanning"],
+    "j": ["Mengisi busur", "Loading"],
+    "t": ["Satu kaki di sanggurdi, dua tangan menarik tali sampai terkunci.", "One foot in the stirrup, both hands pull the string until it locks."],
+    "k": "ditafsirkan",
+    "s": ["pn_mcs"],
+    "tali": [0.058, -0.004, 0.034, 1],
+    "srg": [0.88242, 0.39288, -0.25882, 0, -0.40674, 0.91355, 0, 0, 0.23644, 0.10527, 0.96593, 0, -0.26749, -0.11138, 0.03377, 1],
+    "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.015, 0, 0, 1]
+   },
+   {
+    "id": "bidik",
+    "pinggul": [0, -0.05, 0, 15],
+    "dada": [16, 2, 0],
+    "kepala": [0.72, -0.04, 0.7],
+    "kaki": {"ki": [0.24, 0.16, 45], "ka": [-0.22, -0.14, -20]},
+    "p": [0.06, -0.15, 0.26],
+    "d": [0.7504, -0.03, 0.6603],
+    "e": [-0.6606, 0, 0.7507],
+    "ka": [-1, -0.6, -0.2],
+    "ki": [0.3, -1, 0],
+    "az": 0,
+    "n": ["Membidik", "Aiming"],
+    "j": ["Menembak", "Shooting"],
+    "t": ["Gagang di pipi, tangan kiri menopang, tangan kanan di pelatuk.", "Stock at the cheek, left hand supporting, right hand on the trigger."],
+    "k": "ditafsirkan",
+    "s": ["pn_tac"],
+    "asli": 1,
+    "srg": [0.99092, 0.13443, 0.00243, 0, -0.13443, 0.99027, 0.03602, 0, 0.00243, -0.03602, 0.99935, 0, -0.06466, -0.02455, 0.01733, 1],
+    "trg": [0.99898, -0.04494, -0.0038, 0, 0.04494, 0.98481, 0.16773, 0, -0.0038, -0.16773, 0.98583, 0, 0.0257, -0.02606, 0.09593, 1],
+    "g": [
+     "panah_bidik",
+     [
+      "Tacuinum Sanitatis, Casanatense 4182, Italia, abad ke-14 (domain publik, dipotong)",
+      "Tacuinum Sanitatis, Casanatense 4182, Italy, 14th century (public domain, cropped)"
+     ]
+    ]
+   },
+   {
+    "id": "pedang",
+    "pedang": 1,
+    "pinggul": [0, -0.1, 0.02, -10],
+    "dada": [-8, 14, 0],
+    "kepala": [0, -0.02, 1],
+    "kaki": {"ki": [0.12, 0.28, 8], "ka": [-0.14, -0.3, -55]},
+    "p": [-0.25, -0.075, -0.035],
+    "d": [-0.17, 0.78, -0.52],
+    "e": [0, 0.95, 0.5],
+    "ka": [-0.55, -1.1, -0.3],
+    "ki": [0.7, -1, 0],
+    "per": {"p": [0.04, -0.3, 0.58], "x": [0.1, 1, 0], "y": [1, -0.1, -0.12], "g": [0, 0, 0.01]},
+    "az": -0.8,
+    "n": ["Pedang dan perisai kecil", "Sword and buckler"],
+    "j": ["Jarak dekat", "Close quarters"],
+    "t": ["Pedang di bahu kanan, perisai kecil terulur ke depan.", "Sword at the right shoulder, buckler held out in front."],
+    "k": "ditafsirkan",
+    "s": ["pn_i33"],
+    "srg": [0.99056, 0.13706, -0.00166, 0, -0.13706, 0.99027, -0.02417, 0, -0.00166, 0.02417, 0.99971, 0, -0.07287, -0.02371, -0.01285, 1],
+    "trg": [0.99954, 0.03015, 0.0026, 0, -0.03015, 0.98481, 0.17101, 0, 0.0026, -0.17101, 0.98527, 0, -0.0188, -0.0235, 0.10664, 1]
+   }
+  ]
+ },
+ "norman": {
+  "az": -0.7,
+  "ruang": [0.85, 0.4],
+  "pose": [
+   {
+    "id": "tombak",
+    "senjata": "tombak",
+    "pegang": 1.05,
+    "pinggul": [0, -0.08, 0.02, -15],
+    "dada": [-18, 6, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.12, 0.32, 8], "ka": [-0.14, -0.26, -55]},
+    "p": [-0.27, 0.1, 0.02],
+    "d": [0.1, -0.16, 1],
+    "e": [1, 0, -0.1],
+    "balik": 1,
+    "putar": "bebas",
+    "ka": [-1, -0.6, -0.3],
+    "ki": [0.05, -0.52, 0.42],
+    "kutub_ki": [1, -0.2, 0.2],
+    "perisai": [0.2, 0, 1],
+    "az": -1.1,
+    "n": ["Tombak di atas bahu", "Spear overhead"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Tombak di atas bahu, perisai menutup badan.", "Spear above the shoulder, shield covering the body."],
+    "k": "ditafsirkan",
+    "s": ["nm_bay"],
+    "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.06847, -0.0233, -0.01835, 1],
+    "g": [
+     "norman_tombak",
+     ["Permadani Bayeux, adegan 52, abad ke-11 (domain publik, dipotong)", "Bayeux Tapestry, scene 52, 11th century (public domain, cropped)"]
+    ]
+   },
+   {
+    "id": "pedang",
+    "pinggul": [0, -0.08, 0.02, -15],
+    "dada": [-20, 8, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.12, 0.32, 8], "ka": [-0.14, -0.26, -55]},
+    "p": [-0.18, 0.2, -0.03],
+    "d": [0.16, 0.25, 1],
+    "e": [0.05, 1, -0.25],
+    "ka": [-0.9, -1.2, 0.4],
+    "ki": [0.05, -0.52, 0.42],
+    "kutub_ki": [1, -0.2, 0.2],
+    "perisai": [0.2, 0, 1],
+    "az": -1,
+    "n": ["Mengangkat pedang", "Raised sword"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Pedang terangkat di atas helm, perisai di depan dada.", "Sword raised above the helmet, shield before the chest."],
+    "k": "ditafsirkan",
+    "s": ["nm_bay"],
+    "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.06847, -0.0233, -0.01835, 1],
+    "g": [
+     "norman_pedang",
+     ["Permadani Bayeux, adegan 52, abad ke-11 (domain publik, dipotong)", "Bayeux Tapestry, scene 52, 11th century (public domain, cropped)"]
+    ]
+   },
+   {
+    "id": "kepit",
+    "senjata": "tombak",
+    "pegang": 0.8,
+    "pinggul": [0, -0.08, 0.03, -20],
+    "dada": [-24, 12, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ki": [0.12, 0.34, 8], "ka": [-0.14, -0.28, -60]},
+    "p": [-0.3, -0.575, 0.165],
+    "d": [-0.06, 0.04, 1],
+    "e": [1, 0.1, -0.2],
+    "putar": "bebas",
+    "ka": [-1.3, -0.1, -0.6],
+    "ki": [0.1, -0.52, 0.4],
+    "kutub_ki": [1, -0.2, 0.2],
+    "perisai": [0.2, 0, 1],
+    "az": -0.85,
+    "n": ["Tombak dijepit", "Spear under the arm"],
+    "j": ["Menyerbu", "Charging"],
+    "t": ["Tombak dijepit di antara lengan dan badan.", "Spear clamped between arm and body."],
+    "k": "ditafsirkan",
+    "s": ["nm_bay"],
+    "srg": [0.99141, 0.13078, -0.00313, 0, -0.13078, 0.99027, -0.0476, 0, -0.00313, 0.0476, 0.99886, 0, -0.06659, -0.02366, -0.02423, 1],
+    "ruang": [1.05, 0.4]
+   }
+  ]
+ },
+ "richard": {
+  "az": -0.7,
+  "ruang": [0.8, 0.42],
+  "pose": [
+   {
+    "id": "segel",
+    "pinggul": [0, -0.04, 0, -15],
+    "dada": [-12, 2, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.12, 0.12, 12], "ka": [-0.13, -0.08, -30]},
+    "p": [-0.514, -0.288, 0],
+    "d": [0.616, 0.8, 0.16],
+    "e": [0.8, -0.62, 0],
+    "ka": [-0.15, -1, -0.2],
+    "ki": [0.1, -0.52, 0.4],
+    "kutub_ki": [1, -0.3, 0.2],
+    "perisai": [0.35, 0, 1],
+    "az": -0.5,
+    "n": ["Seperti di stempel", "As on the seal"],
+    "j": ["Gambar raja", "The royal image"],
+    "t": ["Lengan kanan ke belakang, bilah miring di atas helm.", "Right arm drawn back, blade slanting above the helmet."],
+    "k": "ditafsirkan",
+    "s": ["ri_seg"],
+    "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.08863, -0.02758, -0.02375, 1],
+    "g": [
+     "richard_segel",
+     ["Stempel balik Richard I, 1195, foto: Selbymay (domain publik)", "Counter-seal of Richard I, 1195, photo: Selbymay (public domain)"]
+    ]
+   },
+   {
+    "id": "tebas",
+    "pinggul": [0, -0.05, 0.03, 12],
+    "dada": [20, 10, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ka": [-0.12, 0.19, -5], "ki": [0.13, -0.17, 35]},
+    "p": [-0.03, -0.545, 0.6],
+    "d": [0.28, 0.71, 0.67],
+    "e": [-0.05, 0.6, -0.9],
+    "ka": [-0.7, 0.2, -0.4],
+    "ki": [0.2, -0.5, 0.32],
+    "kutub_ki": [1, -0.3, 0.2],
+    "perisai": [0.5, 0, 1],
+    "az": -0.9,
+    "n": ["Menebas", "Cut"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Kaki kanan maju, pedang turun ke arah lawan.", "Right foot forward, the sword comes down at the enemy."],
+    "k": "ditafsirkan",
+    "s": ["ri_jaf"],
+    "srg": [0.99069, 0.13613, 0.00198, 0, -0.13613, 0.99027, 0.02894, 0, 0.00198, -0.02894, 0.99958, 0, -0.09104, -0.02876, 0.01935, 1]
+   },
+   {
+    "id": "tahan",
+    "pinggul": [0, -0.06, 0, -20],
+    "dada": [-18, 10, 0],
+    "kepala": [0, -0.02, 1],
+    "kaki": {"ki": [0.12, 0.18, 8], "ka": [-0.13, -0.15, -40]},
+    "p": [-0.34, -0.385, 0.11],
+    "d": [0.04, 1, -0.28],
+    "e": [0.1, -0.2, -1],
+    "ka": [-0.7, -1.4, -0.4],
+    "ki": [0.06, -0.4, 0.44],
+    "kutub_ki": [1, -0.5, 0.1],
+    "perisai": [0.1, 0, 1],
+    "az": -0.45,
+    "n": ["Bertahan", "Guard"],
+    "j": ["Bertahan", "Defending"],
+    "t": ["Perisai setinggi dagu, pedang tegak di samping kepala.", "Shield at chin height, sword upright beside the head."],
+    "k": "ditafsirkan",
+    "s": ["ri_seg"],
+    "srg": [0.96579, 0.25901, -0.01245, 0, -0.25901, 0.96126, -0.09427, 0, -0.01245, 0.09427, 0.99547, 0, -0.17327, -0.06776, -0.06307, 1]
+   }
+  ]
+ },
+ "masamune": {
+  "az": -0.6,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "seigan",
+    "dua": 1,
+    "g_ki": -0.185,
+    "pinggul": [0, -0.12, 0.02, 10],
+    "dada": [8, 10, 0],
+    "kepala": [0, -0.02, 1],
+    "kaki": {"ka": [-0.13, 0.28, -5], "ki": [0.15, -0.28, 40]},
+    "p": [-0.02, -0.64, 0.46],
+    "d": [0.02, 0.5, 0.83],
+    "e": [0, 1, -0.35],
+    "ka": [-1, -1, 0.3],
+    "ki": [0.8, -1.4, -0.4],
+    "az": -0.9,
+    "n": ["Ujung ke mata", "Point at the eyes"],
+    "j": ["Bersiap", "Preparing"],
+    "t": ["Dua tangan di gagang, ujung pedang setinggi mata lawan.", "Both hands on the hilt, the point level with the enemy’s eyes."],
+    "k": "ditafsirkan",
+    "s": ["ms_yag"]
+   },
+   {
+    "id": "hasso",
+    "dua": 1,
+    "g_ki": -0.16,
+    "pinggul": [0, -0.1, 0, -25],
+    "dada": [-22, 4, 0],
+    "kepala": [0.05, 0, 1],
+    "kaki": {"ki": [0.13, 0.24, 10], "ka": [-0.15, -0.22, -60]},
+    "p": [-0.3, -0.34, 0.075],
+    "d": [-0.22, 1.1, -0.08],
+    "e": [0, -0.18, -1],
+    "ka": [-0.5, -0.9, -0.1],
+    "ki": [0.4, -0.9, -0.3],
+    "az": -0.3,
+    "n": ["Pedang di samping helm", "Sword beside the helmet"],
+    "j": ["Menunggu", "Waiting"],
+    "t": ["Pedang tegak di samping helm, di luar bulan sabitnya.", "Sword upright beside the helmet, clear of the crescent."],
+    "k": "ditafsirkan",
+    "s": ["ms_has"]
+   },
+   {
+    "id": "gedan",
+    "dua": 1,
+    "g_ki": -0.15,
+    "pinggul": [0, -0.13, 0, -15],
+    "dada": [-14, 12, 0],
+    "kepala": [0.03, -0.03, 1],
+    "kaki": {"ki": [0.12, 0.27, 8], "ka": [-0.15, -0.26, -55]},
+    "p": [0, -0.8, 0.4],
+    "d": [-0.04, -0.22, 1.05],
+    "e": [0, 1, 0.28],
+    "ka": [-0.8, -0.7, 0.6],
+    "ki": [1.2, -1.1, -0.3],
+    "az": -0.9,
+    "n": ["Ujung di bawah", "Low point"],
+    "j": ["Memancing", "Inviting"],
+    "t": ["Gagang di depan pinggul, ujung mengarah ke bawah.", "Hilt in front of the hips, the point angled down."],
+    "k": "ditafsirkan",
+    "s": ["ms_yag"]
+   }
+  ]
+ },
+ "ksatria": {
+  "az": -0.75,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "kepala",
+    "jenis": 1,
+    "pinggul": [0, -0.12, 0.02, -30],
+    "dada": [-25, 16, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.42, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.14, 0.14, 0.12],
+    "d": [0.1, 0.1, -1],
+    "e": [0, 1, 0.1],
+    "ka": [-0.6, -1, 0.3],
+    "bahu_ka": [0, 0.05, 0],
+    "ki": [-0.1, -0.54, 0.45],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.12, 0, 1],
+    "n": ["Di atas kepala", "Overhead"],
+    "j": ["Bersiap", "Preparing"],
+    "t": ["Lengan tinggi, bilah ke belakang, perisai menutup badan.", "Arm high, blade back, shield covering the body."],
+    "k": "ditafsirkan",
+    "s": ["ks_mor", "pn_i33"],
+    "az": -0.75,
+    "ruang": [0.86, 0.42],
+    "ps": [0, -0.05],
+    "g": [
+     "ksatria_kepala",
+     ["Alkitab Bergambar Morgan, sekitar 1250 (domain publik, dipotong)", "Morgan Picture Bible, about 1250 (public domain, cropped)"]
+    ]
+   },
+   {
+    "id": "dada",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.02, -35],
+    "dada": [-30, 18, 0],
+    "kepala": [0, -0.06, 1],
+    "kaki": {"ki": [0.08, 0.44, 8], "ka": [-0.12, -0.38, -65]},
+    "p": [-0.29, -0.5, 0.06],
+    "d": [0.03, 0.04, 1],
+    "e": [0, -1, 0.05],
+    "ka": [-1, 0, -0.5],
+    "ki": [0.02, -0.53, 0.44],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.2, 0, 1],
+    "n": ["Di dada", "At the chest"],
+    "j": ["Bersiap", "Preparing"],
+    "t": ["Gagang di dada kanan, ujung pedang ke lawan.", "Hilt at the right of the chest, point at the enemy."],
+    "k": "ditafsirkan",
+    "s": ["pn_i33"],
+    "az": -0.8,
+    "ruang": [0.92, 0.34],
+    "ps": [0, 0.12]
+   },
+   {
+    "id": "tebas",
+    "jenis": 1,
+    "pinggul": [0, -0.13, 0.06, 15],
+    "dada": [22, 16, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ka": [-0.08, 0.42, -5], "ki": [0.12, -0.4, 60, 20]},
+    "p": [-0.12, -0.32, 0.72],
+    "d": [0.06, 0.5, 0.86],
+    "e": [0, -0.86, 0.5],
+    "ka": [-0.5, -0.5, -0.8],
+    "ki": [0.04, -0.53, 0.4],
+    "kutub_ki": [1, 0, 0],
+    "perisai": [0.45, 0, 0.9],
+    "n": ["Menebas", "Cut"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Kaki kanan maju, lengan terjulur ke arah helm lawan.", "Right foot forward, arm reaching for the enemy’s helmet."],
+    "k": "ditafsirkan",
+    "s": ["ks_mor"],
+    "az": -0.95,
+    "ruang": [1.02, 0.42],
+    "ps": [0, 0.25]
+   }
+  ]
+ },
+ "teutonik": {
+  "az": -0.7,
+  "ruang": [0.86, 0.42],
+  "pose": [
+   {
+    "id": "angkat",
+    "pinggul": [0, -0.08, 0.02, -18],
+    "dada": [-18, 10, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.11, 0.27, 8], "ka": [-0.14, -0.22, -55]},
+    "p": [-0.185, 0.15, -0.02],
+    "d": [0.1, 0.22, 1],
+    "e": [0.05, 1, -0.22],
+    "ka": [-0.9, -1.2, 0.4],
+    "ki": [-0.02, -0.5, 0.42],
+    "kutub_ki": [1, -0.1, 0.2],
+    "perisai": [0.15, 0, 1],
+    "az": -0.95,
+    "n": ["Diangkat", "Raised"],
+    "j": ["Menyerang", "Attacking"],
+    "t": ["Pedang di atas helm, bilah ke arah lawan, perisai di depan.", "Sword above the helmet, blade towards the enemy, shield in front."],
+    "k": "ditafsirkan",
+    "s": ["ks_mor"],
+    "srg": [0.9218, 0.38683, -0.02541, 0, -0.38683, 0.91355, -0.12569, 0, -0.02541, 0.12569, 0.99174, 0, -0.26189, -0.12499, -0.08509, 1],
+    "g": [
+     "teutonik_angkat",
+     ["Alkitab Bergambar Morgan, sekitar 1250 (domain publik, dipotong)", "Morgan Picture Bible, about 1250 (public domain, cropped)"]
+    ]
+   },
+   {
+    "id": "tusuk",
+    "pinggul": [0, -0.1, 0.03, -30],
+    "dada": [-28, 14, 0],
+    "kepala": [0, -0.03, 1],
+    "kaki": {"ki": [0.1, 0.3, 8], "ka": [-0.13, -0.25, -65]},
+    "p": [-0.33, -0.525, 0.05],
+    "d": [-0.02, 0.09, 1],
+    "e": [0, 1, -0.1],
+    "ka": [-1.3, 0.12, -0.1],
+    "ki": [0.02, -0.52, 0.44],
+    "kutub_ki": [1, 0, 0.2],
+    "perisai": [0.2, 0, 1],
+    "az": -1.05,
+    "n": ["Menusuk", "Thrust"],
+    "j": ["Menusuk", "Thrusting"],
+    "t": ["Siku ke belakang, bilah lewat di sisi perisai.", "Elbow back, the blade passing beside the shield."],
+    "k": "ditafsirkan",
+    "s": ["pn_i33"],
+    "srg": [0.88604, 0.45892, -0.0658, 0, -0.45892, 0.84805, -0.26496, 0, -0.0658, 0.26496, 0.96201, 0, -0.31415, -0.19544, -0.18137, 1]
+   },
+   {
+    "id": "tahan",
+    "pinggul": [0, -0.09, 0, -28],
+    "dada": [-24, 12, 0],
+    "kepala": [0, 0.02, 1],
+    "kaki": {"ki": [0.1, 0.26, 8], "ka": [-0.13, -0.22, -60]},
+    "p": [-0.27, -0.24, 0.12],
+    "d": [0.06, 0.35, -1],
+    "e": [0, 1, 0.35],
+    "ka": [-0.45, -1, 0.1],
+    "ki": [-0.05, -0.42, 0.45],
+    "kutub_ki": [1, -0.1, 0.2],
+    "perisai": [0.1, 0.05, 1],
+    "az": -0.55,
+    "n": ["Bertahan", "Guard"],
+    "j": ["Bertahan", "Defending"],
+    "t": ["Perisai setinggi dagu, pedang miring ke belakang di bahu.", "Shield at chin height, sword slanting back at the shoulder."],
+    "k": "ditafsirkan",
+    "s": ["pn_i33"],
+    "srg": [0.88154, 0.46789, -0.06299, 0, -0.46789, 0.84805, -0.24878, 0, -0.06299, 0.24878, 0.96651, 0, -0.3175, -0.18646, -0.16882, 1]
+   }
+  ]
+ },
+ "ksatria_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Kuda jantan setinggi 150 cm, mendekati yang tertinggi di masanya. Warna cokelatnya pilihan kami.",
+     "A stallion of 150 cm, close to the tallest of its time. The brown coat is our choice."
+    ],
+    "k": "ditafsirkan",
+    "s": ["ukuran", "ks_langka", "ks_rawat"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Rangka kayu berlapis kulit dengan papan tinggi di depan dan belakang.",
+     "A wooden frame covered in leather, with high boards in front and behind."
+    ],
+    "k": "ditafsirkan",
+    "s": ["pelana", "kokpit", "ks_anhalt"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+   },
+   {
+    "id": "tali",
+    "jenis": 0,
+    "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": ["Dua tali perut dan satu tali dada menahan pelana di tempatnya.", "Two girths and a breast strap hold the saddle in place."],
+    "k": "ditafsirkan",
+    "s": ["kokpit", "panjang", "k_dada"],
+    "az": -0.9,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "kekang",
+    "jenis": 0,
+    "n": ["Kekang dan tali kendali", "Bridle and reins"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": ["Besi mulut bertangkai bekerja seperti tuas. Bentuknya perkiraan.", "The shanked bit works like a lever. Its shape is an estimate."],
+    "k": "ditafsirkan",
+    "s": ["k_kekang", "k_kekang2"],
+    "az": -0.6,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    }
+   },
+   {
+    "id": "zirah",
+    "jenis": 0,
+    "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
+    "j": ["Pilihan", "Optional"],
+    "t": ["", ""],
+    "k": "ditafsirkan",
+    "s": ["ks_met", "ks_anhalt", "zk_awal", "zk_berat", "zk_kulit"],
+    "az": -0.95,
+    "ruang": [1.25, 0.6],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0],
+     "zk": true
+    }
+   },
+   {
+    "id": "naik",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, -2, 0],
+    "kepala": [-0.18, -0.02, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.42, -0.5, 0.24],
+    "d": [0.1, 1, 0.1],
+    "e": [0, -0.1, 1],
+    "ka": [-0.7, -1, -0.3],
+    "ki": [0.32, -0.5, 0.24],
+    "kutub_ki": [1, -0.5, -0.1],
+    "perisai": [1, 0.04, 0.2],
+    "n": ["Ksatria di pelana", "In the saddle"],
+    "j": ["Siap", "Ready"],
+    "t": ["Pedang di tangan kanan, perisai dan tali kendali di kiri.", "Sword in the right hand, shield and reins in the left."],
+    "k": "ditafsirkan",
+    "s": ["ks_anhalt", "kokpit", "patah"],
+    "az": 0.8,
+    "ruang": [1.3, 0.62],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "diam",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    }
+   },
+   {
+    "id": "serbu",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [-22, 12, 0],
+    "kepala": [0.03, -0.05, 1],
+    "kaki": {"ki": [0.345, 0.2, 8, -3, 0.11, 24], "ka": [-0.345, 0.2, -8, -3, 0.11, -24]},
+    "p": [-0.26, 0.12, 0.02],
+    "d": [-0.12, 0.75, -0.62],
+    "e": [0, 1, 0.1],
+    "ka": [-0.8, -0.7, 0.3],
+    "ki": [0.2, -0.46, 0.37],
+    "kutub_ki": [1, -0.3, 0.1],
+    "perisai": [0.8, 0, 0.62],
+    "n": ["Menyerbu dengan pedang", "Charging with the sword"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Pedang terangkat di atas helm, seperti di lukisan sekitar 1305 sampai 1315.",
+     "The sword is raised above the helmet, as in a painting of about 1305 to 1315."
+    ],
+    "k": "ditafsirkan",
+    "s": ["ks_anhalt", "maci", "kokpit"],
+    "az": -0.8,
+    "ruang": [1.55, 0.86],
+    "ps": [0, 0.35],
+    "kuda": {
+     "m": "serbu",
+     "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
+     "angkat": 0.752,
+     "di": [0, 0.275],
+     "zk": true
+    },
+    "g": [
+     "ksatria_serbu",
+     ["Codex Manesse, sekitar 1305 sampai 1315 (domain publik, dipotong)", "Codex Manesse, about 1305 to 1315 (public domain, cropped)"]
+    ]
+   }
+  ]
+ },
+ "kirasir": {
+  "az": -0.5,
+  "ruang": [0.8, 0.5],
+  "pose": [
+   {
+    "id": "dua",
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.195, -0.05, 11], "ka": [-0.195, -0.05, -11]},
+    "p": [-0.507, -0.249, 0.154],
+    "d": [0.2037, 0.9755, -0.0829],
+    "e": [0.3885, -0.0028, 0.9215],
+    "ka": [-0.578, -0.794, 0.188],
+    "kiri": {"p": [0.507, -0.249, 0.154], "d": [-0.2037, 0.9755, -0.0829], "e": [0.3885, 0.0028, -0.9215]},
+    "ki": [0.578, -0.794, 0.188],
+    "az": -0.35,
+    "n": ["Dua pistol", "Two pistols"],
+    "j": ["Siap menembak", "Ready to fire"],
+    "t": ["Kedua pistol terangkat, laras ke atas.", "Both pistols raised, barrels up."],
+    "k": "terbukti",
+    "s": ["kr_dua"],
+    "g": ["kirasir_dua", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+   },
+   {
+    "id": "bidik",
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.195, -0.05, 11], "ka": [-0.195, -0.05, -11]},
+    "p": [-0.2, -0.33, 0.52],
+    "d": [-0.145, 0.5703, 0.8085],
+    "e": [0.9394, 0.336, -0.0685],
+    "ka": [-0.91, -0.36, -0.18],
+    "kiri": {"p": [0.367, -0.73, 0.143], "d": [0.2115, -0.0613, 0.9755], "e": [0.9718, -0.0934, -0.2166]},
+    "ki": [0.836, 0.051, -0.546],
+    "az": -0.95,
+    "n": ["Membidik", "Taking aim"],
+    "j": ["Menembak", "Firing"],
+    "t": ["Lengan lurus ke depan, laras hampir setinggi bahu.", "Arm straight out, barrel just below shoulder height."],
+    "k": "terbukti",
+    "s": ["kr_bidik"],
+    "g": ["kirasir_bidik", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+   },
+   {
+    "id": "pedang",
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.195, -0.05, 11], "ka": [-0.195, -0.05, -11]},
+    "p": [-0.316, -0.239, 0.409],
+    "d": [-0.053, 0.994, 0.097],
+    "e": [1, 0.06, 0],
+    "pedang": 1,
+    "ka": [-0.394, -0.896, -0.204],
+    "kiri": {"p": [0.204, -0.448, 0.344], "d": [0.4212, 0.864, 0.2759], "e": [0.9064, -0.4115, -0.0951], "kosong": 1},
+    "ki": [0.389, -0.859, -0.333],
+    "ruang": [0.62, 0.8],
+    "az": 0.22,
+    "n": ["Pedang", "Sword"],
+    "j": ["Bertarung jarak dekat", "Close combat"],
+    "t": ["Pedang tegak di depan, tangan kiri di tempat kendali.", "Sword upright in front, left hand where the reins would be."],
+    "k": "terbukti",
+    "s": ["kr_pedang"],
+    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+   }
+  ]
+ },
+ "kirasir_kuda": {
+  "az": -0.8,
+  "ruang": [1.25, 0.42],
+  "pose": [
+   {
+    "id": "badan",
+    "jenis": 0,
+    "n": ["Kuda 152 cm", "Horse, 152 cm"],
+    "j": ["Kudanya", "The horse"],
+    "t": [
+     "Kuda kuat setinggi 15 hand, ukuran terendah menurut buku perang Inggris tahun 1632. Warna abu-abunya pilihan kami.",
+     "A strong horse of 15 hands, the lowest size allowed by an English war manual of 1632. The grey coat is our choice."
+    ],
+    "k": "terbukti",
+    "s": ["kk_cruso", "kk_tinggi"],
+    "az": -1.15,
+    "ruang": [1.5, 0.44],
+    "ps": [0.34, -0.72],
+    "kuda": {"m": "k_diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.74, -0.8], "ukur": 1.524, "alasX": 0.42}
+   },
+   {
+    "id": "pelana",
+    "jenis": 0,
+    "n": ["Pelana dan dua sarung pistol", "Saddle and two holsters"],
+    "j": ["Perlengkapan", "Tack"],
+    "t": [
+     "Pelananya lebih rendah daripada pelana ksatria. Sepasang sarung pistol tergantung di depannya.",
+     "The saddle is lower than a knight’s. A pair of pistol holsters hangs in front of it."
+    ],
+    "k": "terbukti",
+    "s": ["kr_pedang", "kk_cruso"],
+    "az": -0.95,
+    "ruang": [1.25, 0.42],
+    "ps": [0, -0.05],
+    "kuda": {
+     "m": "k_diam",
+     "pakai": [
+      "alas",
+      "lis_alas",
+      "dudukan",
+      "busur",
+      "bantal",
+      "perut",
+      "besi",
+      "dada",
+      "kuningan",
+      "tali_ekor",
+      "sarung_pistol",
+      "kerah_sarung",
+      "tali_pistol",
+      "kekang",
+      "besi_kekang",
+      "pistol_ki",
+      "pistol_ka",
+      "tali_kaki",
+      "sanggurdi",
+      "kendali"
+     ],
+     "polos": true,
+     "sendiri": true,
+     "di": [0, 0]
+    },
+    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+   },
+   {
+    "id": "bidik",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.35, 0.15, 14, -3, 0.2, 34], "ka": [-0.35, 0.15, -14, -3, 0.2, -34]},
+    "p": [-0.2, -0.33, 0.52],
+    "d": [-0.145, 0.5703, 0.8085],
+    "e": [0.9394, 0.336, -0.0685],
+    "ka": [-0.91, -0.36, -0.18],
+    "kiri": {"p": [0.118, -0.493, 0.333], "d": [0.1875, 0.9776, 0.0955], "e": [0.9543, -0.2043, 0.218], "kosong": 1},
+    "ki": [0.517, -0.841, -0.16],
+    "n": ["Menembak", "Firing"],
+    "j": ["Menyerang", "Attack"],
+    "t": [
+     "Lengan kanan lurus ke depan, tangan kiri memegang kendali. Sarung pistol kanannya kosong.",
+     "The right arm is straight out, the left hand holds the reins. The right holster is empty."
+    ],
+    "k": "terbukti",
+    "s": ["kr_bidik", "kr_pedang"],
+    "g": ["kirasir_bidik", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
+    "az": -0.95,
+    "ruang": [1.3, 0.55],
+    "ps": [0, 0.05],
+    "kuda": {
+     "m": "k_diam",
+     "pakai": [
+      "alas",
+      "lis_alas",
+      "dudukan",
+      "busur",
+      "bantal",
+      "perut",
+      "besi",
+      "dada",
+      "kuningan",
+      "tali_ekor",
+      "sarung_pistol",
+      "kerah_sarung",
+      "tali_pistol",
+      "kekang",
+      "besi_kekang",
+      "tali_n",
+      "sanggurdi_n",
+      "kendali_n",
+      "pistol_ki"
+     ],
+     "angkat": 0.775,
+     "di": [0, 0.279]
+    }
+   },
+   {
+    "id": "pedang",
+    "jenis": 0,
+    "pinggul": [0, 0, 0, 0],
+    "dada": [0, 0, 0],
+    "kepala": [0, 0, 1],
+    "kaki": {"ki": [0.35, 0.15, 14, -3, 0.2, 34], "ka": [-0.35, 0.15, -14, -3, 0.2, -34]},
+    "p": [-0.316, -0.239, 0.409],
+    "d": [-0.053, 0.994, 0.097],
+    "e": [1, 0.06, 0],
+    "pedang": 1,
+    "ka": [-0.394, -0.896, -0.204],
+    "kiri": {"p": [0.118, -0.493, 0.333], "d": [0.1875, 0.9776, 0.0955], "e": [0.9543, -0.2043, 0.218], "kosong": 1},
+    "ki": [0.517, -0.841, -0.16],
+    "n": ["Pedang tegak", "Sword raised"],
+    "j": ["Setelah menembak", "After the shots"],
+    "t": [
+     "Kedua pistol kembali ke sarungnya. Pedang tegak di tangan kanan, kendali di tangan kiri.",
+     "Both pistols are back in their holsters. The sword stands upright in the right hand, the reins are in the left."
+    ],
+    "k": "terbukti",
+    "s": ["kr_pedang", "kk_cruso"],
+    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
+    "az": -1.2,
+    "ruang": [1.35, 0.95],
+    "ps": [0, 0.08],
+    "kuda": {
+     "m": "k_diam",
+     "pakai": [
+      "alas",
+      "lis_alas",
+      "dudukan",
+      "busur",
+      "bantal",
+      "perut",
+      "besi",
+      "dada",
+      "kuningan",
+      "tali_ekor",
+      "sarung_pistol",
+      "kerah_sarung",
+      "tali_pistol",
+      "kekang",
+      "besi_kekang",
+      "tali_n",
+      "sanggurdi_n",
+      "kendali_n",
+      "pistol_ki",
+      "pistol_ka"
+     ],
+     "angkat": 0.775,
+     "di": [0, 0.279]
+    }
+   }
+  ]
+ }
+}

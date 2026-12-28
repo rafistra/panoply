@@ -1,4 +1,6 @@
 # jangan ubah akhir baris: skrip bangun mencocokkan teks persis
 * -text
 *.json linguist-generated
+# data yang disunting tangan
+web/src/data/*.json -linguist-generated
 situs/** linguist-generated

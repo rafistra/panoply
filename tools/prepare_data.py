@@ -60,6 +60,15 @@ def pose():
             else:(O/'pose'/f.name[5:]).unlink(missing_ok=True)
     return sorted(polos)
 
+def ringkasan():
+    """Isi zirah.json yang dibutuhkan sebelum zirahnya dibuka, menurut urutan di web/src/data/armours.json"""
+    kunci='id nama tahun tempat peta lambang urut ikut tunda datang sembunyi dekat ruang lambat bahan sub'.split();L=[]
+    for id_ in baca('web/src/data/armours.json'):
+        z=baca(f'page/paket/{id_}/zirah.json')
+        if z['id']!=id_:raise SystemExit(f"page/paket/{id_}/zirah.json memuat id {z['id']}, seharusnya {id_}")
+        L.append({**{k:z[k] for k in kunci if k in z},'bongkar':bool(z.get('bongkar'))})
+    return L
+
 def berkas():
     for d in('helm_teu','helm_kr'):
         for f in(BUKU/d).iterdir():salin(f,O/'helm'/f.name)
@@ -102,7 +111,7 @@ def tukar(baru,lama,sabar=15):
 def main():
     shutil.rmtree(BARU,ignore_errors=True);dasar();taji();inventaris();gabung=bagian();polos=pose();berkas();gambar()
     kamus,awal,belum=susun_kamus();tulis(O/'data/en.json',kamus);print('belum diterjemahkan:',len(belum),belum[:12])
-    for n,x in(('merged-parts',gabung),('empty-poses',polos),('initial-dictionary',awal)):tulis(HASIL/f'{n}.json',x)
+    for n,x in(('merged-parts',gabung),('empty-poses',polos),('armours',ringkasan()),('initial-dictionary',awal)):tulis(HASIL/f'{n}.json',x)
     subprocess.run([sys.executable,'padat/gambar_glb.py',str(O/'data/helm_salib_kuningan.json')],check=True);subprocess.run(['node','padat/padat.mjs',str(O)],check=True)
     # tanpa cap, data dianggap belum lengkap. tools/build.mjs menulisnya lagi setelah semuanya selesai
     (WEB/'.stamp').unlink(missing_ok=True);tukar(O,WEB/'public');tukar(HASIL,WEB/'src/generated')

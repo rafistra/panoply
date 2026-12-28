@@ -7,7 +7,7 @@ const jalan=(c,a,env=process.env)=>{const r=spawnSync(c,a,{cwd:AKAR,env,stdio:'i
 const pindah=(a,b)=>{for(let n=0;;n++)try{return fs.renameSync(a,b)}catch(e){if(n>=60||!['EPERM','EACCES','EBUSY'].includes(e.code))throw e;Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,250)}};
 
 // data tidak masuk Git. Disiapkan ulang bila belum ada, belum selesai, atau sumbernya berubah (juga sesudah git pull atau ganti cabang)
-const DATA=['web/public/data/en.json',...['merged-parts','empty-poses','initial-dictionary'].map(n=>`web/src/generated/${n}.json`)];
+const DATA=['web/public/data/en.json',...['merged-parts','empty-poses','armours','initial-dictionary'].map(n=>`web/src/generated/${n}.json`)];
 const CAP=P('web/.stamp'),sidik=sidikData(AKAR),cap=fs.existsSync(CAP)?fs.readFileSync(CAP,'utf8'):'';
 if(ada('--data')||cap!==sidik||!DATA.every(f=>fs.existsSync(P(f)))){
   const env={...process.env,PYTHONUTF8:'1',PYTHONDONTWRITEBYTECODE:'1'},PY=['python3','python','py'].find(c=>spawnSync(c,['--version'],{env}).status===0);

@@ -3,6 +3,7 @@
  "nama": "Ksatria Hospitaller",
  "tahun": 1300,
  "tempat": "Siprus, sekitar 1300",
+ "sub": "Eropa, Ordo Hospitaller",
  "peta": {
   "w": "eropa",
   "x": "Siprus, sekitar 1300, sesudah Akko jatuh. Baju luar merah dengan salib putih lurus."
@@ -208,7 +209,7 @@
    "jenis": "polos",
    "warna": "#d6d9de",
    "logam": 1,
-   "kasar": 0.2
+   "kasar": 0.3
   },
   "gagang": {
    "jenis": "polos",
@@ -261,9 +262,9 @@
    "tekstur": "baja",
    "ubin": 0.11,
    "kuat": 0.3,
-   "warna": "#b2b5ba",
+   "warna": "#a3a6ab",
    "logam": 1,
-   "kasar": 0.33
+   "kasar": 0.45
   }
  },
  "langkah": [

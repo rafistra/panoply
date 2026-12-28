@@ -3,6 +3,7 @@
 "nama": "Kirasir",
 "tahun": 1620,
 "tempat": "Italia Utara, sekitar 1620",
+"sub": "Eropa, kavaleri berat",
 "peta": {
 "w": "eropa",
 "x": "Kavaleri berat sekitar 1620. Zirah hitam sampai lutut, dua pistol, dan helm yang mirip tengkorak."
@@ -17,8 +18,9 @@
 "kuat": 0.3,
 "warna": "#4a4a4e",
 "logam": 1,
-"kasar": 0.4,
-"dua": true
+"kasar": 0.46,
+"dua": true,
+"usang": "pelat"
 },
 "tepi": {
 "jenis": "anyam",
@@ -28,13 +30,15 @@
 "warna": "#8f8f92",
 "logam": 1,
 "kasar": 0.4,
-"dua": true
+"dua": true,
+"usang": "pelat"
 },
 "dalam": {
 "jenis": "polos",
 "warna": "#1d1c1c",
 "logam": 0.4,
-"kasar": 0.7
+"kasar": 0.7,
+"usang": "pelat"
 },
 "kulit": {
 "jenis": "anyam",
@@ -132,7 +136,8 @@
 "warna": "#b9bcc0",
 "logam": 1,
 "kasar": 0.28,
-"dua": true
+"dua": true,
+"usang": "pelat"
 },
 "kayu": {
 "jenis": "anyam",
@@ -140,7 +145,8 @@
 "ubin": 0.14,
 "kuat": 0.4,
 "warna": "#4a2c18",
-"kasar": 0.55
+"kasar": 0.55,
+"usang": "kayu"
 },
 "kawat": {
 "jenis": "polos",

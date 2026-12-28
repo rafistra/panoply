@@ -1,6 +1,6 @@
-// node gerak/lihat_ayun.mjs id out.png k N "t,az,el,y,h[,x]" ...   kunci dari src/gerak.json
+// node gerak/lihat_ayun.mjs id out.png k N "t,az,el,y,h[,x]" ...   kunci dari gerak/swing-keys.json
 process.chdir('/home/claude/zirah');const {buka,tutup}=await import('/home/claude/zirah/alat.mjs');import fs from 'fs';import {execFileSync} from 'child_process';
-const [id,out,k,N,...L]=process.argv.slice(2);const q=JSON.parse(fs.readFileSync('src/gerak.json'))[id],K=Array.isArray(q)?q:q.kunci;const p=await buka(900,700);p.on('console',m=>m.type()==='error'&&console.log('E',m.text().slice(0,900)));await p.ke('zirah/'+id);await p.siap();await p.evaluate(()=>self.__p.setT(99));await p.waitForTimeout(300);const S=[];let lt=null;
+const [id,out,k,N,...L]=process.argv.slice(2);const q=JSON.parse(fs.readFileSync('gerak/swing-keys.json'))[id],K=Array.isArray(q)?q:q.kunci;const p=await buka(900,700);p.on('console',m=>m.type()==='error'&&console.log('E',m.text().slice(0,900)));await p.ke('zirah/'+id);await p.siap();await p.evaluate(()=>self.__p.setT(99));await p.waitForTimeout(300);const S=[];let lt=null;
 for(const [i,x] of L.entries()){const [t,az,e,y,h,xx]=x.split(',').map(Number);const [u,l]=await p.evaluate(a=>self.__p.ayun(...a),[K,t,az,e,y,h,+N,+N,xx||0]);if(t!==lt)console.log(t,'[kurang mm, tekuk, puntir]',JSON.stringify(l));lt=t;const f=`/tmp/ay_${process.pid}_${i}.png`;fs.writeFileSync(f,Buffer.from(u.split(',')[1],'base64'));S.push(f)}await tutup();
 execFileSync('python3',['-c',`import sys,cv2,numpy as np
 k=int(sys.argv[2]);I=[]

@@ -4,7 +4,7 @@
   python3 pustaka.py baru <idBaru> dari <id> helm=helm-datar jubah=-   zirah baru dari resep lama; bagian ditukar (jenis=bagian) atau dibuang (jenis=-)
   python3 pustaka.py ganti <bagian> dari <id>     satu bagian diganti isinya dengan bagian sejenis dari model utuh, langsung berlaku di semua resep
   python3 pustaka.py bersih                       hapus bagian yang tidak dipakai resep mana pun
-Resep (model.json): {"resep":1,"isi":[[nama jala di zirah, bagian, jala di bagian],...],"rangka":...,"gerak":...,"benda":...}.  Warna, lambang ada di zirah.json; tingkat lusuh di src/tampilan.json."""
+Resep (model.json): {"resep":1,"isi":[[nama jala di zirah, bagian, jala di bagian],...],"rangka":...,"gerak":...,"benda":...}.  Warna, lambang ada di zirah.json; tingkat lusuh di web/src/data/wear.json."""
 import json,base64,struct,hashlib,os,sys,glob,re,collections
 import numpy as np
 AKAR='/home/claude/zirah';BG=AKAR+'/page/bagian';_CT={5126:'<f4',5120:'i1',5121:'u1',5122:'<i2',5123:'<u2',5125:'<u4'};_NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
@@ -127,7 +127,7 @@ if __name__=='__main__':
             if k not in T:I.append([n,b,jl]);continue
             if k in sudah or T[k]=='-':continue
             sudah.add(k);I+=[[x,q,x] for q in T[k].split('+') for x in baca(q)]
-        assert set(T)-{jenis(n) for n,*_ in j['isi']}==set(),'jenis tidak ada di resep asal';j['isi']=I;os.makedirs(os.path.dirname(berkas(b_)),exist_ok=True);json.dump(j,open(berkas(b_),'w'),separators=(',',':'),ensure_ascii=False);print('resep',b_,len(I),'jala. Lanjut: zirah.json (teks, warna, sumber), src/paket.json, src/tampilan.json')
+        assert set(T)-{jenis(n) for n,*_ in j['isi']}==set(),'jenis tidak ada di resep asal';j['isi']=I;os.makedirs(os.path.dirname(berkas(b_)),exist_ok=True);json.dump(j,open(berkas(b_),'w'),separators=(',',':'),ensure_ascii=False);print('resep',b_,len(I),'jala. Lanjut: zirah.json (teks, warna, sumber), web/src/data/armours.json, web/src/data/wear.json')
     elif A[0]=='ganti':
         b_,_,a_=A[1:4];g,D=bongkar_glb(base64.b64decode(resep(a_)['glb']));J={nd['name']:isi_jala(g,D,nd) for nd in g['nodes'] if 'mesh' in nd};L=dict(baca(b_));H=[n for n in L if n not in J];assert not H,('jala tidak ada di model baru',H);tulis(b_,{n:J[n] for n in L});print(b_,'diganti; berlaku untuk',', '.join(sorted(pemakai()[b_])),'- jatuhnya kain di pose dan gambar kecil perlu dihitung ulang')
     elif A[0]=='bersih':

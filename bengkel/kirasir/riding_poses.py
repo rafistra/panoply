@@ -1,4 +1,4 @@
-"""Pose Kirasir di atas kuda (POSEKK), dibaca duduk.py. Teks dan pose yang tampil di situs ada di web/src/main.js."""
+"""Pose Kirasir di atas kuda (POSEKK), dibaca duduk.py. Teks dan pose yang tampil di situs ada di web/src/data/poses.json."""
 import math
 def pis(p,laras,atas,ph=30):
     n=lambda v:[x/math.sqrt(sum(y*y for y in v)) for x in v]; dot=lambda a,b:sum(x*y for x,y in zip(a,b)); b=n(laras); t=[x-y*dot(atas,b) for x,y in zip(atas,b)]; t=n(t); c,s=math.cos(math.radians(ph)),math.sin(math.radians(ph)); Y=[c*x+s*y for x,y in zip(b,t)]; Z=[s*x-c*y for x,y in zip(b,t)]; X=[Y[1]*Z[2]-Y[2]*Z[1],Y[2]*Z[0]-Y[0]*Z[2],Y[0]*Z[1]-Y[1]*Z[0]]; r=lambda v:[round(x,4) for x in v]; return {'p':p,'d':r(Y),'e':r(X)}
