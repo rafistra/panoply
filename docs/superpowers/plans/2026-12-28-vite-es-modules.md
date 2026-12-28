@@ -57,7 +57,7 @@ Hal yang paling mungkin merugikan pengunjung dan mudah lolos. Semuanya dijaga uj
 web/
   index.html            kerangka halaman, tanpa CSS dan JS di dalamnya
   src/main.js           titik masuk: mengimpor modul menurut urutan
-  src/state.js          50 variabel bersama dan pengubahnya
+  src/state.js          56 variabel bersama dan pengubahnya
   src/actions.js        objek `aksi`: fungsi yang dibungkus atau dipanggil sebelum modulnya
   src/<bagian>/*.js     modul hasil pemecahan (tabel di Tugas 7)
   src/data/             data yang disunting tangan
@@ -226,7 +226,7 @@ Modul ES tidak bisa menulis variabel milik modul lain. Tugas ini membereskannya 
 - Ubah: `web/src/main.js`
 
 **Antarmuka:**
-- Menghasilkan: `export let <nama>` dan `export const u_<nama>=v=><nama>=v` di `state.js` untuk 50 variabel. Awalan `u_` belum dipakai di kode.
+- Menghasilkan: `export let <nama>` dan `export const u_<nama>=v=><nama>=v` di `state.js` untuk 56 variabel (50 yang ditulis dari bagian lain, dan enam di Langkah 3). Awalan `u_` belum dipakai di kode.
 - Menghasilkan: `export const aksi={}` di `actions.js`.
 
 - [ ] **Langkah 1:** Tulis `tools/convert-state.mjs` dengan acorn dan eslint-scope. Dilarang memakai regex untuk mengganti nama, karena `t`, `D`, dan `Z` sering dibayangi variabel lokal. Aturannya:
@@ -243,7 +243,7 @@ Modul ES tidak bisa menulis variabel milik modul lain. Tugas ini membereskannya 
 | Baca `x` | Tidak berubah |
 
 - [ ] **Langkah 2:** Uji alatnya dengan potongan kecil untuk tiap baris tabel, termasuk satu kasus nama yang dibayangi parameter fungsi: `let t=0;const f=t=>{t=2;return t}` tidak boleh berubah di dalam `f`.
-- [ ] **Langkah 3:** Terapkan untuk 50 `let`: `D Z helmAsal org mode t tuju jarak zum dekat kotor daftarSumber IV alat Dt kz dariS slotKe kunciTulis tMau otomatis terpilih pernahKetuk kam duo benda zkB zkT zkSudah lompatK subK tkS tkT tkL susP topengBaru tanpa rute zB bkR siapaP kunciB_ rkY arL ttK rkMasuk rkS rkTab rkLp rkPesan`.
+- [ ] **Langkah 3:** Terapkan untuk 50 `let`: `D Z helmAsal org mode t tuju jarak zum dekat kotor daftarSumber IV alat Dt kz dariS slotKe kunciTulis tMau otomatis terpilih pernahKetuk kam duo benda zkB zkT zkSudah lompatK subK tkS tkT tkL susP topengBaru tanpa rute zB bkR siapaP kunciB_ rkY arL ttK rkMasuk rkS rkTab rkLp rkPesan`. Ditambah `iP didalam sebelum bab rkO grK`: hanya ditulis di bagiannya sendiri, tetapi dibaca bagian sebelumnya, jadi nilainya akan basi kalau lewat `aksi`.
 - [ ] **Langkah 4:** Semua rujukan ke 14 fungsi yang ditulis ulang lewat `aksi.<nama>`: `gambarPeta gambarEropa bukaZirah tulis tampilPilih banding gambarB tataTk ukur gambar pergi tampil tulisF periksaF`. Pembungkusnya tetap berurutan seperti sekarang.
 - [ ] **Langkah 5:** Nama lain yang dipakai sebelum bagiannya juga lewat `aksi`, didaftarkan tepat setelah didefinisikan. Alat mencetak daftarnya; sisa rujukan maju langsung harus 0.
 - [ ] **Langkah 6:** Bangun, `uji`, `uji:gerak`, dan `uji:rupa --semua`. Harapan: 0 galat, 0 beda.
@@ -273,7 +273,7 @@ Modul ES tidak bisa menulis variabel milik modul lain. Tugas ini membereskannya 
 
 - [ ] **Langkah 1:** Tulis `tests/modules.mjs` dan contoh kecil dua modul yang saling mengimpor. Harapan: contoh itu ditolak.
 - [ ] **Langkah 2:** Tulis `tools/split-modules.mjs`: potong di penanda `// ====`, hitung nama yang dipakai lewat eslint-scope, lalu tulis `import` dan `export` seperlunya. Isi tiap bagian tidak diubah.
-- [ ] **Langkah 3:** `main.js` tinggal mengimpor modul menurut **urutan bagian aslinya**, bukan urutan tabel, karena 189 pernyataan tingkat atas bergantung pada urutan itu. Pernyataan `setAnimationLoop(gambar);dariAlamat();` tetap paling akhir.
+- [ ] **Langkah 3:** `main.js` tinggal mengimpor modul menurut **urutan bagian aslinya**, bukan urutan tabel, karena 189 pernyataan tingkat atas bergantung pada urutan itu. Pernyataan `setAnimationLoop(gambar);dariAlamat();` tetap di tempatnya di `motion.js`, bagian terakhir; `foto` dan `self.__p` memang sesudahnya.
 - [ ] **Langkah 4:** Jalankan `uji:modul`, bangun, `uji`, `uji:gerak`, dan `uji:rupa --semua`. Harapan: semua lolos, 0 beda.
 - [ ] **Langkah 5:** Perbarui letak `KD` di `CLAUDE.md` menjadi `web/src/builder/share.js`.
 - [ ] **Langkah 6:** Commit `refactor: split the engine into ES modules`.
