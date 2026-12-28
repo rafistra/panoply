@@ -16,3 +16,7 @@ bengkel/**/*.npy
 *.so
 # acuan rupa dan hasil bandingannya
 .reference/
+# disiapkan ulang oleh skrip bangun
+web/public/
+web/src/generated/
+.trial/
