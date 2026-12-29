@@ -1,4 +1,4 @@
-// Titik masuk. Urutannya adalah urutan jalannya, dan modul hanya boleh mengimpor yang lebih awal (dijaga npm run uji:modul)
+// Titik masuk. Urutannya adalah urutan jalannya, dan modul hanya boleh mengimpor yang lebih awal (dijaga npm run test:modules)
 import './engine/base.js';
 import './engine/wear.js';
 import './engine/dressing.js';

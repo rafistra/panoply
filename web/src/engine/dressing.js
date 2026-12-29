@@ -7,7 +7,7 @@ import {ZIRAH,halus,pudar,va} from './wear.js';
 // ==== memakai: tiap lapisan bergerak seperti dipakai orang ====
 // A lewat kepala, J jaket dari belakang, K ditarik naik dari kaki, T dari ujung tangan, P turun ke kepala, L dililitkan, M lempeng merapat dari arahnya, B mantel dari belakang, W lilitan dari bawah, N muncul di tempat. Tanpa huruf: digeser utuh (senjata, helm)
 const gUmum={gS:{value:null},gKi:{value:[new V3(),new V3(),new V3(),new V3()]},gKa:{value:[new V3(),new V3(),new V3(),new V3()]}},NOL=new THREE.Vector4();
-const medanBadan=fetch('data/badan.json').then(r=>r.json()).then(j=>{const b=buka64(j.d);const x=new THREE.Data3DTexture(b,...j.n);x.format=THREE.RedFormat;x.type=THREE.UnsignedByteType;x.minFilter=x.magFilter=THREE.LinearFilter;x.unpackAlignment=1;x.needsUpdate=true;gUmum.gS.value=x}).catch(()=>{});aksi.medanBadan=medanBadan;
+const medanBadan=fetch('data/body.json').then(r=>r.json()).then(j=>{const b=buka64(j.d);const x=new THREE.Data3DTexture(b,...j.n);x.format=THREE.RedFormat;x.type=THREE.UnsignedByteType;x.minFilter=x.magFilter=THREE.LinearFilter;x.unpackAlignment=1;x.needsUpdate=true;gUmum.gS.value=x}).catch(()=>{});aksi.medanBadan=medanBadan;
 const KEPALA_G=`
 uniform int gM;uniform float gP,gG,gE;uniform vec4 gA;uniform vec3 gKi[4],gKa[4];uniform highp sampler3D gS;attribute vec4 aPus;varying float vG;varying vec2 vJ;
 float gd(vec3 p){vec3 u=(p-vec3(-.315,-1.665,-.21))/.015,n=vec3(43.,121.,31.),c=clamp(u,vec3(0.),n-1.);return texture(gS,(c+.5)/n).r*.16-.06+length(u-c)*.015;}

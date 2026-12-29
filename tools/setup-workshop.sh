@@ -11,12 +11,12 @@ taut(){ [ -e "$1" ] || { echo "tidak ada: $1"; exit 1; }; [ -L "$2" ] && rm "$2"
 # isi folder ditautkan satu per satu, karena sebagian isinya sekarang tinggal di folder lain
 isi(){ mkdir -p "$2"; for f in "$2"/*; do if [ -L "$f" ] && [ ! -e "$f" ]; then rm "$f"; fi; done; for f in "$1"/*; do n="$(basename "$f")"; case " $3 " in *" $n "*) ;; *) taut "$f" "$2/$n";; esac; done; }
 if [ -z "$TANPA_C" ] && command -v gcc >/dev/null; then
-  for f in motion/gb assembly/bidang; do gcc -O3 -march=native -ffast-math -shared -fPIC -o "$A/workshop/$f.so" "$A/workshop/$f.c" -lm || echo "gagal menyusun $f.so, tautan tetap dibuat"; done
+  for f in motion/gb assembly/surfaces; do gcc -O3 -march=native -ffast-math -shared -fPIC -o "$A/workshop/$f.so" "$A/workshop/$f.c" -lm || echo "gagal menyusun $f.so, tautan tetap dibuat"; done
 fi
-isi "$A/assets/site" "$Z/page"; taut "$A/assets/parts" "$Z/page/bagian"; taut "$A/workshop/models/halaman/lib" "$Z/page/lib"; taut "$A/assets/book" "$Z/src/buku"
+isi "$A/assets/site" "$Z/page"; taut "$A/assets/parts" "$Z/page/parts"; taut "$A/workshop/models/pages/lib" "$Z/page/lib"; taut "$A/assets/book" "$Z/src/buku"
 isi "$A/workshop/assembly" "$Z/rakit"; taut "$A/assets/assembly" "$Z/rakit/hasil19"
-isi "$A/workshop/motion" "$Z/gerak" hasil; isi "$A/workshop/motion/hasil" "$Z/gerak/hasil"; taut "$A/assets/motion" "$Z/gerak/hasil/situs"
+isi "$A/workshop/motion" "$Z/gerak" results; isi "$A/workshop/motion/results" "$Z/gerak/results"; taut "$A/assets/motion" "$Z/gerak/results/situs"
 taut "$A/workshop/models" "$Z/bengkel"; taut "$A/translations" "$Z/bahasa"; taut "$A/tools/compress" "$Z/padat"; taut "$A/web" "$Z/web"
-for f in "$A"/workshop/models/dasar/*.py; do taut "$f" "$Z/$(basename "$f")"; done
-taut "$A/workshop/models/helm" "$L/helm"; taut "$A/situs" "$L/uji_b"; taut "$A/situs" "$L/utama"; taut "$A/assets/parts" "$L/bagian_asli"; taut "$A/assets/images" "$L/pb/u"
+for f in "$A"/workshop/models/base/*.py; do taut "$f" "$Z/$(basename "$f")"; done
+taut "$A/workshop/models/helmet" "$L/helmet"; taut "$A/dist" "$L/uji_b"; taut "$A/dist" "$L/utama"; taut "$A/assets/parts" "$L/bagian_asli"; taut "$A/assets/images" "$L/pb/u"
 echo "siap. Paket Python: numpy scipy trimesh opencv-python-headless Pillow numba"

@@ -10,7 +10,7 @@ import {kapital,lebar,el,letak,S,situs,lencana,tombol,bukaSumber,KET,VT,lwn,pasa
 // ==== ruang 3D ====
 u_Dt(null);u_kz('templar');let why=false,henti=0,tundaMuat=null;
 const area=()=>{const r=$('panggung').getBoundingClientRect();return{l:r.left,t:r.top,w:Math.max(80,r.width),h:Math.max(80,r.height-0)}};
-// data gabungan: teks singkat dari situs.json, sisanya dari data zirah
+// data gabungan: teks singkat dari site.json, sisanya dari data zirah
 const jadiD={};aksi.jadiD=jadiD;function dataZ(k,o){return jadiD[k]??=(()=>{const s=S.zirah[k]??o.data,g=s.ganti??[];return{...s,atlas:s.atlas??k,langkah:[{nama:Dw('Siap dipakaikan','Ready to dress'),teks:s.pembuka},...s.langkah],get bongkar(){return HTT[k]&&aksi.htAda(o)?aksi.bongkarHt(o):o.data.bongkar??[]},get bagian(){return HTT[k]&&aksi.htAda(o)?[...aksi.bagianHt(o),...this.bagian0]:this.bagian0},bagian0:[...(s.tambah??[]),...o.data.bagian.map(b=>({...b,...g.find(x=>x.id===b.id)}))],sumber:ZIRAH[k].paket?o.data.sumber:[...(s.sumber??[]),...o.data.sumber]}})()}
 function muatan(x){$('msg').textContent=x}aksi.muatan=muatan;
 async function siapkan(k,ini){await situs();const d=ZIRAH[k].dasar??k,o=await muat(d);if(ini!==rute)return null;await aksi.pasangHt(o,k);if(ini!==rute)return null;hemat(d);return o}

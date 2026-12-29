@@ -125,7 +125,7 @@ function dandan(o,k){if(!o.lap.topi_besi||o.varian===k)return;o.varian=k;if(o.us
 const loader=new GLTFLoader();
 async function ambil(f,label){const r=await fetch('data/'+f);if(!r.ok)throw new Error(f+': '+r.status);
   const baca=r.body.getReader(),bg=[];let n=0;for(;;){const {done,value}=await baca.read();if(done)break;bg.push(value);n+=value.length;if(label)aksi.muatan(`${label} ${(n/1048576).toFixed(1).replace('.',Dw(',','.'))} MB`)}
-  const o=JSON.parse(await new Blob(bg).text());if(!/^(situs|inventaris|urai|\w+-1\d{3})\.json$|zirah\.json$/.test(f))return o;if(BHS==='en')await muatKamus();return daftarkan(f,o)}aksi.ambil=ambil;
+  const o=JSON.parse(await new Blob(bg).text());if(!/^(site|inventory|exploded|\w+-1\d{3})\.json$|armour\.json$/.test(f))return o;if(BHS==='en')await muatKamus();return daftarkan(f,o)}aksi.ambil=ambil;
 // ---- pustaka bagian: satu bagian dipakai banyak zirah, diunduh sekali, lalu dirakit menurut resep ----
 const kasBg=new Map(),GBG=bagianGabung,kasGb=new Map();
 function berkasBg(n,hit){if(!kasGb.has(n)){const p=(async()=>{const r=await fetch(`parts/${n}.json`);if(!r.ok)throw new Error(n+': '+r.status);const baca=r.body.getReader(),bg=[];for(;;){const {done,value}=await baca.read();if(done)break;bg.push(value);hit(value.length)}return JSON.parse(await new Blob(bg).text())})();kasGb.set(n,p);p.catch(()=>kasGb.delete(n));if(!GBGB.has(n))p.then(()=>kasGb.delete(n),()=>{})}return kasGb.get(n)}
