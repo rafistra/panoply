@@ -1,6 +1,6 @@
 """Bagian benda kaku dari modelkit.py, tanpa manekin, jadi jalan juga di Windows dan cukup dengan numpy.
 Isinya dibaca langsung dari modelkit.py dan base/weapons.py, bukan disalin: Kaku, lembar, pipa, loft, putar_bubut, pindah, cermin, kisi, nor, gab, pita, luarkan.
-Kaku.bola tidak bisa dipakai tanpa trimesh. Kalau `bengkel` sudah diimpor, berkas ini tidak diperlukan."""
+Kaku.bola butuh trimesh: `import rigid,trimesh; rigid.trimesh=trimesh`. Kalau `bengkel` sudah diimpor, berkas ini tidak diperlukan."""
 from pathlib import Path
 import numpy as np
 def _potong(berkas,*batas):
