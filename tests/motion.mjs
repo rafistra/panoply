@@ -8,6 +8,8 @@ if(p.salah.length){buruk++;console.log(p.salah)}await p.close();
 {const p=await buka(900,600,{awal:()=>{const P=WebGL2RenderingContext.prototype,e=P.getExtension,g=P.getProgramParameter,SIAP=0x91B1;self.tahan=false;P.getExtension=function(n){return e.call(this,n)??(n==='KHR_parallel_shader_compile'?{COMPLETION_STATUS_KHR:SIAP}:null)};P.getProgramParameter=function(p,n){return n===SIAP?!self.tahan:g.call(this,p,n)}}});
 const tampil=disusun=>p.waitForFunction(d=>document.getElementById('tunggu').hidden&&document.body.classList.contains('susun')===d,disusun,{timeout:30000});
 await p.ke('bergerak/templar');await tampil(false);await p.evaluate(()=>{self.tahan=true;self.__p.pergi('bergerak/sersan')});await tampil(true);
-await p.evaluate(()=>self.__p.pergi('bergerak/hospitaller'));await p.waitForTimeout(300);await p.waitForFunction(()=>self.__p.st().siap,null,{timeout:30000});
-const l=Date.now();await p.evaluate(()=>{self.tahan=false});await tampil(false);const ms=Date.now()-l,ok=!p.salah.length&&ms<3000;if(!ok)buruk++;console.log('pindah cepat',ok?'baik':'BURUK',{ms,salah:p.salah})}
+await p.evaluate(()=>self.__p.pergi('bergerak/hospitaller'));await p.waitForTimeout(300);await tampil(true);
+// waktunya dicatat di dalam halaman: tanpa kartu grafis, menggambar bisa menahan halaman beberapa detik, dan pemeriksa dari luar baru melihatnya sesudah itu
+await p.evaluate(()=>{const l=performance.now();new MutationObserver((_,o)=>{if(document.body.classList.contains('susun'))return;self.lama=Math.round(performance.now()-l);o.disconnect()}).observe(document.body,{attributes:true,attributeFilter:['class']});self.tahan=false});
+await tampil(false);const ms=await p.evaluate(()=>self.lama),ok=!p.salah.length&&ms<3000;if(!ok)buruk++;console.log('pindah cepat',ok?'baik':'BURUK',{ms,salah:p.salah})}
 await tutup();process.exit(buruk?1:0);
