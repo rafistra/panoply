@@ -1,6 +1,6 @@
-"""berkas benda per zirah asal (hasil/<z>.json) dan data badan (hasil/badan.json)"""
-import re,os; from katalog import *; import jatuh; from scipy.spatial import cKDTree; from scipy.spatial.transform import Rotation as Ro
-O_=D+'hasil/'; os.makedirs(O_,exist_ok=True); b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode()
+"""berkas benda per zirah asal (results/<z>.json) dan data badan (results/body.json)"""
+import re,os; from catalog import *; import drape as jatuh; from scipy.spatial import cKDTree; from scipy.spatial.transform import Rotation as Ro
+O_=D+'results/'; os.makedirs(O_,exist_ok=True); b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode()
 SENJATA={'ksatria':[('pedang','pedang')],'mamluk':[('pedang','pedang'),('perisai','perisai')],'norman':[('pedang','pedang'),('perisai','perisai')],'richard':[('pedang','pedang'),('perisai','perisai')],'mongol':[('pedang','pedang'),('busur','busur')],'panah':[('pedang','pedang'),('busur','busur+lepas'),('buckler','buckler')],'kirasir':[('pedang','pedang'),('pistol','pistol'),('pistolkiri','pistolkiri')],'masamune':[('katana','katana')],'majapahit':[('keris','keris'),('tombak','tombak'),('perisai','perisai')],'templar1170':[('tombak','tombak'),('perisai','perisai')],'templar1300':[('gada','gada'),('perisai','perisai')],'turkopol':[('tombak','tombak'),('busur','busur'),('perisai','perisai')],'milan':[('kapak','kapak')],'samurai':[('yumi','yumi')],'hospitaller':[('perisai','perisai')],'hospitaller1250':[('perisai','perisai')],'teutonik':[('perisai','perisai')]}
 SENJATA['ksatria'].append(('perisai','perisai')); SENJATA['templar']=[('perisai_muka','perisai')]
 def kemasJ(L,ruang):
@@ -94,5 +94,5 @@ if __name__=='__main__':
     print('ruang di dalam helm, mm (min dan persentil 5), daerah atas dagu')
     b=np.arange(NB)/(NB-1)*180; d=b<115
     for h in HL: q=(hm_[h]-kulit)[:,d]; q=q[(hm_[h][:,d]<8)&(kulit[:,d]>0)]; print('%-18s'%h,(1000*np.percentile(q,[0,5,50])).round(1))
-    JT=json.load(open('jatuh.json'))
-    json.dump(dict(lt=LT,lg=LG,kulit=u16(kulit),luar={k:u16(luar[k]) for k in ZL},helm={h:u16(hm_[h]) for h in HL},jt=JT),open(O_+'badan.json','w'),separators=(',',':')); print(os.path.getsize(O_+'badan.json')//1000,'KB',sum(os.path.getsize(O_+f) for f in os.listdir(O_))//1000)
+    JT=json.load(open('drape.json'))
+    json.dump(dict(lt=LT,lg=LG,kulit=u16(kulit),luar={k:u16(luar[k]) for k in ZL},helm={h:u16(hm_[h]) for h in HL},jt=JT),open(O_+'body.json','w'),separators=(',',':')); print(os.path.getsize(O_+'body.json')//1000,'KB',sum(os.path.getsize(O_+f) for f in os.listdir(O_))//1000)

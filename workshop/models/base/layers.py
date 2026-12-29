@@ -3,7 +3,7 @@ from scipy import ndimage as N
 from skimage.measure import marching_cubes
 import fast_simplification as fs
 from scipy.spatial import cKDTree
-from tubuh import tubuh,G,tri
+from human_body import tubuh,G,tri
 s=sys.argv[1]; k={'male':1.,'female':.945}[s]; v=tubuh(s)
 Fb=tri(G['body']); eye=np.unique(np.concatenate([np.array(q) for q in G['helper-l-eye']])); ey=v[eye].mean(0)
 b=np.unique(Fb); top=v[b][:,1].max(); hd=v[b][v[b][:,1]>top-.10]; zc=(hd[:,2].min()+hd[:,2].max())/2

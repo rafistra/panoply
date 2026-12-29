@@ -104,7 +104,7 @@ def putusan(nx,ny,n,benih,geser=0):      # sambungan acak yang dicerminkan, supa
         if len(o)>=n: break
     return o
 def peta(P,nama,dasar=.40,tinggi=.62,relief=.9,gelap=1.):
-    """tulis <nama>_c.png (warna), _n.png (normal, hijau ke atas), _r.png (merah = teduh, hijau = kasar, biru = logam). Bisa langsung dipakai bahan 'ubin' di zirah.json.
+    """tulis <nama>_c.png (warna), _n.png (normal, hijau ke atas), _r.png (merah = teduh, hijau = kasar, biru = logam). Bisa langsung dipakai bahan 'ubin' di armour.json.
     dasar, tinggi: terang alas dan ukiran; relief: curamnya; gelap: pekatnya celah"""
     h=P.h; k=P.k; r=np.random.default_rng(3); b=kabur(h,k*.16); d=kabur(h,k*.75)
     gy,gx=np.gradient(b*relief*k); n=np.stack([-gx,gy,np.ones_like(h)],-1); n/=np.linalg.norm(n,axis=-1,keepdims=True)      # hijau ke atas, sesuai glTF

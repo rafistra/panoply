@@ -1,5 +1,5 @@
 # senjata: pedang, sarung, wadah + busur (biasa dan 12 bingkai tarikan), tabung + panah -> kaku_b.npy
-from alatku import *
+from my_tools import *
 A,X_=np.load(D_+'kaku_a.npy',allow_pickle=True); CZ=-.010; k=Kaku(); KN={}; [KN.update(np.load(D_+f'kain_{x}.npy',allow_pickle=True).item()) for x in'abcd']
 YS,OS=yW-.012,.0040
 # ================= permukaan terluar pakaian + sabuk (tabel silinder) =================

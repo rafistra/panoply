@@ -1,6 +1,6 @@
 # bagian kaku Hospitaller: pelindung lutut, sabuk, helm kerucut, perisai -> kaku.npy
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from bersama import *; from scipy.interpolate import RectBivariateSpline as RB
-D_='/home/claude/zirah/bengkel/hospitaller/'; P_='/home/claude/zirah/page/paket/hospitaller/'; os.makedirs(P_,exist_ok=True)
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from shared import *; from scipy.interpolate import RectBivariateSpline as RB
+D_='/home/claude/zirah/bengkel/hospitaller/'; P_='/home/claude/zirah/page/armours/hospitaller/'; os.makedirs(P_,exist_ok=True)
 dj=dict(np.load(D_+'jubah.npz')); M=lama()[0]
 with antre(): Dr=Benda([M[n] for n in('baju_rantai','tudung_rantai')],.004,(-.36,-1.0,-.30),(.36,-.02,.30)); DA=Benda([(dj['X'],nor(dj['X'],dj['F']),dj['F'])]+[M[n] for n in('baju_rantai','tudung_rantai','celana_rantai')],.005,(-.50,-1.60,-.42),(.50,.05,.36))
 DA.d=np.abs(DA.d); dj=ratakan(rapikan_tepi(dj,LEHER,Dr),GARIS,Dr,gap=.0045); dj=dorong_rantai(dj,np.load(D_+'gerak.npy',allow_pickle=True)[0],(10.09,10.15,10.21,10.28,10.4,10.52,10.76,11,11.4,12)); np.savez(D_+'jubah2.npz',**dj); J=kain_jala(dj,'jubah',D=DA)
@@ -29,6 +29,6 @@ for b in(-.50,.50):   # sabuk melingkar di belakang; ujungnya dipaku di sisi man
     i=36; c=P0[i]; d=lu[i]; tg=u_(P0[i+1]-P0[i-1]); s_=np.linspace(0,2*np.pi,24,endpoint=False); br=np.stack([np.sign(np.cos(s_))*np.abs(np.cos(s_))**.6*.0075,np.sign(np.sin(s_))*np.abs(np.sin(s_))**.6*.0100],1); L.pipa('lutut__logam',c+br[:,:1]*tg+br[:,1:]*ey+d*.0022,.0014,True,6); L.pipa('lutut__logam',np.array([c-tg*.0075+d*.0030,c+d*.0036,c+tg*.0080+d*.0030]),.0011,False,6)
 for n,m in L.Z.items(): k.isi(n,m); k.isi(n,cermin(m))
 J.update({n:m[:3] for n,m in k.hasil().items() if n not in J})
-hj,ht=helm(D_+'helm/out3/helm_kerucut.glb',.1681,miring=6.5); u=hj['kabuto_tutup__helm'][3]; u=np.array(u); m=u[:,0]>.69; u[m,1]=.2895+(u[m,1]-.2895)*.84; hj['kabuto_tutup__helm']=hj['kabuto_tutup__helm'][:3]+(u,); J.update(hj); atlas(D_+'helm/out3/helm_kerucut.glb',P_)
-w=.038; perisai_tekstur(P_+'perisai.jpg',(.50,.085,.062),[[(-w,.3),(w,.3),(w,-.6),(-w,-.6)],[(-.4,.075+w),(.4,.075+w),(.4,.075-w),(-.4,.075-w)]],(.88,.85,.78),rng=np.random.default_rng(23))
+hj,ht=helm(D_+'helmet/out3/helmet_conical.glb',.1681,miring=6.5); u=hj['kabuto_tutup__helm'][3]; u=np.array(u); m=u[:,0]>.69; u[m,1]=.2895+(u[m,1]-.2895)*.84; hj['kabuto_tutup__helm']=hj['kabuto_tutup__helm'][:3]+(u,); J.update(hj); atlas(D_+'helmet/out3/helmet_conical.glb',P_)
+w=.038; perisai_tekstur(P_+'shield.jpg',(.50,.085,.062),[[(-w,.3),(w,.3),(w,-.6),(-w,-.6)],[(-.4,.075+w),(.4,.075+w),(.4,.075-w),(-.4,.075-w)]],(.88,.85,.78),rng=np.random.default_rng(23))
 np.save(D_+'kaku.npy',np.array([J,ht],dtype=object),allow_pickle=True); print({n:len(m[2]) for n,m in J.items() if 'kabuto' not in n},sum(len(m[2]) for m in J.values()))

@@ -1,5 +1,5 @@
 """armet: batok, penguat dahi, dua pelat pipi, ekor tengkuk, rondel, visor, wrapper, lapik"""
-from alat import *
+from toolkit import *
 k=Kaku(); YE=.030; AXb=.1035
 # ---- permukaan berkutub di telinga: u sudut di bidang tengah (0 depan, 90 atas, 180 belakang), w menyamping -90..90 ----
 ru=pch(R_([-40,-9,20,45,70,90,115,140,165,180,200]),[.128,.1255,.1235,.1225,.1230,.1235,.1240,.1245,.1245,.1230,.1230])

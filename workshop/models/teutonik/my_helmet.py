@@ -1,5 +1,5 @@
-"""memuat helm hasil rakit.py (glb) menjadi jala paket, letaknya diukur dari celah mata; tekstur atlas diambil dari glb"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from kainsim import *
+"""memuat helm hasil assemble.py (glb) menjadi jala paket, letaknya diukur dari celah mata; tekstur atlas diambil dari glb"""
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from clothsim import *
 import tempfile
 TAHAP={'paku_list':1,'salib':1,'strip_samping':1,'paku_tutup':2,'tutup':2,'paku_samping':3,'paku_lapisan':3,'paku_sabuk_depan':3,'muka_bawah':3,'muka_atas':3,'paku_sabuk_belakang':4,'belakang_bawah':4,'belakang_atas':4,'pita_kulit':5,'bantalan':5}
 def helm(glb,yc,dz=0.,bahan=lambda n:'helm',miring=5.):
@@ -10,10 +10,10 @@ def helm(glb,yc,dz=0.,bahan=lambda n:'helm',miring=5.):
     return J,H
 def atlas(glb,d,N_=1024):
     b=open(glb,'rb').read(); n=struct.unpack('<I',b[12:16])[0]; g=json.loads(b[20:20+n]); D=b[28+n:]
-    for im,nm in zip(g['images'],('helm_w.jpg','helm_r.jpg','helm_n.jpg')):
+    for im,nm in zip(g['images'],('helmet_w.jpg','helmet_r.jpg','helmet_n.jpg')):
         w=g['bufferViews'][im['bufferView']]; x=cv2.imdecode(np.frombuffer(D[w['byteOffset']:w['byteOffset']+w['byteLength']],np.uint8),1); cv2.imwrite(f'{d}/{nm}',cv2.resize(x,(N_,N_),interpolation=cv2.INTER_AREA),[1,90])
 if __name__=='__main__':
-    T=buka_glb('manekin_laki')[0]; B=trimesh.Trimesh(T['tudung_rantai'][0],T['tudung_rantai'][2],process=False)
+    T=buka_glb('mannequin_male')[0]; B=trimesh.Trimesh(T['tudung_rantai'][0],T['tudung_rantai'][2],process=False)
     L0,_=helm_lama()
     def lapor(J,nm):
         A=np.concatenate([m[0][m[2]].mean(1) for n,m in J.items() if 'muka_' in n or 'belakang' in n or 'tutup' in n and 'paku' not in n]); K=cKDTree(A); q=T['tudung_rantai'][0]; q=q[q[:,1]>-.14]; print(nm,'jarak tudung ke pelat mm',np.percentile(K.query(q)[0]*1000,[0,1,5,50]).round(1))
@@ -24,4 +24,4 @@ if __name__=='__main__':
         for n,m in J.items():
             if n.endswith(('muka_bawah','muka_atas')) or 'muka_bawah__' in n or 'muka_atas__' in n: p=m[0][(np.abs(np.abs(m[0][:,0])-.05)<.02)&(m[0][:,2]>.05)]; print('  ',n,'y',p[:,1].min().round(4),p[:,1].max().round(4))
         print('  atas',max(m[0][:,1].max() for m in J.values()).round(3))
-    lapor(L0,'lama'); lapor(helm('teutonik/helm/out3/helm_f7_salib_baja.glb',.1713)[0],'F7'); lapor(helm('hospitaller/helm/out3/helm_kerucut.glb',.1721)[0],'F10')
+    lapor(L0,'lama'); lapor(helm('teutonik/helmet/out3/helmet_f7_steel_cross.glb',.1713)[0],'F7'); lapor(helm('hospitaller/helmet/out3/helmet_conical.glb',.1721)[0],'F10')

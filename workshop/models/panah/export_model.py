@@ -1,5 +1,5 @@
 # pose, gerak, dan model.json pemanah silang
-from bantu import *; import silang
+from helpers import *; import crossbow as silang
 D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abc']; KK=muat_lapis('panah_kaku.npy'); SL=muat_lapis('silang.npy'); D.update(KK); D.update(SL)
 BB={n:c for n,c in dict(kemeja__linen='lengan',aketon__lapis='lengan',aketon__bis='lengan',tudung__wol='lengan',tudung__bis='lengan').items()}
 f='/tmp/panah_B_badan.npz'; q=np.load(f); BD=Benda.__new__(Benda); BD.g=Grid(q['lo'],q['hi'],.004); BD.d=q['d']; q=np.load('/tmp/panah_B_kepala.npz'); BH=Benda.__new__(Benda); BH.g=Grid(q['lo'],q['hi'],.003); BH.d=q['d']

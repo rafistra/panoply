@@ -1,7 +1,7 @@
 """tiap langkah: hanya benda yang sudah dipakai; kelompok potongan yang tidak tersambung (<= 4 mm) ke manekin dilaporkan"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 import scipy.sparse as sp; from scipy.sparse.csgraph import connected_components as cc
-z=json.load(open(AKAR+'/page/paket/milan/zirah.json')); M,Bb,E,j=buka_glb(AKAR+'/page/paket/milan/model.json'); U=z['urut']; ik=z['ikut']
+z=json.load(open(AKAR+'/page/armours/milan/armour.json')); M,Bb,E,j=buka_glb(AKAR+'/page/armours/milan/model.json'); U=z['urut']; ik=z['ikut']
 for t in map(float,sys.argv[1:]):
     ps=pose_pada(j['gerak'],t); R_,T_=dunia(ps); C=[]
     for n,m in M.items():

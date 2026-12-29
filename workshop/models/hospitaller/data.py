@@ -1,6 +1,6 @@
 import sys,json; src=open('/home/claude/zirah/bengkel/teutonik/data.py').read(); exec(src[:src.index("z=dict(")].replace("'teutonik_'","'hospitaller_'"))
-T_=json.load(open('/home/claude/zirah/page/paket/teutonik/zirah.json')); bh=dict(T_['bahan']); [bh.pop(k,None) for k in('wolm','timah')]
-bh['wol']=dict(bh['wol'],warna='#7c2a24'); bh['lambang']=dict(bh['lambang'],warna='#e9e2d2'); bh['baja']=dict(jenis='anyam',tekstur='baja',ubin=.11,kuat=.30,warna='#b2b5ba',logam=1,kasar=.33); bh['kayu']=dict(jenis='polos',warna='#a08159',kasar=.85); bh['tepi']=dict(jenis='polos',warna='#6b4a32',kasar=.75)
+T_=json.load(open('/home/claude/zirah/page/armours/teutonik/armour.json')); bh=dict(T_['bahan']); [bh.pop(k,None) for k in('wolm','timah')]
+bh['wol']=dict(bh['wol'],warna='#7c2a24'); bh['lambang']=dict(bh['lambang'],warna='#e9e2d2'); bh['baja']=dict(jenis='anyam',tekstur='steel',ubin=.11,kuat=.30,warna='#b2b5ba',logam=1,kasar=.33); bh['kayu']=dict(jenis='polos',warna='#a08159',kasar=.85); bh['tepi']=dict(jenis='polos',warna='#6b4a32',kasar=.75)
 z=dict(id='hospitaller',nama='Ksatria Hospitaller',tahun=1300,tempat='Siprus, sekitar 1300',
  peta=dict(w='eropa',x='Siprus, sekitar 1300, sesudah Akko jatuh. Baju luar merah dengan salib putih lurus.'),
  lambang='hospitaller santo yohanes yerusalem malta rodos siprus akko ordo salib putih baju merah helm kerucut',
@@ -77,4 +77,4 @@ z=dict(id='hospitaller',nama='Ksatria Hospitaller',tahun=1300,tempat='Siprus, se
   dict(klaim='Pelindung lutut termasuk pelat besi pertama yang dipakai di badan. Celana rantai diikat di bawah lutut.',judul='University of Wisconsin-Milwaukee, Mid Thirteenth-Century English Knight',url='https://sites.uwm.edu/carlin/?p=1028'),
   dict(klaim='Helm sugarloaf paling banyak digambar antara 1295 dan 1330. Helm Madeln kedua sudah mulai meruncing di puncaknya.',judul='Modern Chivalry, Great Helms',url='https://modernchivalry.org/greathelms'),
   dict(klaim='Di dalam helm besar ada pita kulit yang dipaku sebagai tempat bantalan, dan pelat mukanya berlubang napas.',judul='myArmoury, The Great Helm',url='https://myarmoury.com/feature_spot_ghelm.html')])
-json.dump(z,open('/home/claude/zirah/page/paket/hospitaller/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open('/home/claude/zirah/page/armours/hospitaller/armour.json','w'),ensure_ascii=False,indent=1)

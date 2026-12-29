@@ -1,5 +1,5 @@
 # ikat kepala, topeng (menpo) dengan pelindung leher, kabuto 62 pelat, bulan sabit -> kepala.npy
-from alat import *
+from toolkit import *
 from scipy.interpolate import RegularGridInterpolator as RG
 W=np.radians; g1=lambda a,s=2.,**q:N.gaussian_filter1d(a,s,mode=q.get('mode','nearest'))
 def tabel(x,y,T): f=RG((x,y),T,bounds_error=False,fill_value=None); return lambda a,b_:f(np.stack(np.broadcast_arrays(np.asarray(a,float),np.asarray(b_,float)),-1)).reshape(np.broadcast(a,b_).shape)

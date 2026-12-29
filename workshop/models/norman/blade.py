@@ -1,5 +1,5 @@
 """pedang dan sarung (ruang lokal: Y sepanjang bilah, titik nol di tengah gagang, X = mata pedang, Z = tebal). Dipakai paket panah dan norman"""
-from bantu import *
+from helpers import *
 def pedang(k,g,GP,LB,w0,runcing,palang,hulu,teb=.0026,parit=.6,lebar_parit=.30,logam='besi',gagang='kulit',xw=None):
     """GP setengah panjang gagang; LB panjang bilah; w0 setengah lebar pangkal; runcing: sisa lebar sebelum ujung; palang=(setengah panjang, tinggi, tebal); hulu=fungsi(k,yp)"""
     YB=GP+.010; f=lambda t:w0*(1-(1-runcing)*t)*np.where(t>.86,np.sqrt(np.clip((1-t)/.14,0,1))*.7+.3*np.clip((1-t)/.14,0,1),1)

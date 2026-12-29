@@ -1,5 +1,5 @@
 """sarung tangan kulit dengan manset besi lebar, punggung tangan, dan sisik jari terpisah"""
-from alat import *
+from toolkit import *
 H0=P['hand']; fdr=u_(P['hand']-P['elbow']); bk=-telap; mir3=np.array([-1,1,1.])
 hw=BW[:,[i for i,n in enumerate(nama) if n.endswith('_ki') and n[:4] in('tang','jari','hast')]].sum(1); hv=v[b][hw[b]>.5]; lo_,hi_=hv.min(0)-.03,hv.max(0)+.03
 FG='/home/claude/zirah/bengkel/kirasir/tmp/glove.npz'

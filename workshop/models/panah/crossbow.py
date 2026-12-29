@@ -1,5 +1,5 @@
 """busur silang, sekitar 1300: ruang lokal Y = arah anak panah (kacang pelepas di y=0), Z = atas, X = kanan pemakai"""
-from bantu import *
+from helpers import *
 YD,YB_=.262,-.500                       # ujung depan dan pantat gagang
 ZA=.0225                                # tinggi bidang atas gagang
 def penampang(y): return np.interp(y,[YB_,YB_+.03,-.30,-.09,-.045,.045,.09,YD-.05,YD],[.0150,.0172,.0184,.0200,.0232,.0232,.0200,.0185,.0182]),np.interp(y,[YB_,YB_+.03,-.30,-.09,-.045,.045,.09,YD-.05,YD],[.0135,.0150,.0160,.0200,.0265,.0265,.0225,.0205,.0205])

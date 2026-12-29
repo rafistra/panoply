@@ -1,5 +1,5 @@
 import sys
-src=open('helm.py').read(); a=src.index('def lerp3'); b=src.index('hy=lambda')
+src=open('helmet.py').read(); a=src.index('def lerp3'); b=src.index('hy=lambda')
 head=src[:src.index("V=sys.argv[1]")]; exec(head)
 from shapely.affinity import rotate
 F=int(sys.argv[1]); A=False; TK=.0014

@@ -1,5 +1,5 @@
-# lihat cepat: python3 intip.py  -> paket mongol sementara dari jala yang sudah ada
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel','/home/claude/zirah/bengkel/mongol']; from bengkel import *; from bahan import BAHAN
+# lihat cepat: python3 peek.py  -> paket mongol sementara dari jala yang sudah ada
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel','/home/claude/zirah/bengkel/mongol']; from modelkit import *; from materials import BAHAN
 D_='/home/claude/zirah/bengkel/mongol/'; K=np.load(D_+'kain.npy',allow_pickle=True).item(); U=['celana','baju','gutul','deel','selempang']
 Z,X_=np.load(D_+'kaku_a.npy',allow_pickle=True); K.update(Z); U+=['zirah','bahu_ki','bahu_ka','sabuk','helm']
 import os
@@ -12,4 +12,4 @@ if os.path.exists(D_+'tirai.npy'): K.update(np.load(D_+'tirai.npy',allow_pickle=
 HT={n.split('__')[0]:(1,[0,.1,0],0,1) for n in K if n.startswith('kabuto')}
 ekspor('mongol',K,{'baju':'lengan','deel':'lengan','bahu_ki':'lengan_ki','bahu_ka':'lengan_ka'},HT,[],BD)
 L=dict(nama='x',petak=0,teks='x',kenapa='x',tombol='x',keyakinan='terbukti')
-json.dump(dict(id='mongol',nama='M',tahun=1300,tempat='x',peta=dict(w='mongol',x='x'),pembuka='x',urut=U,datang={u:[0,0,.2,1] for u in U},sembunyi={'baju':[3.05,99],'selempang':[6,99]},ruang=[[0,.45,.2]],langkah=[L]*len(U),bongkar=[],bagian=[],sumber=[],inventaris=[],bahan=BAHAN),open('/home/claude/zirah/page/paket/mongol/zirah.json','w'))
+json.dump(dict(id='mongol',nama='M',tahun=1300,tempat='x',peta=dict(w='mongol',x='x'),pembuka='x',urut=U,datang={u:[0,0,.2,1] for u in U},sembunyi={'baju':[3.05,99],'selempang':[6,99]},ruang=[[0,.45,.2]],langkah=[L]*len(U),bongkar=[],bagian=[],sumber=[],inventaris=[],bahan=BAHAN),open('/home/claude/zirah/page/armours/mongol/armour.json','w'))

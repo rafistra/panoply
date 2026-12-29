@@ -1,7 +1,7 @@
-"""lengan kiri menjaga perisai: dikerjakan di atas klip yang sudah berulang (pilih.pkl)"""
-import pickle,json,sys; from lembar import *; from gambar import PP,NP0; sys.path.insert(0,'/home/claude/zirah/rakit'); from dasar import baca
+"""lengan kiri menjaga perisai: dikerjakan di atas klip yang sudah berulang (selection.pkl)"""
+import pickle,json,sys; from sheet import *; from drawing import PP,NP0; sys.path.insert(0,'/home/claude/zirah/rakit'); from base import baca
 from scipy.interpolate import griddata
-BD=json.load(open('/home/claude/zirah/rakit/hasil/badan.json')); LG={k:Ro.from_quat(v).as_matrix() for k,v in BD['lg']['perisai'].items()}; LT=BD['lt']['templar.perisai']
+BD=json.load(open('/home/claude/zirah/rakit/results/body.json')); LG={k:Ro.from_quat(v).as_matrix() for k,v in BD['lg']['perisai'].items()}; LT=BD['lt']['templar.perisai']
 PRM=[(m['nama'],m['A']['position'].astype(float),np.asarray(m['I']).reshape(-1,3)) for m in baca('templar')['L'] if m['lap']=='perisai']
 # letak perisai terhadap tulang lengan bawah, dari pose genggaman
 D_=np.eye(3); X_=PS[IX['lengan_ki']].copy(); pr=None
@@ -16,7 +16,7 @@ def bidangP(l,F):       # nilai permukaan di titik l; nan di luar garis tepi
     i=np.round((l[...,0]-gx[0])/(gx[1]-gx[0])).astype(int); j=np.round((l[...,1]-gy[0])/(gy[1]-gy[0])).astype(int); ok=(i>=0)&(i<61)&(j>=0)&(j<74); return np.where(ok,F[np.clip(i,0,60),np.clip(j,0,73)],np.nan)
 LK=[i for i,n in enumerate(NM) if n.endswith('_ki') and n.startswith(('lengan','siku','hasta','tangan','jari')) and not n.startswith('jarik')]
 RK=[i for i,n in enumerate(NM) if n.endswith('_ka') and n.startswith(('lengan','siku','hasta','tangan','jari')) and not n.startswith('jarik')]
-from gambar import WI,WW,TT,II,LAPS
+from drawing import WI,WW,TT,II,LAPS
 wL=(WW*np.isin(WI,LK)).sum(1); wR=(WW*np.isin(WI,RK)).sum(1); pakai=np.zeros(len(PP),bool); pakai[np.unique(TT)]=1
 lapv=np.zeros(len(PP),int); lapv[TT.ravel()]=np.repeat(II,3); SR=lapv==(LAPS.index('sarung') if 'sarung' in LAPS else -1); PD=np.arange(len(PP))>=NP0
 badan=np.flatnonzero(pakai&(wL<.05)&(wR<.4)&~PD)[::9]; kanan=np.flatnonzero(pakai&(wR>=.4)&~PD)[::7]; pdg=np.flatnonzero(PD)[::9]
@@ -64,7 +64,7 @@ def lokal(D):
     for f in range(1,len(q)): q[f]=np.where((q[f]*q[f-1]).sum(-1,keepdims=True)<0,-q[f],q[f])
     return q
 if __name__=='__main__':
-    K=pickle.load(open('pilih.pkl','rb')); O=[pasang(K[0]),pasang(K[1]),pasang(K[2],ikut=.45,dy=-.08,lam=.8,tarik=3.,sg=2.2)]; pickle.dump(O,open('pilih_p.pkl','wb')); import base64,buat; buat.simpan(K); J=json.load(open('hasil/gerak.json'))
+    K=pickle.load(open('selection.pkl','rb')); O=[pasang(K[0]),pasang(K[1]),pasang(K[2],ikut=.45,dy=-.08,lam=.8,tarik=3.,sg=2.2)]; pickle.dump(O,open('selection_p.pkl','wb')); import base64,create as buat; buat.simpan(K); J=json.load(open('results/clips.json'))
     for j,o in zip(J,O):      # hanya lengan kiri yang berbeda, jadi hanya itu yang disimpan
         q=o['q']; gr=[b for b in LK if np.abs(q[:,b]-q[:1,b]).max()>1e-4]; j['p']=dict(t={str(b):[round(float(x),4) for x in q[0,b]] for b in LK if b not in gr},g=gr,q=base64.b64encode(np.round(q[:,gr]*32767).astype('<i2').tobytes()).decode())
-    json.dump(J,open('hasil/gerak.json','w'),separators=(',',':'))
+    json.dump(J,open('results/clips.json','w'),separators=(',',':'))

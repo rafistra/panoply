@@ -1,13 +1,13 @@
 import sys,re,os,subprocess
 import laptop
-try:import hp
+try:import mobile as hp
 except ModuleNotFoundError:pass
-import contoh,tokoh,budaya2
-from alat import LAYAR,PAKAI,R
+import sample as contoh,figures as tokoh,cultures2 as budaya2
+from toolkit import LAYAR,PAKAI,R
 IDF=R+'id.txt';ID=dict(l.split() for l in open(IDF).read().strip().split('\n')) if os.path.exists(IDF) else {}
 F='family=Grenze+Gotisch:wght@400;500;600&family=Grenze:ital,wght@0,400;0,500;0,600;1,400'
 css=''.join(f'@import url(f/node_modules/@fontsource/{q}.css);' for q in ['grenze/400','grenze/500','grenze/600','grenze/400-italic','grenze-gotisch/400','grenze-gotisch/500','grenze-gotisch/600'])
-ST='body{margin:0}\na{color:#2b2018;text-decoration:none}a:hover{color:#8f2718}\n.kertas{background-image:url(@@kertas);background-size:1280px 800px}'
+ST='body{margin:0}\na{color:#2b2018;text-decoration:none}a:hover{color:#8f2718}\n.kertas{background-image:url(@@paper);background-size:1280px 800px}'
 pakai=set()
 for n,(ju,w,h,isi) in LAYAR.items():
     pakai|=set(re.findall(r'@@(\w+)',isi));s=lambda t:re.sub(r'@@(\w+)',lambda m:'/_blob/'+ID.get(m[1],m[1]),t)

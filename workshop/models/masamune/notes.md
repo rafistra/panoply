@@ -22,4 +22,4 @@ Baju dalam, pembebat betis, tabi, sandal, ikat kepala, katana, wakizashi, selemp
 Alasan bulan sabit tidak simetris; seluruh pasukan berzirah hitam seragam. Museum hanya menulis bahwa penerus dan pengikut memakai tipe ini. Penutup mata: Japaaan menulis tidak ada catatan, gambaran dari film 1942.
 
 ## Urutan membangun ulang
-kain.py, kote.py, badan.py, bahu.py, senjata.py (memakai letak_w.json dari cari_w.py), kepala.py, tekstur.py, ekspor.py, data.py. Pemeriksaan: cek.py (mengambang), tembus.py (lengan/bilah masuk badan).
+cloth.py, kote.py, body.py, shoulders.py, weapons.py (memakai placement_w.json dari search_w.py), head.py, textures.py, export_model.py, data.py. Pemeriksaan: check.py (mengambang), clipping.py (lengan/bilah masuk badan).

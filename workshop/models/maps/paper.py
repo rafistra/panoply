@@ -16,7 +16,7 @@ def serat(h,w,n,sd):
 # lembar dasar untuk panel dan label
 h,w=800,1280;n=derau(h,w,260,1);m=derau(h,w,26,2);g=np.random.default_rng(3).normal(0,1,(h,w));g=cv2.GaussianBlur(g.astype(np.float32),(0,0),.7);s=serat(h,w,2600,4);B=np.array([233,217,176],np.float32)
 I=B*(1-.075*hl(.45,1,n)[...,None])*(1-.035*hl(.5,1,m)[...,None])*(1+.012*g[...,None]);I=I*(1-.07*s[...,None]*np.array([.8,1,1.3]));I=I*(1-.05*hl(.8,1,derau(h,w,90,5))[...,None]*np.array([.4,.9,1.6]))
-Image.fromarray(np.clip(I,0,255).astype(np.uint8)).save('u/kertas.webp',quality=80,method=6)
+Image.fromarray(np.clip(I,0,255).astype(np.uint8)).save('u/paper.webp',quality=80,method=6)
 def lusuh(nm,w,h,k,lx,ly,sd,kuat=1.):
     W,H=int(w*k),int(h*k);q=np.random.default_rng(sd);X,Y=np.meshgrid(np.arange(W)/k,np.arange(H)/k);n1=derau(H,W,330*k,sd+1);n2=derau(H,W,60*k,sd+2);n3=derau(H,W,9*k,sd+3);sr=serat(H,W,int(W*H/520),sd+4)
     D=np.zeros((H,W),np.float32)
@@ -45,7 +45,7 @@ def lusuh(nm,w,h,k,lx,ly,sd,kuat=1.):
     D=np.clip(D*kuat,0,.8);L=np.clip(L*kuat,0,.75);cD=np.array([84,54,26],np.float32);cL=np.array([250,240,212],np.float32)
     A=1-(1-D)*(1-L);C=(cL*L[...,None]+cD*(D*(1-L))[...,None])/np.maximum(A,1e-3)[...,None]
     Image.fromarray(np.dstack([C,A*255]).clip(0,255).astype(np.uint8),'RGBA').save(f'u/{nm}.webp',quality=72,alpha_quality=82,method=6)
-lusuh('lusuh_peta',1280,800,1.25,[342,684,1026],[400],11,.9)
-lusuh('lusuh_buku',1280,800,1.25,[],[],23,.85)
-lusuh('lusuh_peta_hp',390,844,2,[],[281,562],31,.9)
-lusuh('lusuh_buku_hp',390,844,2,[],[],47,.8)
+lusuh('worn_map',1280,800,1.25,[342,684,1026],[400],11,.9)
+lusuh('worn_book',1280,800,1.25,[],[],23,.85)
+lusuh('worn_map_mobile',390,844,2,[],[281,562],31,.9)
+lusuh('worn_book_mobile',390,844,2,[],[],47,.8)

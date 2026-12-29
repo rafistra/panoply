@@ -1,7 +1,7 @@
 # bagian kaku ō-yoroi: pelat bersisik, kulit bermotif, tepi emas, helm, tachi, ebira, busur -> sam_zirah.npy
 import numpy as np, trimesh
 from scipy import ndimage as N
-from senjata import kisi,nor,gab as gab3
+from weapons import kisi,nor,gab as gab3
 M=np.load('sam_medan.npz'); hit,lo,h=M['hit'],M['lo'],float(M['h'])
 NK=.030
 at=lambda p:N.map_coordinates(hit,((np.asarray(p)+[0,NK,0]-lo)/h).reshape(-1,3).T,order=1,mode='constant',cval=.2).reshape(np.asarray(p).shape[:-1])

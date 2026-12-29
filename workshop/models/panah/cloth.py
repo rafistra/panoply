@@ -1,5 +1,5 @@
-# lapisan lunak pemanah silang.  python3 kain.py a|b|c  -> kain_a.npy (hose, sepatu, kemeja), kain_b.npy (aketon), kain_c.npy (kepala)
-from bantu import *
+# lapisan lunak pemanah silang.  python3 cloth.py a|b|c  -> kain_a.npy (hose, sepatu, kemeja), kain_b.npy (aketon), kain_c.npy (kepala)
+from helpers import *
 T0=time.time(); AR=sys.argv[1]
 with antre():
     if AR in'ab':

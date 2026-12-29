@@ -1,6 +1,6 @@
 # lapisan lunak Mongol: baju sutra, celana, gutul, deel, selempang -> kain.npy, medan.npz
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
-import bengkel as bk, gc
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
+import modelkit as bk, gc
 D_='/home/claude/zirah/bengkel/mongol/'
 def ringan():   # buang larik besar yang tidak dipakai lagi
     for ns in(vars(bk),globals()):

@@ -1,6 +1,6 @@
-"""python3 buat.py : membuat semua klip ke hasil/gerak.json"""
-from pindah import *; import base64,os
-LG=json.load(open('/home/claude/zirah/rakit/hasil/badan.json'))['lg']; J_=lambda ki,ka:{'ki':LG[ki],'ka':LG[ka]}
+"""python3 create.py : membuat semua klip ke results/clips.json"""
+from transfer import *; import base64,os
+LG=json.load(open('/home/claude/zirah/rakit/results/body.json'))['lg']; J_=lambda ki,ka:{'ki':LG[ki],'ka':LG[ka]}
 P=lambda lap,n:[(l,N_,p,W) for l,N_,p,W,_ in SIM if l in lap]
 def titik(lap,sel=None,lk=6):
     A=[];B=[]
@@ -92,7 +92,7 @@ def simpan(K):
     o=[]
     for k in K:
         q=k['q']; tetap=[j for j in range(NB) if np.abs(q[:,j]-q[:1,j]).max()<1e-4]; gr=[j for j in range(NB) if j not in tetap]; o.append(dict(n=k['n'],f=len(q),t={str(j):[round(float(x),4) for x in q[0,j]] for j in tetap if abs(q[0,j,3])<.99999},g=gr,q=base64.b64encode(np.round(q[:,gr]*32767).astype('<i2').tobytes()).decode(),r=base64.b64encode(np.round(k['r']*10000).astype('<i2').tobytes()).decode()))
-    json.dump(o,open('hasil/gerak.json','w'),separators=(',',':')); print(os.path.getsize('hasil/gerak.json')//1000,'KB')
+    json.dump(o,open('results/clips.json','w'),separators=(',',':')); print(os.path.getsize('results/clips.json')//1000,'KB')
 if __name__=='__main__':
     kos=J_('kosongki','kosongka'); ped=J_('kosongki','pedang')
     import sys
@@ -108,5 +108,5 @@ if __name__=='__main__':
                 e=sum((1-np.abs((Q[a+c]*Q[b+c]).sum(-1))).sum() for c in(0,m//2,m-1))+np.abs(r[a]-r[b]).sum()*1.5
                 if e<best[0]: best=(e,a,b)
         e,a,b=best; q2,r2=ulangi(q[a:b+m],r[a:b+m],m); print(nm,'dari',asal,a,b,'beda',round(float(e),3),'bingkai',len(q2)); return dict(n=nm,q=q2,r=r2)
-    if 'lup' in sys.argv: J=[lup('berdiri','lihat',150,178,2) if 0 else {**lama['lihat'],'n':'berdiri'},lup('berjalan','jalan',28,45,9),lup('menebas','pedang3',50,75,9,22,110)]; pickle.dump(J,open('pilih.pkl','wb')); simpan(J)
+    if 'lup' in sys.argv: J=[lup('berdiri','lihat',150,178,2) if 0 else {**lama['lihat'],'n':'berdiri'},lup('berjalan','jalan',28,45,9),lup('menebas','pedang3',50,75,9,22,110)]; pickle.dump(J,open('selection.pkl','wb')); simpan(J)
     K=list(lama.values()); pickle.dump(K,open('klip.pkl','wb'))

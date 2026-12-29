@@ -1,5 +1,5 @@
-# pakaian biara: jubah wol gelap sampai mata kaki, topi wol.  python3 kain.py
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel/norman']; from bantu import *
+# pakaian biara: jubah wol gelap sampai mata kaki, topi wol.  python3 cloth.py
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel/norman']; from helpers import *
 F='/tmp/norman_%s.npy'; mu=lambda n:np.load(F%n,mmap_mode='r')
 with antre():
     m=medan(); g=m.g; X,Y,Z=m.X,m.Y,m.Z; dT,dA,eA,d0,no,ang=m.dT,m.dA,m.eA,m.d0,m.no,m.ang; dekat=np.asarray(eA)<.11; celah=lambda w:w*ss((-.335-Y)/.08)-eA; kr=lambda a:Y-(a-.16*np.clip(Z,-.06,.10))

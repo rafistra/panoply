@@ -1,5 +1,5 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
-import bengkel as _b
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
+import modelkit as _b
 SINI='/home/claude/zirah/bengkel/masamune/'
 class _M: pass
 def medan(d0=False):

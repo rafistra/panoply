@@ -1,8 +1,8 @@
-# bagian kaku Mamluk -> mam_zirah.npy (alat bantu dipinjam dari sam_zirah.py)
-_s=open('sam_zirah.py').read(); _a=_s[:_s.index("KN=np.load('sam_kain.npy'")].replace('sam_medan.npz','mam_medan.npz'); exec(_a)
+# bagian kaku Mamluk -> mam_zirah.npy (alat bantu dipinjam dari sam_armour.py)
+_s=open('sam_armour.py').read(); _a=_s[:_s.index("KN=np.load('sam_kain.npy'")].replace('sam_medan.npz','mam_medan.npz'); exec(_a)
 _i=_s.index("from scipy.interpolate import CubicSpline as Cs\ndef grad"); exec(_s[_i:_s.index("# ================= badan zirah")])
 _i=_s.index("def panah("); exec(_s[_i:_s.index("for i in range(15): a=(i%8")])
-import senjata as Sj
+import weapons as Sj
 W=np.radians; lace=lambda k,n:np.ones(3); g1=lambda a,s=3,m='nearest':N.gaussian_filter1d(a,s,mode=m)
 _t=tambah
 def tambah(nm,m): _t(nm.replace('__sane','__jawshan'),m)   # baris() memakai nama bahan samurai

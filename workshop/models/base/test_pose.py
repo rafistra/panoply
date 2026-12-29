@@ -1,5 +1,5 @@
 from pose import *
-from lihat2 import render
+from view2 import render
 import cv2
 K_={'manekin':(190,200,210),'braies':(215,228,236),'celana_rantai':(95,95,100),'ikat_lutut':(40,70,120),'gambeson':(120,165,205),'baju_rantai':(110,108,108),'sarung_tangan':(120,118,118),'telapak':(60,100,160),'tudung_rantai':(95,95,100),'jubah':(225,232,236),'sabuk':(35,60,110),'sabuk_pedang':(50,90,170)}
 pd,sr,ps=Sj.pedang(),Sj.sarung(),Sj.perisai()

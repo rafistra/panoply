@@ -1,5 +1,5 @@
 # pelindung leher helm: lamelar menggantung dari tepi helm, jatuh di bahu -> tirai.npy
-from alatku import *
+from my_tools import *
 A,X_=np.load(D_+'kaku_a.npy',allow_pickle=True); K=np.load(D_+'kain.npy',allow_pickle=True).item(); k=Kaku(); rng=np.random.default_rng(8)
 with antre(): B=Benda([K['deel__sutra_biru'],K['deel__sutra_panel'],K['deel__brokat'],MANEKIN['manekin']]+[A[n] for n in A if n.startswith(('zirah__sabuk','zirah__bis','zirah__perunggu','zirah__lamelar')) or n.startswith('bahu_') and n.endswith(('kulit','perunggu'))],h=.004,lo=(-.32,-.48,-.27),hi=(.32,.10,.27))
 AX,AZ,YR=.0945,.1095,.030; tm=W(47); TT=np.linspace(tm,2*np.pi-tm,97); NV=60; PJ=.245; ds=PJ/(NV-1); G=np.zeros((97,NV,3))
@@ -18,7 +18,7 @@ for _ in range(10):
 print('jarak terkecil ke bahu mm',(B.at(G)[:,12:].min()*1000).round(1),'tepi bawah samping',G[24,-1].round(3),'belakang',G[48,-1].round(3),'depan',G[0,-1].round(3))
 ui,vi=np.arange(97.),np.arange(float(NV)); sp=[Rb(ui,vi,G[...,c],kx=3,ky=3,s=0) for c in range(3)]; S=lambda a,b:np.stack([q.ev(*np.broadcast_arrays(np.clip(a,0,96),np.clip(b,0,NV-1.))) for q in sp],-1)
 def nrm(a,b): da=np.stack([q.ev(*np.broadcast_arrays(np.clip(a,0,96),np.clip(b,0,NV-1.)),dx=1) for q in sp],-1); db=np.stack([q.ev(*np.broadcast_arrays(np.clip(a,0,96),np.clip(b,0,NV-1.)),dy=1) for q in sp],-1); n=np.cross(da,db); Q=S(a,b); s=np.sign((n*(Q*[1,0,1]+[0,.12,0])).sum(-1)); return u_(n*np.where(s==0,1,s)[...,None])
-import alatku as al
+import my_tools as al
 nr=5; LEB=.0190; jm=0; v0=5.; dv=(NV-1-v0-1)/nr
 for r in range(nr):
     vt=v0+r*dv; vb=vt+dv; te=np.linspace(0,96,400); q=S(te,np.full(400,(vt+vb)/2)); s=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(q,axis=0),axis=1))]); n=int(round(s[-1]/LEB)); w=s[-1]/n; c=(np.arange(n)+.5)*w

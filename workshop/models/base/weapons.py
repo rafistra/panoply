@@ -80,7 +80,7 @@ def perisai():
         sp=trimesh.creation.icosphere(subdivisions=2,radius=.0055)
         for z,sg in((lengP(x)+.0002,1),(lengP(x)-.0165,-1)): q_=np.array(sp.vertices)*[1,1,.45]; pk.append((q_+[x,y,z],np.array(sp.vertex_normals),np.array(sp.faces)))
     return muka,uv,bel,tepi,gab(L_),gab(pk)
-def lukis(f='page/tekstur/perisai.jpg'):   # lambang rekaan: biru dengan chevron emas
+def lukis(f='page/textures/shield.jpg'):   # lambang rekaan: biru dengan chevron emas
     W,H=900,1117; rng=np.random.default_rng(2); im=np.zeros((H,W,3),np.uint8); im[:]=(112,54,30); em=(70,170,222)
     p=np.array([[-20,820],[450,400],[920,820],[920,600],[450,180],[-20,600]],np.int32); cv2.fillPoly(im,[p],em,cv2.LINE_AA); cv2.polylines(im,[p],True,(28,24,22),7,cv2.LINE_AA)
     def d(s,a=1): x=cv2.GaussianBlur(rng.standard_normal((H,W)).astype(np.float32),(0,0),s); return x/x.std()*a

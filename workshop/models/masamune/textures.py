@@ -1,5 +1,5 @@
 import numpy as np,cv2
-D='/home/claude/zirah/page/paket/masamune/'; rng=np.random.default_rng(5); W,H=256,256; y,x=np.mgrid[0:H,0:W].astype(np.float32); u,v=x/W,y/H
+D='/home/claude/zirah/page/armours/masamune/'; rng=np.random.default_rng(5); W,H=256,256; y,x=np.mgrid[0:H,0:W].astype(np.float32); u,v=x/W,y/H
 def der(s): n=np.tile(rng.standard_normal((H,W)).astype(np.float32),(3,3)); n=cv2.GaussianBlur(n,(0,0),s)[H:2*H,W:2*W]; return n/n.std()
 # satu ubin = satu lajur ikada: empat bilah tegak bersusun, jahitan silang di dua tempat, tepi lajur dari kain
 q=(u*4)%1; bil=np.sqrt(np.clip(1-(2*q-1)**2*1.05,0,1)); tepi=(v>.93)|(v<.02); Hh=bil*3.2; col=np.full((H,W,3),(18,15,14),np.float32); col[bil<.12]=(7,6,6); r=np.full((H,W),.22,np.float32); r[bil<.12]=.8

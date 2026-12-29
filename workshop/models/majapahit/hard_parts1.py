@@ -1,6 +1,6 @@
 # zirah dada berlempeng, perhiasan, jamang, keris, tombak, perisai -> /tmp/maja_k1.npy
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
-from bentuk import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
+from shapes import *
 k=Kaku(); JK=Jaket(); C0=np.array([0,0,-.03]); sm=lambda a,s=2,m='nearest':N.gaussian_filter1d(np.asarray(a,float),s,axis=0,mode=m)
 # ================= zirah dada =================
 def titik(th,y): d=np.stack([np.sin(th),0*th,np.cos(th)],-1); return JK.tembak(np.stack([0*th,np.asarray(y)+0*th,0*th],-1)+C0+d*.16,d,0.,.10,-.15,160)

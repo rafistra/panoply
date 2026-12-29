@@ -1,8 +1,8 @@
-# lapisan kain Teutonik: jubah luar dan mantel ordo.  python3 kain.py [medan] [jubah] [mantel]
-import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from kainsim import *; from kainsim import _amb
+# lapisan kain Teutonik: jubah luar dan mantel ordo.  python3 cloth.py [medan] [jubah] [mantel]
+import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from clothsim import *; from clothsim import _amb
 D_='/home/claude/zirah/bengkel/teutonik/'; tmp='/tmp/tkh/'; ar=sys.argv[1:]; os.makedirs(tmp,exist_ok=True)
-from helmku import helm
-HELM=[m for n,m in helm(D_+'helm/out3/helm_f7_salib_baja.glb',.1673,miring=6.5)[0].items() if re.search('muka_|belakang_|kabuto_tutup',n) and 'paku' not in n]
+from my_helmet import helm
+HELM=[m for n,m in helm(D_+'helmet/out3/helmet_f7_steel_cross.glb',.1673,miring=6.5)[0].items() if re.search('muka_|belakang_|kabuto_tutup',n) and 'paku' not in n]
 def salib(cx,cy,t,l,w,naik=.5,ujung=1.25):   # salib berlengan lurus, ujung sedikit melebar; naik: letak palang dari atas
     w/=2; a,b=t*naik,t*(1-naik); u=w*ujung; return np.array([(-u,-a),(u,-a),(w,-w),(l/2,-u),(l/2,u),(w,w),(u,b),(-u,b),(-w,w),(-l/2,u),(-l/2,-u),(-w,-w)])+[cx,cy]
 if 'medan' in ar:
@@ -21,7 +21,7 @@ if 'mantel' in ar:
     if 'medanm' in ar or not os.path.exists(tmp+'Dm.npz'):
         with antre(): Dm=penghalang_mantel((X,nor(X,F),F),tambah=HELM)
         np.savez(tmp+'Dm.npz',d=Dm.d,lo=Dm.g.lo,h=Dm.g.h)
-    Dz=np.load(tmp+'Dm.npz'); d,lo,h=Dz['d'],Dz['lo'],float(Dz['h']); cp_=json.load(open(D_+'salib_mantel.json')) if os.path.exists(D_+'salib_mantel.json') else None
+    Dz=np.load(tmp+'Dm.npz'); d,lo,h=Dz['d'],Dz['lo'],float(Dz['h']); cp_=json.load(open(D_+'mantle_cross.json')) if os.path.exists(D_+'mantle_cross.json') else None
     LM=(); 
     if cp_: c,th=cp_['pusat'],cp_['putar']; q=salib(0,0,.142,.112,.026,.44); R=np.array([[np.cos(th),-np.sin(th)],[np.sin(th),np.cos(th)]]); LM=(q@R.T+c,)
     U,F,X,pj,al,r=mantel(.0145,buka=136,r0=.212,lambang=LM); print(len(U),len(F)); K=Kain(X,F,panjang=pj,lentur=3e-7,gap=.0055)
@@ -43,4 +43,4 @@ if 'mantel' in ar:
 
     # letak salib: titik kain yang jatuh di bahu kiri depan, tegak menurut arah jatuh kain
     t=np.array([.232,-.330,.015]); ji=(np.radians(68)*(1-np.abs(al)))*r; i=np.argmin(np.linalg.norm(K.X-t,axis=1)+9*((ji<.092)|(r<.212+.095))); j=np.argsort(np.linalg.norm(U-U[i],axis=1))[:60]; A=np.c_[U[j]-U[i],np.ones(60)]; Jc=np.linalg.lstsq(A,K.X[j]-K.X[i],rcond=None)[0][:2]; g_=Jc[:,1]; print('titik salib',K.X[i].round(3),'pola',U[i].round(3),'arah atas',g_.round(2))
-    if 'cari' in ar: json.dump(dict(pusat=U[i].tolist(),putar=float(np.arctan2(g_[1],g_[0])+np.pi/2)),open(D_+'salib_mantel.json','w'))
+    if 'cari' in ar: json.dump(dict(pusat=U[i].tolist(),putar=float(np.arctan2(g_[1],g_[0])+np.pi/2)),open(D_+'mantle_cross.json','w'))

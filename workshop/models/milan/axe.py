@@ -1,5 +1,5 @@
 """kapak perang (azza / pollaxe): ruang lokal, y=0 titik genggam, Z = ke arah mata kapak"""
-from alat import *
+from toolkit import *
 k=Kaku(); BAWAH,ATAS=-1.1145,.640   # gagang dari dekat lantai sampai pangkal kepala
 b_='kapak__baja'; ro=.0148
 y=np.linspace(BAWAH+.03,ATAS,40); k.loft('kapak__kayu',y,0*y,ro+0*y,ro*1.12+0*y,8,2.6)

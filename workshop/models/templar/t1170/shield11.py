@@ -1,6 +1,6 @@
 """perisai panjang peralihan (c.1170): tepi atas hampir datar dengan sudut bulat, ekor meruncing"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); import perisai as Ps
-from umum import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); import shield as Ps
+from common import *
 Ps.W_,Ps.H_,Ps.YT,Ps.RC=.54,1.02,.255,.46
 def leb(y): y=np.asarray(y,float); s=np.clip(-y/(Ps.H_-Ps.YT),0,1); return np.where(y>=0,Ps.W_/2*np.clip(1-np.abs(y/Ps.YT)**7,0,1)**.42,Ps.W_/2*(1-s)**.70*(1+.52*s))
 Ps.leb=leb

@@ -1,5 +1,5 @@
 """pelat lengan: tabung atas, siku dengan sayap berbentuk hati, bilah lipatan siku, tabung bawah berengsel. Kiri dan kanan sama"""
-from alat import *
+from toolkit import *
 S0,E0,H0=J['shoulder'],J['elbow'],J['hand']; La,Lb=np.linalg.norm(E0-S0),np.linalg.norm(H0-E0); f1,f2=u_(E0-S0),u_(H0-E0)
 Pg=np.array([S0-f1*.05,S0,S0+f1*La*.55,S0+f1*(La-.045),E0,E0+f2*.045,E0+f2*Lb*.5,H0,H0+f2*.05]); Tg=np.array([-.05,0,La*.55,La-.045,La,La+.045,La+Lb*.5,La+Lb,La+Lb+.05]); C,Tn,_=garis(Pg,Tg)
 def O(v_): t=Tn(v_); x=np.array([1.,0,0]); return u_(x-t*(t@x)[...,None])

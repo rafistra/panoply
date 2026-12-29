@@ -1,5 +1,5 @@
-"""Cat perisai Templar yang sudah dipakai: bekas tebasan, cat terkelupas di tepi, retak halus, lumpur di ujung bawah. Sumber bersih ada di bengkel/usang/asli/."""
-import numpy as np,cv2,json,base64,os,sys;sys.path.insert(0,'/home/claude/zirah/bengkel');import pustaka
+"""Cat perisai Templar yang sudah dipakai: bekas tebasan, cat terkelupas di tepi, retak halus, lumpur di ujung bawah. Sumber bersih ada di bengkel/weathering/asli/."""
+import numpy as np,cv2,json,base64,os,sys;sys.path.insert(0,'/home/claude/zirah/bengkel');import parts_library as pustaka
 os.chdir('/home/claude/zirah')
 def jala(f,nama):
     j=json.load(open(f));b=base64.b64decode(j['glb']) if 'glb' in j else pustaka.rakit(j);n=int.from_bytes(b[12:16],'little');J=json.loads(b[20:20+n]);B=b[28+n:]
@@ -15,7 +15,7 @@ def derau(h,w,sel,s):
     return (np.argsort(np.argsort(o.ravel()))/(o.size-1)).reshape(h,w).astype(np.float32)
 hl=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 def usang(id,f,nama,keluar,s,tebas):
-    P,uv,T=jala(f,nama);I=cv2.imread(f'bengkel/usang/asli/{id}.jpg');h0,w0=I.shape[:2];k=1024/max(h0,w0) if max(h0,w0)<1000 else 1;I=cv2.resize(I,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);h,w=I.shape[:2];I=(I.astype(np.float32)/255)
+    P,uv,T=jala(f,nama);I=cv2.imread(f'bengkel/weathering/asli/{id}.jpg');h0,w0=I.shape[:2];k=1024/max(h0,w0) if max(h0,w0)<1000 else 1;I=cv2.resize(I,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);h,w=I.shape[:2];I=(I.astype(np.float32)/255)
     A=np.c_[uv,np.ones(len(uv))];C=np.linalg.lstsq(A,P[:,:2],rcond=None)[0];sis=np.abs(A@C-P[:,:2]).max();mpx=abs(C[1,1])/h
     M=np.zeros((h,w),np.uint8);[cv2.fillConvexPoly(M,np.round(uv[t]*[w,h]*16).astype(np.int32),255,cv2.LINE_8,4) for t in T];M=cv2.morphologyEx(M,cv2.MORPH_CLOSE,np.ones((3,3)));mm=cv2.copyMakeBorder(M,1,1,1,1,cv2.BORDER_CONSTANT);d=cv2.distanceTransform(mm,cv2.DIST_L2,5)[1:-1,1:-1]*mpx
     gx,gy=np.meshgrid((np.arange(w)+.5)/w,(np.arange(h)+.5)/h);Y=(gx*C[0,1]+gy*C[1,1]+C[2,1]);y0=P[:,1].min();q=np.random.default_rng(s);print(id,(h,w),'sisa uv',round(sis,4),'tepi maks',round(d.max(),3))
@@ -46,5 +46,5 @@ def usang(id,f,nama,keluar,s,tebas):
     I*=1-.30*np.exp(-d/.012)[...,None]
     cv2.imwrite(keluar,(np.clip(I,0,1)*255).astype(np.uint8),[1,88]);return I,M
 if __name__=='__main__':
-    L=[usang('templar','page/data/manekin_laki.json','perisai_muka','page/tekstur/perisai_templar.jpg',21,13),usang('templar1170','page/paket/templar1170/model.json','perisai__muka','page/paket/templar1170/perisai.jpg',34,14),usang('templar1300','page/paket/templar1300/model.json','perisai__muka','page/paket/templar1300/perisai.jpg',47,12),usang('turkopol','page/paket/turkopol/model.json','perisai__muka','page/paket/turkopol/perisai.jpg',58,8)]
+    L=[usang('templar','page/data/mannequin_male.json','perisai_muka','page/textures/shield_templar.jpg',21,13),usang('templar1170','page/armours/templar1170/model.json','perisai__muka','page/armours/templar1170/shield.jpg',34,14),usang('templar1300','page/armours/templar1300/model.json','perisai__muka','page/armours/templar1300/shield.jpg',47,12),usang('turkopol','page/armours/turkopol/model.json','perisai__muka','page/armours/turkopol/shield.jpg',58,8)]
     cv2.imwrite('/tmp/ps.png',np.hstack([cv2.resize((np.clip(np.where(M[...,None]>0,I,.4),0,1)*255).astype(np.uint8),(int(I.shape[1]*900/I.shape[0]),900)) for I,M in L]))

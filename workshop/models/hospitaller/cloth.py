@@ -1,7 +1,7 @@
-# kain Hospitaller: baju luar merah setinggi lutut.  python3 kain.py [medan] [jubah]
-import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from bersama import *; from helmku import helm
+# kain Hospitaller: baju luar merah setinggi lutut.  python3 cloth.py [medan] [jubah]
+import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from shared import *; from my_helmet import helm
 D_='/home/claude/zirah/bengkel/hospitaller/'; tmp='/tmp/tkh/h/'; os.makedirs(tmp,exist_ok=True); ar=sys.argv[1:]
-HELM=[m for n,m in helm(D_+'helm/out3/helm_kerucut.glb',.1681,miring=6.5)[0].items() if re.search('muka_|belakang_|kabuto_tutup',n) and 'paku' not in n]
+HELM=[m for n,m in helm(D_+'helmet/out3/helmet_conical.glb',.1681,miring=6.5)[0].items() if re.search('muka_|belakang_|kabuto_tutup',n) and 'paku' not in n]
 def salib(cx,cy,t,l,w,naik=.42): w/=2; a,b=t*naik,t*(1-naik); return np.array([(-w,-a),(w,-a),(w,-w),(l/2,-w),(l/2,w),(w,w),(w,b),(-w,b),(-w,w),(-l/2,w),(-l/2,-w),(-w,-w)])+[cx,cy]
 if 'medan' in ar:
     ts=(8.5,10.28,10.52,10.76,11,12)

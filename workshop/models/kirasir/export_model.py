@@ -1,6 +1,6 @@
 """gabung semua bagian, bobot tulang, pose akhir, ekspor"""
-from alat import *
-import bengkel
+from toolkit import *
+import modelkit as bengkel
 TM=D+'tmp/'; J_={}; B_={}
 hal=lambda m:(np.asarray(m[0]),np.asarray(m[1]),np.asarray(m[2]))
 for f in('kain_a','kain_b'): J_.update({n:hal(m) for n,m in np.load(D+f+'.npy',allow_pickle=True).item().items()})
@@ -29,7 +29,7 @@ g2=cermin([GL])[0]; J_['gauntlet__kulit']=(np.concatenate([GL[0],g2[0]]),np.conc
 B_['kemeja__linen']=bobot_untuk('kemeja__linen',J_['kemeja__linen'],'lengan'); B_['jaket__kulit']=bobot_untuk('jaket__kulit',J_['jaket__kulit'],'lengan'); B_['gauntlet__kulit']=bobot_untuk('gauntlet__kulit',J_['gauntlet__kulit'],'tangan')
 # ---- pose akhir: pistol kanan tegak, pistol kiri menunjuk ke bawah depan ----
 _h=benda([m[:3] for n,m in J_.items() if n.split('__')[0] in('dada','punggung','paha','sarung','jaket') and n not in B_] ,(-.45,-1.25,-.40),(.45,-.15,.32),.005)
-let=json.load(open(D+'letak.json')); bengkel.at=lambda p:_h(p)-.014
+let=json.load(open(D+'placement.json')); bengkel.at=lambda p:_h(p)-.014
 G=rancang(.0150+.0032,'gagang pistol'); setg(G); gk=G['ka']; gi=G['ki']
 def pegangan(sd,titik,laras,atas,kutub):   # laras: arah laras; atas: sisi atas pistol
     b=u_(np.array(laras,float)); t=np.array(atas,float); t=u_(t-b*(t@b)); ph=R_(30); Y=np.cos(ph)*b+np.sin(ph)*t; Zb=np.sin(ph)*b-np.cos(ph)*t; pk,El,wr=ik(sd,np.array(titik,float),Y,kutub,Zb); return {**pk,**G[sd]}

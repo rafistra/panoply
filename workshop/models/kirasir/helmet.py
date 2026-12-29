@@ -1,5 +1,5 @@
 """helm tertutup "Savoyard" menurut Met 14.25.516: batok berjambul, alis lengkung, muka bermata bulat, dagu, kerah depan dan belakang, lapik"""
-from alat import *
+from toolkit import *
 from scipy.spatial import Delaunay
 k=Kaku()
 # ---- permukaan dasar: irisan mendatar pada tinggi y; depan zf, belakang zb, samping w ----

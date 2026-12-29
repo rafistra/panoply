@@ -1,9 +1,9 @@
 """penutup kuda (kain wol dan rantai): bentuk awal dari bayangan jatuh badan, lalu dijatuhkan sebagai kain, digerakkan dari diam ke berderap.
-   python3 tutup.py kain|rantai  ->  tutup_<jenis>.npz"""
-import sys,os,time,ctypes; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda')
-from pelana import *; from pose import *; import gpytoolbox as gt
+   python3 cover.py kain|rantai  ->  tutup_<jenis>.npz"""
+import sys,os,time,ctypes; sys.path.insert(0,'/home/claude/zirah/bengkel/horses')
+from saddle import *; from pose import *; import gpytoolbox as gt
 from scipy.ndimage import gaussian_filter,distance_transform_edt as edt; from skimage.measure import marching_cubes
-C_=ctypes.CDLL('/home/claude/zirah/bengkel/kuda/libtutup.so'); AF=np.float32; P_=lambda a:a.ctypes.data_as(ctypes.c_void_p)
+C_=ctypes.CDLL('/home/claude/zirah/bengkel/horses/libtutup.so'); AF=np.float32; P_=lambda a:a.ctypes.data_as(ctypes.c_void_p)
 def norm(v,f):
     n=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]); N=np.zeros_like(v,float); [np.add.at(N,f[:,k],n) for k in range(3)]; return u_(N)
 def awan(v,f,j=.006):              # titik+normal jarang
@@ -48,7 +48,7 @@ def badan(t):
     if t==0: return v0,Rangka(DIAM)
     R=Rangka(CF if t==1 else lerp(t)); return rapikan(R(v0,W0),f0,W0,n=90 if t==1 else 30),R
 def pelengkap(nm,kecuali=()):      # alas, tali dada, dst. sebagai penghalang
-    d=np.load(f'/home/claude/zirah/bengkel/kuda/hasil_{nm}.npz'); o=[]
+    d=np.load(f'/home/claude/zirah/bengkel/horses/hasil_{nm}.npz'); o=[]
     for k in ('alas','dada','dudukan','busur','perut','besi'):
         if k in kecuali: continue
         o.append((d[k+'|v'].astype(float),d[k+'|f']))
@@ -93,7 +93,7 @@ if __name__=='__main__':
     KV=cKDTree(v0); dd,ii=KV.query(X0,k=8); ww=1/(dd+.004); ww/=ww.sum(1,keepdims=True); Wx={k:(w[ii]*ww).sum(1) for k,w in W0.items()}
     nb=int(os.environ.get('NB',22)); g=Grid((-.44,.0,-1.86),(.44,2.06,1.08),.014); PIN=[];GR=[]
     st=[awan(a,b) for a,b in pelengkap('diam',('dudukan','busur','dada'))]+[awan(a,b) for a,b in pelengkap('serbu',('dudukan','busur','alas','perut','besi','dada'))]; dp=[awan(a,b) for a,b in pelengkap('diam')if False]
-    sim=f'/home/claude/zirah/bengkel/kuda/medan_{nb}.npz'; ada=os.path.exists(sim)
+    sim=f'/home/claude/zirah/bengkel/horses/medan_{nb}.npz'; ada=os.path.exists(sim)
     if ada: GR=list(np.load(sim)['G'])
     for i in range(nb):
         t=i/(nb-1); t=t*t*(3-2*t); R=Rangka(DIAM if t==0 else CF if t==1 else lerp(t))
@@ -117,4 +117,4 @@ if __name__=='__main__':
         C_.tutup(P_(x),len(x),P_(E),P_(L0),P_(ck),P_(tk),len(E),P_(G),P_(N),P_(og),f(g.h),len(G),P_(Q),P_(pk_),P_(xr),f(J['tebal']),f(.0105),sB,tn,f(J['gr']),f(.25),f(.006)); return x
     rg=np.random.default_rng(2).normal(size=X0.shape)*.0008; a=jalan(X0+rg*(1-pk)[:,None],GR[:1],PIN[:1],1,2600); print('diam',round(time.time()-t0),np.isfinite(a).all())
     b=jalan(a,GR,PIN,110,1500); print('serbu',round(time.time()-t0),np.isfinite(b).all())
-    np.savez(f'/home/claude/zirah/bengkel/kuda/tutup_{nm}.npz',r=X0,f=T,bag=G_,diam=a,serbu=b,pk=pk)
+    np.savez(f'/home/claude/zirah/bengkel/horses/tutup_{nm}.npz',r=X0,f=T,bag=G_,diam=a,serbu=b,pk=pk)

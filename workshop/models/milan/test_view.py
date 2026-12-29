@@ -1,5 +1,5 @@
 # paket sementara untuk melihat bentuk (tanpa pose)
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 D='/home/claude/zirah/bengkel/milan/'; Q={}
 for f in('kain_a','kain_b'):
     if os.path.exists(D+f+'.npy'):
@@ -10,5 +10,5 @@ for f in sys.argv[1:]:
     for n,m in a.items(): Q[n]=m if n not in Q else tuple(np.concatenate([p,q]) if i!=2 else np.concatenate([p,q+len(Q[n][0])]) for i,(p,q) in enumerate(zip(Q[n],m)))
 ekspor('milan',Q,{},{n.split('__')[0]:(1,[0,0,0],0,1) for n in Q if n.startswith('kabuto')},[],{},batas=900000)
 gr=sorted({('helm' if n.startswith('kabuto') else n.split('__')[0]) for n in Q})
-exec(open(D+'bahan.py').read())
-json.dump(dict(id='milan',nama='x',tahun=1450,tempat='x',peta=dict(w='eropa',x='x'),pembuka='',bahan=BAHAN,urut=gr,ikut={},datang={n:[0,.2,.1,1.1] for n in gr},ruang=[[0,.45,.2]],langkah=[dict(nama=str(i),petak=0,teks='',kenapa='',tombol='',keyakinan='terbukti') for i in range(len(gr))],bongkar=[],bagian=[],sumber=[],inventaris=[]),open('/home/claude/zirah/page/paket/milan/zirah.json','w')); print(list(enumerate(gr,1)))
+exec(open(D+'materials.py').read())
+json.dump(dict(id='milan',nama='x',tahun=1450,tempat='x',peta=dict(w='eropa',x='x'),pembuka='',bahan=BAHAN,urut=gr,ikut={},datang={n:[0,.2,.1,1.1] for n in gr},ruang=[[0,.45,.2]],langkah=[dict(nama=str(i),petak=0,teks='',kenapa='',tombol='',keyakinan='terbukti') for i in range(len(gr))],bongkar=[],bagian=[],sumber=[],inventaris=[]),open('/home/claude/zirah/page/armours/milan/armour.json','w')); print(list(enumerate(gr,1)))

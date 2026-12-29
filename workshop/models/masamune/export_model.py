@@ -1,4 +1,4 @@
-from alat import *
+from toolkit import *
 JL={}
 for f in('kain.npy','kote.npy','badan.npy','bahu.npy','senjata.npy','kepala.npy'): JL|=muat(f)
 _vl=v[BW[:,[i for i,n in enumerate(nama) if n[:4] in('leng','siku','hast','tang','jari')]].sum(1)>.6]; _kb=cKDTree(_vl)
@@ -23,7 +23,7 @@ BB={n:'lengan' for n in JL if n.startswith(('shitagi','lengandalam','bahukain'))
 siaga={}
 for sd,sg in(('ki',1),('ka',-1)): siaga[f'lengan_{sd}']=sumbu([0,0,1],sg*20); siaga[f'siku_{sd}']=sumbu([0,0,1],-sg*8)
 diam={n:np.eye(3) for n in siaga}
-q=json.load(open(SINI+'letak.json')); Rk,Tk,L,LT=np.array(q['R']),np.array(q['T']),q['L'],q['LT']; Rad=L**2/(8*q['sori']); dr=Rk[:,1]
+q=json.load(open(SINI+'placement.json')); Rk,Tk,L,LT=np.array(q['R']),np.array(q['T']),q['L'],q['LT']; Rad=L**2/(8*q['sori']); dr=Rk[:,1]
 def geser(d):      # bilah meluncur di busurnya sendiri: letak pedang setelah ditarik sejauh d
     a0=-L*.5/Rad; c=np.array([Rad*np.cos(a0),-Rad*np.sin(a0),0]); r=Ro.from_euler('z',d/Rad).as_matrix(); best=None
     for sg in(1,-1):
@@ -31,7 +31,7 @@ def geser(d):      # bilah meluncur di busurnya sendiri: letak pedang setelah di
         if best is None or y<best[0]: best=(y,r,T)
     return Rk@best[1],Rk@best[2]+Tk
 # medan badan tanpa lengan supaya siku menghindar
-import bengkel as _bk
+import modelkit as _bk
 if not os.path.exists(SINI+'halang.npz') or 'ulang' in sys.argv:
     with antre(): B_=Benda([JL[n] for n in JL if n.startswith(('do__lak','haidate__k'))],.006,(-.40,-1.0,-.35),(.40,.0,.35)); np.savez(SINI+'halang.npz',d=B_.d.astype(np.float32),lo=B_.g.lo)
 H_=np.load(SINI+'halang.npz'); _bk.at=lambda p:N.map_coordinates(H_['d'],((np.asarray(p,float)-H_['lo'])/.006).reshape(-1,3).T,order=1,mode='constant',cval=.2)

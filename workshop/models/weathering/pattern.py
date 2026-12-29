@@ -1,4 +1,4 @@
-"""Dua ubin untuk src/usang.js: usang.jpg (R noda lebar, G kotoran halus, B goresan) dan usang_n.jpg (penyok, kusut, parit goresan). Keduanya bersambung di tepi."""
+"""Dua ubin untuk src/usang.js: wear.jpg (R noda lebar, G kotoran halus, B goresan) dan wear_n.jpg (penyok, kusut, parit goresan). Keduanya bersambung di tepi."""
 import numpy as np,cv2,os
 os.chdir('/home/claude/zirah');N=512;r=np.random.default_rng(7)
 f=np.fft.fftfreq(N)*N;K=np.hypot(*np.meshgrid(f,f))
@@ -20,7 +20,7 @@ def goresan(n,s,Lmin,Lmax,tebal):
                 w=int(q.choice(tebal));cv2.polylines(M,[np.round(Q*16).astype(np.int32)],False,v,w,cv2.LINE_AA,4)
     return cv2.resize(M,(N,N),interpolation=cv2.INTER_AREA).astype(float)/255
 B=np.clip(goresan(170,11,14,120,(1,1,1,2))+goresan(26,12,60,220,(2,2,3)),0,1)
-cv2.imwrite('page/tekstur/usang.jpg',np.dstack([B*255,G*255,R*255]).astype(np.uint8),[1,88,cv2.IMWRITE_JPEG_SAMPLING_FACTOR,cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
+cv2.imwrite('page/textures/wear.jpg',np.dstack([B*255,G*255,R*255]).astype(np.uint8),[1,88,cv2.IMWRITE_JPEG_SAMPLING_FACTOR,cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
 # tinggi: penyok lebar (lubang membulat), kusut, parit goresan
 q=np.random.default_rng(5);H=derau(2.2,2,18,21)*2.2
 yy,xx=np.mgrid[0:N,0:N]
@@ -28,6 +28,6 @@ for i in range(26):
     c=q.uniform(0,N,2);s=q.uniform(9,30);dx=(xx-c[0]+N/2)%N-N/2;dy=(yy-c[1]+N/2)%N-N/2;H-=q.uniform(1,3.2)*(s/20)*np.exp(-(dx**2+(dy*q.uniform(.6,1.6))**2)/(2*s*s/3))
 H-=2.0*B
 gx=(np.roll(H,-1,1)-np.roll(H,1,1))/2;gy=(np.roll(H,-1,0)-np.roll(H,1,0))/2;k=1.6;n=np.dstack([-gx*k,gy*k,np.ones_like(H)]);n/=np.linalg.norm(n,axis=2,keepdims=True)
-cv2.imwrite('page/tekstur/usang_n.jpg',((n[...,::-1]*.5+.5)*255).round().astype(np.uint8),[1,90,cv2.IMWRITE_JPEG_SAMPLING_FACTOR,cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
-for a in('usang.jpg','usang_n.jpg'):print(a,os.path.getsize('page/tekstur/'+a))
-cv2.imwrite('/tmp/pola.png',np.hstack([cv2.cvtColor((x*255).astype(np.uint8),cv2.COLOR_GRAY2BGR) for x in(R,G,B)]+[cv2.imread('page/tekstur/usang_n.jpg')]))
+cv2.imwrite('page/textures/wear_n.jpg',((n[...,::-1]*.5+.5)*255).round().astype(np.uint8),[1,90,cv2.IMWRITE_JPEG_SAMPLING_FACTOR,cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
+for a in('wear.jpg','wear_n.jpg'):print(a,os.path.getsize('page/textures/'+a))
+cv2.imwrite('/tmp/pola.png',np.hstack([cv2.cvtColor((x*255).astype(np.uint8),cv2.COLOR_GRAY2BGR) for x in(R,G,B)]+[cv2.imread('page/textures/wear_n.jpg')]))

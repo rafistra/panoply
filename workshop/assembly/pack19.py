@@ -1,5 +1,5 @@
-"""rakit 19 slot (halaman uji): hasil19/b_<z>.json. kepala, lengan, kaki, dan sabuk dipecah menjadi bagian sendiri"""
-import kemas_badan as K; from kemas_badan import *; import shutil,glob
+"""rakit 19 slot (halaman uji): hasil19/layers_<z>.json. kepala, lengan, kaki, dan sabuk dipecah menjadi bagian sendiri"""
+import pack_body as K; from pack_body import *; import shutil,glob
 from scipy.spatial.transform import Rotation as Ro
 H19=D+'hasil19/'; shutil.rmtree(H19,ignore_errors=True); os.makedirs(H19,exist_ok=True)
 # ---- bidang tiap kaki: 48 sudut x 146 baris 8 mm, mulai y -0.50. kiri dan kanan dicerminkan ----
@@ -39,7 +39,7 @@ def dunia(m,q=None,p=None):       # jala kaku di letak dunianya
     if q is not None: R,t=Ro.from_quat(q).as_matrix(),np.array(p)
     A=dict(m['A']); A['position']=(m['A']['position']@R.T+t).astype(np.float32); A['normal']=(m['A']['normal']@np.linalg.inv(R)).astype(np.float32); return {**m,'A':A,'W':A['position']}
 if __name__=='__main__':
-    B={}; ALAS=json.load(open(D+'alas_js.json'))
+    B={}; ALAS=json.load(open(D+'base_js.json'))
     def isi(L,k):
         J={}
         for z,m in L:
@@ -72,10 +72,10 @@ if __name__=='__main__':
     for z,l,q in(('ksatria','tudung_rantai','45'),('norman','tudung ventail','45'),('panah','tudung','52')):
         P=np.frombuffer(base64.b64decode(ALAS['P'][{'ksatria':'templar'}.get(z,z)][q]),np.float32).reshape(120,196).copy(); P[:,75:]=0
         KEP[z]=dict(f=kemasF(bidang([dunia(m) for x in l.split() for m in amb(z,x)])),u=kemasF([(np.where(P>0,P,9),P)])[0])
-    json.dump(KEP,open(H19+'b_kepala.json','w'),separators=(',',':'))
-    for z,x in B.items(): json.dump(x,open(H19+f'b_{z}.json','w'),separators=(',',':')); print(z,os.path.getsize(H19+f'b_{z}.json')//1000,'KB',list(x))
-    for f in glob.glob(D+'hasil/*.json'):
+    json.dump(KEP,open(H19+'layers_head.json','w'),separators=(',',':'))
+    for z,x in B.items(): json.dump(x,open(H19+f"layers_{dict(dasar='base').get(z,z)}.json",'w'),separators=(',',':')); print(z,os.path.getsize(H19+f"layers_{dict(dasar='base').get(z,z)}.json")//1000,'KB',list(x))
+    for f in glob.glob(D+'results/*.json'):
         n=os.path.basename(f)
-        if not n.startswith('b_'): shutil.copy(f,H19+n)
-    for f in glob.glob(D+'hasil19_*.webp'): shutil.copy(f,H19+os.path.basename(f)[8:])
-    print(os.path.getsize(H19+'b_kepala.json')//1000,sum(os.path.getsize(f) for f in glob.glob(H19+'b_*'))//1000,'dulu',sum(os.path.getsize(f) for f in glob.glob(D+'hasil/b_*'))//1000)
+        if not n.startswith('layers_'): shutil.copy(f,H19+n)
+    for f in glob.glob(D+'result19_*.webp'): shutil.copy(f,H19+os.path.basename(f)[9:])
+    print(os.path.getsize(H19+'layers_head.json')//1000,sum(os.path.getsize(f) for f in glob.glob(H19+'layers_*'))//1000,'dulu',sum(os.path.getsize(f) for f in glob.glob(D+'results/layers_*'))//1000)

@@ -1,4 +1,4 @@
-# Menggabungkan catatan riset (riset/catatan.txt, riset/sumber.txt) ke tiap bagian: teks, label bukti, dan kunci sumber.
+# Menggabungkan catatan riset (riset/notes.txt, riset/sources.txt) ke tiap bagian: teks, label bukti, dan kunci sumber.
 import json,glob,re,os
 H=os.path.dirname(os.path.abspath(__file__)); L={'t':'terbukti','d':'ditafsirkan','p':'perkiraan'}
 def _situs():
@@ -9,16 +9,16 @@ def _situs():
                 if isinstance(s,dict): A.setdefault(s['url'],s)
             for v in o.values(): cari(v)
         elif isinstance(o,list): [cari(v) for v in o]
-    for f in glob.glob('/home/claude/zirah/page/data/*.json')+glob.glob('/home/claude/zirah/page/paket/*/zirah.json'):
-        if not f.endswith('/urai.json'): cari(json.load(open(f)))
+    for f in glob.glob('/home/claude/zirah/page/data/*.json')+glob.glob('/home/claude/zirah/page/armours/*/armour.json'):
+        if not f.endswith('/exploded.json'): cari(json.load(open(f)))
     return A
 def terapkan(U):
     A=_situs(); S={}
-    for b in open(H+'/riset/sumber.txt'):
+    for b in open(H+'/research/sources.txt'):
         k,v=b.rstrip('\n').split('=',1); v=v.split('|')
         S[k]=dict(klaim=v[1],judul=v[2],url=v[0]) if len(v)==3 else {q:A[v[0]][q] for q in('klaim','judul','url')}
-    lama=json.load(open(H+'/riset/teks_lama.json')); C={}
-    for b in open(H+'/riset/catatan.txt'):
+    lama=json.load(open(H+'/research/old_text.json')); C={}
+    for b in open(H+'/research/notes.txt'):
         n,k,s,t=b.rstrip('\n').split('|'); n,_,i=n.partition('@'); C[lama[int(n)],i]=(L[k],[q for q in s.split(',') if q],t)
     pakai=set(); hit={}; belum=set()
     for i,u in U.items():

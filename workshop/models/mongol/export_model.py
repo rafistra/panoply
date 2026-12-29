@@ -1,6 +1,6 @@
 # menyusun model.json paket mongol: jala + bobot + gerak + benda; data teks ada di data.py
-from gerak import *
-from bahan import BAHAN
+from movement import *
+from materials import BAHAN
 Kk=np.load(D_+'kain.npy',allow_pickle=True).item(); Tp=np.load(D_+'topi.npy',allow_pickle=True).item(); Tr=np.load(D_+'tirai.npy',allow_pickle=True).item()
 J_={**Kk,**K,**Tp,**Tr,**Zb}
 for i,b in enumerate(BK): J_.update(b)

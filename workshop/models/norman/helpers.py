@@ -1,6 +1,6 @@
-"""alat paket norman (salinan bantu.py paket panah)"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
-import bengkel
+"""alat paket norman (salinan helpers.py paket panah)"""
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
+import modelkit as bengkel
 SIM='/home/claude/zirah/bengkel/norman/'
 J={n:[float(q) for q in p] for n,p in J.items()}; fdir=[float(q) for q in fdir]; yF,yH,yK,yA,yW,yC=map(float,(yF,yH,yK,yA,yW,yC)); eyL=[float(q) for q in eyL]; import gc
 def medan(): 
@@ -91,7 +91,7 @@ def gesper(k,nm,c,n_,t_,lb,lt,r=.0019,lidah=True):   # gesper D: pusat c, arah l
 def bobot_dari(m,ms,Bs,pilih,k=5):      # bobot titik m diambil dari titik terdekat jala ms (lapisan di bawahnya) supaya bergerak serempak
     d,i=cKDTree(ms[0]).query(m[0],k=k); w=1/(d+.002)**2; w/=w.sum(1,keepdims=True); return (Bs[i]*w[...,None]).sum(1)*pilih[:,None]
 
-_rk=open('/home/claude/zirah/rangka.py').read(); _i=_rk.index("def bobotkan(n,mode):"); _j=_rk.index("for n in('gambeson','baju_rantai'): bobot[n]"); exec(_rk[_i:_j].replace("def bobotkan(n,mode)","def bobotkan_y(n,mode,yb)").replace("yb=-.450; ","").replace("ax.min()>.15","ax.min()>.13"))
+_rk=open('/home/claude/zirah/skeleton.py').read(); _i=_rk.index("def bobotkan(n,mode):"); _j=_rk.index("for n in('gambeson','baju_rantai'): bobot[n]"); exec(_rk[_i:_j].replace("def bobotkan(n,mode)","def bobotkan_y(n,mode,yb)").replace("yb=-.450; ","").replace("ax.min()>.15","ax.min()>.13"))
 def bobot_lengan(nm,m,yb,xl=.075):
     """bobot baju berlengan lebar: di bawah yb, titik di sekitar poros lengan ikut lengan, sisanya ikut badan"""
     lapis_[nm]=(np.asarray(m[0]),np.asarray(m[1]),np.asarray(m[2])); a,_,f=lapis_[nm]

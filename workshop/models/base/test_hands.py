@@ -1,5 +1,5 @@
-from rangka import *
-from lihat2 import render
+from skeleton import *
+from view2 import render
 import cv2
 C={'tangan':(190,200,210),'sarung_tangan':(120,118,118),'telapak':(60,100,160),'baju_rantai':(100,98,98)}
 def gb(nn,pose,az,sg=1,sc=2000):

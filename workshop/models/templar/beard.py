@@ -1,5 +1,5 @@
 """janggut pendek dan kumis untuk manekin Templar: kulit wajah diangkat jadi rambut beralur, dengan versi tertekan di balik tudung"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *; import base64
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *; import base64
 from scipy.spatial import cKDTree
 X,N,F=[np.asarray(a) for a in MANEKIN['manekin'][:3]]
 u,inv=np.unique(np.round(X,5),axis=0,return_inverse=True); inv=inv.ravel(); f=inv[F]
@@ -62,5 +62,5 @@ U=np.unique(Fk); mp=np.full(len(V),-1); mp[U]=np.arange(len(U)); I=mp[Fk]
 print('titik',len(U),'segitiga',len(I))
 gelap=np.clip(.50+.50*np.clip((alr-.05)/.80,0,1),0,1)*(.86+.14*bising(P1,np.array([90,18.]),12))
 q=lambda a:base64.b64encode(np.round(a*1e5).astype('<i2').tobytes()).decode()
-json.dump(dict(p=q(p0[U]-[0,-.05,.05]),d=q(p1[U]-p0[U]),e=q(p2[U]-p0[U]),c=base64.b64encode((gelap[U]*255).astype('u1').tobytes()).decode(),i=base64.b64encode(I.astype('<u4' if len(U)>65535 else '<u2').tobytes()).decode(),n=int(len(U)),o=[0,-.05,.05]),open('/home/claude/zirah/page/data/janggut.json','w'),separators=(',',':'))
-import os; print(os.path.getsize('/home/claude/zirah/page/data/janggut.json')//1024,'KB')
+json.dump(dict(p=q(p0[U]-[0,-.05,.05]),d=q(p1[U]-p0[U]),e=q(p2[U]-p0[U]),c=base64.b64encode((gelap[U]*255).astype('u1').tobytes()).decode(),i=base64.b64encode(I.astype('<u4' if len(U)>65535 else '<u2').tobytes()).decode(),n=int(len(U)),o=[0,-.05,.05]),open('/home/claude/zirah/page/data/beard.json','w'),separators=(',',':'))
+import os; print(os.path.getsize('/home/claude/zirah/page/data/beard.json')//1024,'KB')

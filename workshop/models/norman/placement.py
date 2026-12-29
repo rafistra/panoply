@@ -1,5 +1,5 @@
-# mencari letak pedang di pinggul kiri pada medan rantai (hb) -> sarung.json (untuk menekan rantai), letak.json
-from bantu import *; import bilah
+# mencari letak pedang di pinggul kiri pada medan rantai (hb) -> scabbard.json (untuk menekan rantai), placement.json
+from helpers import *; import blade as bilah
 def bidang(nama):   # medan badan tanpa lengan sebagai Benda
     B=Benda.__new__(Benda); B.g=Grid((-.47,yF-.04,-.40),(.47,.16,.40),.004); B.d=np.minimum.reduce([np.load(f'/tmp/norman_{n}.npy') for n in nama]); return B
 GP,LB=.050,.775
@@ -21,4 +21,4 @@ if __name__=='__main__':
                         d=er*max(s*.9,.0004); a=a-d; b=b-d; T=T-d
                     c=np.abs(B.at(a)).mean()+.3*max(0,Yv[0]-.30)
                     if best is None or c<best[0]: best=(c,R,T,np.degrees(th),np.degrees(rk),co,np.degrees(pu),B.at(a).min(),B.at(b).min())
-    c,R,T=best[:3]; print('celah rata',c,best[3:],'mulut',T.round(3),'arah',R[:,1].round(3),'luar',R[:,2].round(3)); json.dump(dict(mulut=T.tolist(),arah=R[:,1].tolist(),luar=R[:,2].tolist()),open('sarung.json','w')); json.dump(dict(R=R.tolist(),T=(T-R@[0,ys,0]).tolist(),GP=GP,YB=YB,LB=LB,ys=ys),open('letak.json','w'))
+    c,R,T=best[:3]; print('celah rata',c,best[3:],'mulut',T.round(3),'arah',R[:,1].round(3),'luar',R[:,2].round(3)); json.dump(dict(mulut=T.tolist(),arah=R[:,1].tolist(),luar=R[:,2].tolist()),open('scabbard.json','w')); json.dump(dict(R=R.tolist(),T=(T-R@[0,ys,0]).tolist(),GP=GP,YB=YB,LB=LB,ys=ys),open('placement.json','w'))

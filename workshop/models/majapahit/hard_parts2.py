@@ -1,5 +1,5 @@
 # kain, wiru, sabuk, keris -> /tmp/maja_k2.npy ; letak keris -> /tmp/maja_keris.json
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 from scipy.interpolate import RectBivariateSpline as Rb
 from scipy.spatial import ConvexHull
 k=Kaku(); Z0=-.03; PI=np.pi; gs=lambda a,s,ax=0,m='nearest':N.gaussian_filter1d(a,s,axis=ax,mode=m)

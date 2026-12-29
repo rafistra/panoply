@@ -1,5 +1,5 @@
 # senjata: pedang, sarung, wadah + busur (biasa dan 12 bingkai tarikan), tabung + panah -> kaku_b.npy
-from alatku import *
+from my_tools import *
 A,X_=np.load(D_+'kaku_a.npy',allow_pickle=True); zs=np.load(D_+'zirah_s.npz'); CZ=-.020; k=Kaku()
 _f=Rb(np.concatenate([zs['tG']-2*np.pi,zs['tG'],zs['tG']+2*np.pi]),-zs['ys'],np.concatenate([zs['R']]*3),kx=3,ky=3,s=0)
 def Sc(t,y,o=0.): t,y=np.broadcast_arrays(np.asarray(t,float),np.asarray(y,float)); r=_f.ev(np.mod(t+np.pi,2*np.pi)-np.pi,-np.clip(y,zs['ys'][-1],zs['ys'][0]))+o; return np.stack([r*np.sin(t),y+0*r,CZ+r*np.cos(t)],-1)

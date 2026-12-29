@@ -1,7 +1,7 @@
 """kuda kirasir sekitar 1620: kuda yang sama, 152 cm (15 hand), warna abu-abu; pelana rendah berbantal, alas persegi berpinggir, tali ekor, dan sepasang sarung pistol
-menurut Wallhausen 1616 gambar 9.   python3 kirasir_kuda.py lihat | buat"""
-import sys,os,json,base64; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda'); import numpy as np, pelana as Q
-from pelana import *; from pose import DIAM; SK=1.016; D_='/home/claude/zirah/bengkel/kuda/'
+menurut Wallhausen 1616 gambar 9.   python3 kirasir_horse.py lihat | buat"""
+import sys,os,json,base64; sys.path.insert(0,'/home/claude/zirah/bengkel/horses'); import numpy as np, saddle as Q
+from saddle import *; from pose import DIAM; SK=1.016; D_='/home/claude/zirah/bengkel/horses/'
 sig=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 def lingkar(P,R,arah,ns=20,tutup0=False,tutup1=False):      # tabung bertepi: P (n,3), R (n,2) jari-jari (sumbu a,b), arah = sumbu b
     P=np.asarray(P,float); R=np.asarray(R,float); T=u_(np.gradient(P,axis=0)); b=u_(np.asarray(arah,float)-T*(T@np.asarray(arah,float))[:,None]); a=np.cross(b,T); w=np.linspace(0,2*np.pi,ns+1)[:-1]; G=P[:,None]+a[:,None]*(np.cos(w)[None,:,None]*R[:,None,:1])+b[:,None]*(np.sin(w)[None,:,None]*R[:,None,1:]); v,f=kisi(G,True); m=len(v); i=np.arange(ns); c=[]
@@ -55,7 +55,7 @@ def tambahan(tb,pp):
     # tali dada berpaku, sedikit lebih lebar
     p0=np.array([0,1.190,-.03]); p1=np.array([0,1.060,.44]); n=u_(np.cross(p1-p0,[1,0,0])); P,N_=tb.cincin(p0,n,.004,lambda L:(L[:,2]>-.12)&(np.abs(L[:,0])<.34),jml=260); m=P[:,2]>.030; i=np.nonzero(m)[0]; k=np.nonzero(m&~np.roll(m,1))[0][0]; idx=[(k+j)%len(P) for j in range(len(i))]; O['dada']=[betul(*pita(P[idx],N_[idx],.036,.0045))]
     O['kuningan']=[]; S=lur(P[idx],25); 
-    from bagian import bola
+    from parts import bola
     def paku(p,r=.0085):
         q,nn=tb.k.dorong(np.asarray(p,float)[None],.010); v,f=bola((0,0,0),1.,n=2); v=v*r; h=v@nn[0]; O['kuningan'].append((v-np.outer(h*.45,nn[0])+q[0],f))
     [paku(p) for p in S[1:-1]]
@@ -87,14 +87,14 @@ def pistol(l,sd):                 # pistol kirasir di dalam sarungnya; kunci rod
     return out
 WR=dict(alas=(34,50,92),lis_alas=(176,140,72),dudukan=(74,44,30),busur=(52,32,23),bantal=(88,54,36),dada=(48,31,23),tali_ekor=(48,31,23),sarung_pistol=(66,42,28),kerah_sarung=(98,62,38),tali_pistol=(44,29,21),kuningan=(170,134,66),besi=(150,148,145))
 if __name__=='__main__' and sys.argv[1:]==['lihat']:
-    from lihat import lukis2,jejer; v0,f0,_=utuh(); tb=Tubuh(v0,f0); pp=penampang(tb); O,jd,_=tambahan(tb,pp); Z=np.load(D_+'hasil_diam.npz'); L=[(Z[k+'|v'],Z[k+'|f'].astype(int),(150,150,155) if k=='kuda' else (90,90,95)) for k in('kuda','rambut','kuku','mata','perut','tali_kaki','sanggurdi','kekang','besi_kekang','kendali')]
+    from view import lukis2,jejer; v0,f0,_=utuh(); tb=Tubuh(v0,f0); pp=penampang(tb); O,jd,_=tambahan(tb,pp); Z=np.load(D_+'hasil_diam.npz'); L=[(Z[k+'|v'],Z[k+'|f'].astype(int),(150,150,155) if k=='kuda' else (90,90,95)) for k in('kuda','rambut','kuku','mata','perut','tali_kaki','sanggurdi','kekang','besi_kekang','kendali')]
     for k,x in O.items():
         for p in x: L.append((p[0],p[1],np.array(p[2] if len(p)>2 else WR[k])[::-1]))
     print({k:sum(len(p[1]) for p in x) for k,x in O.items()}); jejer([lukis2(L,np.pi/2),lukis2(L,.75),lukis2(L,2.4),lukis2(L,np.pi/2,c=(0,1.4,.05),t=1.1),lukis2(L,.5,.25,c=(0,1.45,.0),t=1.0),lukis2(L,2.6,.4,c=(0,1.4,-.4),t=1.3)],3,'/tmp/k.png')
 
 def buat(tg,tapak):
     """tg: tangan kiri, tapak: telapak; koordinat kuda sebelum diperbesar"""
-    src=open(D_+'ekspor.py').read(); src=src[:src.index("if __name__=='__main__':")].replace("wr=dict(","wr=dict(").replace("    for k,L in O.items():\n        for a,g in L:","    wr.update(WR17,pistol_ki=(1,1,1),pistol_ka=(1,1,1))\n    for k,L in O.items():\n        for a,g in L:"); import types
+    src=open(D_+'export_model.py').read(); src=src[:src.index("if __name__=='__main__':")].replace("wr=dict(","wr=dict(").replace("    for k,L in O.items():\n        for a,g in L:","    wr.update(WR17,pistol_ki=(1,1,1),pistol_ka=(1,1,1))\n    for k,L in O.items():\n        for a,g in L:"); import types
     E=types.ModuleType('eks17'); E.WR17=WR; exec(src,E.__dict__); asli=E.semua; sudah=[0]
     def semua17(vb,fb,kepala=lambda P:P,**k):
         O,r=asli(vb,fb,kepala,**k); [O.pop(x,None) for x in('alas','dudukan','busur','dada')]; T,_,PI=tambahan(Tubuh(vb,fb),r[1]); 
@@ -107,7 +107,7 @@ def buat(tg,tapak):
     try: E.tulis('diam',DIAM,tg,tapak); shutil.move(h,D_+'hasil_k_diam.npz')
     finally: shutil.copy(d+'simpan.npz',h)
     Z=dict(np.load(D_+'hasil_k_diam.npz')); [Z.__setitem__(k,Z[k]*SK) for k in Z if k.endswith('|v')]; np.savez(D_+'hasil_k_diam.npz',**Z)
-    J=json.load(open(d+'diam.json')); ga=lambda b,t:np.frombuffer(base64.b64decode(b),t); r3=np.random.default_rng(9)
+    J=json.load(open(d+'stand.json')); ga=lambda b,t:np.frombuffer(base64.b64decode(b),t); r3=np.random.default_rng(9)
     from scipy.ndimage import gaussian_filter, map_coordinates as mc; R3=gaussian_filter(r3.normal(size=(40,80,80)),1.6); R3/=R3.std(); dr=lambda p,s:mc(R3,((p+[.6,.1,1.5])/s%np.array(R3.shape)).T,order=1,mode='wrap')
     for k,b in J['bagian'].items():
         p=ga(b['p'],'<i2').reshape(-1,3)/8000.*SK; c=ga(b['c'],np.uint8).reshape(-1,3).astype(float); x,y,z=p.T
@@ -120,7 +120,7 @@ def buat(tg,tapak):
             nm=T_pistol(); o=0; L=[]
             d_,i_=nm[k].query(p); c=nm['w'][k][i_]*(1+.05*dr(p,.01))[:,None]
         b.update(p=b64_(np.round(p*8000).astype('<i2')),c=b64_(np.round(np.clip(c,0,255)).astype(np.uint8)))
-    f='/home/claude/zirah/page/kuda/k_diam.json'; json.dump(J,open(f,'w'),separators=(',',':')); print('k_diam',os.path.getsize(f)//1000,'KB',{k:len(b['i']) for k,b in J['bagian'].items()}); v=Z['kuda|v']; print('gumba',v[np.abs(v[:,2]-.05)<.1][:,1].max().round(3))
+    f='/home/claude/zirah/page/horses/kirasir_stand.json'; json.dump(J,open(f,'w'),separators=(',',':')); print('k_diam',os.path.getsize(f)//1000,'KB',{k:len(b['i']) for k,b in J['bagian'].items()}); v=Z['kuda|v']; print('gumba',v[np.abs(v[:,2]-.05)<.1][:,1].max().round(3))
 b64_=lambda a:base64.b64encode(a.tobytes()).decode(); _TP={}
 def T_pistol():
     if _TP: return _TP

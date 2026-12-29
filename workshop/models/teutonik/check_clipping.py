@@ -1,5 +1,5 @@
-"""python3 cek_tembus.py <id> t,t,... : rusuk benda lain yang memotong segitiga kain (regex kain di argumen 3)"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *; import re
+"""python3 check_clipping.py <id> t,t,... : rusuk benda lain yang memotong segitiga kain (regex kain di argumen 3)"""
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *; import re
 from numba import njit
 @njit(cache=True)
 def potong_(P,E,Q,F,lo,c,n,st,isi):
@@ -35,7 +35,7 @@ def kotak(Q,F,c=.012):
         g=np.stack(np.meshgrid(*[np.arange(i[k,q],j[k,q]+1) for q in range(3)],indexing='ij'),-1).reshape(-1,3); H.append((g[:,0]*n[1]+g[:,1])*n[2]+g[:,2]); I.append(np.full(len(g),k))
     H=np.concatenate(H);I=np.concatenate(I); o=np.argsort(H,kind='stable'); return lo,c,n,np.r_[0,np.cumsum(np.bincount(H,minlength=int(n.prod())))].astype(np.int64),I[o].astype(np.int64)
 def pasang(id_,t):
-    M,Bb,E,j=buka_glb(f'{AKAR}/page/paket/{id_}/model.json'); ps=pose_pada(j['gerak'],t); R_,T_=dunia(ps); O={}
+    M,Bb,E,j=buka_glb(f'{AKAR}/page/armours/{id_}/model.json'); ps=pose_pada(j['gerak'],t); R_,T_=dunia(ps); O={}
     for n,m in M.items():
         V=m[0]; b=n.split('__')[0]
         if n in Bb: V=posekan(n,m,ps,Bb[n])[0]

@@ -1,5 +1,5 @@
-from lihat import *; B='/home/claude/zirah/bengkel/kuda/'
-import json,base64; Z=np.load(B+'tutup_kepala.npz'); d=np.load(B+'hasil_diam.npz'); T=np.load(B+'tutup_kain.npz'); J=json.load(open('/home/claude/zirah/page/kuda/z_kain.json'))
+from view import *; B='/home/claude/zirah/bengkel/horses/'
+import json,base64; Z=np.load(B+'tutup_kepala.npz'); d=np.load(B+'hasil_diam.npz'); T=np.load(B+'tutup_kain.npz'); J=json.load(open('/home/claude/zirah/page/horses/barding_cloth.json'))
 kk=np.frombuffer(base64.b64decode(J['tali']['diam']['kekang']),'<i2').reshape(-1,3)/8000; kd=np.frombuffer(base64.b64decode(J['tali']['diam']['kendali']),'<i2').reshape(-1,3)/8000
 P=[(Z['kulit|v'],Z['kulit|f'],(40,70,120)),(Z['lapis|v'],Z['lapis|f'],(170,190,205)),(Z['tali|v'],Z['tali|f'],(30,45,75)),(Z['besi|v'],Z['besi|f'],(170,170,175))]
 h=[(d[k+'|v'],d[k+'|f'],c) for k,c in dict(kuda=(60,95,150),mata=(10,10,15),besi_kekang=(165,167,170),busur=(38,60,96)).items()]; G=[]

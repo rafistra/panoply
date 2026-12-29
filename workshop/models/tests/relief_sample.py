@@ -1,5 +1,5 @@
 """Contoh paling pendek: pelat 60 x 90 mm dengan bingkai, simpul, dan sulur. Motifnya buatan sendiri.
-Pakai: python3 workshop/models/uji/relief_sample.py <folder hasil>"""
+Pakai: python3 workshop/models/tests/relief_sample.py <folder hasil>"""
 import sys
 from pathlib import Path
 import numpy as np

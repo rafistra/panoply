@@ -1,2 +1,2 @@
-# zirah.json sementara untuk melihat
+# armour.json sementara untuk melihat
 import json

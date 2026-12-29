@@ -1,5 +1,5 @@
 # tudung rantai didorong ke luar rompi (di patung St Maurice tudung dipakai di atas rompi)
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
 M,B,_,_=lama(); R=rompi(.4); 
 with antre(): D=Benda([R,M['baju_rantai']],.003,(-.36,-.60,-.30),(.36,-.05,.30))
 V,n,F=M['tudung_rantai'][:3]; V=V.copy(); V0=V.copy(); E,*_=rusuk(F); A=sp.coo_matrix((np.ones(len(E)*2),(np.r_[E[:,0],E[:,1]],np.r_[E[:,1],E[:,0]])),shape=(len(V),)*2).tocsr(); g=np.maximum(np.asarray(A.sum(1)).ravel(),1)

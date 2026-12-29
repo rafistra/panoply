@@ -91,4 +91,4 @@ if __name__=='__main__':
     import trimesh
     t=trimesh.Trimesh(v,f,process=False); t=trimesh.intersections.slice_mesh_plane(t,[1,0,0],[0,0,0]); v,f=np.array(t.vertices),np.array(t.faces); v[np.abs(v[:,0])<1e-5,0]=0
     m=v*[-1,1,1]; v2=np.vstack([v,m]); f2=np.vstack([f,f[:,::-1]+len(v)]); t=trimesh.Trimesh(np.round(v2,6),f2,process=True); t.merge_vertices(); c=t.split(only_watertight=False); t=max(c,key=lambda c:len(c.faces)); trimesh.repair.fix_normals(t)
-    np.savez('/home/claude/zirah/bengkel/kuda/badan.npz',v=t.vertices.astype(np.float32),f=t.faces.astype(np.int32)); print(len(t.vertices),len(t.faces),t.is_watertight,t.bounds)
+    np.savez('/home/claude/zirah/bengkel/horses/badan.npz',v=t.vertices.astype(np.float32),f=t.faces.astype(np.int32)); print(len(t.vertices),len(t.faces),t.is_watertight,t.bounds)

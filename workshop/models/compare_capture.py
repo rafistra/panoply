@@ -1,4 +1,4 @@
-"""python3 bengkel/banding_rekam.py <folder lama> <folder baru>: beda terbesar tiap gambar"""
+"""python3 bengkel/compare_capture.py <folder lama> <folder baru>: beda terbesar tiap gambar"""
 import cv2,glob,sys,os,numpy as np
 A,B=sys.argv[1:3];n=t=0
 for f in sorted(glob.glob(A+'/*.png')):

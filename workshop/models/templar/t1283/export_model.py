@@ -1,5 +1,5 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
-from scipy.spatial import cKDTree; import scipy.sparse as sp, bengkel; from scipy.sparse.csgraph import dijkstra
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
+from scipy.spatial import cKDTree; import scipy.sparse as sp, modelkit as bengkel; from scipy.sparse.csgraph import dijkstra
 J,_=np.load(D0+'t1283/kaku.npy',allow_pickle=True)
 # lengan kemeja dan jubah mengikuti lengan manekin; rok tidak boleh terbawa tangan
 P=np.concatenate([MANEKIN[n][0] for n in('manekin','tangan')]); BM=np.concatenate([bengkel.BOBOT_M[n] for n in('manekin','tangan')]); nl=[i for n,i in bengkel.ix.items() if any(s in n for s in('lengan','siku','hasta','tangan','jari','jempol','ibu'))]; print(list(bengkel.ix)[:14]); la=BM[:,nl].sum(1)

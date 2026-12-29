@@ -1,3 +1,3 @@
 #!/bin/bash
 # lk.sh keluaran id [opsi] sudut...
-o=$1; i=$2; shift 2; node /home/claude/zirah/bengkel/lihat.mjs $i -o $o "$@" 2>&1 | grep -v "undefined.webp\|404"
+o=$1; i=$2; shift 2; node /home/claude/zirah/bengkel/view.mjs $i -o $o "$@" 2>&1 | grep -v "undefined.webp\|404"

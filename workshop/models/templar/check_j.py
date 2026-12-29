@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
 def cek(f,med,kunci):
     d=np.load(f); Dz=np.load(med); D=Dz[kunci]; X,F,U=d['X'],d['F'],d['U']; E,*_=rusuk(F)
     q=N.map_coordinates(D,((X-Dz['lo'])/float(Dz['h'])).T,order=1,mode='nearest'); m=q<-.002; print(f,'titik tembus',m.sum()); 

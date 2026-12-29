@@ -1,5 +1,5 @@
 import numpy as np,json
-src=open('pas2.py').read(); exec(src[:src.index("data={}")])
+src=open('fit2.py').read(); exec(src[:src.index("data={}")])
 from scipy import ndimage as N
 M=np.load('medan2_male.npz'); lo,h,lo2,h2=M['lo'],float(M['h']),M['lo2'],float(M['h2']); kulit,luar=M['kulit'],M['luar']
 at=lambda F,p,l,q:N.map_coordinates(F,((np.asarray(p)-l)/q).T,order=1,mode='constant',cval=.2)

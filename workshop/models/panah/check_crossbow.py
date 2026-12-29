@@ -1,6 +1,6 @@
-# periksa tembusnya busur silang ke badan, lengan, tangan, helm, dan senjata lain di sepanjang gerakan.  python3 cek_silang.py t...
-from bantu import *
-M,Bb,E,j=buka_glb('/home/claude/zirah/page/paket/panah/model.json')
+# periksa tembusnya busur silang ke badan, lengan, tangan, helm, dan senjata lain di sepanjang gerakan.  python3 check_crossbow.py t...
+from helpers import *
+M,Bb,E,j=buka_glb('/home/claude/zirah/page/armours/panah/model.json')
 f='/tmp/panah_B_silang.npz'; sm='/home/claude/zirah/bengkel/panah/silang.npy'
 def buat(pr):
     with antre(): return Benda([M[n] for n in M if n.split('__')[0] in pr],.004,(-.38,-.53,-.07),(.38,.42,.07))

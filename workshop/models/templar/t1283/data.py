@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from data_u import *
-id_='templar1283'; I=I(id_); NZ=json.load(open('/home/claude/zirah/page/paket/norman/zirah.json')); bh={q:NZ['bahan'][q] for q in('linen','wolhose','kulitsepatu','sol','kulit')}
-W=lambda w,u=.055,**k:dict(jenis='anyam',tekstur='tenun',ubin=u,kuat=.8,warna=w,kasar=.96,dua=True,**k)
+id_='templar1283'; I=I(id_); NZ=json.load(open('/home/claude/zirah/page/armours/norman/armour.json')); bh={q:NZ['bahan'][q] for q in('linen','wolhose','kulitsepatu','sol','kulit')}
+W=lambda w,u=.055,**k:dict(jenis='anyam',tekstur='weave',ubin=u,kuat=.8,warna=w,kasar=.96,dua=True,**k)
 bh.update(wolgelap=W('#3a3532',warnaTitik=True),pinggir=W('#2b2725',.04),wolputih=W('#ded6c4',.045),lipat=W('#cfc6b2',.045),wolm=W('#e6decc',.07,warnaTitik=True),lambang=W('#8e1f1a',.05),tali=dict(jenis='polos',warna='#cbbd9d',kasar=.9),besi=dict(jenis='polos',warna='#a2a5aa',logam=1,kasar=.36),sarung=dict(jenis='polos',warna='#4a2d1b',kasar=.6),gagangp=dict(jenis='polos',warna='#7a5736',kasar=.7),logamp=dict(jenis='polos',warna='#a08a55',logam=1,kasar=.4)); bh['wolhose']=dict(bh['wolhose'],warna='#5a4c3c')
 z=dict(id=id_,nama='Ksatria Templar di biara',tahun=1283,tempat='Spanyol, sekitar 1283',
  peta=dict(w='eropa',x='Di luar perang ksatria Templar hidup seperti biarawan. Mantel putih bersalib merah menandai kedudukannya.'),
@@ -48,4 +48,4 @@ z=dict(id=id_,nama='Ksatria Templar di biara',tahun=1283,tempat='Spanyol, sekita
   dict(klaim='Mantel putih hanya untuk ksatria. Pakaian harus satu warna tanpa hiasan. Kemeja linen boleh dipakai dari Paskah sampai akhir Oktober. Sepatu runcing dan bertali dilarang.',judul='The Primitive Rule of the Templars (terjemahan Upton-Ward)',url='https://sourcebooks.web.fordham.edu/source/templars-primitiverule.asp'),
   S['aturan'],
   dict(klaim='Templar mendapat mantel putih pada Konsili Troyes 1129. Sersan memakai mantel hitam atau cokelat. Mereka dikenal sebagai ordo yang berjanggut.',judul='Wikipedia, Knights Templar',url='https://en.wikipedia.org/wiki/Knights_Templar')])
-json.dump(z,open('/home/claude/zirah/page/paket/templar1283/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open('/home/claude/zirah/page/armours/templar1283/armour.json','w'),ensure_ascii=False,indent=1)

@@ -8,7 +8,7 @@ def glb(p):
         def a(i,t,c): x=j['accessors'][i]; bv=j['bufferViews'][x['bufferView']]; return np.frombuffer(B,t,x['count']*c,bv.get('byteOffset',0)).reshape(-1,c)
         o[n['name']]=(a(q['attributes']['POSITION'],'<f4',3).astype(float),a(q['indices'],'<u2',1).reshape(-1,3))
     return o
-H=glb('page/data/helm_salib_kuningan.json')
+H=glb('page/data/helmet_brass_cross.json')
 sv=H['salib'][0]; q=sv[(abs(sv[:,0])>.02)&(abs(sv[:,0])<.07)&(sv[:,2]>.09)]; ys=np.unique(q[:,1].round(4)); g=np.diff(ys); i=[k for k in range(len(g)) if ys[k]>.14 and ys[k]<.19]; k=max([k for k in i if ys[k]<.1707<ys[k+1]] or i,key=lambda k:g[k]); celah=(ys[k],ys[k+1]); print('celah',celah)
 mb=H['muka_bawah'][0]; c=mb[(mb[:,0]<-.05)&(mb[:,0]>-.099)&(mb[:,1]>.045)&(mb[:,1]<.115)&(mb[:,2]>0)]; c=c[np.linalg.norm(c[:,:2]-[-.0835,.081],axis=1)<.030]; salib=c.mean(0); print('lubang salib',salib,len(c))
 data={}
@@ -56,7 +56,7 @@ for s in('male',):
         for x,tg in((v.tobytes(),34962),(nr.tobytes(),34962),(np.asarray(fa,'<u2').tobytes(),34963)): bv.append({'buffer':0,'byteOffset':len(bb),'byteLength':len(x),'target':tg}|({'byteStride':4} if x is not None and len(bv)==i0+1 else {})); bb+=x+b'\0'*(-len(x)%4)
         a0=len(acc); acc+=[{'bufferView':i0,'componentType':5126,'count':len(v),'type':'VEC3','min':v.min(0).tolist(),'max':v.max(0).tolist()},{'bufferView':i0+1,'componentType':5120,'normalized':True,'count':len(v),'type':'VEC3'},{'bufferView':i0+2,'componentType':5123,'count':fa.size,'type':'SCALAR'}]
         mesh.append({'name':nm,'primitives':[{'attributes':{'POSITION':a0,'NORMAL':a0+1},'indices':a0+2}]}); nodes.append({'mesh':len(nodes),'name':nm})
-    js=json.dumps({'asset':{'version':'2.0','generator':'pas2.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
+    js=json.dumps({'asset':{'version':'2.0','generator':'fit2.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
     B_=struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bb
-    nm={'male':'laki','female':'perempuan'}[s]; open(f'{nm}.glb','wb').write(B_)
-    json.dump({'glb':base64.b64encode(B_).decode(),'helm':{'skala':round(sc,3),'geser':[round(float(x),4) for x in T]},'mata':[round(float(x),4) for x in e],'alas':round(float(info['lantai']),4),'pinggang':round(float(info['pinggang']),4),'puncak':round(float(info['puncak']),4),'pandang':{'tinggi_mm':round(tinggi*1000,1),'jarak_mm':round(jarak*1000),'sudut':round(sud)}},open(f'page/data/manekin_{nm}.json','w')); print('  KB',len(B_)//1024)
+    nm={'male':'male','female':'female'}[s]; open(f'{nm}.glb','wb').write(B_)
+    json.dump({'glb':base64.b64encode(B_).decode(),'helm':{'skala':round(sc,3),'geser':[round(float(x),4) for x in T]},'mata':[round(float(x),4) for x in e],'alas':round(float(info['lantai']),4),'pinggang':round(float(info['pinggang']),4),'puncak':round(float(info['puncak']),4),'pandang':{'tinggi_mm':round(tinggi*1000,1),'jarak_mm':round(jarak*1000),'sudut':round(sud)}},open(f'page/data/mannequin_{nm}.json','w')); print('  KB',len(B_)//1024)

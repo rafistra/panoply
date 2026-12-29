@@ -1,5 +1,5 @@
 """bersama untuk paket Templar: benda dari Blender (hasil.npz), salib, pembersih jala"""
-import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from bersama import *; from helmku import helm,atlas
+import sys,re; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from shared import *; from my_helmet import helm,atlas
 BL=np.load('/home/claude/zirah/bengkel/templar/hasil.npz'); D0='/home/claude/zirah/bengkel/templar/'; T0_='/tmp/tkh/t/'; os.makedirs(T0_,exist_ok=True)
 def bl(n): return tuple(BL[n+'|'+k] for k in 'vnf')
 def licin(m,sudut=50,rasio=1.):   # satukan titik kembar, haluskan normal kecuali di lipatan tajam

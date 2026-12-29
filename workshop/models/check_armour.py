@@ -1,9 +1,9 @@
-"""python3 cek_paket.py <id>: memeriksa kelengkapan zirah.json terhadap model.json"""
+"""python3 check_armour.py <id>: memeriksa kelengkapan armour.json terhadap model.json"""
 import sys,json,re,os
-sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import buka_glb,AKAR
-id_=sys.argv[1]; d=f'{AKAR}/page/paket/{id_}'; z=json.load(open(d+'/zirah.json')); M,Bb,E,j=buka_glb(d+'/model.json'); G=[]; ok=lambda c,p:None if c else G.append(p)
+sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import buka_glb,AKAR
+id_=sys.argv[1]; d=f'{AKAR}/page/armours/{id_}'; z=json.load(open(d+'/armour.json')); M,Bb,E,j=buka_glb(d+'/model.json'); G=[]; ok=lambda c,p:None if c else G.append(p)
 [z.setdefault(k,v) for k,v in dict(banding={},lambang='',datang={},langkah=[],bagian=[],sumber=[],inventaris=[],urut=[]).items() if k not in z and not G.append('kunci '+k+' belum ada')]
-for k in 'id nama tahun tempat peta pembuka urut datang ruang langkah bagian sumber inventaris banding lambang'.split(): ok(k in z,f'zirah.json: kunci {k} belum ada')
+for k in 'id nama tahun tempat peta pembuka urut datang ruang langkah bagian sumber inventaris banding lambang'.split(): ok(k in z,f'armour.json: kunci {k} belum ada')
 grup=sorted({('helm' if n.startswith('kabuto') else n.split('__')[0]) for n in M if '__' in n}); lap=z['urut']; ik=z.get('ikut',{})
 for g in grup: ok(ik.get(g,g) in lap,f'grup {g} tidak ada di urut/ikut'); ok(g in z['datang'],f'datang untuk {g} belum ada')
 for g in ik: ok(g in grup,f'ikut: {g} tidak punya jala')

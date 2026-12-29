@@ -1,5 +1,5 @@
 # pelindung lengan (kote) kiri, lalu dicerminkan -> kote.npy
-from alat import *
+from toolkit import *
 import gc
 S0,E0,H0=P['shoulder'],P['elbow'],P['hand']; f1=u(E0-S0); f2=u(H0-E0); L1,L2=np.linalg.norm(E0-S0),np.linalg.norm(H0-E0); o1=u(np.array([1,0,0.])-f1*f1[0]); q1=np.cross(f1,o1); o2=u(-telap-f2*(-telap@f2)); q2=np.cross(f2,o2); pch=P['hand']*.40+P['finger-3-1']*.60
 if not os.path.exists(SINI+'kote_medan.npz') or 'ulang' in sys.argv:

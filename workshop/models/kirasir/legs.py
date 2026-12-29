@@ -1,5 +1,5 @@
 """pelat paha panjang (tasset) sampai lutut dengan pelat lutut, dan taji bot. Kaki kiri; kanan dicerminkan"""
-from alat import *
+from toolkit import *
 k=Kaku(); yy=np.array([-.54,-.66,-.80,-.85,-.95,-1.05,-1.139,-1.20,-1.30,-1.40]); cx,cz=pch(yy[::-1],np.array([.092,.096,.100,.104,.120,.133,.149,.166,.180,.185])[::-1]),pch(yy[::-1],np.array([-.022,-.024,-.026,-.024,-.020,-.021,-.030,-.046,-.054,-.049])[::-1])
 C=lambda y:np.stack([cx(y),np.asarray(y,float),cz(y)],-1); O=lambda y:np.broadcast_to([0,0,1.],np.shape(y)+(3,)); Q=lambda y:np.broadcast_to([1.,0,0],np.shape(y)+(3,)); luar=lambda p:p-C(p[...,1])
 TH=np.linspace(-np.pi,np.pi,73)[:-1]; yq=np.linspace(-1.27,-.575,88); Bp=benda([m[:3] for m in muat('punggung')[0].values()],(-.05,-.76,-.26),(.32,-.50,.10),.003)

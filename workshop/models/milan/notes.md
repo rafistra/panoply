@@ -14,5 +14,5 @@ Naskah: doblet + gusset, hose, sepatu, sabaton, greave, cuisse, rok rantai, tonl
 Tanpa tulisan "avant" dan tanda tukang di pelat; tanpa sabuk belati/pedang dan mantel dari naskah; engsel hanya dua daun + pasak; tidak ada bantalan lutut. Tinggi kapak 1,97 m (contoh Met 2,08 m).
 
 ## Skrip
-kain.py a, kain.py b (perlu /tmp/milan/medan.npz, dibuat sendiri bila hilang) -> kaki -> badan -> lengan -> bahu -> tangan -> helm -> kapak -> ekspor -> data. `semua.sh "daftar"` menjalankan berurutan. Ukuran bergantung ke lapisan bawah: ubah kain -> ulang kaki, badan, bahu; ubah lengan -> ulang bahu, tangan. `cek_rangkai.py t...` memeriksa kelompok potongan yang tidak tersambung ke badan di tiap langkah. uji_lihat.py MENIMPA paket dengan versi uji: jangan dijalankan lagi.
-Pelat yang menghadap ke bawah diberi warna titik netral (ekspor.py), karena lampu lantai biru situs membuatnya tampak seperti kain biru.
+cloth.py a, cloth.py b (perlu /tmp/milan/medan.npz, dibuat sendiri bila hilang) -> legs -> body -> arms -> shoulders -> hands -> helmet -> axe -> export_model -> data. `all.sh "daftar"` menjalankan berurutan. Ukuran bergantung ke lapisan bawah: ubah kain -> ulang kaki, badan, bahu; ubah lengan -> ulang bahu, tangan. `check_assembly.py t...` memeriksa kelompok potongan yang tidak tersambung ke badan di tiap langkah. test_view.py MENIMPA paket dengan versi uji: jangan dijalankan lagi.
+Pelat yang menghadap ke bawah diberi warna titik netral (export_model.py), karena lampu lantai biru situs membuatnya tampak seperti kain biru.

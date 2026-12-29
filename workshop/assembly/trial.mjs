@@ -1,4 +1,4 @@
-// node coba.mjs '[["templar",{"kain":"tanpa"}],...]' '[[az,el,cy,h,w,hh],...]' awalan  : foto tiap susunan
+// node trial.mjs '[["templar",{"kain":"tanpa"}],...]' '[[az,el,cy,h,w,hh],...]' awalan  : foto tiap susunan
 process.chdir('/home/claude/zirah');const {buka,tutup,hilang}=await import('/home/claude/zirah/alat_w.mjs');import fs from 'fs';const J=JSON.parse(process.argv[2]),V=JSON.parse(process.argv[3]??'[[0.45,0.08,-0.72,2.0,330,460],[3.6,0.08,-0.72,2.0,330,460]]'),aw=process.argv[4]??'cb';const p=await buka(900,700);let n=0,zz='';
 for(const [z,q] of J){if(zz!==z){await p.ke('rakit/'+z);await p.waitForTimeout(200);zz=z}const A=await p.evaluate(k=>self.__p.rkA(k),z);const t=Date.now();await p.evaluate(q=>{self.__lp=!!q.lp;return self.__p.rk(q)},{...A,z,...q});const dt=Date.now()-t;let m=0;for(const v of V){const u=await p.evaluate(v=>self.__p.pose('tetap',...v),v);fs.writeFileSync(`/tmp/${aw}_${String(n).padStart(2,'0')}_${m++}.png`,Buffer.from((Array.isArray(u)?u[0]:u).split(',')[1],'base64'))}console.log(n++,z,JSON.stringify(q),dt+'ms')}
 console.log(p.salah.slice(0,5),[...hilang]);await tutup();

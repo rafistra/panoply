@@ -1,6 +1,6 @@
-"""kainsim.py: jahitan kain dari pola datar, dijatuhkan ke badan (XPBD, numba). Dipakai paket teutonik dan hospitaller."""
+"""clothsim.py: jahitan kain dari pola datar, dijatuhkan ke badan (XPBD, numba). Dipakai paket teutonik dan hospitaller."""
 import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
-from bengkel import *
+from modelkit import *
 from numba import njit
 from shapely.geometry import Polygon,Point,LineString
 import shapely
@@ -156,7 +156,7 @@ def lingkar(tepi):   # rusuk tepi berarah -> daftar lingkaran titik
 LAMA=None
 def lama():
     global LAMA
-    if LAMA is None: LAMA=buka_glb('manekin_laki')
+    if LAMA is None: LAMA=buka_glb('mannequin_male')
     return LAMA
 def potong(m,ok): f=m[2][ok]; return (m[0],m[1],f)
 def pose_ksatria(ts,t_samping=8,t_cabut=11,t_perisai=12): G,_=gerak_ksatria(t_samping,t_cabut,t_perisai); return [pose_pada(G,t) for t in ts]
@@ -188,7 +188,7 @@ def sabuk_lama():
         for c in range(3): z=np.isnan(q[:,c]); q[z,c]=np.interp(np.where(z)[0],np.where(~z)[0],q[~z,c],period=k)
         o.append(q)
     return np.array(o)
-def sar_lama(): Q=json.load(open(AKAR+'/sarung.json')); m,a,l=[np.array(Q[q]) for q in('mulut','arah','luar')]; return np.stack([m,a,l,np.cross(a,l)])
+def sar_lama(): Q=json.load(open(AKAR+'/scabbard.json')); m,a,l=[np.array(Q[q]) for q in('mulut','arah','luar')]; return np.stack([m,a,l,np.cross(a,l)])
 # ---------- jubah luar tanpa lengan ----------
 def pola_jubah(a,hem,lh,cd=.300,cp=.285,sw=.200,nw=.088,nd=.085,nb=.018,slit=.72,lengkung=0.,lubang=.245,sl_lb=.004):
     """satu panel (u ke kiri pemakai, s ke bawah). hem: panjang, lh: setengah lebar tepi bawah, cd/cp: setengah lebar dada/pinggang, slit: awal belahan. Hasil tepi kanan dan kiri simetris; indeks jahitan"""

@@ -1,5 +1,5 @@
-from senjata import *
-from lihat2 import render
+from weapons import *
+from view2 import render
 p=pedang();s=sarung();q=perisai();lukis()
 C=[(200,195,190),(170,175,180),(40,60,95)]
 r=lambda P,az,W=420,sc=900,cy=.33:render(P,az,W,1000,sc,cy)

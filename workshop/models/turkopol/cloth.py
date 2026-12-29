@@ -1,6 +1,6 @@
-# lapisan lunak turkopol (turunan norman/kain.py).  python3 kain.py a|b|c|d
+# lapisan lunak turkopol (turunan norman/cloth.py).  python3 cloth.py a|b|c|d
 # a: hose, sepatu, kemeja   b: tunik   c: baju empuk dan baju rantai   d: topi linen, tudung rantai, kotak dada
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); from bantu import *; os.chdir('/home/claude/zirah/bengkel/turkopol')
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); from helpers import *; os.chdir('/home/claude/zirah/bengkel/turkopol')
 T0=time.time(); AR=sys.argv[1]; F='/tmp/turk_%s.npy'; sp_=lambda n,A:np.save(F%n,np.asarray(A,np.float32)); mu=lambda n:np.load(F%n,mmap_mode='r'); tik=lambda s:print('--',s,round(time.time()-T0),flush=True)
 with antre():
     m=medan(); g=m.g; X,Y,Z=m.X,m.Y,m.Z; dT,dA,eA,d0,no,ang=m.dT,m.dA,m.eA,m.d0,m.no,m.ang

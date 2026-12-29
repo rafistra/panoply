@@ -1,7 +1,7 @@
 # enam helm Teutonik lama (helm/out3) dipaskan ke kepala manekin teutonik, dipisah per bahan, diringkas satu berkas per helm
 import json,struct,base64,numpy as np,cv2,sys
 from scipy.spatial import cKDTree
-H='/home/claude/helm/out3/helm_';O='/home/claude/zirah/src/buku/helm_teu/'
+H='/home/claude/helmet/out3/helm_';O='/home/claude/zirah/src/buku/helmets_teutonik/'
 F={'ular':'f1_ular_emas','bola':'f2_tanduk_bola_emas','sirip':'f3_tanduk_bersirip','kipas':'f4_tanduk_kipas_putih','lengkung':'f5_tanduk_lengkung','emas':'f6_salib_emas'}
 CT={5126:'<f4',5123:'<u2',5125:'<u4',5120:'<i1',5122:'<i2',5121:'<u1'};NC={'VEC3':3,'VEC2':2,'SCALAR':1}
 def glb(b):
@@ -18,14 +18,14 @@ def glb(b):
     for im in g['images']:
         w=g['bufferViews'][im['bufferView']];T.append(cv2.imdecode(np.frombuffer(B[w.get('byteOffset',0):w.get('byteOffset',0)+w['byteLength']],np.uint8),1))
     return M,T
-D=json.load(open('/home/claude/bagian_asli/helm-datar.json'));Db=base64.b64decode(D['b'])
+D=json.load(open('/home/claude/bagian_asli/helmet-flat-top.json'));Db=base64.b64decode(D['b'])
 def acD(n,k):a,v=D['jala'][n]['a'][k];return np.frombuffer(Db,CT[a['componentType']],a['count']*3,v['byteOffset']).reshape(-1,3).astype(float)
 M7,_=glb(open(H+'f7_salib_baja.glb','rb').read())
 a=np.vstack([M7[k]['p'] for k in('pita_kulit','bantalan')]);b=np.vstack([acD(f'kabuto_{k}__helm','POSITION') for k in('pita_kulit','bantalan')])
 from scipy.spatial.transform import Rotation as Ro
 R=Ro.from_euler('x',6.5,degrees=True).as_matrix();pv=np.array([0,0,.14]);t=pv-R@(pv+[0,.1673,0]);print('sisa mm',np.abs((a@R.T+t)-b).max(0)*1000)
 hL=lambda M:(M['pita_kulit']['p'][:,1].min()+M['pita_kulit']['p'][:,1].max())/2
-T7=json.load(open('/home/claude/bagian_asli/tudung-rantai.json'));q=T7['jala']['tudung__rantai']['a']['POSITION'];tud=np.frombuffer(base64.b64decode(T7['b']),CT[q[0]['componentType']],q[0]['count']*3,q[1]['byteOffset']).reshape(-1,3).astype(float);tud=tud[tud[:,1]>-.12]
+T7=json.load(open('/home/claude/bagian_asli/mail-coif.json'));q=T7['jala']['tudung__rantai']['a']['POSITION'];tud=np.frombuffer(base64.b64decode(T7['b']),CT[q[0]['componentType']],q[0]['count']*3,q[1]['byteOffset']).reshape(-1,3).astype(float);tud=tud[tud[:,1]>-.12]
 b64=lambda x:base64.b64encode(x.tobytes()).decode()
 def kelas(M,T,id):
     # bahan tiap segitiga menurut letaknya di tekstur

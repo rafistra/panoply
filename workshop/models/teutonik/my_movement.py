@@ -1,9 +1,9 @@
 """gerak cabut pedang: seperti gerak_ksatria, tetapi tangan kanan dihitung ulang supaya tidak menembus kain perut"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from bersama import *
-import bengkel as bk
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from shared import *
+import modelkit as bk
 def gerakku(D,t1,t2,t3,cetak=True):
     """D: Benda berisi kain dan rantai badan (tanpa lengan). Hasil sama dengan gerak_ksatria"""
-    G,b=gerak_ksatria(t1,t2,t3); M,Bb,_,j=lama(); Q=json.load(open(AKAR+'/sarung.json')); A0,dr,Zv=[np.array(Q[q]) for q in('mulut','arah','luar')]; RS=np.stack([np.cross(dr,Zv),dr,Zv],1); TS=A0-dr*(Sj.YB+.004); hilt=lambda s:TS-dr*s
+    G,b=gerak_ksatria(t1,t2,t3); M,Bb,_,j=lama(); Q=json.load(open(AKAR+'/scabbard.json')); A0,dr,Zv=[np.array(Q[q]) for q in('mulut','arah','luar')]; RS=np.stack([np.cross(dr,Zv),dr,Zv],1); TS=A0-dr*(Sj.YB+.004); hilt=lambda s:TS-dr*s
     g=rancang(.0195,'pedang'); setg(g); R=G[0]; a=t2-1; nm=['mitten','lengan']; bk.at=lambda p:np.full(np.asarray(p).reshape(-1,3).shape[0],.2)
     Bm,Bl=[bobot_untuk('x',M[n],Bb[n]) for n in('sarung_tangan','baju_rantai')]; im=(M['sarung_tangan'][0][:,0]<0); il=(Bl[:,0]<.03)&(M['baju_rantai'][0][:,0]<0)
     mt=(M['sarung_tangan'][0][im][::3],M['sarung_tangan'][1][im][::3],None); ml=(M['baju_rantai'][0][il][::3],M['baju_rantai'][1][il][::3],None); wm,wl=Bm[im][::3],Bl[il][::3]

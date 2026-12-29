@@ -1,5 +1,5 @@
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel/templar','/home/claude/zirah/bengkel/templar/t1170']; from umum import *; from bengkel import J as JS
-D_=D0+'t1170/'; P_='/home/claude/zirah/page/paket/templar1170/'; os.makedirs(P_,exist_ok=True); dj=dict(np.load(D_+'jubah.npz')); M,Bb,_,_=lama()
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel/templar','/home/claude/zirah/bengkel/templar/t1170']; from common import *; from modelkit import J as JS
+D_=D0+'t1170/'; P_='/home/claude/zirah/page/armours/templar1170/'; os.makedirs(P_,exist_ok=True); dj=dict(np.load(D_+'jubah.npz')); M,Bb,_,_=lama()
 G_=np.load(D_+'gerak.npy',allow_pickle=True)[0] if os.path.exists(D_+'gerak.npy') else gerak_ksatria(8,10,11)[0]
 with antre(): Dr=Benda([M['baju_rantai'],M['tudung_rantai']],.004,(-.36,-1.0,-.30),(.36,-.02,.30)); DA=Benda([(dj['X'],nor(dj['X'],dj['F']),dj['F']),M['baju_rantai'],M['tudung_rantai'],M['celana_rantai']],.005,(-.50,-1.60,-.42),(.50,.05,.36)); DL=padat(Benda([M[n] for n in('baju_rantai','tudung_rantai','sarung_tangan','gambeson')]+[MANEKIN['manekin']],.004,(.06,-.99,-.24),(.48,-.06,.30)))
 DA.d=np.abs(DA.d); dj=ratakan(rapikan_tepi(dj,LEHER,Dr),GARIS,Dr,gap=.0060); dj=dorong_rantai(dj,G_,(9.3,9.5,9.8,10,10.4,10.6,10.8,11),sela=.0060); np.savez(D_+'jubah2.npz',**dj); J=kain_jala(dj,'jubah',D=DA)
@@ -24,4 +24,4 @@ with antre(): D=Benda([(dj['X'],nor(dj['X'],dj['F']),dj['F']),potong(M['baju_ran
 k=Kaku(); sabuk_pinggang(k,D,'jubah','sabuk',ujung=.18); J.update({n:m[:3] for n,m in k.hasil().items()})
 for n in [n[:-2] for n in BL if n.startswith('kabuto') and n.endswith('|v')]: J[n.replace('__besi','__baja')]=licin(bl(n),40 if 'hidung' in n else 60,.5 if 'dalam' in n else 1.)
 ht={'kabuto_hidung':(1,[0,-.02,.13],0,1),'kabuto_pita':(2,[0,-.0,.0],0,1),'kabuto_batok':(3,[0,.17,0],0,1),'kabuto_dalam':(4,[0,.0,0],0,1)}; ht['kabuto_pita']=(2,[0,-.075,0],0,1)
-import perisai11 as P1; P1.lukis(P_+'perisai.jpg'); np.save(D_+'kaku.npy',np.array([J,ht],dtype=object),allow_pickle=True); print({n:len(m[2]) for n,m in J.items()},sum(len(m[2]) for m in J.values()))
+import shield11 as P1; P1.lukis(P_+'shield.jpg'); np.save(D_+'kaku.npy',np.array([J,ht],dtype=object),allow_pickle=True); print({n:len(m[2]) for n,m in J.items()},sum(len(m[2]) for m in J.values()))

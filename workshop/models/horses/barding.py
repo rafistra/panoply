@@ -1,6 +1,6 @@
-"""penutup kuda + pelindung kepala -> page/kuda/z_kain.json, z_rantai.json, z_kepala.json"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda')
-from tutup import *; import json,base64; KL='/home/claude/zirah/page/kuda/'
+"""penutup kuda + pelindung kepala -> page/horses/barding_cloth.json, barding_mail.json, barding_head.json"""
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/horses')
+from cover import *; import json,base64; KL='/home/claude/zirah/page/horses/'
 b64=lambda a:base64.b64encode(a.tobytes()).decode(); q16=lambda v:b64(np.round(np.asarray(v)*8000).astype('<i2')); u16=lambda f:b64(np.asarray(f).astype('<u2'))
 RS=Rangka(CF)
 class Lapis:                       # permukaan penutup sebagai penghalang tali
@@ -14,13 +14,13 @@ def naikkan(L,p,j,sebar=.016):     # tali digeser utuh ke luar penutup, tebalnya
         if g.max()<2e-4: break
     return p
 def tali_ulang(nm,Z,p):            # kekang dan kendali di atas penutup
-    d=np.load(f'/home/claude/zirah/bengkel/kuda/hasil_{p}.npz'); L=Lapis(Z[p].astype(float),Z['f']); o={}
+    d=np.load(f'/home/claude/zirah/bengkel/horses/hasil_{p}.npz'); L=Lapis(Z[p].astype(float),Z['f']); o={}
     for k,j in (('kekang',.0022),('kendali',.006),('kendali_n',.006)):
         if k+'|v' in d.files: o[k]=q16(naikkan(L,d[k+'|v'].astype(float),j))
     return o
 def kepala():                      # pelindung kepala kulit keras, dibuat pada kepala diam
-    K=np.load('/home/claude/zirah/bengkel/kuda/kepala.npz'); v,f=K['v'].astype(float),K['f']; N=norm(v,f); i=np.unique(np.floor(v/.004).astype(int),axis=0,return_index=True)[1]
-    d0=np.load('/home/claude/zirah/bengkel/kuda/hasil_diam.npz'); ke=d0['kekang|v'].astype(float); 
+    K=np.load('/home/claude/zirah/bengkel/horses/kepala.npz'); v,f=K['v'].astype(float),K['f']; N=norm(v,f); i=np.unique(np.floor(v/.004).astype(int),axis=0,return_index=True)[1]
+    d0=np.load('/home/claude/zirah/bengkel/horses/hasil_diam.npz'); ke=d0['kekang|v'].astype(float); 
     h=.004; g=Grid((-.17,1.28,.50),(.17,2.0,1.04),h); d=g.medan(v[i],N[i]); X=g.titik(); r=.035; q=d<0; pad=11; q=np.pad(q,pad); q=(edt(edt(~q)*h<r)*h>r)[pad:-pad,pad:-pad,pad:-pad]|(d<0); F_=gaussian_filter((edt(~q)-edt(q)).astype(AF)*h,1.8)
     O=[]
     def kulitluar(j,tambah=0.):
@@ -51,9 +51,9 @@ def kepala():                      # pelindung kepala kulit keras, dibuat pada k
     O.append(('tali',*gab(S))); O.append(('besi',*gab(B))); return O
 if __name__=='__main__':
     for nm in [x for x in sys.argv[1:] if x!='kepala'] or ([] if 'kepala' in sys.argv else ('kain','rantai')):
-        Z=np.load(f'/home/claude/zirah/bengkel/kuda/tutup_{nm}.npz'); Z={k:Z[k] for k in Z.files}
+        Z=np.load(f'/home/claude/zirah/bengkel/horses/tutup_{nm}.npz'); Z={k:Z[k] for k in Z.files}
         for p in ('diam','serbu') if nm=='rantai' else ():      # di bawah tepi jubah penunggang dirapatkan ke badan
             q=Z[p].astype(float); n=norm(q,Z['f']); Z[p]=q-n*(.0065*(1-ss(.22,.32,q[:,2]))*ss(1.10,1.22,q[:,1])*(Z['bag']==0))[:,None]
-        J=dict(skala=8000,i=u16(Z['f']),r=q16(Z['r']),p={p:q16(Z[p]) for p in ('diam','serbu')},tali={p:tali_ulang(nm,Z,p) for p in ('diam','serbu')}); json.dump(J,open(KL+f'z_{nm}.json','w'),separators=(',',':')); print(nm,len(Z['f']),os.path.getsize(KL+f'z_{nm}.json')//1000,'KB')
+        J=dict(skala=8000,i=u16(Z['f']),r=q16(Z['r']),p={p:q16(Z[p]) for p in ('diam','serbu')},tali={p:tali_ulang(nm,Z,p) for p in ('diam','serbu')}); json.dump(J,open(KL+f"barding_{dict(kain='cloth',rantai='mail')[nm]}.json",'w'),separators=(',',':')); print(nm,len(Z['f']),os.path.getsize(KL+f"barding_{dict(kain='cloth',rantai='mail')[nm]}.json")//1000,'KB')
     if len(sys.argv)<2 or 'kepala' in sys.argv:
-        O=kepala(); J=dict(skala=8000,m=[round(float(x),6) for x in RS.M['kepala'].T.ravel()],b={k:dict(p=q16(v),i=u16(f)) for k,v,f in O}); json.dump(J,open(KL+'z_kepala.json','w'),separators=(',',':')); np.savez('/home/claude/zirah/bengkel/kuda/tutup_kepala.npz',**{k+'|'+x:y for k,v,f in O for x,y in (('v',v),('f',f))}); print('kepala',{k:len(f) for k,_,f in O},os.path.getsize(KL+'z_kepala.json')//1000,'KB')
+        O=kepala(); J=dict(skala=8000,m=[round(float(x),6) for x in RS.M['kepala'].T.ravel()],b={k:dict(p=q16(v),i=u16(f)) for k,v,f in O}); json.dump(J,open(KL+'barding_head.json','w'),separators=(',',':')); np.savez('/home/claude/zirah/bengkel/horses/tutup_kepala.npz',**{k+'|'+x:y for k,v,f in O for x,y in (('v',v),('f',f))}); print('kepala',{k:len(f) for k,_,f in O},os.path.getsize(KL+'barding_head.json')//1000,'KB')

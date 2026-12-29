@@ -1,4 +1,4 @@
-"""Uji alat relief, penulis .glb, dan pemuat benda kaku. Jalankan: python3 workshop/models/uji/test_relief.py (Windows: py ...). Cukup numpy dan Pillow."""
+"""Uji alat relief, penulis .glb, dan pemuat benda kaku. Jalankan: python3 workshop/models/tests/test_relief.py (Windows: py ...). Cukup numpy dan Pillow."""
 import io,json,struct,sys,tempfile
 from pathlib import Path
 import numpy as np

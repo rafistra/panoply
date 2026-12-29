@@ -16,7 +16,7 @@ def tali(x0,y0,x1,y1,t=.030):
     hh=hh*(1-m)+(1.05+.12*tw)*m; c=np.array([40,34,168],np.float32)[None,None]*(.72+.34*tw)[...,None]; col=col*(1-m[...,None])+c*m[...,None]; ro=ro*(1-m)+.75*m; me=me*(1-m)
 for xx in(.30,.72): tali(xx,.20,xx,.36); tali(xx,.60,xx,.74)
 tali(.02,.48,.98,.48,.026); tali(.30,.885,.72,.885,.024)
-def tulis(nm,a,b,c,m_): cv2.imwrite(f'page/tekstur/{nm}.jpg',np.clip(a,0,255).astype(np.uint8),[1,90]); cv2.imwrite(f'page/tekstur/{nm}_n.png',(np.clip(normal(b,5.)[...,::-1]*[1,1,1]*.5+.5,0,1)*255).astype(np.uint8)); r=np.dstack([m_*255,c*255,np.zeros_like(c)]); cv2.imwrite(f'page/tekstur/{nm}_r.jpg',np.clip(r,0,255).astype(np.uint8),[1,92])
+def tulis(nm,a,b,c,m_): cv2.imwrite(f'page/textures/{nm}.jpg',np.clip(a,0,255).astype(np.uint8),[1,90]); cv2.imwrite(f'page/textures/{nm}_n.png',(np.clip(normal(b,5.)[...,::-1]*[1,1,1]*.5+.5,0,1)*255).astype(np.uint8)); r=np.dstack([m_*255,c*255,np.zeros_like(c)]); cv2.imwrite(f'page/textures/{nm}_r.jpg',np.clip(r,0,255).astype(np.uint8),[1,92])
 pol=np.tile(np.array([78,74,72],np.float32),(H,W,1))*(1+.05*d(20,(H,W)))[...,None]
 tulis('jawshan',np.vstack([col,pol]),np.vstack([hh,np.zeros((H,W),np.float32)+.3]),np.vstack([ro,np.full((H,W),.45,np.float32)]),np.vstack([me,np.ones((H,W),np.float32)]))
 # pita sulur: 1024x256, berulang mendatar
@@ -29,7 +29,7 @@ for r_ in range(-1,5):
         for q in(-1,1): cv2.ellipse(a,(int(x0+cx+q*62),int(cy-s_*58)),(20,9),q*s_*35,0,360,255,-1,cv2.LINE_AA)
 for y0 in(12,H2-13): cv2.line(a,(0,y0),(W,y0),255,8,cv2.LINE_AA)
 m=cv2.GaussianBlur(a,(0,0),1.2).astype(np.float32)/255; c=np.array([92,178,232],np.float32)*m[...,None]*(1+.06*d(8,(H2,W)))[...,None]+np.array([46,36,34],np.float32)*(1-m[...,None])
-tulis('pita',c,cv2.GaussianBlur(m,(0,0),2)*1.2,.55-.25*m,.4+.6*m)
+tulis('band',c,cv2.GaussianBlur(m,(0,0),2)*1.2,.55-.25*m,.4+.6*m)
 # muka perisai: lingkaran berpola geometris (rekaan)
 N_=1024; Y3,X3=np.mgrid[0:N_,0:N_]; r=np.hypot(X3-511.5,Y3-511.5)/512; th=np.arctan2(Y3-511.5,X3-511.5); im=np.zeros((N_,N_,3),np.float32); im[:]=(38,30,120)
 pg=lambda m,c:im.__setitem__(m,c); em=(64,160,214); ht=(34,28,26); kr=(196,222,236)
@@ -37,4 +37,4 @@ pg(r>.90,ht); pg((r>.80)&(r<=.815)|(r>.885)&(r<=.90),em); z=np.abs(((th/(2*np.pi
 ro_=.60+.13*np.cos(8*th); pg(r<ro_+.022,em); pg(r<ro_,(96,58,26)); st=.40+.10*np.abs(((th/(2*np.pi)*8)%1)-.5)*2; pg(r<st+.02,em); pg(r<st,(38,30,120)); ro2=.27+.05*np.cos(16*th); pg(r<ro2,kr); pg(r<ro2-.02,(96,58,26)); pg(r<.20,em)
 im=cv2.GaussianBlur(im,(0,0),1.1); im*=(1+d(50,(N_,N_),.05)+d(5,(N_,N_),.025))[...,None]; g_=np.zeros((N_,N_),np.uint8)
 for _ in range(38): p=rng.uniform(100,924,2); an=rng.uniform(0,6.3); l=rng.uniform(20,120); cv2.line(g_,tuple(int(q) for q in p),(int(p[0]+l*np.cos(an)),int(p[1]+l*np.sin(an))),int(rng.uniform(60,170)),1,cv2.LINE_AA)
-q=(g_/255.)[...,None]; im=im*(1-q)+np.array([170,195,205])*q; cv2.imwrite('page/tekstur/turs.jpg',np.clip(im,0,255).astype(np.uint8),[1,90])
+q=(g_/255.)[...,None]; im=im*(1-q)+np.array([170,195,205])*q; cv2.imwrite('page/textures/turs.jpg',np.clip(im,0,255).astype(np.uint8),[1,90])

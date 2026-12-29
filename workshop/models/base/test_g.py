@@ -1,4 +1,4 @@
-exec(open('rangka.py').read()); exec(open('genggaman.py').read())
+exec(open('skeleton.py').read()); exec(open('grip.py').read())
 import cv2
 def gambar(G,r,az,f=mf):
     a=kul(G['ki']); L=[]

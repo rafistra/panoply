@@ -298,7 +298,7 @@ for i,c in enumerate(ch):
     e={'buffer':0,'byteOffset':len(bb),'byteLength':len(c)}
     if i<4: e['target']=34963 if i==3 else 34962
     bv.append(e); bb+=c+b'\0'*(-len(c)%4)
-g={'asset':{'version':'2.0','generator':'helm.py'},'scene':0,'scenes':[{'nodes':[0]}],'nodes':[{'mesh':0,'name':name}],
+g={'asset':{'version':'2.0','generator':'helmet.py'},'scene':0,'scenes':[{'nodes':[0]}],'nodes':[{'mesh':0,'name':name}],
  'meshes':[{'name':name,'primitives':[{'attributes':{'POSITION':0,'NORMAL':1,'TEXCOORD_0':2},'indices':3,'material':0}]}],
  'materials':[{'name':'baja_dan_kuningan','pbrMetallicRoughness':{'baseColorTexture':{'index':0},'metallicRoughnessTexture':{'index':1}},'occlusionTexture':{'index':1},'normalTexture':{'index':2}}],
  'textures':[{'source':i,'sampler':0} for i in range(3)],'samplers':[{'magFilter':9729,'minFilter':9987,'wrapS':33071,'wrapT':33071}],

@@ -1,5 +1,5 @@
-"""zirah.json paket Milan: urutan, teks, bagian, tur, inventaris, sumber"""
-import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/milan'); from bahan import BAHAN
+"""armour.json paket Milan: urutan, teks, bagian, tur, inventaris, sumber"""
+import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/milan'); from materials import BAHAN
 T,D,P='terbukti','ditafsirkan','perkiraan'
 U=['doblet','hose','sepatu','sabaton','greave','cuisse','rok','dada','lengan','bahu','gauntlet','helm','kapak']
 L=lambda nama,petak,teks,kenapa,tombol,k:dict(nama=nama,petak=petak,teks=teks,kenapa=kenapa,tombol=tombol,keyakinan=k)
@@ -102,4 +102,4 @@ z=dict(id='milan',nama='Zirah pelat Milan',tahun=1450,tempat='Milan, Italia, sek
   dict(klaim='Sandaran tombak menahan tombak agar tidak terdorong ke belakang. Pelat dada yang menerima hentakannya.',judul='Wikipedia: Lance rest',url='https://en.wikipedia.org/wiki/Lance_rest'),
   dict(klaim='Bahu kiri memakai gardbrace, bahu kanan diberi lekukan untuk tombak, engsel di kiri dan gesper di kanan, belakang paha terbuka. Dari pembuat zirah masa kini yang meniru Avant.',judul='Age of Armour: Milanese armour',url='https://www.ageofarmour.com/milanese_armour.php'),
   dict(klaim='Pada akhir abad ke-14 perisai mulai ditinggalkan di medan perang, tetapi tetap dipakai di turnamen.',judul='The Metropolitan Museum of Art: Arms and Armor in Renaissance Europe',url='https://www.metmuseum.org/it/essays/arms-and-armor-in-renaissance-europe')])
-json.dump(z,open('/home/claude/zirah/page/paket/milan/zirah.json','w'),ensure_ascii=False,indent=0)
+json.dump(z,open('/home/claude/zirah/page/armours/milan/armour.json','w'),ensure_ascii=False,indent=0)

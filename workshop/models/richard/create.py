@@ -1,11 +1,11 @@
 import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
-from bengkel import *
+from modelkit import *
 q=np.load('/mnt/user-data/uploads/Zirah Richard I/hasil.npz'); g=lambda n:tuple(q[n+'|'+k] for k in 'vnfu'); p=lambda n:tuple(q[n+'|'+k] for k in 'vnf')
 def satu(*L): 
     k=0;o=[[],[],[],[]]
     for m in L: [o[i].append(m[i]+(k if i==2 else 0)) for i in range(4)]; k+=len(m[0])
     return tuple(np.concatenate(x) for x in o)
-M,B,E,j=buka_glb('manekin_laki'); GN={'celana_rantai':'celana__rantai','ikat_lutut':'celana__tali_kulit','gambeson':'gambeson__lapis','baju_rantai':'baju__rantai','sarung_tangan':'mitten__rantai','telapak':'mitten__kulit','topi_kain':'topi__linen','tudung_rantai':'tudung__rantai','perisai_tali':'perisai__tali'}
+M,B,E,j=buka_glb('mannequin_male'); GN={'celana_rantai':'celana__rantai','ikat_lutut':'celana__tali_kulit','gambeson':'gambeson__lapis','baju_rantai':'baju__rantai','sarung_tangan':'mitten__rantai','telapak':'mitten__kulit','topi_kain':'topi__linen','tudung_rantai':'tudung__rantai','perisai_tali':'perisai__tali'}
 J={GN[n]:M[n] for n in GN}; BB={GN[n]:B[n] for n in B if n in GN}
 J.update({'tunik__samit':satu(g('e_rok'),g('e_rok_atas')),'tunikatas__wolmerah':p('e_tunik_atas'),'tunikatas__sutra':p('tunik_tali'),'taji__emas':p('taji_emas'),'taji__kulit':p('taji_kulit'),
  'sabuk__sutra':p('sabuk_sutra'),'sabuk__emas':p('sabuk_emas'),'sabuk__sutra2':p('sabuk_ujung'),'sabuk__emas2':p('sabuk_ujung_emas'),'sarung__sisik':g('sarung_sisik'),'sarung__perak':p('sarung_tepi'),'sarung__emas':p('sarung_emas'),

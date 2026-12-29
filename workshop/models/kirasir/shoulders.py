@@ -1,5 +1,5 @@
 """pauldron besar kiri dan kanan yang sama: pelat depan bulat menutup ketiak, bilah kecil ke lengan"""
-from alat import *
+from toolkit import *
 P0=np.array([[.040,-.258,-.032],[.085,-.266,-.032],[.135,-.287,-.033],[.178,-.327,-.034],[.207,-.378,-.034],[.226,-.435,-.035],[.243,-.490,-.035]]); T0=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(P0,axis=0),axis=1))]); C,Tn,_=garis(P0,T0)
 def O(v_): t=Tn(v_); return u_(np.stack([-t[...,1],t[...,0],0*t[...,0]],-1))
 Q=lambda v_:np.broadcast_to([0,0,1.],np.shape(v_)+(3,))

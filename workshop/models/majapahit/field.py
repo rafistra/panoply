@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 import time; t=time.time()
 with antre():
     m=medan_badan(.004); g=m.g

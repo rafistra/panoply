@@ -1,7 +1,7 @@
 import sys,json; sys.path.insert(0,'/home/claude/zirah/bengkel')
-from bengkel import *
+from modelkit import *
 from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
-P=json.load(open('web/src/data/armours.json')); L=[('ksatria','manekin_laki'),('samurai','manekin_samurai'),('mamluk','manekin_mamluk')]+[(p,f'page/paket/{p}/model.json') for p in P]
+P=json.load(open('web/src/data/armours.json')); L=[('ksatria','mannequin_male'),('samurai','mannequin_samurai'),('mamluk','mannequin_mamluk')]+[(p,f'page/armours/{p}/model.json') for p in P]
 for id,f in L:
     M,B,E,j=buka_glb(f); print('\n##',id)
     for n,m in M.items():

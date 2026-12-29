@@ -1,15 +1,15 @@
-"""zirah satu tokoh dengan bobot rangka lengkap: gerak/hasil/<z>.json"""
+"""zirah satu tokoh dengan bobot rangka lengkap: gerak/results/<z>.json"""
 import pickle,json; import sys,os; sys.path.insert(0,'/home/claude/zirah/rakit'); os.chdir('/home/claude/zirah')
-from kemas_badan import *
+from pack_body import *
 from scipy.spatial import cKDTree
-r=np.load('gerak/rangka.npz'); NM=[str(x) for x in r['nama']]; IN=list(r['induk']); PS=[p for p in r['pos']]; ss=lambda t:np.clip(t,0,1)**2*(3-2*np.clip(t,0,1))
+r=np.load('gerak/skeleton.npz'); NM=[str(x) for x in r['nama']]; IN=list(r['induk']); PS=[p for p in r['pos']]; ss=lambda t:np.clip(t,0,1)**2*(3-2*np.clip(t,0,1))
 YR,YB=-.655,-.930; AR=np.radians([22.5,67.5,112.5,157.5]); ROK={}
 for sd,sg in(('ki',1),('ka',-1)):
     for i,a in enumerate(AR): ROK[f'rok1{i+1}_{sd}']=(sg*a,YR,.150)
     for i,a in enumerate(AR): ROK[f'rok2{i+1}_{sd}']=(sg*a,YB,.205)
 for n,(a,y,q) in ROK.items(): NM.append(n); IN.append(NM.index('pinggul') if n[3]=='1' else NM.index(n.replace('rok2','rok1'))); PS.append(np.array([np.sin(a)*q,y,np.cos(a)*q-.03]))
 NM.append('gantung'); IN.append(0); PS.append(np.array([.1288,-.584,.1311])); PS=np.array(PS); IX={n:i for i,n in enumerate(NM)}; NB_=len(NM)
-LAMA=list(np.load('gerak/rangka.npz')['nama']); nama0=['badan']+[f'{a}_{s}' for s in('ki','ka') for a in ['lengan','siku','hasta','tangan']+[f'jari{i}{q}' for i in range(1,6) for q in(1,2,3)]]
+LAMA=list(np.load('gerak/skeleton.npz')['nama']); nama0=['badan']+[f'{a}_{s}' for s in('ki','ka') for a in ['lengan','siku','hasta','tangan']+[f'jari{i}{q}' for i in range(1,6) for q in(1,2,3)]]
 ada=r['s']>.05; KT=cKDTree(r['v'][ada]); TT=r['T'][ada]/r['s'][ada][:,None]
 def tubuhW(p,k=28,sg=.022):
     d,i=KT.query(p,k=k); d0=d[:,:1]; w=np.exp(-((d-d0)/sg)**2); w/=w.sum(1,keepdims=True); return np.einsum('ij,ijk->ik',w,TT[i])
@@ -45,7 +45,7 @@ def bobotL(m,p):
 def kemasG(m,W):
     q=kemasM({**m,'kulit':False}); i=np.argsort(-W,1)[:,:4]; w=np.take_along_axis(W,i,1); w/=w.sum(1,keepdims=True); w8=np.round(w*255).astype(int); w8[:,0]+=255-w8.sum(1); q['b']=b64(np.where(w8>0,i,0).astype('u1')); q['w']=b64(w8.astype('u1')); return q
 if __name__=='__main__':
-    z='templar'; J={}; os.makedirs('gerak/hasil',exist_ok=True); SIM=[]; MM=[]
+    z='templar'; J={}; os.makedirs('gerak/results',exist_ok=True); SIM=[]; MM=[]
     for m in baca(z)['L']:
         if not m['vis'] or m['lap'] in('pedang','perisai'): continue
         mw=np.array(m['mw']).reshape(4,4).T; A=dict(m['A']); 
@@ -74,7 +74,7 @@ if __name__=='__main__':
         if l in('sabuk','sabuk_pedang'): d,j=jb[0].query(p,k=16); w=np.exp(-((d-d[:,:1])/.012)**2); w/=w.sum(1,keepdims=True); SIM[i]=(l,n,p,np.einsum('ij,ijk->ik',w,jb[1][j]),I)
     # pedang: letaknya di genggaman dan di sarung, dinyatakan terhadap tulang
     from scipy.spatial.transform import Rotation as Ro
-    bd=json.load(open('rakit/hasil/badan.json')); lg=bd['lg']['pedang']; D=np.eye(3); X=PS[IX['lengan_ka']].copy(); pr=None
+    bd=json.load(open('rakit/results/body.json')); lg=bd['lg']['pedang']; D=np.eye(3); X=PS[IX['lengan_ka']].copy(); pr=None
     for t in('lengan_ka','siku_ka','hasta_ka','tangan_ka'):
         if pr is not None: X=X+D@(PS[IX[t]]-PS[IX[pr]])
         D=D@Ro.from_quat(lg[t]).as_matrix(); pr=t
@@ -90,10 +90,10 @@ if __name__=='__main__':
         D=D@Ro.from_quat(lk[t]).as_matrix(); pr=t
     lp=bd['lt']['templar.perisai']; PRS=[IX['siku_ki'],np.round(D.T@Ro.from_quat(lp['q']).as_matrix(),5).tolist(),np.round(D.T@(np.array(lp['p'])-X),5).tolist()]
     # segitiga rantai yang tertutup rapat oleh jubah tidak ikut dibawa
-    pickle.dump((NM,IN,PS,SIM),open('gerak/sim_templar.pkl','wb')); pickle.dump((ST,PDG),open('gerak/pedang.pkl','wb')); sys.path.insert(0,'gerak'); from gambar import TTP
+    pickle.dump((NM,IN,PS,SIM),open('gerak/sim_templar.pkl','wb')); pickle.dump((ST,PDG),open('gerak/sword.pkl','wb')); sys.path.insert(0,'gerak'); from drawing import TTP
     for m,(l,n,p,W,I) in zip(MM,SIM):
         if n in TTP:
             I=np.asarray(I).reshape(-1,3)[TTP[n]]; pk=np.unique(I); ub=np.full(len(p),-1); ub[pk]=np.arange(len(pk)); m={**m,'A':{k:v[pk] for k,v in m['A'].items()},'I':ub[I].astype(np.asarray(m['I']).dtype).reshape((-1,)+np.asarray(m['I']).shape[1:])}; W=W[pk]
         J[n]={**kemasG(m,W),'l':l}
-    json.dump(dict(perisai=PRS,pedang={k:[IX[b],np.round(R,5).tolist(),np.round(p,5).tolist()] for k,(b,R,p) in ST.items()},tulang=[[n,int(i),*[round(float(x),5) for x in p]] for n,i,p in zip(NM,IN,PS)],j=J),open(f'gerak/hasil/{z}.json','w'),separators=(',',':')); print(z,NB_,'tulang',os.path.getsize(f'gerak/hasil/{z}.json')//1000,'KB',sum(len(s[2]) for s in SIM),sum(len(s[4]) for s in SIM))
+    json.dump(dict(perisai=PRS,pedang={k:[IX[b],np.round(R,5).tolist(),np.round(p,5).tolist()] for k,(b,R,p) in ST.items()},tulang=[[n,int(i),*[round(float(x),5) for x in p]] for n,i,p in zip(NM,IN,PS)],j=J),open(f'gerak/results/{z}.json','w'),separators=(',',':')); print(z,NB_,'tulang',os.path.getsize(f'gerak/results/{z}.json')//1000,'KB',sum(len(s[2]) for s in SIM),sum(len(s[4]) for s in SIM))
     import pickle; pickle.dump((NM,IN,PS,SIM),open('gerak/sim_templar.pkl','wb'))

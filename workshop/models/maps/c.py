@@ -4,15 +4,15 @@ def nav(a0):return '<div style="display: flex; align-items: center; gap: 30px; f
 kepala=lambda a:f'<div style="position: absolute; left: 0; right: 0; top: 0; height: 72px; box-sizing: border-box; padding: 0 40px; background-color: #fbfcf8; border-bottom: 2px solid #1c2a35; display: flex; align-items: center; justify-content: space-between"><a href="C-Beranda.dc.html" style="font-size: 27px; font-weight: 700; letter-spacing: -0.02em">Panoply</a>{nav(a)}</div>'
 # barisan: tinggi manekin 1,75 m = 4 px per cm (dari garis tanah)
 H=lambda px,tot:px
-L=[('l_norman','Norman','1050',1.0),('l_templar1170','Templar','1170',1.0),('l_richard','Richard I','1200',1.0),('l_templar','Templar','1250',1.0),('l_mongol','Mongol','1300',1.0),('l_samurai','Samurai','1300',1.0),('l_majapahit','Majapahit','1350',1.0),('l_milan','Milan','1450',1.0),('l_masamune','Masamune','1600',1.0)]
+L=[('figure_norman','Norman','1050',1.0),('figure_templar1170','Templar','1170',1.0),('figure_richard','Richard I','1200',1.0),('figure_templar','Templar','1250',1.0),('figure_mongol','Mongol','1300',1.0),('figure_samurai','Samurai','1300',1.0),('figure_majapahit','Majapahit','1350',1.0),('figure_milan','Milan','1450',1.0),('figure_masamune','Masamune','1600',1.0)]
 # tinggi gambar asli (piksel pada kamera 2,5 m / 1100 px) supaya semua sejajar skalanya
-T=dict(l_norman=927,l_templar1170=983,l_richard=917,l_templar=909,l_mongol=908,l_samurai=986,l_majapahit=814,l_milan=913,l_masamune=934)
-W=dict(l_norman=488,l_templar1170=399,l_richard=471,l_templar=465,l_mongol=393,l_samurai=504,l_majapahit=393,l_milan=395,l_masamune=415)
+T=dict(figure_norman=927,figure_templar1170=983,figure_richard=917,figure_templar=909,figure_mongol=908,figure_samurai=986,figure_majapahit=814,figure_milan=913,figure_masamune=934)
+W=dict(figure_norman=488,figure_templar1170=399,figure_richard=471,figure_templar=465,figure_mongol=393,figure_samurai=504,figure_majapahit=393,figure_milan=395,figure_masamune=415)
 cm=1.62 # px per cm
 s=2.5/1100*100*cm
 tanah=606;x0=92;lebar=(1240-x0)/len(L);o=''
 for i,(n,a,t,_) in enumerate(L):
-    h=T[n]*s;w=W[n]*s;cx=x0+lebar*(i+.5);p=n=='l_templar'
+    h=T[n]*s;w=W[n]*s;cx=x0+lebar*(i+.5);p=n=='figure_templar'
     o+=f'<a href="C-Zirah.dc.html" style="position: absolute; left: {cx-w/2:.0f}px; top: {tanah-h:.0f}px; width: {w:.0f}px; height: {h:.0f}px"><img src="@@{n}" alt="{a}, sekitar {t}" style="width: {w:.0f}px; height: {h:.0f}px"></a><div style="position: absolute; left: {cx-lebar/2:.0f}px; top: {tanah+14}px; width: {lebar:.0f}px; text-align: center; font-size: 17px; line-height: 1.25"><div style="font-weight: 700{"; color: #b52c18" if p else ""}">{t}</div><div style="font-weight: 500">{a}</div></div>'
 ukur=''.join(f'<path d="M64 {tanah-c*cm:.1f}H{76 if c%50==0 else 70}" stroke="#1c2a35" stroke-width="{2 if c%50==0 else 1.2}"></path>'+(f'<text x="56" y="{tanah-c*cm+5:.1f}" text-anchor="end" font-family="\'Familjen Grotesk\', sans-serif" font-size="15" font-weight="500" fill="#1c2a35">{c}</text>' if c%50==0 else '') for c in range(0,201,10))
 cx=x0+lebar*3.5
@@ -78,10 +78,10 @@ open(R+'C-Zirah.html','w').write(f'''Buku lapangan, layar zirah
 </div>
 </div>
 ''')
-M=[x for x in L if x[0] in('l_norman','l_templar','l_milan')]
+M=[x for x in L if x[0] in('figure_norman','figure_templar','figure_milan')]
 cm2=1.72;s2=2.5/1100*100*cm2;tn=560;o=''
 for i,(n,a,t,_) in enumerate(M):
-    h=T[n]*s2;w=W[n]*s2;c=56+ (390-56)/3*(i+.5);o+=f'<a href="C-Zirah-HP.dc.html" style="position: absolute; left: {c-w/2:.0f}px; top: {tn-h:.0f}px; width: {w:.0f}px; height: {h:.0f}px"><img src="@@{n}" alt="{a}, sekitar {t}" style="width: {w:.0f}px; height: {h:.0f}px"></a><div style="position: absolute; left: {c-55:.0f}px; top: {tn+10}px; width: 110px; text-align: center; font-size: 17px; line-height: 1.2"><div style="font-weight: 700{"; color: #b52c18" if n=="l_templar" else ""}">{t}</div><div style="font-weight: 500">{a}</div></div>'
+    h=T[n]*s2;w=W[n]*s2;c=56+ (390-56)/3*(i+.5);o+=f'<a href="C-Zirah-HP.dc.html" style="position: absolute; left: {c-w/2:.0f}px; top: {tn-h:.0f}px; width: {w:.0f}px; height: {h:.0f}px"><img src="@@{n}" alt="{a}, sekitar {t}" style="width: {w:.0f}px; height: {h:.0f}px"></a><div style="position: absolute; left: {c-55:.0f}px; top: {tn+10}px; width: 110px; text-align: center; font-size: 17px; line-height: 1.2"><div style="font-weight: 700{"; color: #b52c18" if n=="figure_templar" else ""}">{t}</div><div style="font-weight: 500">{a}</div></div>'
 uk=''.join(f'<path d="M44 {tn-c*cm2:.1f}H{56 if c%50==0 else 50}" stroke="#1c2a35" stroke-width="{2 if c%50==0 else 1.2}"></path>'+(f'<text x="38" y="{tn-c*cm2+5:.1f}" text-anchor="end" font-family="\'Familjen Grotesk\', sans-serif" font-size="14" font-weight="500" fill="#1c2a35">{c}</text>' if c%50==0 else '') for c in range(0,201,10))
 ikon=lambda d:f'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7">{d}</svg>'
 bawah='<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 66px; background-color: #ffffff; border-top: 2px solid #1c2a35; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); font-size: 14px; font-weight: 500">'+''.join(f'<a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px{"; color: #b52c18" if i==0 else ""}">{ikon(d)}{b}</a>' for i,(b,d) in enumerate([('Waktu','<path d="M2 11h18M6 7v8M11 5v12M16 7v8"></path>'),('Peta','<path d="M2 5l6-2 6 2 6-2v14l-6 2-6-2-6 2zM8 3v14M14 5v14"></path>'),('Banding','<path d="M3 4h6v14H3zM13 4h6v14h-6z"></path>'),('Temuan','<path d="M3 7h16v12H3zM6 3h10l3 4H3z"></path>')]))+'</div>'

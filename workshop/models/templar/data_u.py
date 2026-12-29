@@ -2,7 +2,7 @@ import json,copy
 T,D,K='terbukti','ditafsirkan','perkiraan'
 L=lambda n,p,t,k,b,y:dict(nama=n,petak=p,teks=t,kenapa=k,tombol=b,keyakinan=y)
 B=lambda i,n,t,y,*k:dict(id=i,nama=n,teks=t,keyakinan=y,kena=[x if isinstance(x,list) else [x] for x in k])
-H=json.load(open('/home/claude/zirah/page/paket/hospitaller/zirah.json'))
+H=json.load(open('/home/claude/zirah/page/armours/hospitaller/armour.json'))
 def I(id_): return lambda i,kat,n,s,j,l,b,t,y,az=.45,el=.08,**k:dict(id=id_+'_'+i,kat=kat,nama=n,sebutan=s,jala=j,langkah=l,bahan=b,teks=t,keyakinan=y,az=az,el=el,**k)
 def ambil(id_,i,l): a=copy.deepcopy(next(x for x in H['inventaris'] if x['id']=='hospitaller_'+i)); a['id']=id_+'_'+i; a['langkah']=l; return a
 bg=lambda i:copy.deepcopy(next(x for x in H['bagian'] if x['id']==i))

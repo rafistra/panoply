@@ -1,17 +1,17 @@
-"""Pustaka bagian: tiap zirah = resep yang menyebut bagian dari page/bagian/.  Dijalankan dari mana saja.
-  python3 pustaka.py daftar                       bagian yang ada dan dipakai siapa saja
-  python3 pustaka.py pecah <id> [...]             model utuh hasil ekspor() -> resep; bagian yang sudah ada di pustaka dipakai lagi, yang baru ditambahkan
-  python3 pustaka.py baru <idBaru> dari <id> helm=helm-datar jubah=-   zirah baru dari resep lama; bagian ditukar (jenis=bagian) atau dibuang (jenis=-)
-  python3 pustaka.py ganti <bagian> dari <id>     satu bagian diganti isinya dengan bagian sejenis dari model utuh, langsung berlaku di semua resep
-  python3 pustaka.py bersih                       hapus bagian yang tidak dipakai resep mana pun
-Resep (model.json): {"resep":1,"isi":[[nama jala di zirah, bagian, jala di bagian],...],"rangka":...,"gerak":...,"benda":...}.  Warna, lambang ada di zirah.json; tingkat lusuh di web/src/data/wear.json."""
+"""Pustaka bagian: tiap zirah = resep yang menyebut bagian dari page/parts/.  Dijalankan dari mana saja.
+  python3 parts_library.py daftar                       bagian yang ada dan dipakai siapa saja
+  python3 parts_library.py pecah <id> [...]             model utuh hasil ekspor() -> resep; bagian yang sudah ada di pustaka dipakai lagi, yang baru ditambahkan
+  python3 parts_library.py baru <idBaru> dari <id> helm=helmet-flat-top jubah=-   zirah baru dari resep lama; bagian ditukar (jenis=bagian) atau dibuang (jenis=-)
+  python3 parts_library.py ganti <bagian> dari <id>     satu bagian diganti isinya dengan bagian sejenis dari model utuh, langsung berlaku di semua resep
+  python3 parts_library.py bersih                       hapus bagian yang tidak dipakai resep mana pun
+Resep (model.json): {"resep":1,"isi":[[nama jala di zirah, bagian, jala di bagian],...],"rangka":...,"gerak":...,"benda":...}.  Warna, lambang ada di armour.json; tingkat lusuh di web/src/data/wear.json."""
 import json,base64,struct,hashlib,os,sys,glob,re,collections
 import numpy as np
-AKAR='/home/claude/zirah';BG=AKAR+'/page/bagian';_CT={5126:'<f4',5120:'i1',5121:'u1',5122:'<i2',5123:'<u2',5125:'<u4'};_NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
-TETAP={'rangka','taji-ksatria'}   # taji dipasang tools/prepare_data.py, jadi tidak ada di resep mana pun
-NAMA=AKAR+'/bengkel/pustaka_nama.json'
-berkas=lambda id_:AKAR+'/page/data/manekin_laki.json' if id_=='ksatria' else f'{AKAR}/page/paket/{id_}/model.json'
-def semua():return ['ksatria']+[os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob(AKAR+'/page/paket/*/model.json'))]
+AKAR='/home/claude/zirah';BG=AKAR+'/page/parts';_CT={5126:'<f4',5120:'i1',5121:'u1',5122:'<i2',5123:'<u2',5125:'<u4'};_NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
+TETAP={'skeleton','spurs-ksatria'}   # taji dipasang tools/prepare_data.py, jadi tidak ada di resep mana pun
+NAMA=AKAR+'/bengkel/part_names.json'
+berkas=lambda id_:AKAR+'/page/data/mannequin_male.json' if id_=='ksatria' else f'{AKAR}/page/armours/{id_}/model.json'
+def semua():return ['ksatria']+[os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob(AKAR+'/page/armours/*/model.json'))]
 def jenis(n):
     b=n.split('__')[0]
     if b.startswith('kabuto'):return 'helm'
@@ -62,8 +62,8 @@ def rakit(j):
     def tb(a,w,b):bv.append({'buffer':0,'byteOffset':len(bb),**w});bb.extend(b+b'\0'*(-len(b)%4));acc.append({'bufferView':len(bv)-1,**a});return len(acc)-1
     for n,bg,jl in j['isi']:
         m=baca(bg)[jl];q={at:tb(*x) for at,x in m['a'].items()};i=q.pop('I');mesh.append({'name':n,'primitives':[{'attributes':q,'indices':i}]});nodes.append({'mesh':len(mesh)-1,'name':n,**({'skin':0} if m['kulit'] else {}),**m['node']})
-    r=baca('rangka') if False else json.load(open(BG+'/rangka.json'));s=len(nodes);nodes+=[{**x,**({'children':[c+s for c in x['children']]} if 'children' in x else {})} for x in r['tulang']];a,w=r['balik'];ib=tb(a,w,base64.b64decode(r['b']))
-    js=json.dumps({'asset':{'version':'2.0','generator':'pustaka.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':[*range(s),*[s+x for x in r['akar']]]}],'nodes':nodes,'skins':[{'joints':[s+x for x in r['sendi']],'inverseBindMatrices':ib,'skeleton':s+r['akar'][0]}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode();js+=b' '*(-len(js)%4)
+    r=baca('skeleton') if False else json.load(open(BG+'/skeleton.json'));s=len(nodes);nodes+=[{**x,**({'children':[c+s for c in x['children']]} if 'children' in x else {})} for x in r['tulang']];a,w=r['balik'];ib=tb(a,w,base64.b64decode(r['b']))
+    js=json.dumps({'asset':{'version':'2.0','generator':'parts_library.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':[*range(s),*[s+x for x in r['akar']]]}],'nodes':nodes,'skins':[{'joints':[s+x for x in r['sendi']],'inverseBindMatrices':ib,'skeleton':s+r['akar'][0]}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode();js+=b' '*(-len(js)%4)
     return struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bytes(bb)
 def rangka_dari(g,D):
     s=min(i for i,n in enumerate(g['nodes']) if 'mesh' not in n);k=g['skins'][0];a=dict(g['accessors'][k['inverseBindMatrices']]);w=dict(g['bufferViews'][a.pop('bufferView')]);o=w.pop('byteOffset',0);w.pop('buffer')
@@ -73,7 +73,7 @@ def pecah(ids):
     for id_ in ids:
         j=json.load(open(berkas(id_)));
         if 'glb' not in j:print(id_,'sudah berupa resep');continue
-        g,D=bongkar_glb(base64.b64decode(j.pop('glb')));r=rangka_dari(g,D);f=BG+'/rangka.json'
+        g,D=bongkar_glb(base64.b64decode(j.pop('glb')));r=rangka_dari(g,D);f=BG+'/skeleton.json'
         if not os.path.exists(f):os.makedirs(BG,exist_ok=True);json.dump(r,open(f,'w'),separators=(',',':'))
         assert json.load(open(f))==json.loads(json.dumps(r)),(id_,'rangka badannya berbeda, tidak bisa memakai pustaka ini')
         assert [i for i,n in enumerate(g['nodes']) if 'mesh' in n]==list(range(len(g['meshes'])))
@@ -82,7 +82,7 @@ def pecah(ids):
     ada=collections.defaultdict(list)
     for f in sorted(glob.glob(BG+'/*.json')):
         n=os.path.basename(f)[:-5]
-        if n!='rangka':[ada[kunci(m)].append((m,n,jl)) for jl,m in baca(n).items()]
+        if n!='skeleton':[ada[kunci(m)].append((m,n,jl)) for jl,m in baca(n).items()]
     K=collections.defaultdict(list);letak={}
     for id_ in sorted(R,key=lambda i:i=='ksatria'):       # versi paket (lebih baru) jadi acuan, bukan ksatria
         for n,m in J[id_]:
@@ -118,7 +118,7 @@ if __name__=='__main__':
         P=pemakai();t=h=0
         for f in sorted(glob.glob(BG+'/*.json')):
             n=os.path.basename(f)[:-5]
-            if n=='rangka':continue
+            if n=='skeleton':continue
             s=os.path.getsize(f);t+=s;h+=s*max(len(P[n])-1,0);print(f'{n:30}{s//1024:5} KB  {len(P[n])}x  {", ".join(sorted(P[n]))}')
         print(len(P),'bagian,',round(t/1e6,1),'MB; salinan yang tidak perlu lagi disimpan',round(h/1e6,1),'MB')
     elif A[0]=='baru':
@@ -128,7 +128,7 @@ if __name__=='__main__':
             if k not in T:I.append([n,b,jl]);continue
             if k in sudah or T[k]=='-':continue
             sudah.add(k);I+=[[x,q,x] for q in T[k].split('+') for x in baca(q)]
-        assert set(T)-{jenis(n) for n,*_ in j['isi']}==set(),'jenis tidak ada di resep asal';j['isi']=I;os.makedirs(os.path.dirname(berkas(b_)),exist_ok=True);json.dump(j,open(berkas(b_),'w'),separators=(',',':'),ensure_ascii=False);print('resep',b_,len(I),'jala. Lanjut: zirah.json (teks, warna, sumber), web/src/data/armours.json, web/src/data/wear.json')
+        assert set(T)-{jenis(n) for n,*_ in j['isi']}==set(),'jenis tidak ada di resep asal';j['isi']=I;os.makedirs(os.path.dirname(berkas(b_)),exist_ok=True);json.dump(j,open(berkas(b_),'w'),separators=(',',':'),ensure_ascii=False);print('resep',b_,len(I),'jala. Lanjut: armour.json (teks, warna, sumber), web/src/data/armours.json, web/src/data/wear.json')
     elif A[0]=='ganti':
         b_,_,a_=A[1:4];g,D=bongkar_glb(base64.b64decode(resep(a_)['glb']));J={nd['name']:isi_jala(g,D,nd) for nd in g['nodes'] if 'mesh' in nd};L=dict(baca(b_));H=[n for n in L if n not in J];assert not H,('jala tidak ada di model baru',H);tulis(b_,{n:J[n] for n in L});print(b_,'diganti; berlaku untuk',', '.join(sorted(pemakai()[b_])),'- jatuhnya kain di pose dan gambar kecil perlu dihitung ulang')
     elif A[0]=='bersih':

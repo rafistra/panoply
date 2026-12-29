@@ -21,7 +21,7 @@ for c0 in(.38,.66):
     m=silang(None,None,c0,4,.085,20); s_=.75+.25*np.sin((x+y)*.55); bl=bl*(1-m[...,None])+np.array([.055,.075,.62])*(s_*m)[...,None]; B_h=B_h*(1-m)+(3.4+.5*s_)*m; rb=rb*(1-m)+.8*m
 col=np.concatenate([np.stack([al]*3,-1),bl],0); col=col*(1+.03*np.tile(der(W,H,2.),(2,1)))[...,None]
 srgb=lambda c:np.where(c<=.0031308,c*12.92,1.055*np.clip(c,0,1)**(1/2.4)-.055)
-cv2.imwrite('page/tekstur/sane.jpg',np.clip(srgb(col)*255,0,255).astype(np.uint8),[1,92]); r_=np.concatenate([ra,rb]); cv2.imwrite('page/tekstur/sane_r.jpg',np.clip(np.stack([np.zeros_like(r_),r_,np.zeros_like(r_)],-1)*255,0,255).astype(np.uint8),[1,92]); simpan_n('page/tekstur/sane_n.png',np.concatenate([A_h,B_h]).astype(np.float32),.9)
+cv2.imwrite('page/textures/sane.jpg',np.clip(srgb(col)*255,0,255).astype(np.uint8),[1,92]); r_=np.concatenate([ra,rb]); cv2.imwrite('page/textures/sane_r.jpg',np.clip(np.stack([np.zeros_like(r_),r_,np.zeros_like(r_)],-1)*255,0,255).astype(np.uint8),[1,92]); simpan_n('page/textures/sane_n.png',np.concatenate([A_h,B_h]).astype(np.float32),.9)
 # kulit bermotif (egawa): kisi belah ketupat dengan bunga, rancangan rekaan
 W=H=768; im=np.full((H,W,3),(150,196,214),np.float32); nila=(92,52,38); mrh=(52,62,168); hj=(74,104,66)
 def garis(p,q,w,c): cv2.line(im,p,q,c,w,cv2.LINE_AA)
@@ -38,7 +38,7 @@ for i in range(-1,S+1):
         cx,cy=(i+.5)*st,(j+0)*st; bunga(cx,cy,st*.23,nila,mrh)
         cx,cy=(i+0)*st,(j+.5)*st; bunga(cx,cy,st*.23,hj,mrh)
         for a in range(4): t=a*np.pi/2; 
-im=im*(1+.05*der(W,H,40)+.035*der(W,H,1.3)+.03*der(W,H,7))[...,None]; cv2.imwrite('page/tekstur/egawa.jpg',np.clip(im,0,255).astype(np.uint8),[1,90])
+im=im*(1+.05*der(W,H,40)+.035*der(W,H,1.3)+.03*der(W,H,7))[...,None]; cv2.imwrite('page/textures/egawa.jpg',np.clip(im,0,255).astype(np.uint8),[1,90])
 # bulu
-W=H=512; n=der(W,H,1.1); n=cv2.filter2D(np.tile(n,(3,3)),-1,np.pad(np.eye(23,dtype=np.float32)*0+np.diag(np.ones(23,np.float32)),0)/23)[H:2*H,W:2*W]; n/=n.std(); simpan_n('page/tekstur/bulu_n.png',(n*1.6).astype(np.float32),1.6); cv2.imwrite('page/tekstur/bulu_w.jpg',np.clip((.62+.22*n)[...,None]*np.ones(3)*255,0,255).astype(np.uint8),[1,88])
-a=cv2.imread('page/tekstur/sane.jpg'); b=cv2.resize(cv2.imread('page/tekstur/egawa.jpg'),(1024,1024)); cv2.imwrite('tt.jpg',np.hstack([a,b]))
+W=H=512; n=der(W,H,1.1); n=cv2.filter2D(np.tile(n,(3,3)),-1,np.pad(np.eye(23,dtype=np.float32)*0+np.diag(np.ones(23,np.float32)),0)/23)[H:2*H,W:2*W]; n/=n.std(); simpan_n('page/textures/fur_n.png',(n*1.6).astype(np.float32),1.6); cv2.imwrite('page/textures/fur_w.jpg',np.clip((.62+.22*n)[...,None]*np.ones(3)*255,0,255).astype(np.uint8),[1,88])
+a=cv2.imread('page/textures/sane.jpg'); b=cv2.resize(cv2.imread('page/textures/egawa.jpg'),(1024,1024)); cv2.imwrite('tt.jpg',np.hstack([a,b]))

@@ -1,16 +1,16 @@
-"""bengkel.py: alat bersama untuk membuat paket zirah baru. Pakai:  import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+"""modelkit.py: alat bersama untuk membuat paket zirah baru. Pakai:  import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 Koordinat meter. Y ke atas, titik nol di antara mata, +Z depan, +X kiri pemakai. Badan: v (titik), Fb (segitiga), J (sendi kiri), P (sendi jari kiri).
-Lihat PANDUAN.md untuk kontrak lengkap."""
+Lihat GUIDE.md untuk kontrak lengkap."""
 import os,sys,io,json,struct,base64,contextlib,fcntl,time
 AKAR='/home/claude/zirah'; _cwd=os.getcwd(); os.chdir(AKAR); sys.path.insert(0,AKAR); _argv=sys.argv
-_R=open('rangka.py').read()
+_R=open('skeleton.py').read()
 with contextlib.redirect_stdout(io.StringIO()): exec(_R[:_R.index("# ---- sarung tangan rantai")])
 sys.argv=_argv
 from scipy.spatial.transform import Rotation as Ro
 from scipy.interpolate import CubicSpline as Cs
 import trimesh, cv2
-import senjata as Sj
-from senjata import kisi,nor,gab,pita,luarkan
+import weapons as Sj
+from weapons import kisi,nor,gab,pita,luarkan
 _i=_R.index("tg=MW[:"); _j=_R.index("# ---- bobot pakaian"); exec(_R[_i:_j])
 _i=_j; _j=_R.index("for n in('gambeson','baju_rantai')"); exec(_R[_i:_j]); exec(_R[_R.index("# ---- pose ----"):])
 MANEKIN={n:lapis_[n] for n in('manekin','tangan','braies')}; BOBOT_M={n:bobot[n] for n in('manekin','tangan')}
@@ -101,7 +101,7 @@ def pindah(L,R=np.eye(3),T=(0,0,0),s=1.): return [((np.asarray(m[0])*s)@np.asarr
 def cermin(L): return [(np.asarray(m[0])*[-1,1,1],np.asarray(m[1])*[-1,1,1],np.asarray(m[2])[:,::-1])+tuple(m[3:]) for m in L]
 # ---------------- genggaman dan pose ----------------
 _p=open('pose.py').read(); at=lambda p:np.full(np.asarray(p).reshape(-1,3).shape[0],.2)   # ganti `at` dengan Benda(...).at supaya siku menghindari badan
-CG=PX=PM=None; exec(_p[_p.index('def setg('):_p.index("# ---- pedang di sarungnya")]); _g=open('genggaman.py').read(); exec(_g)
+CG=PX=PM=None; exec(_p[_p.index('def setg('):_p.index("# ---- pedang di sarungnya")]); _g=open('grip.py').read(); exec(_g)
 # rancang(r) -> genggaman untuk gagang berjari-jari r; setg(G); ik('ka'|'ki',titik,poros,kutub_siku) -> (pose,siku,pergelangan)
 def pegang(sd,G):              # letak benda di tulang tangan: sumbu Y benda = kelingking->telunjuk, Z = arah maju tangan
     setg(G); m=np.diag([1. if sd=='ki' else -1.,1,1]); lb,mj=m@PX,m@PM; return np.stack([np.cross(lb,mj),lb,mj],1),(CG@m)-pos[ix['tangan_'+sd]]
@@ -119,8 +119,8 @@ def bobot_untuk(nm,m,cara):
 # ---------------- membaca model yang sudah ada ----------------
 _CT={5120:'i1',5121:'u1',5123:'<u2',5125:'<u4',5126:'<f4'}; _NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
 def buka_glb(f):
-    """f: berkas JSON ber-glb di page/data (mis. 'manekin_laki') atau jalur berkas. Hasil: (jala{nama:(v,n,f,uv,warna)}, bobot{nama:matriks}, extras{nama:..}, json)"""
-    p=f if os.path.exists(str(f)) else f'{AKAR}/page/data/{f}.json'; j=json.load(open(p)); b=base64.b64decode(j['glb']) if 'glb' in j else __import__('pustaka').rakit(j); n=struct.unpack('<I',b[12:16])[0]; g=json.loads(b[20:20+n]); D=b[28+n:]; M={};Bb={};E={}
+    """f: berkas JSON ber-glb di page/data (mis. 'mannequin_male') atau jalur berkas. Hasil: (jala{nama:(v,n,f,uv,warna)}, bobot{nama:matriks}, extras{nama:..}, json)"""
+    p=f if os.path.exists(str(f)) else f'{AKAR}/page/data/{f}.json'; j=json.load(open(p)); b=base64.b64decode(j['glb']) if 'glb' in j else __import__('parts_library').rakit(j); n=struct.unpack('<I',b[12:16])[0]; g=json.loads(b[20:20+n]); D=b[28+n:]; M={};Bb={};E={}
     def ac(i):
         a=g['accessors'][i]; w=g['bufferViews'][a['bufferView']]; t=np.dtype(_CT[a['componentType']]); c=_NC[a['type']]; o=w.get('byteOffset',0)+a.get('byteOffset',0); st=w.get('byteStride') or t.itemsize*c; x=np.stack([np.frombuffer(D,t,a['count'],o+0) if False else np.ndarray((a['count'],),t,D,o+k*t.itemsize,(st,)) for k in range(c)],1); return x.astype(float)/({5120:127,5121:255,5123:65535}.get(a['componentType'],1) if a.get('normalized') else 1)
     for nd in g['nodes']:
@@ -129,10 +129,10 @@ def buka_glb(f):
         if 'JOINTS_0' in A:
             jo,we=ac(A['JOINTS_0']).astype(int),ac(A['WEIGHTS_0']); B=np.zeros((len(a_),nb)); np.add.at(B,(np.arange(len(a_))[:,None],jo),we); Bb[nm]=B/B.sum(1,keepdims=True)
     return M,Bb,E,j
-def helm_lama(f='/home/claude/zirah/page/data/helm_salib_kuningan.json',geser=(0,-.1703,-.004)): M,_,E,_=buka_glb(f); return {n:(m[0]+np.array(geser),)+m[1:] for n,m in M.items()},E
+def helm_lama(f='/home/claude/zirah/page/data/helmet_brass_cross.json',geser=(0,-.1703,-.004)): M,_,E,_=buka_glb(f); return {n:(m[0]+np.array(geser),)+m[1:] for n,m in M.items()},E
 SAAT=[0,.28,.4,.52,.76,1]
-def gerak_ksatria(t_samping,t_cabut,t_perisai=None,asal='manekin_laki'):
-    """gerak pedang+perisai pinjaman dari ksatria (asal 'manekin_laki') atau Mamluk ('manekin_mamluk'). t_*: nomor langkah (mulai 1). Hasil (jalur gerak, benda{pedang,sarung,perisai}) untuk ekspor()"""
+def gerak_ksatria(t_samping,t_cabut,t_perisai=None,asal='mannequin_male'):
+    """gerak pedang+perisai pinjaman dari ksatria (asal 'mannequin_male') atau Mamluk ('mannequin_mamluk'). t_*: nomor langkah (mulai 1). Hasil (jalur gerak, benda{pedang,sarung,perisai}) untuk ekspor()"""
     j=json.load(open(f'{AKAR}/page/data/{asal}.json')); K=j['pose']; a=t_cabut-1; R=[{'t':a,'pose':{n:[0,0,0,1] for n in K['kanan'][0]}}]+[{'t':a+SAAT[i+1],'pose':K['kanan'][i]}|({'lin':1} if i<3 else {}) for i in range(5)]
     L=[{'t':t_samping-1,'pose':{n:[0,0,0,1] for n in K['samping']}},{'t':t_samping-.38,'pose':K['samping']}]
     if t_perisai: L+=[{'t':t_perisai-1,'pose':K['samping']},{'t':t_perisai-.38,'pose':K['perisai']}]
@@ -142,7 +142,7 @@ def gerak_ksatria(t_samping,t_cabut,t_perisai=None,asal='manekin_laki'):
     return [R,L],B
 # ---------------- ekspor ----------------
 def ekspor(id_,jala_,bobot_={},helm_tahap={},gerak=[],benda={},manekin=True,batas=260000,tambahan={}):
-    """tulis page/paket/<id>/model.json.  jala_: nama 'bagian__bahan' -> (v,n,f[,uv[,warna]]). Bagian helm: 'kabuto_<x>__<bahan>'.
+    """tulis page/armours/<id>/model.json.  jala_: nama 'bagian__bahan' -> (v,n,f[,uv[,warna]]). Bagian helm: 'kabuto_<x>__<bahan>'.
     bobot_: nama jala -> cara (lihat bobot_untuk). helm_tahap: 'kabuto_<x>' -> (tahap,[gx,gy,gz],mulai,selesai) untuk Bongkar helm. gerak: daftar jalur [[{'t','pose'}...],...]. benda: bagian -> [{'t','tulang'?,'q','p'}...]"""
     M=dict(MANEKIN) if manekin else {}; Bb=dict(BOBOT_M) if manekin else {}; M.update(jala_)
     for n in jala_:
@@ -164,8 +164,8 @@ def ekspor(id_,jala_,bobot_={},helm_tahap={},gerak=[],benda={},manekin=True,bata
     b0=len(nodes)
     for i in range(nb): c=[b0+j for j in range(nb) if induk[j]==i]; nodes.append({'name':nama[i],'translation':[round(float(x),6) for x in(pos[i]-(pos[induk[i]] if induk[i]>=0 else 0))]}|({'children':c} if c else {}))
     im=np.tile(np.eye(4),(nb,1,1)); im[:,3,:3]=-pos; ib=ac(tb(im.astype('<f4').tobytes()),5126,nb,'MAT4')
-    js=json.dumps({'asset':{'version':'2.0','generator':'bengkel.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(b0+1))}],'nodes':nodes,'skins':[{'joints':list(range(b0,b0+nb)),'inverseBindMatrices':ib,'skeleton':b0}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
-    glb=struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bytes(bb); d=f'{AKAR}/page/paket/{id_}'; os.makedirs(d,exist_ok=True)
+    js=json.dumps({'asset':{'version':'2.0','generator':'modelkit.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(b0+1))}],'nodes':nodes,'skins':[{'joints':list(range(b0,b0+nb)),'inverseBindMatrices':ib,'skeleton':b0}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
+    glb=struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bytes(bb); d=f'{AKAR}/page/armours/{id_}'; os.makedirs(d,exist_ok=True)
     G=[[{**k,'pose':qpose(k['pose'])} for k in jl] for jl in gerak]
     json.dump({'glb':base64.b64encode(glb).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'gerak':G,'benda':benda}|tambahan,open(d+'/model.json','w'))
     print('EKSPOR',id_,'segitiga',nt,'dari batas',batas,'| glb KB',len(glb)//1024); assert nt<=batas,'terlalu banyak segitiga'
@@ -181,7 +181,7 @@ def pose_pada(jalur,t):        # pose (matriks) pada langkah t, sama dengan yang
 def cek_apung(id_,t,buang=(),batas_mm=4,berkas=None):
     """cari potongan yang mengambang: jarak tiap potongan terpisah ke potongan lain setelah pose langkah t"""
     import scipy.sparse as sp_; from scipy.sparse.csgraph import connected_components as cc
-    M,Bb,E,j=buka_glb(berkas or f'{AKAR}/page/paket/{id_}/model.json'); ps=pose_pada(j['gerak'],t); R_,T_=dunia(ps); C=[]
+    M,Bb,E,j=buka_glb(berkas or f'{AKAR}/page/armours/{id_}/model.json'); ps=pose_pada(j['gerak'],t); R_,T_=dunia(ps); C=[]
     for n,m in M.items():
         if n.startswith(tuple(buang)): continue
         V=m[0]; b=n.split('__')[0]

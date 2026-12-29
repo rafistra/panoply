@@ -1,7 +1,7 @@
 {
 "wol": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.05,
 "kuat": 0.7,
 "warna": "#7e2f26",
@@ -10,7 +10,7 @@
 },
 "hose__wol": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.045,
 "kuat": 0.7,
 "warna": "#3f5557",
@@ -19,7 +19,7 @@
 },
 "linen": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.06,
 "kuat": 0.45,
 "warna": "#f1eadb",
@@ -28,7 +28,7 @@
 },
 "lapis": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.06,
 "kuat": 0.6,
 "warna": "#d9c79e",
@@ -37,7 +37,7 @@
 },
 "bis": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.05,
 "kuat": 0.6,
 "warna": "#b89c6a",
@@ -46,7 +46,7 @@
 },
 "tudung__bis": {
 "jenis": "anyam",
-"tekstur": "tenun",
+"tekstur": "weave",
 "ubin": 0.05,
 "kuat": 0.6,
 "warna": "#5f211b",
@@ -55,7 +55,7 @@
 },
 "kulit": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.1,
 "kuat": 0.5,
 "warna": "#6d4426",
@@ -64,7 +64,7 @@
 },
 "sepatu__kulit": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.1,
 "kuat": 0.6,
 "warna": "#54341f",
@@ -95,7 +95,7 @@
 },
 "kulitkayu": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.05,
 "kuat": 0.8,
 "warna": "#8a6a45",
@@ -128,7 +128,7 @@
 },
 "besi": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.16,
 "kuat": 0.4,
 "warna": "#8f9298",
@@ -137,7 +137,7 @@
 },
 "baja": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.16,
 "kuat": 0.25,
 "warna": "#c3c6cb",
@@ -146,7 +146,7 @@
 },
 "tali_kulit": {
 "jenis": "anyam",
-"tekstur": "baja",
+"tekstur": "steel",
 "ubin": 0.1,
 "kuat": 0.5,
 "warna": "#4a2d1a",

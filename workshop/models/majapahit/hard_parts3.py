@@ -1,5 +1,5 @@
 # gelung, hiasan kepala daun, simpul ikat kepala, perhiasan, tombak, perisai -> /tmp/maja_k3.npy
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 k=Kaku(); PI=np.pi
 q=np.load('/tmp/maja_kepala.npz'); KF=q['k']; klo=q['lo']; kh=float(q['h']); kd=lambda p:N.map_coordinates(KF,((np.asarray(p,float)-klo)/kh).reshape(-1,3).T,order=1,mode='nearest').reshape(np.asarray(p).shape[:-1])
 CZ=-.004; TK=np.linspace(0,2*PI,145)[:-1]; YK=np.linspace(-.03,.11,57); r=np.arange(.02,.115,.0008)

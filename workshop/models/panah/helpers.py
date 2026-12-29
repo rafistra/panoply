@@ -1,6 +1,6 @@
 """alat bersama paket panah dan norman (tidak dipakai paket lain)"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
-import bengkel
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
+import modelkit as bengkel
 SIM='/home/claude/zirah/bengkel/panah/'
 J={n:[float(q) for q in p] for n,p in J.items()}; fdir=[float(q) for q in fdir]; yF,yH,yK,yA,yW,yC=map(float,(yF,yH,yK,yA,yW,yC)); eyL=[float(q) for q in eyL]; import gc
 def medan(): 

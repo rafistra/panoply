@@ -1,5 +1,5 @@
 # suneate, haidate, badan zirah lima pelat, kusazuri, tali pinggang -> badan.npy
-from alat import *
+from toolkit import *
 QA,QB,QK=[np.load(SINI+f'luar_{n}.npz') for n in('atas','bawah','kaki')]; h=.004
 jb,la=QA['jb'],QA['lo']; hk,ky,lb=QB['hk'],QB['ky'],QB['lo']; kl=N.gaussian_filter(np.minimum(hk,ky),1.2)
 K=Kaku(); g1=lambda a,s=2.5,**q:N.gaussian_filter1d(a,s,mode=q.get('mode','nearest'))

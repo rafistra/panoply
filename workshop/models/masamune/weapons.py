@@ -1,5 +1,5 @@
-# katana, wakizashi, sarung, selempang yang menahannya -> senjata.npy, letak.json
-from alat import *
+# katana, wakizashi, sarung, selempang yang menahannya -> senjata.npy, placement.json
+from toolkit import *
 from scipy.spatial import ConvexHull
 W=np.radians; K=Kaku()
 def lengkung(R,L):
@@ -59,8 +59,8 @@ def luar(Pt,s=0.): i=np.round((gr[0]-Pt[:,1])/(gr[0]-gr[1])).astype(int); ok=(i>
 Rk,Tk,Ak,tk=cari('katana',[.150,-.540,.080],[40],[20],Q,.135)      # sudut hasil pencarian: paling dekat ke badan, masih bebas dari rok
 def letak_w(t1,y_,p_,mj):
     L_,LT_,so=SP['wakizashi']; A,tk=awan('wakizashi',L_,LT_,so); dr=np.array([np.sin(W(y_))*np.cos(W(p_)),-np.sin(W(p_)),-np.cos(W(y_))*np.cos(W(p_))]); up=u_(np.array([0,1.,0])-dr*dr[1]); X=-up; R=np.stack([X,dr,np.cross(X,dr)],1); return R,np.array(t1)-R@tk(np.array(mj)),A,tk
-WK=json.load(open(SINI+'letak_w.json')) if os.path.exists(SINI+'letak_w.json') else [[.060,-.500,.140],76,14,.09]
-Rw,Tw,Aw,tw=letak_w(*WK)      # hasil cari_w.py: bebas dari badan, tangan kiri, katana, dan sarungnya selama ditarik
+WK=json.load(open(SINI+'placement_w.json')) if os.path.exists(SINI+'placement_w.json') else [[.060,-.500,.140],76,14,.09]
+Rw,Tw,Aw,tw=letak_w(*WK)      # hasil search_w.py: bebas dari badan, tangan kiri, katana, dan sarungnya selama ditarik
 LT_={}
 for nm,(L,LT,sori) in SP.items(): t_=pedang(nm,L,LT,sori,.0385 if nm=='katana' else .031); sarung('sarung' if nm=='katana' else 'sarungkecil',t_,L)
 Dk=K.hasil(); KK=Kaku(); taruh=lambda R,T,m:(np.asarray(m[0])@R.T+T,np.asarray(m[1])@R.T,m[2])
@@ -83,4 +83,4 @@ KK.isi('selempang__kain_nila',[Sj.pita(np.stack([np.append(C_[:,0],C_[0,0]),ysel
 # sageo: tali sarung dililit dan disimpul pada sarung itu sendiri, jadi ikut bergerak bersamanya
 K2=Kaku(); w_=np.linspace(0,2*np.pi*4,97); sg=np.linspace(.176,.200,97); a_=np.cos(w_); b_=np.sin(w_); K2.pipa('sarung__tali_biru',tk(sg,.0215*np.sign(a_)*np.abs(a_)**(2/2.2),.0143*np.sign(b_)*np.abs(b_)**(2/2.2)),.0030,ns=5); simpul(K2,'sarung__tali_biru',tk(np.array(.188),0.,.0165),[0,0,1],[-1,0,0],.024,.0026,1.,5)
 O|={n:m[:3] for n,m in K2.hasil().items()}
-O|={n:m[:3] for n,m in KK.hasil().items()}; simpan('senjata.npy',O); jumlah(O); json.dump(dict(R=Rk.tolist(),T=Tk.tolist(),L=SP['katana'][0],LT=SP['katana'][1],sori=SP['katana'][2],Rw=Rw.tolist(),Tw=Tw.tolist(),Lw=SP['wakizashi'][0],soriw=SP['wakizashi'][2]),open(SINI+'letak.json','w'))
+O|={n:m[:3] for n,m in KK.hasil().items()}; simpan('senjata.npy',O); jumlah(O); json.dump(dict(R=Rk.tolist(),T=Tk.tolist(),L=SP['katana'][0],LT=SP['katana'][1],sori=SP['katana'][2],Rw=Rw.tolist(),Tw=Tw.tolist(),Lw=SP['wakizashi'][0],soriw=SP['wakizashi'][2]),open(SINI+'placement.json','w'))

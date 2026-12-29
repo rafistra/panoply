@@ -1,5 +1,5 @@
-# lapisan lunak dari medan jarak: cawat, dasar kulit zirah dada, ikat kepala; medan yang dipakai kaku.py disimpan ke /tmp/maja_f.npz
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+# lapisan lunak dari medan jarak: cawat, dasar kulit zirah dada, ikat kepala; medan yang dipakai hard_parts.py disimpan ke /tmp/maja_f.npz
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 Q=np.load('/tmp/maja_medan.npz'); h=float(Q['h']); lo=Q['lo']; D0=Q['d0']; g0=Grid(lo,lo+np.array(D0.shape)*h-1e-6,h)
 def potong_kisi(y0,y1,xm=None):   # bagian kisi yang diperlukan saja
     j0,j1=int((y0-lo[1])/h),int((y1-lo[1])/h); i0=0 if xm is None else int((-xm-lo[0])/h); i1=D0.shape[0] if xm is None else int((xm-lo[0])/h); a=np.array([lo[0]+i0*h,lo[1]+j0*h,lo[2]]); g=Grid(a,a+np.array([i1-i0,j1-j0,D0.shape[2]])*h-1e-6,h); f=lambda n:Q[n][i0:i1,j0:j1]; return g,f
@@ -11,7 +11,7 @@ with antre():
     pita_=np.abs(Y+.625+.006*np.sin(np.arctan2(X,Z)*2))-.026; strip=mx(np.abs(X)-lb,Y+.61); c=mn(pita_,strip)
     jala(g,'cawat__katun',mx(luar,-(luar+.0060),c,-.850-Y),5200)
     # ---- dasar kulit zirah dada (kisi halus 2 mm) ----
-    from bentuk import *
+    from shapes import *
     g,f=potong_kisi(-.56,-.10,.30); dT=f('dT'); tb=np.minimum(g.S(g.tutup(dT,.060,.004,2,True),.008),dT+.0015); jk=(tb-.0042).astype(np.float32); np.savez('/tmp/maja_jaket.npz',jk=jk,lo=g.lo,h=h)
     a=np.array([-.19,-.50,-.17]); g2=Grid(a,[.19,-.10,.12],.002); jh=N.map_coordinates(jk,np.stack([(g2.X-g.lo[0])/h,(g2.Y-g.lo[1])/h,(g2.Z-g.lo[2])/h]),order=1,mode='nearest').astype(np.float32); X,Y,Z=g2.X,g2.Y,g2.Z
     samping=np.abs(X)-xlengan(Y).astype(np.float32); leher=(Y-yleher(X,Z).astype(np.float32))*.75; th=np.abs(np.arctan2(X,Z+.03)); celah=np.where(Y<-.36,(.5*(AB-AD)-np.abs(th-.5*(AB+AD)))*.14,-1)

@@ -1,5 +1,5 @@
 import re,numpy as np,sys,trimesh
-src=open('penuh.py').read(); i=src.index("def bahu("); sys.argv=['x','male']; exec(src[:i]); v0=v.copy(); J0={n:p.copy() for n,p in J.items()}
+src=open('full.py').read(); i=src.index("def bahu("); sys.argv=['x','male']; exec(src[:i]); v0=v.copy(); J0={n:p.copy() for n,p in J.items()}
 A={'sekarang':(.036,.040,.030,.095),'asli':(0,0,.03,.095),'a':(.008,.020,.030,.095),'b':(.012,.016,.04,.12),'c':(.014,.010,.05,.12)}
 def mk(p,w,a): wb=ss((-.095-p[:,1])/.075); wx=np.maximum(w,ss((np.abs(p[:,0])-a[2])/a[3])*ss((p[:,1]+.62)/.25)); q=p.copy(); q[:,1]-=wb*(a[0]+a[1]*wx); return q
 import cv2

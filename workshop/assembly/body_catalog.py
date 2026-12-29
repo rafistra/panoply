@@ -1,5 +1,5 @@
 """benda badan, lengan, kaki dari zirah Eropa. kunci: (lapis, keras, [(zirah, lap, pola jala)], id inventaris)"""
-from dasar import *
+from base import *
 I_={}
 def b(k,n,L,a,keras=0): I_[k]=dict(lapis=n,keras=keras,L=[(l.split('.')+['.'])[:3] if isinstance(l,str) else l for l in L],a=a)
 b('norman.kemeja',10,['norman.kemeja'],'norman_kemeja'); b('norman.tunik',12,['norman.tunik','norman.tunikatas'],'norman_tunik'); b('turkopol.tunik',12,['turkopol.tunik','turkopol.tunikatas'],'turkopol_tunik'); b('panah.kemeja',10,['panah.kemeja'],'panah_kemeja'); b('kirasir.kemeja',10,['kirasir.kemeja'],'kirasir_kemeja')

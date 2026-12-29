@@ -155,8 +155,8 @@ I('masamune_hachimaki',('Simpul belakang','Ujung kain yang diikat.','hachimaki;d
 I('masamune_menpo',('Kumis dan janggut','Bulu yang ditanam di topeng.','menpo__sabut',e(.3)),('Bibir','Cat pernis merah.','menpo__lak_merah'),('Tali','Mengikat topeng ke kepala, sekaligus tempat menambatkan tali helm.','menpo__tali_hitam',e(.2)),('Anyaman leher','Tali sutra penggantung papan leher.','menpo__tali_(nila|moegi)',e(.15)),('Kait','Pasak kecil di dagu.','menpo__besi_gelap'),('Papan leher','Baris papan yang menutup tenggorokan.','menpo__(lak|tepi_lak);cy<-.12',e(.8)),('Topeng','Menutup dari hidung sampai dagu.','menpo__(lak|tepi_lak)'))
 I('masamune_katana',('Logam gagang','Pelindung tangan, cincin, dan tutup ujung.','katana__(emas|besi_gelap)',e(.5)),('Lilitan','Tali sutra bersilang supaya tidak licin.','katana__tali_nila'),('Kulit pari','Dibungkuskan pada gagang kayu.','katana__pari'),('Bilah','Lengkungnya terbentuk saat baja panas dicelup ke air.','katana__baja'))
 U['mongol_panah']['putar']=-1; U['tachi']['putar']=1
-Iv=json.load(open('/home/claude/zirah/page/data/inventaris.json'))['alat']; b=[a['id'] for a in Iv if a['jala']!='helm' and a['id'] not in U]; print('belum:',b,'lebih:',[u for u in U if u not in {a['id'] for a in Iv}]); print(len(U),sum(len(u['p']) for u in U.values()))
-from bukti import terapkan; terapkan(U)
+Iv=json.load(open('/home/claude/zirah/page/data/inventory.json'))['alat']; b=[a['id'] for a in Iv if a['jala']!='helm' and a['id'] not in U]; print('belum:',b,'lebih:',[u for u in U if u not in {a['id'] for a in Iv}]); print(len(U),sum(len(u['p']) for u in U.values()))
+from evidence import terapkan; terapkan(U)
 for i,u in U.items():
     for p in u.get('p',[]): assert len(p['t'])<=170,(i,p['n'],len(p['t']))
-json.dump(U,open('/home/claude/zirah/page/data/urai.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(U,open('/home/claude/zirah/page/data/exploded.json','w'),ensure_ascii=False,separators=(',',':'))

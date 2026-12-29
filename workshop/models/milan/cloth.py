@@ -1,5 +1,5 @@
 """Zirah Milan, lapisan lunak: doblet zirah, tambalan rantai, hose, sepatu, rok dan kerah rantai -> kain.npy"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 import time; T0=time.time(); FM='/tmp/milan/medan.npz'
 TH_=sys.argv[1]   # a = kaki, b = badan
 if not os.path.exists(FM):

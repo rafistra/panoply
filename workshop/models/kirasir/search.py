@@ -1,5 +1,5 @@
 import sys,io,contextlib
-from ekspor import *
+from export_model import *
 f=io.StringIO(); S={s:J['shoulder']*[1 if s=='ki' else -1,1,1] for s in('ki','ka')}; E={s:J['elbow']*[1 if s=='ki' else -1,1,1] for s in('ki','ka')}; H={s:J['hand']*[1 if s=='ki' else -1,1,1] for s in('ki','ka')}
 BB=26; rng=np.random.default_rng(3); PG={s:pegang(s,G) for s in('ki','ka')}
 def rk(a,b): # putaran terpendek

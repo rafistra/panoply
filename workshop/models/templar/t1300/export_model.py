@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
 D_=D0+'t1300/'; J,ht=np.load(D_+'kaku.npy',allow_pickle=True); P,B=pinjam(); _asal=P.pop('tudung__rantai'); J={**{n:m for n,m in P.items() if n not in J},**J}; a,b_=lengan_ke_tangan(); J.update(a); B.update(b_)
 for n in('gambeson__lapis','topi__lapis'): J[n]=licin(J[n][:3],60,.55); B[n]='lengan' if n[0]=='g' else B.pop(n,None)
 J['celana__rantai']=licin(J['celana__rantai'][:3],60,.6); B.pop('celana__rantai',None)

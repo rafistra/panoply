@@ -1,7 +1,7 @@
 """gabung semua bagian, bobot tulang, pose akhir, ekspor"""
-from alat import *
-import bengkel
-from bahan import BAHAN
+from toolkit import *
+import modelkit as bengkel
+from materials import BAHAN
 J_={}; 
 for f in('kain_a','kain_b'): J_.update(np.load(D+f+'.npy',allow_pickle=True).item())
 hal=lambda m:(np.asarray(m[0]),np.asarray(m[1]),np.asarray(m[2]))

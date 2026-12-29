@@ -3,7 +3,7 @@ from scipy import ndimage as N
 from scipy.spatial import cKDTree
 from skimage.measure import marching_cubes
 import fast_simplification as fs
-from tubuh import tubuh,G,tri
+from human_body import tubuh,G,tri
 s=sys.argv[1]; k={'male':1.,'female':.945}[s]; v=tubuh(s); T0=time.time(); tik=lambda a:print('   ',a,round(time.time()-T0,1),flush=True)
 Fb=tri(G['body']); cen=lambda g:v[np.unique(np.concatenate([np.array(q) for q in G[g]]))].mean(0)
 ss=lambda t:np.clip(t,0,1)**2*(3-2*np.clip(t,0,1))
@@ -124,8 +124,8 @@ pin=.016*np.exp(-((Y-yW)/.026)**2)-.013*np.exp(-((Y-yW-.060)/.034)**2)-.010*np.e
 hl=ss((yW-.03-Y)/.05); jb=jb*(1-hl)+g.S(jb,.016)*hl; del hl; jb=g.S(jatuh((jb-lp+pin).astype(np.float32),yW-.075),.0045); jb=np.minimum(jb,hL-.0042); jb=np.where(Y<yW+.08,np.maximum(jb,.031-eA8),jb).astype(np.float32)
 sab0=(jb-.0042).astype(np.float32)
 import os
-if os.path.exists('sarung.json'):   # kain tertekan di bawah sarung pedang, tetapi tidak sampai menembus rantai
-    Q=json.load(open('sarung.json')); Mu,dr_,lu_=[np.array(Q[q]) for q in('mulut','arah','luar')]; ed=np.cross(dr_,lu_); P_=[X-Mu[0],Y-Mu[1],Z-Mu[2]]; pr=lambda n:P_[0]*n[0]+P_[1]*n[1]+P_[2]*n[2]
+if os.path.exists('scabbard.json'):   # kain tertekan di bawah sarung pedang, tetapi tidak sampai menembus rantai
+    Q=json.load(open('scabbard.json')); Mu,dr_,lu_=[np.array(Q[q]) for q in('mulut','arah','luar')]; ed=np.cross(dr_,lu_); P_=[X-Mu[0],Y-Mu[1],Z-Mu[2]]; pr=lambda n:P_[0]*n[0]+P_[1]*n[1]+P_[2]*n[2]
     a_,b_,c_=np.abs(pr(ed))-.026,np.abs(pr(lu_))-.004,np.maximum(-.01-pr(dr_),pr(dr_)-.76); ds_=np.sqrt(np.maximum(a_,0)**2+np.maximum(b_,0)**2+np.maximum(c_,0)**2); tk=.0105-ds_; kk_=.016; hh=np.clip(.5+.5*(tk-jb)/kk_,0,1); cv=jb*(1-hh)+tk*hh+kk_*hh*(1-hh); cv=np.where(ds_<.07,cv,jb)
     qs=Mu+np.linspace(0,.74,12)[:,None]*dr_; print('ruang sampai rantai mm',(g.at(hL,qs)*1000).round()); jb=np.minimum(cv,np.maximum(hL-.0030,jb)).astype(np.float32); del a_,b_,c_,ds_,tk,hh,cv,P_
 xs=J['shoulder'][0]+.010*k; lengan=np.abs(X)-np.where(Y>J['shoulder'][1]-.17*k,xs+.10*np.clip((J['shoulder'][1]-.10*k-Y),0,.07),.5)

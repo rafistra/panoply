@@ -9,4 +9,4 @@ x.restore(); x.set_line_width(.105); x.set_source_rgb(*w('#1f1a1c')); x.arc(.5,.
 for r in(R1,R1+.103): x.set_line_width(.007); x.set_source_rgb(*w('#d9b45a')); x.arc(.5,.5,r,0,6.3); x.stroke()
 for i in range(24):
     a=(i+.5)*2*math.pi/24; px,py=.5+(R1+.050)*math.cos(a),.5+(R1+.050)*math.sin(a); x.set_source_rgb(*w('#d9b45a')); x.set_line_width(.007); x.arc(px,py,.024,0,6.3); x.stroke(); x.arc(px,py,.008,0,6.3); x.fill()
-S.finish if 0 else None; A=np.frombuffer(S.get_data(),np.uint8).reshape(N,N,4)[:,:,:3].copy(); g=cv2.GaussianBlur(np.random.default_rng(1).normal(0,1,(N,N)).astype('f4'),(0,0),2)*9; cv2.imwrite('/home/claude/zirah/page/paket/turkopol/perisai.jpg',np.clip(A+g[...,None],0,255).astype('u1'),[1,86])
+S.finish if 0 else None; A=np.frombuffer(S.get_data(),np.uint8).reshape(N,N,4)[:,:,:3].copy(); g=cv2.GaussianBlur(np.random.default_rng(1).normal(0,1,(N,N)).astype('f4'),(0,0),2)*9; cv2.imwrite('/home/claude/zirah/page/armours/turkopol/shield.jpg',np.clip(A+g[...,None],0,255).astype('u1'),[1,86])

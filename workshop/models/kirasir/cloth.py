@@ -1,5 +1,5 @@
 """Kavaleri berat sekitar 1620, lapisan lunak: stoking, celana, bot (a); kemeja, jaket kulit (b) -> kain_a/b.npy dan medan jarak"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 import time; T0=time.time(); TM='/home/claude/zirah/bengkel/kirasir/tmp/'; FM=TM+'medan.npz'; TH_=sys.argv[1]
 G0=Grid([-.47,yF-.04,-.40],[.47,.16,.40],.004); n0=G0.n.copy(); lo0=G0.lo.copy(); del G0
 lo_=[-.40,yF-.04,-.27] if TH_=='a' else [-.47,-1.02,-.27]; hi_=[.40,-.50,.27] if TH_=='a' else [.47,.0,.26]

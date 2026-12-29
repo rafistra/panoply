@@ -1,9 +1,9 @@
-import ctypes,numpy as np,cv2; from pindah import SIM,PS,IX,NM
+import ctypes,numpy as np,cv2; from transfer import SIM,PS,IX,NM
 L=ctypes.CDLL('/home/claude/zirah/gerak/gb.so'); LAPS=sorted({s[0] for s in SIM}|{'pedang','perisai'}); Wn={'lambang':(200,60,60),'sepatu':(90,60,40),'topi_besi':(150,150,155),'mantel':(225,225,220),'perisai':(215,120,60),'pedang':(70,75,90),'jubah':(235,232,225),'baju_rantai':(120,125,135),'gambeson':(200,170,120),'celana_rantai':(95,105,125),'tudung_rantai':(130,130,140),'sarung':(130,70,40),'sabuk':(120,60,30),'sabuk_pedang':(150,75,35),'helm':(150,150,155),'lutut':(200,190,90),'sarung_tangan':(90,120,150),'telapak':(170,110,70)}
 C=np.array([Wn.get(l,(190,120,110)) for l in LAPS],np.uint8)
-import tutup as TU
+import cover as TU
 TTP=TU.tutup(SIM)
-import pickle; ST,PDG=pickle.load(open('/home/claude/zirah/gerak/pedang.pkl','rb'))
+import pickle; ST,PDG=pickle.load(open('/home/claude/zirah/gerak/sword.pkl','rb'))
 def siap(lk=1):
     P=[];W=[];T=[];I=[];o=0
     for l,_,p,w,t in SIM: t=np.asarray(t).reshape(-1,3); t=t[TTP[_]] if _ in TTP else t; P.append(p);W.append(w);T.append(t+o);I.append(np.full(len(t),LAPS.index(l),np.uint8)); o+=len(p)
@@ -20,11 +20,11 @@ def gambar(v,yaw=0,W=260,H=430,sk=205,cy=-.76,cx=0,tambahan=None):
     return O[:,:,::-1].copy()
 
 def tambahP(v,D,X):      # titik perisai untuk satu bingkai, lalu gambar bersama badan
-    from perisai import PRM,RP,TP
+    from shield import PRM,RP,TP
     b=IX['siku_ki']; return [(p@RP.T+TP)@D[b].T+X[b] for _,p,_ in PRM]
 def gambarP(v,D,X,yaw,*a,**k):
     global TT,II
-    from perisai import PRM
+    from shield import PRM
     P=tambahP(v,D,X); t0,i0=TT,II; o=len(v); T=[t0]; I=[i0]
     for (_,p,t),_q in zip(PRM,P): T.append((t+o).astype(np.int32)); I.append(np.full(len(t),LAPS.index('perisai'),np.uint8)); o+=len(p)
     TT=np.vstack(T).astype(np.int32); II=np.concatenate(I); r=gambar(np.vstack([v]+P),yaw,*a,**k); TT,II=t0,i0; return r

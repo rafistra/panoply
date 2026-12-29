@@ -1,5 +1,5 @@
 // kain penutup kuda: XPBD, tabrakan ke medan jarak yang berubah tiap bingkai, lipatan tidak saling menembus
-// gcc -O3 -march=native -ffast-math -shared -fPIC -o tutup.so tutup.c -lm
+// gcc -O3 -march=native -ffast-math -shared -fPIC -o tutup.so cover.c -lm
 #include <math.h>
 #include <stdlib.h>
 #include <string.h>

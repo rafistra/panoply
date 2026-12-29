@@ -1,7 +1,7 @@
-_t=open('sam_ekspor.py').read().replace('sam_kain.npy','mam_kain.npy').replace('sam_zirah.npy','mam_zirah.npy')
+_t=open('sam_export.py').read().replace('sam_kain.npy','mam_kain.npy').replace('sam_zirah.npy','mam_zirah.npy')
 _h=_t[:_t.index("out={n:lapis_[n]")].replace("at=lambda p:np.full(np.asarray(p).reshape(-1,3).shape[0],.2)","""MH=np.load('mam_medan.npz'); hz=MH['hit'].copy(); _x=MH['lo'][0]+np.arange(hz.shape[0])*float(MH['h']); _y=MH['lo'][1]+np.arange(hz.shape[1])*float(MH['h']); hz[np.abs(_x)>.180]=np.where((_y>-.66)[None,:,None],.2,hz[np.abs(_x)>.180]); hz=N.gaussian_filter(hz,1.)-.012
 at=lambda p:N.map_coordinates(hz,((np.asarray(p)-MH['lo'])/float(MH['h'])).reshape(-1,3).T,order=1,mode='constant',cval=.2)""")
-_h=_h.replace('exec(ps_[i:j])','exec(ps_[i:j].replace("abs(mw@u(mata))<.9","mw@u(mata)<.985"))'); exec(_h); import senjata as Sj
+_h=_h.replace('exec(ps_[i:j])','exec(ps_[i:j].replace("abs(mw@u(mata))<.9","mw@u(mata)<.985"))'); exec(_h); import weapons as Sj
 out={n:lapis_[n] for n in('manekin','tangan','braies')}
 K_['kabuto_tirai__rantai']=np.load('mam_tirai.npy',allow_pickle=True)[0]
 for n,m in K_.items(): out[n]=m; lapis_[n]=m
@@ -31,7 +31,7 @@ for _n,_kk in(('qaba__lapis',~_k),('tirazlengan__tiraz',_k)): _a=ambil((_V,_N/np
 for sd in('ki','ka'):
     for n in Zr_:
         if n.startswith('bahu_'+sd): B=np.zeros((len(Zr_[n][0]),nb)); x=np.abs(Zr_[n][0][:,0]); w=np.clip((x-.125)/.05,0,1) if n.endswith('kulit') else np.ones(len(x)); B[:,ix['lengan_'+sd]]=w; B[:,0]=1-w; bobot[n]=B
-exec(open('genggaman.py').read()); GP_=rancang(.0140,'pedang'); GT_=rancang(.0085,'tali'); gk,gi=GP_['ka'],GT_['ki']; setg(GP_)
+exec(open('grip.py').read()); GP_=rancang(.0140,'pedang'); GT_=rancang(.0085,'tali'); gk,gi=GP_['ka'],GT_['ki']; setg(GP_)
 Q=json.load(open('mam_sarung.json')); RS=np.array(Q['R']); TS=np.array(Q['T']); dr=RS[:,1]; hilt=lambda s_:TS-dr*s_
 def samp(L): return {'lengan_ki':sumbu([0,0,1],L),'siku_ki':sumbu([0,0,1],-4)}
 brg=np.concatenate([Zr_[n][0]@RS.T+TS for n in Zr_ if n.startswith(('pedang','sarung'))]+[Zr_[n][0] for n in Zr_ if n.startswith(('busur','wadah'))]); kb=cKDTree(brg)
@@ -50,6 +50,6 @@ setg(GT_); pk_,El,wr=ik('ki',[.215,-.455,.330],[0,1,.05],[[1,-1,-.1],[.75,-1,-.1
 a=np.linspace(0,np.pi,26); L_=[]; xa=.035; am=(wr*(1-.62)+El*.62); la=RSh.T@(am-TSh)
 for x_,ry,dz,yy in((xa,.082,-la[2]+zp(xa)-.010+.062,la[1]),(GX,.058,TG,lg[1])): L_.append(Sj.pita(np.stack([np.full(26,x_),yy+ry*np.cos(a)*(1+.15*np.sin(a)),zp(np.hypot(x_,ry*np.cos(a)))-.011-dz*np.sin(a)**.8],1),[1,0,0],.0032,.0125))
 s_=np.linspace(-1,1,40); L_.append(Sj.pita(np.stack([.19*s_,.175-.075*(1-s_**2),zp(np.hypot(.19*s_,.175-.075*(1-s_**2)))-.012-.010*(1-s_**4)],1),[0,1,0],.0032,.0125)); m=Sj.gab(L_); out['perisai__tali_kulit']=m; lapis_['perisai__tali_kulit']=m
-_e=_t[_t.index("acc=[];bv=[]"):_t.index("qt=lambda R")].replace("if mat in('sane','egawa')","if mat in('jawshan','pita','turs')").replace("if mat=='sane'","if False").replace("samurai.glb","mamluk.glb").replace('sam_ekspor.py','mam_ekspor.py'); exec(_e)
+_e=_t[_t.index("acc=[];bv=[]"):_t.index("qt=lambda R")].replace("if mat in('sane','egawa')","if mat in('jawshan','pita','turs')").replace("if mat=='sane'","if False").replace("samurai.glb","mamluk.glb").replace('sam_export.py','mam_export.py'); exec(_e)
 qt=lambda R:[round(float(x),5) for x in Ro.from_matrix(R).as_quat()]; tr=lambda R,T:{'q':qt(R),'p':[round(float(x),5) for x in T]}; ps_=lambda p:{n:qt(R) for n,R in p.items()}
-json.dump({'glb':base64.b64encode(B_).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'pose':{'samping':ps_(samping),'perisai':ps_(KI),'kanan':[ps_(p) for p in KA],'putar':alf+[0,0]},'sarung':tr(RS,TS),'genggam':tr(RP_,TP),'perisai':tr(RSh,TSh)|{'arah':[round(float(x),4) for x in Zs]}},open('page/data/manekin_mamluk.json','w')); print('segitiga',nt,'KB',len(B_)//1024)
+json.dump({'glb':base64.b64encode(B_).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'pose':{'samping':ps_(samping),'perisai':ps_(KI),'kanan':[ps_(p) for p in KA],'putar':alf+[0,0]},'sarung':tr(RS,TS),'genggam':tr(RP_,TP),'perisai':tr(RSh,TSh)|{'arah':[round(float(x),4) for x in Zs]}},open('page/data/mannequin_mamluk.json','w')); print('segitiga',nt,'KB',len(B_)//1024)

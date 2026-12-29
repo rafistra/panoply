@@ -1,5 +1,5 @@
 import sys
-src=open('helm.py').read(); a=src.index('def lerp3'); b=src.index('hy=lambda')
+src=open('helmet.py').read(); a=src.index('def lerp3'); b=src.index('hy=lambda')
 head=src[:src.index("V=sys.argv[1]")]; exec(head)
 from shapely.affinity import rotate
 F=int(sys.argv[1]); A=F==8; TK=.0014; S=.0003
@@ -493,7 +493,7 @@ for i,c in enumerate(ch):
     e={'buffer':0,'byteOffset':len(bb),'byteLength':len(c)}
     if i<ng: e['target']=tg[i]
     bv.append(e); bb+=c+b'\0'*(-len(c)%4)
-g={'asset':{'version':'2.0','generator':'rakit.py'},'scene':0,'scenes':[{'nodes':[len(nodes)]}],'nodes':nodes+[{'name':name,'children':list(range(len(nodes)))}],'meshes':mesh,
+g={'asset':{'version':'2.0','generator':'assemble.py'},'scene':0,'scenes':[{'nodes':[len(nodes)]}],'nodes':nodes+[{'name':name,'children':list(range(len(nodes)))}],'meshes':mesh,
  'materials':[{'name':'helm','pbrMetallicRoughness':{'baseColorTexture':{'index':0},'metallicRoughnessTexture':{'index':1}},'occlusionTexture':{'index':1},'normalTexture':{'index':2}}],
  'textures':[{'source':i,'sampler':0} for i in range(3)],'samplers':[{'magFilter':9729,'minFilter':9987,'wrapS':33071,'wrapT':33071}],
  'images':[{'bufferView':ng+i,'mimeType':'image/jpeg','name':q} for i,q in enumerate(('warna','ao_kasar_logam','normal'))],'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]}

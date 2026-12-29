@@ -1,5 +1,5 @@
 """alat bersama paket Milan: permukaan yang diukur dari medan lapisan di bawahnya, pelat bertepi gulung, tali, gesper, paku"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 from scipy.interpolate import RectBivariateSpline as Rb, PchipInterpolator as Pc
 D='/home/claude/zirah/bengkel/kirasir/'
 _a=np.load('/home/claude/zirah/bengkel/kirasir/tmp/hit_a.npz'); _b=np.load('/home/claude/zirah/bengkel/kirasir/tmp/hit_b.npz')

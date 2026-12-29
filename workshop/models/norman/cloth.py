@@ -1,6 +1,6 @@
-# lapisan lunak ksatria Norman.  python3 kain.py a|b|c|d
+# lapisan lunak ksatria Norman.  python3 cloth.py a|b|c|d
 # a: hose, sepatu, kemeja   b: tunik   c: baju empuk dan baju rantai   d: topi linen, tudung rantai, kotak dada
-from bantu import *
+from helpers import *
 T0=time.time(); AR=sys.argv[1]; F='/tmp/norman_%s.npy'; sp_=lambda n,A:np.save(F%n,np.asarray(A,np.float32)); mu=lambda n:np.load(F%n,mmap_mode='r'); tik=lambda s:print('--',s,round(time.time()-T0),flush=True)
 with antre():
     m=medan(); g=m.g; X,Y,Z=m.X,m.Y,m.Z; dT,dA,eA,d0,no,ang=m.dT,m.dA,m.eA,m.d0,m.no,m.ang
@@ -45,7 +45,7 @@ with antre():
         bd=lb-.0325-.0035*dada-blus-tor-.066*pj-lp; bd=np.where(Y<yW-.045,jatuh(g,bd.copy(),yW-.075),bd); bd=np.where(Y<yH+.05,g.S(bd,.006),bd); bd=np.minimum(np.maximum(bd,celah(.066)-.20*ss((-.640-Y)/.05)),np.maximum(dT,Y+.30)-.0150); bd=np.minimum(bd,np.where((eA>.066)|(Y<-.70),mn(tb,np.where(Y<-.42,eS,9))-.0075,9)).astype(np.float32); del lp,blus,tor,dada,pj; gc.collect()
         t=np.clip((sL-.06)/(L1_+.02),0,1.2); lon=.0275+.0125*t**1.5; xc=np.where(Y>EL_[1],SH[0]+(SH[1]-Y)/(SH[1]-EL_[1])*(EL_[0]-SH[0]),EL_[0]+(EL_[1]-Y)/(EL_[1]-HA[1])*(HA[0]-EL_[0])); fi=ss((xc+.005-np.abs(X))/.030)*ss((-.34-Y)/.05); lon=lon*(1-fi)+np.where(sL<L1_-.035,.0225,.0165)*fi; del xc,fi; ln=g.S(dA,.006)-lon-.0024*np.sin(aL*5+1.1*no2)*ss((sL-.10)/.10)-.0016*np.sin(sL*2*np.pi/.055+1.3*no+aL)*ss((sL-.12)/.08); ln=np.where(sL>L1_+.115,.06,ln).astype(np.float32)
         sp_('hb',bd); dl_=ln<bd-.002; h_=g.S(np.minimum(bd,ln),.007); wq=ss((-.35-Y)/.05); h_=np.minimum(h_,np.minimum(bd,ln)+.0025); h_=h_*(1-wq)+np.minimum(g.S(bd,.003),g.S(ln,.003))*wq; del wq,ln,t,lon; gc.collect(); h_=np.minimum(h_,np.where((sL<L1_+.02)&(eA<.026),mn(eS-.0045,gbp-.0055),9)).astype(np.float32); h_=np.minimum(h_,np.where(Y>-.36,eS-.0045,9)).astype(np.float32)
-        Q=json.load(open('sarung.json')) if os.path.exists('sarung.json') else None
+        Q=json.load(open('scabbard.json')) if os.path.exists('scabbard.json') else None
         if Q:   # rantai tertekan di bawah sarung pedang
             Mu,dr_,lu_=[np.array(Q[q]) for q in('mulut','arah','luar')]; ed=np.cross(dr_,lu_); P_=[X-Mu[0],Y-Mu[1],Z-Mu[2]]; pr=lambda n:(P_[0]*n[0]+P_[1]*n[1]+P_[2]*n[2]).astype(np.float32); a_,b_,c_=np.abs(pr(ed))-.028,np.abs(pr(lu_))-.003,np.maximum(-.02-pr(dr_),pr(dr_)-.815); ds_=np.sqrt(np.maximum(a_,0)**2+np.maximum(b_,0)**2+np.maximum(c_,0)**2); tk=.0120-ds_; hh=np.clip(.5+.5*(tk-h_)/.014,0,1); cv=np.where(ds_<.06,h_*(1-hh)+tk*hh+.014*hh*(1-hh),h_); h_=np.minimum(cv,np.maximum(np.minimum(gbp,eS)-.0045,h_)).astype(np.float32); hb=mu('hb'); cb=np.where(ds_<.06,hb*(1-hh)+tk*hh+.014*hh*(1-hh),hb); sp_('h_b',np.minimum(cb,np.maximum(np.minimum(tb,np.where(eA>.05,eS,9))-.0045,hb))); del a_,b_,c_,ds_,tk,hh,cv,cb,P_; gc.collect()
         kR=kr(-.150); sl=np.where((dl_|(eA<.049))&(np.abs(X)>.15)&(sL>.05)&(sL<L1_+.13),sL-(L1_+.085),-1.).astype(np.float32); bk=np.where(np.abs(X)<.16,slit(X,Y,yC-.055,.075,.003),-1.).astype(np.float32); bk=np.where(np.abs(Z)<.02,-1.,bk)

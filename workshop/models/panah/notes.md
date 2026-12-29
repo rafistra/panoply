@@ -1,6 +1,6 @@
 # Pemanah silang (`panah`), sekitar 1300, peta w `eropa`
 Contoh: prajurit pejalan kaki kota (Italia dan Eropa Barat), versi sederhana tanpa rantai.
-Urutan membangun: `kain.py a|b|c` lalu `semua.sh` (kaku, ekspor, data, cek). `silang.py` membuat busur. `cek_silang.py t...` memeriksa tembus busur dan lengan sepanjang gerakan.
+Urutan membangun: `cloth.py a|b|c` lalu `all.sh` (hard_parts, export_model, data, check_armour). `crossbow.py` membuat busur. `check_crossbow.py t...` memeriksa tembus busur dan lengan sepanjang gerakan.
 
 ## Rujukan
 - Topi besi: Marsleben dan Emmersdorf (abad ke-13): lempeng segitiga, pita besi, tepi terpisah. Wikipedia, Kettle hat. TERBUKTI. Lapisan dalam PERKIRAAN, letak gesper tali dagu PERKIRAAN.

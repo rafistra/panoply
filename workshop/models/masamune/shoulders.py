@@ -1,5 +1,5 @@
 # sambungan kain kote ke bahu dan ketiak: kain hitam berpinggir tali jingga, menutup celah lengan -> bahu.npy
-from alat import *
+from toolkit import *
 Q=np.load(SINI+'luar_atas.npz'); jk,lo=Q['jb'],Q['lo']; h=.004; q=np.load(SINI+'kote_medan.npz'); ar,lr=q['ar'],q['lo']
 i0=int((.085-lo[0])/h); j0,j1=int((-.47-lo[1])/h),int((-.13-lo[1])/h); jk=jk[i0:,j0:j1]; jp=Q['jk'][i0:,j0:j1]; lo=lo+[i0*h,j0*h,0]; g=Grid(lo,lo+(np.array(jk.shape)-.5)*h,h); X,Y,Z=g.X,g.Y,g.Z
 kt=sampel(ar,lr,.003,np.stack(np.broadcast_arrays(X,Y,Z),-1),.2)-.0162

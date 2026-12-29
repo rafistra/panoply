@@ -1,5 +1,5 @@
 """pelat kaki: sabaton, greave, cuisse, poleyn"""
-from alat import *
+from toolkit import *
 k=Kaku(); at0=gabung(hH,hS)
 # garis pusat kaki (irisan mendatar), v = y
 yy=np.array([-.80,-.85,-.95,-1.05,-1.139,-1.20,-1.30,-1.40,-1.50,-1.573,-1.62]); xx=np.array([.100,.104,.122,.135,.149,.166,.180,.185,.197,.202,.203]); zz=np.array([-.026,-.024,-.020,-.021,-.032,-.048,-.054,-.049,-.044,-.034,-.030])

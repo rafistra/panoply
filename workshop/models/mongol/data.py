@@ -1,4 +1,4 @@
-import json; from bahan import BAHAN
+import json; from materials import BAHAN
 URUT=['celana','gutul','deel','zirah','bahu','sabuk','pedang','wadah','tabung','topi','helm','ambil','tarik']
 IKUT={'baju':'celana','selempang':'deel','deelketiak':'deel','bahu_ki':'bahu','bahu_ka':'bahu','sarung':'pedang','gantungan':'pedang','lidah_wadah':'wadah','busur':'wadah','lidah_tabung':'tabung','panah':'tabung'}|{f'tarik{i:02d}':'tabung' for i in range(1,10)}
 DATANG={'celana':[0,0,.2,1.1],'baju':[0,.45,0,1.1],'gutul':[0,0,.25,1],'deel':[0,.05,.14,1.16],'selempang':[0,0,.2,1.25],'deelketiak':[0,.05,.14,1.16],'zirah':[0,.05,.16,1.18],'bahu_ki':[.28,.08,0,1],'bahu_ka':[-.28,.08,0,1],'sabuk':[0,0,.2,1.25],'pedang':[.3,0,.1,1],'sarung':[.3,0,.1,1],'gantungan':[.3,0,.1,1],'wadah':[.25,0,-.2,1],'lidah_wadah':[.25,0,-.2,1],'busur':[.25,0,-.2,1],'tabung':[-.25,0,-.2,1],'lidah_tabung':[-.25,0,-.2,1],'panah':[-.25,0,-.2,1],'topi':[0,.35,0,1],'helm':[0,.42,0,1]}|{f'tarik{i:02d}':[0,0,0,1] for i in range(1,10)}
@@ -90,4 +90,4 @@ Z=dict(id='mongol',nama='Penunggang kuda Mongol',tahun=1300,tempat='Mongolia dan
  lambang='mongol ilkhanat helm jambul lamelar busur panah pedang lengkung kuda',pembuka='Penunggang kuda Mongol membawa zirah lentur, busur yang kuat, dan semua senjatanya tergantung di satu sabuk.',
  urut=URUT,ikut=IKUT,datang=DATANG,sembunyi={'braies':[.85,99],'baju':[3.05,99],'deelketiak':[4.02,99],'selempang':[4.05,99]},dekat=[[9.02,11.02]],ruang=[[0,.40,.16],[6,.46,.20],[9,.46,.24],[11,.46,.36],[11.5,.60,.42],[13,.62,.52]],lambat=[11.01,13],
  langkah=LANGKAH,bongkar=BONGKAR,bagian=BAGIAN,tur=TUR,inventaris=INV,banding=BANDING,sumber=SUMBER,bahan=BAHAN)
-if __name__=='__main__': json.dump(Z,open('/home/claude/zirah/page/paket/mongol/zirah.json','w'),ensure_ascii=False,separators=(',',':'))
+if __name__=='__main__': json.dump(Z,open('/home/claude/zirah/page/armours/mongol/armour.json','w'),ensure_ascii=False,separators=(',',':'))

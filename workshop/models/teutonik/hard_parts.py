@@ -1,6 +1,6 @@
 # bagian kaku Teutonik: sabuk, tali mantel, helm, perisai -> kaku.npy
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from bersama import *
-D_='/home/claude/zirah/bengkel/teutonik/'; P_='/home/claude/zirah/page/paket/teutonik/'; os.makedirs(P_,exist_ok=True)
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from shared import *
+D_='/home/claude/zirah/bengkel/teutonik/'; P_='/home/claude/zirah/page/armours/teutonik/'; os.makedirs(P_,exist_ok=True)
 dj,dm=dict(np.load(D_+'jubah.npz')),dict(np.load(D_+'mantel.npz'))
 with antre(): Dr=Benda([lama()[0][n] for n in('baju_rantai','tudung_rantai')],.004,(-.36,-1.0,-.30),(.36,-.02,.30))
 leh=lambda X:(X[:,1]>-.24)&(np.abs(X[:,0])<.135)
@@ -29,7 +29,7 @@ for s,c in((1,a),(-1,b)):   # kancing cakram timah di sudut mantel, tempat tali 
     anyam(p,r*.9,'mantel__tali'); k.bola('mantel__tali',p[-1],.0052,(1,1.25,1),2)
     for j in range(9): w=j*2*np.pi/9; k.pipa('mantel__tali',np.array([p[-1]+[.002*np.cos(w),-.003,.002*np.sin(w)],p[-1]+[.0042*np.cos(w),-.014,.0042*np.sin(w)],p[-1]+[.0050*np.cos(w),-.026,.0050*np.sin(w)*.7]]),.0011,False,4)
 J.update({n:m[:3] for n,m in k.hasil().items() if n not in J}); 
-hj,ht=helm(D_+'helm/out3/helm_f7_salib_baja.glb',.1673,miring=6.5); J.update(hj); atlas(D_+'helm/out3/helm_f7_salib_baja.glb',P_)
+hj,ht=helm(D_+'helmet/out3/helmet_f7_steel_cross.glb',.1673,miring=6.5); J.update(hj); atlas(D_+'helmet/out3/helmet_f7_steel_cross.glb',P_)
 # perisai putih, salib hitam sampai ke tepi
-w=.034; perisai_tekstur(P_+'perisai.jpg',(.86,.83,.75),[[(-w,.3),(w,.3),(w,-.6),(-w,-.6)],[(-.4,.075+w),(.4,.075+w),(.4,.075-w),(-.4,.075-w)]],(.045,.042,.042))
+w=.034; perisai_tekstur(P_+'shield.jpg',(.86,.83,.75),[[(-w,.3),(w,.3),(w,-.6),(-w,-.6)],[(-.4,.075+w),(.4,.075+w),(.4,.075-w),(-.4,.075-w)]],(.045,.042,.042))
 np.save(D_+'kaku.npy',np.array([J,ht],dtype=object),allow_pickle=True); print({n:len(m[2]) for n,m in J.items() if 'kabuto' not in n},sum(len(m[2]) for m in J.values()))

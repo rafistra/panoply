@@ -1,6 +1,6 @@
 # Catatan paket norman (Ksatria Norman, sekitar 1066, tahun 1050)
 
-Membuat ulang: `python3 tekstur.py; python3 perisai.py; bash kain.sh "a b c d"; python3 letak.py` (hanya bila letak pedang berubah, lalu ulangi kain c dan d); `bash semua.sh`.
+Membuat ulang: `python3 textures.py; python3 shield.py; bash cloth.sh "a b c d"; python3 placement.py` (hanya bila letak pedang berubah, lalu ulangi kain c dan d); `bash all.sh`.
 Medan antara disimpan di /tmp/norman_*.npy dan /tmp/medan_pn.npy; bila hilang, jalankan kain a, b, c, d berurutan.
 
 ## Rujukan dan ukuran

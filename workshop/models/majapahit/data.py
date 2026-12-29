@@ -77,11 +77,11 @@ sumber=[
  dict(klaim='Puisi Jawa Kuno menyebut perisai besar dadap yang berat dan pembawa perisai yang maju bersama pembawa tombak.',judul='Jiří Jákl, Wacana (2017), tentang gandi dan tulup',url='https://core.ac.uk/download/200963642.pdf'),
  dict(klaim='Tombak Jawa dari abad ke-16 sampai ke-19 di museum ini panjangnya sekitar satu setengah meter dengan mata 38 cm. Dipakai sebagai pembanding, bukan contoh.',judul='The Metropolitan Museum of Art, Spear, Jawa',url='https://www.metmuseum.org/art/collection/search/30688')]
 A=lambda w,**k:dict(jenis='anyam',warna=w,**k); Pl=lambda w,**k:dict(jenis='polos',warna=w,**k); U=lambda f,**k:dict(jenis='ubin',peta=f+'.jpg',normal=f+'_n.jpg',**k)
-logam=dict(tekstur='baja',logam=1)
-bahan=dict(katun=A('#e4d8bd',tekstur='tenun',ubin=.06,kuat=.5,kasar=.95,dua=True),tenun=U('tenun',kuat=.6,kasar=.95,dua=True,warnaTitik=True),sabuk=U('sabuk',kuat=.6,kasar=.9,dua=True),rumbai=Pl('#b9a67c',kasar=.95),
- lempeng=A('#5b3a26',tekstur='baja',ubin=.12,kuat=.5,kasar=.50),kerang=Pl('#cfbf9f',kasar=.32),lidah=A('#74452a',tekstur='baja',ubin=.12,kuat=.5,kasar=.55),rambut=Pl('#1c1512',kasar=.55),rambut__tali=Pl('#7a2e22',kasar=.85),lontar=A('#6d5a3a',tekstur='kain',ubin=.06,kuat=.35,kasar=.85,dua=True),tepi=Pl('#2c150c',kasar=.7),tali=Pl('#a03a22',kasar=.85),nila=A('#232c44',tekstur='tenun',ubin=.06,kuat=.5,kasar=.95,dua=True),
- emas=A('#8f6d38',ubin=.10,kuat=.3,kasar=.52,**logam),pamor=U('pamor',kuat=.6,logam=.75,kasar=.42),tanduk=Pl('#2a1a12',kasar=.35),kayu=Pl('#5b3018',kasar=.45),rotan=U('rotan',kuat=.8,kasar=.6),
- tali_perisai=Pl('#7d5428',kasar=.7),lilit=Pl('#3a2413',kasar=.8),kulit_tali=Pl('#5a3018',kasar=.7),zirah__kulit=A('#4a2616',tekstur='bulu',ubin=.10,kuat=.5,kasar=.75,dua=True)); bahan['perhiasan__emas']=bahan['emas']
+logam=dict(tekstur='steel',logam=1)
+bahan=dict(katun=A('#e4d8bd',tekstur='weave',ubin=.06,kuat=.5,kasar=.95,dua=True),tenun=U('weave',kuat=.6,kasar=.95,dua=True,warnaTitik=True),sabuk=U('belt',kuat=.6,kasar=.9,dua=True),rumbai=Pl('#b9a67c',kasar=.95),
+ lempeng=A('#5b3a26',tekstur='steel',ubin=.12,kuat=.5,kasar=.50),kerang=Pl('#cfbf9f',kasar=.32),lidah=A('#74452a',tekstur='steel',ubin=.12,kuat=.5,kasar=.55),rambut=Pl('#1c1512',kasar=.55),rambut__tali=Pl('#7a2e22',kasar=.85),lontar=A('#6d5a3a',tekstur='cloth',ubin=.06,kuat=.35,kasar=.85,dua=True),tepi=Pl('#2c150c',kasar=.7),tali=Pl('#a03a22',kasar=.85),nila=A('#232c44',tekstur='weave',ubin=.06,kuat=.5,kasar=.95,dua=True),
+ emas=A('#8f6d38',ubin=.10,kuat=.3,kasar=.52,**logam),pamor=U('pamor',kuat=.6,logam=.75,kasar=.42),tanduk=Pl('#2a1a12',kasar=.35),kayu=Pl('#5b3018',kasar=.45),rotan=U('rattan',kuat=.8,kasar=.6),
+ tali_perisai=Pl('#7d5428',kasar=.7),lilit=Pl('#3a2413',kasar=.8),kulit_tali=Pl('#5a3018',kasar=.7),zirah__kulit=A('#4a2616',tekstur='fur',ubin=.10,kuat=.5,kasar=.75,dua=True)); bahan['perhiasan__emas']=bahan['emas']
 Q=json.load(open('/tmp/maja_keris.json')); ar=[r[1] for r in Q['R']]
 z=dict(id='majapahit',nama='Prajurit Majapahit',tahun=1350,tempat='Jawa Timur, sekitar 1350',
  peta=dict(w='nusantara',x='Jawa Timur, sekitar 1350. Prajurit dengan zirah dada pendek, perisai bundar, tombak pendek, dan keris.'),
@@ -99,4 +99,4 @@ z=dict(id='majapahit',nama='Prajurit Majapahit',tahun=1350,tempat='Jawa Timur, s
   ['jamang','Kenapa tidak memakai helm?',[0,.06,.03],.45,.08,.60,'Ini hiasan kepala, bukan helm dan bukan mahkota raja. Kata Jawa Kuno untuk helm, rukuh, memang ada, tetapi bentuknya tidak diketahui. Prajurit di Penataran justru digambarkan seperti ini.'],
   ['simpul','Kenapa simpulnya sebesar itu?',[0,-.66,.12],.15,.02,.70],
   ['hulu_keris','Di mana kerisnya?',[0,-.55,-.14],3.05,.12,.70,'Terselip di punggung, hulu ke kanan. Keris bertarikh tertua dibuat sekitar 1342, sezaman dengan prajurit ini. Cara memakainya di punggung tercatat jauh kemudian.']]))
-json.dump(z,open('/home/claude/zirah/page/paket/majapahit/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open('/home/claude/zirah/page/armours/majapahit/armour.json','w'),ensure_ascii=False,indent=1)

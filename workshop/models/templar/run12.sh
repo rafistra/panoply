@@ -1,1 +1,1 @@
-cd /home/claude/zirah/bengkel/templar/t1283; python3 mantel.py medan cari | tail -2; python3 mantel.py | tail -2; python3 kaku.py | grep lambang; python3 ekspor.py|tail -1; python3 data.py; python3 ../../cek_paket.py templar1283 | tail -1
+cd /home/claude/zirah/bengkel/templar/t1283; python3 mantle.py medan cari | tail -2; python3 mantle.py | tail -2; python3 hard_parts.py | grep lambang; python3 export_model.py|tail -1; python3 data.py; python3 ../../check_armour.py templar1283 | tail -1

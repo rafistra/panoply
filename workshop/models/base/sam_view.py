@@ -1,5 +1,5 @@
 import numpy as np,cv2,sys
-from lihat2 import render
+from view2 import render
 W={'kain':(110,70,50),'kerah':(225,232,238),'tali':(60,60,190),'bulu':(40,55,75),'kulit':(50,80,120),'besi':(45,42,42),'emas':(90,180,225),'sutra':(40,38,40),'putih':(235,238,240),'sane':(90,130,95),'egawa':(110,160,190),'bambu':(110,170,200),'bulu_panah':(210,215,220),'rotan':(150,200,220),'baja':(200,200,200)}
 L=np.load('sam_kain.npy',allow_pickle=True).item(); M=np.load('lapis2_male.npy',allow_pickle=True)[0]; Z,EX=np.load('sam_zirah.npy',allow_pickle=True)
 buang=sys.argv[1].split(',') if len(sys.argv)>1 else []

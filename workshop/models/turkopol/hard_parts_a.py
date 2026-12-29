@@ -1,5 +1,5 @@
 # sabuk, helm, tali dagu, perisai bertali, tombak -> kaku_a.npy
-from badanku import *
+from my_body import *
 k=Kaku(); PI2=2*np.pi
 B=benda_('badan',lambda:[tanpa_lengan('baju__rantai'),tanpa_lengan('baju__pita'),baju_tanpa_lengan('tunik__wol',-.45),D['hose__wolhose']],.004,(-.40,-1.30,-.38),(.40,-.30,.36))
 BT=benda_('dada',lambda:[baju_tanpa_lengan('baju__rantai',-.40,1),baju_tanpa_lengan('baju__pita',-.40,1),potong(D['tunik__pinggir'],D['tunik__pinggir'][0][D['tunik__pinggir'][2]].mean(1)[:,1]>-.2)],.004,(-.34,-.76,-.36),(.34,-.06,.34))

@@ -1,6 +1,6 @@
-"""python3 gerak/kemas_semua.py <z ...> : rangka lengkap untuk beberapa zirah. hasil/dasar.json (bagian yang sama) + hasil/z_<z>.json, sim_<z>.pkl"""
+"""python3 gerak/pack_all.py <z ...> : rangka lengkap untuk beberapa zirah. results/base.json (bagian yang sama) + results/z_<z>.json, sim_<z>.pkl"""
 import sys,os; sys.path.insert(0,'/home/claude/zirah/gerak'); sys.path.insert(0,'/home/claude/zirah/rakit')
-from kemas_gerak import *; from scipy.spatial.transform import Rotation as Ro; from scipy.sparse import coo_matrix,diags
+from pack_motion import *; from scipy.spatial.transform import Rotation as Ro; from scipy.sparse import coo_matrix,diags
 import base64
 NML={'celana__rantai':'celana_rantai','celana__tali':'ikat_lutut','baju__rantai':'baju_rantai','mitten__rantai':'sarung_tangan','mitten__kulit':'telapak','tudung__rantai':'tudung_rantai','sarung_sabuk__sabuk':'sabuk_pedang','pedang__bilah':'pedang_bilah','pedang__besi':'pedang_logam','pedang__gagang':'pedang_gagang','sarung__kulit':'sarung_kulit','sarung__logam':'sarung_logam','sarung__sabuk':'sarung_tali','perisai__kayu':'perisai_belakang','perisai__muka':'perisai_muka','perisai__tepi':'perisai_tepi','perisai__sabuk':'perisai_tali','perisai__paku':'perisai_paku'}
 LAP={'celana_rantai':'celana_rantai','ikat_lutut':'ikat_lutut','baju_rantai':'baju_rantai','sarung_tangan':'sarung_tangan','telapak':'telapak','tudung_rantai':'tudung_rantai','sabuk_pedang':'sabuk_pedang'}
@@ -10,7 +10,7 @@ KAKU.update(topi_besi='kepala',lambang=None); LN=[i for i,x in enumerate(NM) if 
 BELAH={'templar':None,'sersan':None,'hospitaller1250':(-9,-9),'hospitaller':(-9,-9),'teutonik':(-1.0,-.96)}
 BUKA=dict(teutonik=(-.945,-1.24))   # belahan yang membuka perlahan: tepi kiri dan kanan bersatu di atas, lepas di bawah
 def bacaS():
-    j=json.load(open('/home/claude/uji_b/data/sepatu.json')); o=[]
+    j=json.load(open('/home/claude/uji_b/data/shoes.json')); o=[]
     for q in j['L']:
         P=np.frombuffer(base64.b64decode(q['p']),'<i2').reshape(-1,3)/j['s']+np.array(j['o']); N=np.frombuffer(base64.b64decode(q['n_']),'i1').reshape(-1,3)/127; o.append(dict(lap='sepatu',nama='sepatu__'+q['m'],kulit=False,vis=True,mw=np.eye(4).ravel().tolist(),A=dict(position=P.astype(np.float32),normal=N.astype(np.float32)),I=np.frombuffer(base64.b64decode(q['i']),'<u2').reshape(-1,3),W=P,m=dict(peta=False,vc=False)))
     return o
@@ -76,7 +76,7 @@ def satu(z):
         elif l in('sabuk','sabuk_pedang','lambang'): s[3],_=dekat(jk,jW,p,16,.012)
     dalam(SIM,IT); pickle.dump((NM,IN,PS,[tuple(s) for s in SIM]),open(f'gerak/sim_{z}.pkl','wb')); return SIM,MM,BHN,KK
 def letak(z,KK):
-    bd=json.load(open('rakit/hasil/badan.json')); o={}
+    bd=json.load(open('rakit/results/body.json')); o={}
     for nm,L,b,lt in(('tangan',('lengan_ka','siku_ka','hasta_ka','tangan_ka'),'tangan_ka',bd['lt']['ksatria.pedang']),('perisai',('lengan_ki','siku_ki'),'siku_ki',bd['lt']['templar.perisai'])):
         lg=bd['lg']['pedang' if nm=='tangan' else 'perisai']; D=np.eye(3); X=PS[IX[L[0]]].copy(); pr=None
         for t in L:
@@ -88,8 +88,8 @@ if __name__=='__main__':
     zz=sys.argv[1:] or list(BELAH); DS={}
     for z in ['templar']+[q for q in zz if q!='templar']:
         SIM,MM,BHN,KK=satu(z); 
-        if z=='templar': LT=letak(z,KK); pickle.dump((LT,[(n,KK[n]['A']['position'].astype(float),KK[n]['I']) for n in('pedang_bilah','pedang_logam','pedang_gagang')]),open('gerak/pedang.pkl','wb'))
-        import tutup as TU; TTP=TU.tutup(SIM); J={}
+        if z=='templar': LT=letak(z,KK); pickle.dump((LT,[(n,KK[n]['A']['position'].astype(float),KK[n]['I']) for n in('pedang_bilah','pedang_logam','pedang_gagang')]),open('gerak/sword.pkl','wb'))
+        import cover as TU; TTP=TU.tutup(SIM); J={}
         for m,(l,n,p,W,I) in zip(MM,SIM):
             if n in BERSAMA and z!='templar': continue
             if n in TTP: I=I[TTP[n]]
@@ -97,5 +97,5 @@ if __name__=='__main__':
         if z=='templar':
             for n in BERSAMA:
                 if n in KK: q=kemasM({**KK[n],'kulit':False}); q['l']=n.split('_')[0]; DS[n]=q
-            json.dump(dict(perisai=[IX[LT['perisai'][0]],np.round(LT['perisai'][1],5).tolist(),np.round(LT['perisai'][2],5).tolist()],pedang={k:[IX[b],np.round(R,5).tolist(),np.round(p,5).tolist()] for k,(b,R,p) in LT.items() if k!='perisai'},tulang=[[n,int(i),*[round(float(x),5) for x in p]] for n,i,p in zip(NM,IN,PS)],j=DS),open('gerak/hasil/dasar0.json','w'),separators=(',',':'))
-        json.dump(dict(bhn={a:b for a,b in BHN.items() if a!=b},j=J),open(f'gerak/hasil/z0_{z}.json','w'),separators=(',',':')); tri=lambda J:sum(len(base64.b64decode(q['i']))//6 for q in J.values()); print(z,'segitiga',tri(J),'+ bersama',tri(DS),os.path.getsize(f'gerak/hasil/z0_{z}.json')//1000,'KB')
+            json.dump(dict(perisai=[IX[LT['perisai'][0]],np.round(LT['perisai'][1],5).tolist(),np.round(LT['perisai'][2],5).tolist()],pedang={k:[IX[b],np.round(R,5).tolist(),np.round(p,5).tolist()] for k,(b,R,p) in LT.items() if k!='perisai'},tulang=[[n,int(i),*[round(float(x),5) for x in p]] for n,i,p in zip(NM,IN,PS)],j=DS),open('gerak/results/base0.json','w'),separators=(',',':'))
+        json.dump(dict(bhn={a:b for a,b in BHN.items() if a!=b},j=J),open(f'gerak/results/z0_{z}.json','w'),separators=(',',':')); tri=lambda J:sum(len(base64.b64decode(q['i']))//6 for q in J.values()); print(z,'segitiga',tri(J),'+ bersama',tri(DS),os.path.getsize(f'gerak/results/z0_{z}.json')//1000,'KB')

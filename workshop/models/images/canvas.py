@@ -1,6 +1,6 @@
 import json
-from alat import LAYAR
-import laptop,hp,contoh,tokoh,budaya2
+from toolkit import LAYAR
+import laptop,mobile as hp,sample as contoh,figures as tokoh,cultures2 as budaya2
 B={};T={};x0=0;y=0
 BR=[('masuk','Masuk ke buku: peta, pertanyaan, dan daftar isi',['Main','L-Eropa','L-Pertanyaan','L-Daftar']),
 ('bab','Satu zirah, empat bab. Tiap halaman: satu pertanyaan, satu hal untuk dicoba, satu kisah',['L-Siapa','L-Pakai','L-Bagian','L-Tempur','L-Serbu','L-Sumber']),

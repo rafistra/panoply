@@ -1,4 +1,4 @@
-import json,bahan
+import json,materials as bahan
 def L(nama,petak,teks,kenapa,tombol,y): return dict(nama=nama,petak=petak,teks=teks,kenapa=kenapa,tombol=tombol,keyakinan=y)
 langkah=[
 L('Kemeja linen',0,'Baju dalam panjang dari linen, dipakai langsung di kulit.','Linen menyerap keringat dan mudah dicuci. Baju wol dan rantai di luarnya tidak bisa sering dicuci.','Pasang kemeja linen','ditafsirkan'),
@@ -91,4 +91,4 @@ datang=dict(kemeja=[0,.55,0,1.12],hose=[0,-.22,.05,1.05],sepatu=[0,-.02,.22,1],w
 dekat=[[6.02,8.02],[9.02,10.02]],ruang=[[0,.38,.14],[8,.40,.26],[10,.46,.62],[11,.46,.62],[11.6,.50,.40],[12,.50,.32]],lambat=[10.99,12],langkah=langkah,bongkar=bongkar,bagian=bagian,
 tur=dict(t=10,henti=[['hidung','Untuk apa batang di depan hidung?',[0,.0,.12],.45,.05,.72],['mangkuk','Kenapa helmnya runcing?',[0,.13,.02],.9,.15,.80],['kotak','Kotak apa ini di dadanya?',[0,-.30,.13],.30,.05,.85],['belahan','Kenapa rantainya terbelah?',[0,-.95,.20],.20,.02,1.10],['lilitan','Kenapa kakinya dililit kain?',[.17,-1.33,.05],.50,.05,1.00]]),
 inventaris=inventaris,banding=banding,sumber=sumber)
-if __name__=='__main__': json.dump(z,open('/home/claude/zirah/page/paket/norman/zirah.json','w'),ensure_ascii=False)
+if __name__=='__main__': json.dump(z,open('/home/claude/zirah/page/armours/norman/armour.json','w'),ensure_ascii=False)

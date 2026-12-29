@@ -1,5 +1,5 @@
-# bagian kaku pemanah silang -> panah_kaku.npy, letak.json
-from bantu import *; import bilah,silang
+# bagian kaku pemanah silang -> panah_kaku.npy, placement.json
+from helpers import *; import blade as bilah,crossbow as silang
 D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abc']; k=Kaku(); T0=time.time()
 def benda_(nm,L,h,lo,hi):
     f=f'/tmp/panah_B_{nm}.npz'; tg=max(os.path.getmtime(f'kain_{x}.npy') for x in'abc'); tg=max(tg,1766660000*0)

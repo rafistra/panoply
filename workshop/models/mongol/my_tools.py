@@ -1,6 +1,6 @@
 # alat bersama milik paket mongol: permukaan zirah, susunan lempeng
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel','/home/claude/zirah/bengkel/mongol']; from bengkel import *
-import bengkel as bk, gc
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel','/home/claude/zirah/bengkel/mongol']; from modelkit import *
+import modelkit as bk, gc
 from scipy.interpolate import RectBivariateSpline as Rb, RegularGridInterpolator as Rg
 for _n in [n for n,x in vars(bk).items() if isinstance(x,np.ndarray) and x.nbytes>2e7]:
     delattr(bk,_n); globals().pop(_n,None)

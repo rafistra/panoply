@@ -1,7 +1,7 @@
 # Peta gambar tangan: garis tinta goyah, arsir pantai, sapuan cat air, gunung, sungai, bukit pasir, pohon, kompas.
 import json,sys,math,numpy as np,cv2,cairocffi as C
 from PIL import Image
-exec(open('/home/claude/rd/kertas.py').read().split('# lembar dasar')[0])
+exec(open('/home/claude/rd/paper.py').read().split('# lembar dasar')[0])
 K=2;INK=(.15,.10,.07);BIRU=(.10,.27,.36)
 def medan(h,w,s,sd):  # medan goyangan halus, rata-rata 0
     q=np.random.default_rng(sd);return cv2.resize(cv2.GaussianBlur(q.normal(0,1,(int(h/s)+4,int(w/s)+4)).astype(np.float32),(0,0),.8),(w,h),interpolation=cv2.INTER_CUBIC)*2.2
@@ -42,7 +42,7 @@ def buat(n,sd,hindar,hal,gn,pusat,kom,tambah):
     R=[]
     for r in d['rings']:
         r=np.array(r);A=abs(np.dot(r[:,0],np.roll(r[:,1],1))-np.dot(r[:,1],np.roll(r[:,0],1)))/2
-        if A<{'dunia':9,'dunia_hp':3,'eropa_l':16}.get(n,6):continue
+        if A<{'world':9,'world_mobile':3,'europe_wide':16}.get(n,6):continue
         R.append((P.goyah(P.rapat(r,1.5,True,hal if A>150 else hal*.45)),A))
     rg=[r for r,_ in R];M=ras(P,rg);ada=lambda x,y,m=0:any(a-m<x<c+m and b-m<y<e+m for a,b,c,e in hindar)
     # sapuan cat tidak persis menempel di garis tinta
@@ -73,12 +73,12 @@ def buat(n,sd,hindar,hal,gn,pusat,kom,tambah):
     c=P.c
     # garis arah angin, digambar tangan dan memudar di darat
     cx,cy=pusat;rh=[]
-    for i in range(32 if n in('dunia','eropa_l') else 16):
-        a=i*2*math.pi/(32 if n in('dunia','eropa_l') else 16);m=i%4==0;r0=kom+3 if kom else 0;p=P.rapat([(cx+math.cos(a)*r0,cy+math.sin(a)*r0),(cx+math.cos(a)*1500,cy+math.sin(a)*1500)],5);p=p[(p[:,0]>-9)&(p[:,0]<P.w+9)&(p[:,1]>-9)&(p[:,1]<P.h+9)]
+    for i in range(32 if n in('world','europe_wide') else 16):
+        a=i*2*math.pi/(32 if n in('world','europe_wide') else 16);m=i%4==0;r0=kom+3 if kom else 0;p=P.rapat([(cx+math.cos(a)*r0,cy+math.sin(a)*r0),(cx+math.cos(a)*1500,cy+math.sin(a)*1500)],5);p=p[(p[:,0]>-9)&(p[:,0]<P.w+9)&(p[:,1]>-9)&(p[:,1]<P.h+9)]
         if len(p)>3:P.pena(p+np.c_[np.sin(p[:,1]/37+i),np.cos(p[:,0]/41+i)]*.7,.75,.42 if m else .2,(.52,.14,.09) if m else INK,ragam=.7,putus=.12)
     # arsir pantai: goresan mendatar pendek di sisi laut
-    Mx=(M>.5);lk={'dunia':6,'dunia_hp':3.4,'eropa_l':8}.get(n,5)
-    for y in np.arange(3,P.h,3.1 if n=='dunia' else 3.0):
+    Mx=(M>.5);lk={'world':6,'world_mobile':3.4,'europe_wide':8}.get(n,5)
+    for y in np.arange(3,P.h,3.1 if n=='world' else 3.0):
         yy=min(int((y+q.normal(0,.35))*K),H-1);b=Mx[yy].astype(np.int8);x=np.flatnonzero(np.diff(b))
         for i,x0 in enumerate(x):
             ar=1 if b[x0]==1 else -1;bt=(x[i+1]-x0 if ar==1 and i+1<len(x) else x0-x[i-1] if ar==-1 and i else 999)/K
@@ -89,10 +89,10 @@ def buat(n,sd,hindar,hal,gn,pusat,kom,tambah):
     for k,v in d['sungai'].items():
         p=P.goyah(P.rapat([a[:2] for a in v],1.6,hal=2.2));m=len(p);z=np.linspace(0,1,m);mk=np.array([Mx[min(max(int(b*K),0),H-1),min(max(int(a*K),0),W-1)] for a,b in p]);p=p+np.c_[np.sin(np.arange(m)/3.1),np.cos(np.arange(m)/2.7)]*.7
         for i in range(m-1):
-            if mk[i]:c.set_source_rgba(*BIRU,.82);c.set_line_width((.45+1.15*z[i])*{'dunia':1,'dunia_hp':.62,'eropa_l':1.5}.get(n,1.05)*(1+.25*math.sin(i/4)));c.move_to(*p[i]);c.line_to(*p[i+1]);c.stroke()
+            if mk[i]:c.set_source_rgba(*BIRU,.82);c.set_line_width((.45+1.15*z[i])*{'world':1,'world_mobile':.62,'europe_wide':1.5}.get(n,1.05)*(1+.25*math.sin(i/4)));c.move_to(*p[i]);c.line_to(*p[i+1]);c.stroke()
     # garis pantai, goresan kedua di sana-sini
     for r,A in R:
-        P.pena(r,(1.55 if A>150 else 1.1)*(.78 if n=='dunia_hp' else 1.),.93,ujung=False,ragam=.5)
+        P.pena(r,(1.55 if A>150 else 1.1)*(.78 if n=='world_mobile' else 1.),.93,ujung=False,ragam=.5)
         if A>400:
             z=r+np.c_[np.sin(np.arange(len(r))/9.),np.cos(np.arange(len(r))/11.)]*.8+.5;P.pena(z,.6,.5,ujung=False,putus=1.15)
     # gunung, pohon, bukit pasir: digambar dari belakang ke depan
@@ -146,9 +146,9 @@ def buat(n,sd,hindar,hal,gn,pusat,kom,tambah):
                         for f in(.35,.55,.75):P.garis([(cx+(t[0]-cx)*f,cy+(t[1]-cy)*f),(b[0]+(t[0]-b[0])*f*.9,b[1]+(t[1]-b[1])*f*.9)],.5,.5,j=.1)
                     P.garis([(cx,cy),t],.9,.9,j=.4);P.garis([t,b,(cx,cy)],1.,.92,j=.5)
         a=lk_(4.5);P.isi(a,(.91,.84,.68,1));P.garis(a,1.1,.95,j=.3)
-    if tambah.get('kapal'):(kapal if 'dunia' in n else kog)(P,*tambah['kapal'])
+    if tambah.get('kapal'):(kapal if 'world' in n else kog)(P,*tambah['kapal'])
     a=np.frombuffer(P.su.get_data(),np.uint8).reshape(H,W,4).astype(np.float32);al=a[...,3:]/255*(.80+.20*n4[...,None]);rgb=a[...,2::-1]/np.maximum(a[...,3:],1)*255
-    I=I*(1-al)+rgb*al;I+=np.random.default_rng(1).normal(0,1.3,(H,W,1));Image.fromarray(np.clip(I,0,255).astype(np.uint8)).save(f'u/peta_{n}.webp',quality=80,method=6)
+    I=I*(1-al)+rgb*al;I+=np.random.default_rng(1).normal(0,1.3,(H,W,1));Image.fromarray(np.clip(I,0,255).astype(np.uint8)).save(f'u/map_{n}.webp',quality=80,method=6)
 def kapal(P,x,y,u):   # perahu layar segitiga Samudra Hindia
     f=lambda *z:[(x+a*u,y+b*u) for a,b in z];g=P.garis
     lb=f((-1.05,-.18),(-.8,.12),(-.45,.28),(.35,.28),(.8,.10),(1.15,-.32),(.6,-.10),(-.4,-.06),(-1.05,-.18));P.isi(lb,(.55,.38,.22,.92));g(lb,1.3,.95,j=.4)
@@ -171,6 +171,6 @@ def kog(P,x,y,u):   # kog, kapal dagang Eropa Utara: lambung tinggi, satu layar 
 satu=lambda x,y:np.ones_like(x)
 nol=lambda x,y:np.ones_like(x)
 if 1:
-    buat('eropa_hp',19,[(0,0,390,122),(60,190,128,300),(140,200,250,300),(180,160,260,260),(120,300,220,420),(290,330,390,500),(0,545,390,600)],1.6,11,(180,338),0,
+    buat('europe_mobile',19,[(0,0,390,122),(60,190,128,300),(140,200,250,300),(180,160,260,260),(120,300,220,420),(290,330,390,500),(0,545,390,600)],1.6,11,(180,338),0,
      {'hijau':lambda x,y:1-.95*np.clip((y-400)/40,0,1),'ombak':9,'kapal':(206,470,13),
       'isi':[('c',230,130,390,190,9,8),('p',230,230,390,300,10,8),('d',20,470,280,540,12,11)]})

@@ -1,6 +1,6 @@
 import json
-from alat import LAYAR
-import laptop,hp
+from toolkit import LAYAR
+import laptop,mobile as hp
 B={};T={};x0=0;y=0
 BR=[('masuk','Masuk ke buku: peta, pertanyaan, dan daftar isi',['Main','L-Eropa','L-Pertanyaan','L-Daftar']),
 ('bab','Satu zirah, enam bab',['L-Siapa','L-Pakai','L-Bagian','L-Tempur']),

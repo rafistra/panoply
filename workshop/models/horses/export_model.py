@@ -1,8 +1,8 @@
-"""kuda + perlengkapan -> page/kuda/<pose>.json (Int16 posisi, Int8 normal, Uint8 warna). python3 ekspor.py [diam|serbu]"""
-import sys,json,base64,os; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda')
-from pelana import *; from pose import *; import fast_simplification as fs
+"""kuda + perlengkapan -> page/horses/<pose>.json (Int16 posisi, Int8 normal, Uint8 warna). python3 export_model.py [diam|serbu]"""
+import sys,json,base64,os; sys.path.insert(0,'/home/claude/zirah/bengkel/horses')
+from saddle import *; from pose import *; import fast_simplification as fs
 from scipy.ndimage import gaussian_filter
-KL='/home/claude/zirah/page/kuda/'; os.makedirs(KL,exist_ok=True); b64=lambda a:base64.b64encode(a.tobytes()).decode()
+KL='/home/claude/zirah/page/horses/'; os.makedirs(KL,exist_ok=True); b64=lambda a:base64.b64encode(a.tobytes()).decode()
 def normal(v,f):
     n=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]); N=np.zeros_like(v,float); [np.add.at(N,f[:,k],n) for k in range(3)]; return u_(N)
 def licin(v,f,sudut=42):       # pecah titik di lipatan tajam
@@ -23,6 +23,7 @@ def bulu(v):                    # warna cokelat dengan kaki, moncong, dan ujung 
         A_=np.array([float(hz(a_[0])),float(hy(a_[1]))]);E_=np.array([float(hz(b_[0])),float(hy(b_[1]))])-A_;u_1=np.clip(((z-A_[0])*E_[0]+(y-A_[1])*E_[1])/(E_@E_),0,1);l=np.minimum(l,np.hypot(z-A_[0]-u_1*E_[0],y-A_[1]-u_1*E_[1]))
     m=1-ss(.0008,.0040,l); c=c*(1-m[:,None]*.75)+np.array([12,8,8.])*m[:,None]*.75
     d=(1-ss(.0,.10,y-.86-0*z))*(np.abs(x)<.08)*(z<-.5)*(z>-.9); c=c*(1-.35*d[:,None]); return np.clip(c*(1+.045*derau(v))[:,None],0,255)
+BK_=dict(diam='stand',serbu='charge')   # pose -> nama berkas
 def tulis(nm,cfg,tg=None,tapak=None):
     v,f,nb=utuh(); W=bobot_halus(v,f); R=Rangka(cfg); p=rapikan(R(v,W),f,W) if nm!='diam' else v; N=normal(p,f); C=bulu(v); B={}
     def isi(k,v,f,n,c): B.setdefault(k,[]).append((np.asarray(v,float),np.asarray(f),np.asarray(n,float),np.broadcast_to(np.asarray(c,float),(len(v),3))))
@@ -50,9 +51,9 @@ def tulis(nm,cfg,tg=None,tapak=None):
     for k,L in B.items():
         o=np.cumsum([0]+[len(a[0]) for a in L]); V=np.vstack([a[0] for a in L]); F_=np.vstack([a[1]+o[i] for i,a in enumerate(L)]); Nn=np.vstack([a[2] for a in L]); Cc=np.vstack([a[3] for a in L]); tot+=len(F_)
         J[k]=dict(p=b64(np.round(V*8000).astype('<i2')),n=b64(np.round(np.clip(Nn,-1,1)*127).astype(np.int8)),c=b64(np.round(np.clip(Cc,0,255)).astype(np.uint8)),i=b64(F_.astype('<u4' if len(V)>65535 else '<u2')),b=4 if len(V)>65535 else 2)
-    json.dump(dict(skala=8000,bagian=J),open(KL+nm+'.json','w'),separators=(',',':')); print(nm,tot,os.path.getsize(KL+nm+'.json')//1000,'KB',{k:len(L) for k,L in B.items()}); np.savez(f'/home/claude/zirah/bengkel/kuda/hasil_{nm}.npz',**{k+'|'+x:np.vstack([a[j]+(o_ if j==1 else 0) for a,o_ in zip(L,np.cumsum([0]+[len(a[0]) for a in L]))]) for k,L in B.items() for j,x in ((0,'v'),(1,'f'))})
+    json.dump(dict(skala=8000,bagian=J),open(KL+BK_.get(nm,nm)+'.json','w'),separators=(',',':')); print(nm,tot,os.path.getsize(KL+BK_.get(nm,nm)+'.json')//1000,'KB',{k:len(L) for k,L in B.items()}); np.savez(f'/home/claude/zirah/bengkel/horses/hasil_{nm}.npz',**{k+'|'+x:np.vstack([a[j]+(o_ if j==1 else 0) for a,o_ in zip(L,np.cumsum([0]+[len(a[0]) for a in L]))]) for k,L in B.items() for j,x in ((0,'v'),(1,'f'))})
 def penunggang(pose,L=.752,dz=.275):  # letak tangan kiri dan telapak kaki penunggang pada koordinat kuda
-    sys.path.insert(0,'/home/claude/zirah/rapi'); from dasar import baca; H=baca('templar1170_kuda',pose); off=np.array([0,-1.6511-L,dz]); c=H['celana__rantai']; r=c['r']; T={}
+    sys.path.insert(0,'/home/claude/zirah/rapi'); from base import baca; H=baca('templar1170_kuda',pose); off=np.array([0,-1.6511-L,dz]); c=H['celana__rantai']; r=c['r']; T={}
     for nm,sd in (('ki',1),('ka',-1)): k=(np.sign(r[:,0])==sd)&(r[:,1]<r[:,1].min()+.03); q=c['p'][k]-off; b=(r[k][:,2]>.04)&(r[k][:,2]<.12); m=q[b].mean(0); T[nm]=(np.array([m[0],q[b][:,1].min()-.006,m[2]]),q[q[:,2].argmax()]-q[q[:,2].argmin()])
     m=H['mitten__rantai']; h=(m['p'][m['r'][:,0]>0]-off).mean(0); return h,T
 if __name__=='__main__':

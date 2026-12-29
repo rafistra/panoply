@@ -1,4 +1,4 @@
-// gcc -O3 -march=native -shared -fPIC -o bidang.so bidang.c -lm
+// gcc -O3 -march=native -shared -fPIC -o surfaces.so surfaces.c -lm
 #include <math.h>
 // a (sudut, satuan sel, melingkar NA), b (baris, satuan sel), r: per titik. I: segitiga. mn,mx: NA*NB
 void raster(int nt,const int*I,const float*a,const float*b,const float*r,const unsigned char*ok,int NA,int NB,float*mn,float*mx){

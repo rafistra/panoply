@@ -1,5 +1,5 @@
 # lapisan lunak samurai: hitatare, eboshi, suneate, sepatu, kote  -> sam_kain.npy
-R_=open('rangka.py').read(); A_=R_[:R_.index("# ---- sarung tangan rantai")]
+R_=open('skeleton.py').read(); A_=R_[:R_.index("# ---- sarung tangan rantai")]
 exec(A_)
 import time; T1=time.time()
 lapis={}; body=trimesh.Trimesh(v,Fb,process=False); aw=wa[Fb].mean(1)>.5

@@ -1,6 +1,6 @@
 """kirasir di pelana: pelat paha digerakkan bilah demi bilah, celana dan jaket duduk di pelana, bilah pinggul terangkat, pedang miring ke belakang.
-python3 duduk.py  -> page/pose/kirasir_kuda_<pose>.json ; juga letak tangan dan telapak untuk kirasir_kuda.py"""
-import sys,json,base64,os; sys.path[:0]=['/home/claude/zirah/bengkel/kuda']; import numpy as np
+python3 seated.py  -> page/poses/kirasir_mounted_<pose>.json ; juga letak tangan dan telapak untuk kirasir_horse.py"""
+import sys,json,base64,os; sys.path[:0]=['/home/claude/zirah/bengkel/horses']; import numpy as np
 from scipy.spatial import cKDTree; from scipy.spatial.transform import Rotation as Ro, Slerp; from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
 D='/home/claude/zirah/bengkel/kirasir/tmp/'; LR,DZ=.775,.279; R=np.radians; u_=lambda a:a/(np.linalg.norm(a,axis=-1,keepdims=True)+1e-12)
 ss=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((np.asarray(x,float)-a)/(b-a),0,1)); b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode()
@@ -32,7 +32,7 @@ def halus(p,t,n,w=.5,beku=None):
     for _ in range(n): q=q+(M@q-q)*(w*b)[:,None]
     return q[i]
 def kudaP():
-    import kirasir_kuda as KK; v0,f0,_=KK.utuh(); tb=KK.Tubuh(v0,f0); pp=KK.penampang(tb); O,jd,_=KK.tambahan(tb,pp); off=np.array([0,-1.6511-LR,DZ]); V=[];N=[]; PD=[]
+    import kirasir_horse as KK; v0,f0,_=KK.utuh(); tb=KK.Tubuh(v0,f0); pp=KK.penampang(tb); O,jd,_=KK.tambahan(tb,pp); off=np.array([0,-1.6511-LR,DZ]); V=[];N=[]; PD=[]
     for k in('dudukan','alas'):
         for v,f in O[k]: a,n=sampel(v*KK.SK,f); m=((a-np.array([0,1.17,-.25]))*n).sum(1)>0; V.append(a[m]+off); N.append(n[m])
     a,n=sampel(v0*KK.SK,f0,.012); m=(a[:,1]>.85)&(a[:,2]<.45)&(a[:,2]>-1.0); V.append(a[m]+off); N.append(n[m]); kd=[(np.asarray(p[0])*KK.SK+off,np.asarray(p[1],int),k) for k in O for p in O[k]]; return Muka(np.vstack(V),np.vstack(N)),kd,(v0*KK.SK+off,f0)
@@ -101,16 +101,16 @@ def olah(id,MK):
     for n in('gantungan__tali','gantungan__tepi'): p=H[n]['p']; d=ts.query(p)[0]; w=1-ss(.012,.10,d); X[n]=p*(1-w[:,None])+G(p)*w[:,None]
     return H,X,KA
 def tulis(id,H,X):
-    r,t=H['manekin']['r'],H['manekin']['t']; top=(r[t][:,:,1]>-.17).all(1); out=dict(skala=16000,jala={n:b64(np.clip(np.round(X[n]*16000),-32767,32767).astype('<i2')) for n in X},topeng={'manekin':b64(np.packbits(top,bitorder='little'))},sembunyi=['kemeja','stoking','braies']); f=f'/home/claude/zirah/src/buku/pose_kirasir_kuda_{id}.json'; json.dump(out,open(f,'w'),separators=(',',':')); print(id,os.path.getsize(f)//1000,'KB')
+    r,t=H['manekin']['r'],H['manekin']['t']; top=(r[t][:,:,1]>-.17).all(1); out=dict(skala=16000,jala={n:b64(np.clip(np.round(X[n]*16000),-32767,32767).astype('<i2')) for n in X},topeng={'manekin':b64(np.packbits(top,bitorder='little'))},sembunyi=['kemeja','stoking','braies']); f=f'/home/claude/zirah/src/buku/pose_kirasir_mounted_{id}.json'; json.dump(out,open(f,'w'),separators=(',',':')); print(id,os.path.getsize(f)//1000,'KB')
 def target(H,X):
     off=np.array([0,-1.6511-LR,DZ]); SK=1.016; T={}
     for nm,sg in(('ki',1),('ka',-1)): r=H['bot__sol']['r']; q=X['bot__sol'][np.sign(r[:,0])==sg]-off; rr=r[np.sign(r[:,0])==sg]; b=(rr[:,2]>.05)&(rr[:,2]<.13); m=q[b].mean(0); T[nm]=(np.array([m[0],q[b][:,1].min()-.007,m[2]])/SK,q[rr[:,2].argmax()]-q[rr[:,2].argmin()])
     m=H['gauntlet__kulit']; k=(m['r'][:,0]>0)&(m['r'][:,1]<-.83); h=(m['p'][k]-off).mean(0)/SK; return h,T
 if __name__=='__main__':
-    from lihat import lukis2,jejer; import kirasir_kuda as KK
+    from view import lukis2,jejer; import kirasir_horse as KK
     MK,kd,bd=kudaP(); G=[]; TG=None
-    for id in('bidik','pedang'):
-        H,X,KA=olah(id,MK); tulis(id,H,X); TG=target(H,X); L=[(bd[0],bd[1],(150,152,156))]+[(v,f,np.array(KK.WR.get(k,(120,90,60)))[::-1]) for v,f,k in kd if not(id=='bidik' and k=='pistol_ka')]
+    for id in('aim','sword'):
+        H,X,KA=olah(id,MK); tulis(id,H,X); TG=target(H,X); L=[(bd[0],bd[1],(150,152,156))]+[(v,f,np.array(KK.WR.get(k,(120,90,60)))[::-1]) for v,f,k in kd if not(id=='aim' and k=='pistol_ka')]
         W={'celana':(40,40,120),'bot':(45,75,120),'jaket':(70,120,160),'paha__besi':(80,78,76),'taji':(160,160,160),'manekin':(200,200,200),'gauntlet':(70,70,70)}
         for n in H:
             if n=='manekin': continue

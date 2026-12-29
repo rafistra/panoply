@@ -1,5 +1,5 @@
 """rangka kuda: putaran tiap ruas pada bidang samping (derajat, + = ujung bawah ke depan)"""
-import numpy as np; from bagian import pz,py,S
+import numpy as np; from parts import pz,py,S
 from scipy.optimize import least_squares
 J=lambda x,y,X:np.array([X,float(py(y)),float(pz(x))])
 D=dict(bahu=J(606,452,.17),siku=J(637,476,.145),lutut=J(633,533,.128),kanon=J(636,576,.122),kuku=J(628,592,.122))
@@ -51,7 +51,7 @@ def tumpu(cfg,k,z,ang,y=0.,telapak=0.):     # kaki menapak: cari sudut ruas 0 da
     def e(v):
         c=dict(cfg); a,b=v; c[k]=(a,b,b*ang[0]+ang[1],ang[2],ang[3]); g=np.array([1 if k[1]=='K' else -1,1,1.]); return (Rangka(c).kaku((T['kuku']*g)[None],k+'4')[0][1:]-tgt)*100
     r=least_squares(e,(0,0)); a,b=r.x; c=dict(cfg); c[k]=(a,b,b*ang[0]+ang[1],ang[2],ang[3]); print(k,np.round(c[k],1),'sisa',np.round(r.fun,3)); return c
-def bobot_halus(v,f,n=160,simpan='/home/claude/zirah/bengkel/kuda/bobot.npz'):
+def bobot_halus(v,f,n=160,simpan='/home/claude/zirah/bengkel/horses/bobot.npz'):
     import os,scipy.sparse as sp
     if os.path.exists(simpan):
         q=np.load(simpan)
@@ -69,8 +69,8 @@ def rapikan(p,f,W,n=90):       # haluskan bekas tarikan di pangkal kaki
     for i in range(n): p=p+(g@p-p)*b*(.6 if i%2==0 or i>n-14 else -.50)
     return p
 if __name__=='__main__':
-    from bagian import *; from lihat import *
-    A=np.load('/home/claude/zirah/bengkel/kuda/badan.npz'); v,f=A['v'].astype(float),A['f']; W=bobot_halus(v,f); c=serbu(); R=Rangka(c); p=rapikan(R(v,W),f,W); L=[(p,f,(70,95,140))]
+    from parts import *; from view import *
+    A=np.load('/home/claude/zirah/bengkel/horses/badan.npz'); v,f=A['v'].astype(float),A['f']; W=bobot_halus(v,f); c=serbu(); R=Rangka(c); p=rapikan(R(v,W),f,W); L=[(p,f,(70,95,140))]
     for k,(z,x,d) in dict(DK=(float(pz(624.5)),.122,1),DN=(float(pz(624.5)),.122,1),BK=(float(pz(817)),.12,0),BN=(float(pz(817)),.12,0)).items():
         a,b=kuku(z,x,1 if k[1]=='K' else -1,d); L+=[(R.kaku(a[0],k+'4'),a[1],(60,65,70)),(R.kaku(b[0],k+'4'),b[1],(170,170,175))]
     for s in (1,-1): t=telinga(s); L+=[(R.kaku(t[0],'kepala'),t[1],(75,95,135)),((lambda e:(R.kaku(e[0],'kepala'),e[1],(20,20,25)))(bola((s*.0655,float(hy(309)),float(hz(503))),.0212)))]

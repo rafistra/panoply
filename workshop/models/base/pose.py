@@ -1,5 +1,5 @@
-from rangka import *
-import senjata as Sj
+from skeleton import *
+import weapons as Sj
 at=lambda p:N.map_coordinates(sab,((np.asarray(p)-g.lo)/g.h).reshape(-1,3).T,order=1,mode='constant',cval=.2)
 CG=PX=PM=None
 def setg(G): global CG,PX,PM; CG,PX,PM=G['CG'],G['PX'],G['PM']   # genggaman yang sedang dipakai (tangan kiri, pose diam)
@@ -17,7 +17,7 @@ def ik1(sd,grip,poros,kutub,mata=None):   # grip: titik genggam; poros: arah kel
         if best is None or bi<best[0]: best=(bi,c,tw,kur,El,wr,R1,R2,Rh)
     bi,c,tw,kur,El,wr,R1,R2,Rh=best; s3=sumbu(b0,tw/3); loc=R1.T@R2@s3; return bi,f'tekuk {c:.0f} puntir {tw:.0f} kurang {kur*1000:.0f}mm masuk {tb_*1000:.0f} siku {El.round(2)}',{f'lengan_{sd}':R1,f'siku_{sd}':loc,f'hasta_{sd}':s3,f'tangan_{sd}':(R1@loc@s3).T@Rh},El,wr
 # ---- pedang di sarungnya ----
-Q=json.load(open('sarung.json')); A0,dr,Zv=[np.array(Q[q]) for q in('mulut','arah','luar')]; RS=np.stack([np.cross(dr,Zv),dr,Zv],1); TS=A0-dr*(Sj.YB+.004)
+Q=json.load(open('scabbard.json')); A0,dr,Zv=[np.array(Q[q]) for q in('mulut','arah','luar')]; RS=np.stack([np.cross(dr,Zv),dr,Zv],1); TS=A0-dr*(Sj.YB+.004)
 # sabuk pedang: dari lilitan atas, memutari pinggul, turun ke lilitan bawah di belakang
 def sabuk():
     w=.0315; tepi=RS[:,0]*np.sign(RS[2,0]); a,b_=A0+dr*Sj.LIL[0]+tepi*w,A0+dr*Sj.LIL[1]-tepi*w; az=lambda p:np.arctan2(p[0],p[2]+.01); t0,t1=az(a),az(b_)-2*np.pi; q=np.linspace(0,1,150); th=t0+(t1-t0)*q
@@ -32,7 +32,7 @@ def sabuk():
     k=np.clip((mi[1]-mi[0])/.024,-.9,.9); lb=np.stack([k*np.sin(th),np.ones(150),k*np.cos(th)],1); return Sj.pita(p,lb,.0030,.0130)
 lapis_['sabuk_pedang']=sabuk()
 hilt=lambda s_:TS-dr*s_
-exec(open('genggaman.py').read()); GP_=rancang(.0195,'pedang'); GT_=rancang(.0130,'tali'); gk=GP_['ka']; gi=GT_['ki']; setg(GP_)
+exec(open('grip.py').read()); GP_=rancang(.0195,'pedang'); GT_=rancang(.0130,'tali'); gk=GP_['ka']; gi=GT_['ki']; setg(GP_)
 LK=15
 def lk_samping():
     m=sumbu([0,0,1],LK)@sumbu([0,1,0],0); return {'lengan_ki':m,'siku_ki':sumbu([0,0,1],-3)}

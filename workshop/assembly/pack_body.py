@@ -1,6 +1,6 @@
 """berkas b_<z>.json: jala bertulang + bidang jari-jari (dalam/luar) tiap benda badan"""
-import ctypes,os,sys; from katbadan import *
-O_=D+'hasil/'; b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode(); C=ctypes.CDLL(D+'bidang.so'); P_=lambda a,t:a.ctypes.data_as(ctypes.POINTER(t))
+import ctypes,os,sys; from body_catalog import *
+O_=D+'results/'; b64=lambda a:base64.b64encode(np.ascontiguousarray(a).tobytes()).decode(); C=ctypes.CDLL(D+'surfaces.so'); P_=lambda a,t:a.ctypes.data_as(ctypes.POINTER(t))
 NA,NB,NK=120,196,30; Y0=-.30; DB=.008      # badan: 30 baris belahan atas, lalu tiap 8 mm ke bawah
 LA,LB=36,72; T0=-.08; DL=.01
 S=np.array([.186,-.275,-.033]); E=S+[.065,-.243,-.002]; H=E+[.064,-.238,.104]; L1=np.linalg.norm(E-S); L2=np.linalg.norm(H-E)
@@ -48,6 +48,6 @@ if __name__=='__main__':
     for k,v in I_.items(): masuk(k,ambilL(v['L']))
     # manekin utuh, celana dalam, dan bidang tudung bawaan tiap badan
     masuk('dasar.kulit',ambilL([('milan','manekin','.')])); masuk('dasar.braies',ambilL([('ksatria','braies','.')]))
-    json.dump({z:kemasF(bidang([m for m in baca(z)['L'] if m['lap'] in l.split()])) for z,l in KEPALA.items()},open(O_+'b_kepala.json','w'),separators=(',',':'))
-    for z,x in B.items(): json.dump(x,open(O_+f'b_{z}.json','w'),separators=(',',':')); print(z,os.path.getsize(O_+f'b_{z}.json')//1000,'KB',list(x))
-    print(os.path.getsize(O_+'b_kepala.json')//1000)
+    json.dump({z:kemasF(bidang([m for m in baca(z)['L'] if m['lap'] in l.split()])) for z,l in KEPALA.items()},open(O_+'layers_head.json','w'),separators=(',',':'))
+    for z,x in B.items(): json.dump(x,open(O_+f"layers_{dict(dasar='base').get(z,z)}.json",'w'),separators=(',',':')); print(z,os.path.getsize(O_+f"layers_{dict(dasar='base').get(z,z)}.json")//1000,'KB',list(x))
+    print(os.path.getsize(O_+'layers_head.json')//1000)

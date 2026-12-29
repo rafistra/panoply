@@ -1,5 +1,5 @@
 # topi, tirai rantai helm -> mam_kain.npy
-R_=open('rangka.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
+R_=open('skeleton.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
 lapis={}; body=trimesh.Trimesh(v,Fb,process=False); rng=np.random.default_rng(3); M=np.load('mam_medan.npz')
 h=.003; g2=Grid([-.30,-.42,-.24],[.30,.22,.24],h); X2,Y2,Z2=g2.X,g2.Y,g2.Z; e0=bertanda(g2,body); S=g2.S; T=lambda f,r,sm=.004:g2.tutup(f,r,sm,1)
 d=np.where(Y2>-.115,np.maximum(e0,np.abs(X2)-.0795),e0); n2=S(rng.standard_normal(g2.n).astype(np.float32),.02); n2/=n2.std(); a2=np.arctan2(X2,Z2+.02)

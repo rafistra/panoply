@@ -1,7 +1,7 @@
 """alas, pelana kayu berlapis kulit, tali perut ganda, tali dada, sanggurdi, kekang. Badan kuda diam (tubuh tidak berubah antarpose, kecuali dada dan kepala)."""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda')
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/horses')
 import numpy as np, trimesh
-from bagian import *; from scipy.spatial import ConvexHull
+from parts import *; from scipy.spatial import ConvexHull
 from scipy.interpolate import CubicSpline
 def lur(P,n,tutup=False):         # sampel ulang rata
     P=np.asarray(P,float); P=np.vstack([P,P[:1]]) if tutup else P; s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; u=np.linspace(0,s[-1],n+1)[:-1] if tutup else np.linspace(0,s[-1],n); return np.stack([np.interp(u,s,P[:,k]) for k in range(P.shape[1])],1)
@@ -15,7 +15,7 @@ def pita(P,N_,l,t,tutup=False):   # tali pipih: lebar l, tebal t, menghadap N
 def betul(v,f,rujuk=None):         # arah muka keluar
     m=trimesh.Trimesh(v,f,process=False); return (v,f if m.volume>0 else f[:,::-1])
 def utuh():                        # badan + kepala rapat, dipotong di leher dengan sedikit tumpang tindih
-    A=np.load('/home/claude/zirah/bengkel/kuda/badan.npz'); B=np.load('/home/claude/zirah/bengkel/kuda/kepala.npz'); va,fa,vb,fb=A['v'].astype(float),A['f'],B['v'].astype(float),B['f']; fa=fa[va[fa][:,:,2].min(1)<.535]; fb=fb[vb[fb][:,:,2].max(1)>.520]
+    A=np.load('/home/claude/zirah/bengkel/horses/badan.npz'); B=np.load('/home/claude/zirah/bengkel/horses/kepala.npz'); va,fa,vb,fb=A['v'].astype(float),A['f'],B['v'].astype(float),B['f']; fa=fa[va[fa][:,:,2].min(1)<.535]; fb=fb[vb[fb][:,:,2].max(1)>.520]
     ia,ga=np.unique(fa,return_inverse=True); ib,gb=np.unique(fb,return_inverse=True); return np.vstack([va[ia],vb[ib]]),np.vstack([ga.reshape(-1,3),gb.reshape(-1,3)+len(ia)]).astype(np.int32),len(ia)
 class Tubuh:
     def __init__(s,v,f): s.m=trimesh.Trimesh(v,f,process=False); s.k=Kulit(v,f)
@@ -125,7 +125,7 @@ def semua(vb,fb,kepala=lambda P:P,dada=None,ujung_kendali=None,tapak=None):
     return O,(t0,pp,jd)
 WRN=dict(alas=(196,205,215),dudukan=(52,80,122),busur=(38,60,96),perut=(60,92,138),dada=(48,76,118),besi=(165,165,165),tali_kaki=(56,86,130),sanggurdi=(140,142,145),kekang=(42,66,104),besi_kekang=(165,167,170),kendali=(46,72,112))
 if __name__=='__main__':
-    from pose import *; from lihat import *; A=np.load('/home/claude/zirah/bengkel/kuda/badan.npz'); v,f=A['v'].astype(float),A['f']; W=bobot_halus(v,f); G=[]
+    from pose import *; from view import *; A=np.load('/home/claude/zirah/bengkel/horses/badan.npz'); v,f=A['v'].astype(float),A['f']; W=bobot_halus(v,f); G=[]
     for nm,c in (('diam',DIAM),('serbu',serbu())):
         R=Rangka(c); p=rapikan(R(v,W),f,W) if nm=='serbu' else v; L=[(p,f,(70,95,140))]
         for k,(z,x,d) in dict(DK=(float(pz(624.5)),.122,1),DN=(float(pz(624.5)),.122,1),BK=(float(pz(817)),.12,0),BN=(float(pz(817)),.12,0)).items():

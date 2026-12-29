@@ -49,4 +49,4 @@ a('wadah',m,'senjata','Wadah busur','','^wadah',7,'Kulit, logam','Menyimpan busu
 a('tabung',m,'senjata','Tabung panah','','^tabung',7,'Kulit, bambu, bulu burung','Tergantung di pinggang kanan belakang. Bentuk dan jumlah panahnya perkiraan.',P,az=3.9,ukur=False)
 a('turs',m,'senjata','Perisai bundar','turs','^perisai',11,'Kayu atau besi, tali kulit','Cembung supaya pukulan tergelincir. Putar untuk melihat tali lengan di baliknya.',F,az=.45)
 for n,i in enumerate(I): i['petak']=sum(1 for x in I[:n] if x['zirah']==i['zirah'])
-json.dump({"kategori":[["pakaian","Pakaian"],["zirah","Zirah"],["helm","Helm"],["senjata","Senjata"]],"alat":I},open('page/data/inventaris.json','w'),ensure_ascii=False,indent=1); print(len(I),max(len(i['teks']) for i in I))
+json.dump({"kategori":[["pakaian","Pakaian"],["zirah","Zirah"],["helm","Helm"],["senjata","Senjata"]],"alat":I},open('page/data/inventory.json','w'),ensure_ascii=False,indent=1); print(len(I),max(len(i['teks']) for i in I))

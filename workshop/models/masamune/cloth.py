@@ -1,5 +1,5 @@
 # lapisan lunak: shitagi, hakama pendek, kyahan, tabi, waraji -> kain.npy, luar_atas.npz, luar_bawah.npz, luar_kaki.npz
-from alat import *
+from toolkit import *
 import gc
 F4=np.float32
 with antre():

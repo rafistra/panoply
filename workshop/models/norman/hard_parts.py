@@ -1,5 +1,5 @@
-# bagian kaku ksatria Norman -> kaku.npy, letak.json.   python3 kaku.py
-from bantu import *; import bilah,letak
+# bagian kaku ksatria Norman -> kaku.npy, placement.json.   python3 hard_parts.py
+from helpers import *; import blade as bilah,placement as letak
 D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abcd']; k=Kaku(); T0=time.time(); tik=lambda s:print('--',s,round(time.time()-T0),flush=True)
 tk=max(os.path.getmtime(f'kain_{x}.npy') for x in'abcd')
 def benda_(nm,L,h,lo,hi,paksa=False):
@@ -39,7 +39,7 @@ for _ in range(10): f=B.at(p[32:]); p[32:]+=B.grad(p[32:])*np.clip(.0030-f,-.003
 w=ss((np.arange(60)-30)/14)[:,None]; k.tambah('sabuk__tali_kulit',pita_(p,u_(np.array([0,1.,0])*(1-w)+np.array([1.,.15,0])*w),.0028,.0128)); e=p[-1]; k.bola('sabuk__besi',p[-4]+[0,0,.002],.0032,(1,1,.5),2)
 # ================= pedang dan sarung =================
 P=Kaku(); YB,F,Gz,li,ys_=letak.buat(P); GP,LB=letak.GP,letak.LB
-yl=ys_+np.array([-.002,0,.012,.014]); P.isi('sarung__besi',loft(yl,0,F(yl+.003)+[.0006,.0018,.0018,.0004],Gz(yl+.003)+[.0006,.0018,.0018,.0004],26,2.3)); HP=P.hasil(); q=json.load(open('letak.json')); R,Ts=np.array(q['R']),np.array(q['T']); BS=B
+yl=ys_+np.array([-.002,0,.012,.014]); P.isi('sarung__besi',loft(yl,0,F(yl+.003)+[.0006,.0018,.0018,.0004],Gz(yl+.003)+[.0006,.0018,.0018,.0004],26,2.3)); HP=P.hasil(); q=json.load(open('placement.json')); R,Ts=np.array(q['R']),np.array(q['T']); BS=B
 for n,m in HP.items(): k.isi(n,[(m[0],m[1],m[2],m[3],m[4])] if n.startswith('pedang') else [m])
 Sr=[]
 for y_,dt in zip(li,(W(-12),W(24))):   # dua gantungan dari sabuk, ruang badan -> ruang sarung

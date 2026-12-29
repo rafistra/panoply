@@ -1,5 +1,5 @@
 import json
-BH=json.load(open('/home/claude/zirah/bengkel/panah/bahan.json'))
+BH=json.load(open('/home/claude/zirah/bengkel/panah/materials.json'))
 def L(nama,petak,teks,kenapa,tombol,y): return dict(nama=nama,petak=petak,teks=teks,kenapa=kenapa,tombol=tombol,keyakinan=y)
 langkah=[
 L('Kaus kaki wol',0,'Dua kaki terpisah dari kain wol, disebut hose, digantung dengan tali ke celana dalam.','Celana seperti sekarang belum umum. Wol yang dijahit pas di kaki hangat dan tidak mengganggu saat berjalan jauh.','Pasang kaus kaki wol','ditafsirkan'),
@@ -88,4 +88,4 @@ datang=dict(hose=[0,-.22,.05,1.05],talihose=[0,0,.10,1],sepatu=[0,-.02,.22,1],ke
 dekat=[[4.02,6.02],[8.02,9.02]],ruang=[[0,.38,.14],[6,.40,.16],[8,.42,.28],[9,.42,.28],[10,.46,.28],[11,.52,.28]],lambat=[9.99,11],langkah=langkah,bongkar=bongkar,bagian=bagian,
 tur=dict(t=9,henti=[['tepi','Kenapa topinya bertepi lebar?',[0,.05,.10],.45,.10,.80],['pita','Kenapa dirakit dari lempeng kecil?',[0,.12,.02],.9,.45,.70],['aketon','Bisakah kain menahan pedang?',[0,-.38,.10],.35,.05,1.05],['kait','Untuk apa kait di sabuk?',[-.09,-.62,.10],-.25,.15,.70],['buckler','Kenapa perisainya sekecil ini?',[.20,-.61,.08],1.0,.10,.90]]),
 inventaris=inventaris,banding=banding,sumber=sumber)
-json.dump(z,open('/home/claude/zirah/page/paket/panah/zirah.json','w'),ensure_ascii=False)
+json.dump(z,open('/home/claude/zirah/page/armours/panah/armour.json','w'),ensure_ascii=False)

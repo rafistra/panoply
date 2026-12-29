@@ -1,5 +1,5 @@
 # permukaan luar pakaian turkopol: medan jarak tanpa lengan
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); from bantu import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/norman'); from helpers import *
 os.chdir('/home/claude/zirah/bengkel/turkopol'); D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abcd']
 def tanpa_lengan(n): m=D[n]; b_=bobot_untuk(n,m,'lengan')[:,0]; return potong(m,(b_[m[2]].min(1)>.80)&(m[0][m[2]].mean(1)[:,1]<-.30))
 def benda_(nm,L,h,lo,hi):

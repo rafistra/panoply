@@ -1,5 +1,5 @@
 """gorget, pelat punggung, pelat dada dengan bekas uji tembak, tali bahu, sabuk pinggang, culet"""
-from alat import *
+from toolkit import *
 k=Kaku(); LG=lambda p:(p-[0,0,-.03])*[1,0,1]
 # ---- gorget: pelat atas dada/punggung sebagai medan tinggi, lalu kerah tegak dua bilah ----
 AZ=np.linspace(-np.pi,np.pi,73)[:-1]; rg=np.linspace(.050,.165,40); yy=np.arange(-.10,-.42,-.002); Hh=np.zeros((72,40)); cz=-.030

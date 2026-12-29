@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from gerakku import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from my_movement import *
 D_='/home/claude/zirah/bengkel/hospitaller1250/'
 if 'gerak' in sys.argv or not os.path.exists(D_+'gerak.npy'):
     with antre(): D=medan_jubah(np.load(D_+'jubah.npz'))

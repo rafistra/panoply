@@ -1,7 +1,7 @@
 # Bingkai gambar tangan per budaya: tinta goyah dan sapuan cat yang sama dengan petanya.
 import sys,math,numpy as np,cv2,cairocffi as C
 from PIL import Image
-src=open('/home/claude/rd/peta_tangan.py').read().split('def ras(')[0];exec(src)
+src=open('/home/claude/rd/hand_drawn_map.py').read().split('def ras(')[0];exec(src)
 class Lembar(Peta):
     def __init__(s,w,h,sd):
         s.w,s.h=w,h;s.q=np.random.default_rng(sd);s.sd=sd;P=70;s.P=P
@@ -186,11 +186,11 @@ def mongol(w,h,nm,sd=131):   # padang rumput, bukit berlapis, ger, awan ikal, te
     garispinggir(L,(3,1.9),(16,1.2),(z,1.2));L.tinta();L.simpan(nm)
 if __name__=='__main__':
     if 'uji3' in sys.argv:
-        jepang(620,500,'bk_jepang_tempur',sd=45);jepang(350,330,'bk_jepang_tempur_hp',sd=55);mongol(470,590,'bk_mongol');mongol(350,350,'bk_mongol_hp',sd=133);sys.exit()
+        jepang(620,500,'background_japan_battle',sd=45);jepang(350,330,'background_japan_battle_mobile',sd=55);mongol(470,590,'background_mongol');mongol(350,350,'background_mongol_mobile',sd=133);sys.exit()
     if 'hp' in sys.argv:
-        eropa(350,350,'bk_eropa_hp',sd=13,tanah=.85);jepang(350,350,'bk_jepang_hp',sd=15);majapahit(350,350,'bk_majapahit_hp',sd=18);mamluk(350,350,'bk_mamluk_hp',sd=21);eropa(171,250,'bk_mini',sd=83,tanah=.85);sys.exit()
+        eropa(350,350,'background_europe_mobile',sd=13,tanah=.85);jepang(350,350,'background_japan_mobile',sd=15);majapahit(350,350,'background_majapahit_mobile',sd=18);mamluk(350,350,'background_mamluk_mobile',sd=21);eropa(171,250,'background_mini',sd=83,tanah=.85);sys.exit()
     if 'baru' not in sys.argv:
-        eropa(470,590,'bk_eropa');eropa(350,396,'bk_eropa_hp',sd=13,tanah=.86);eropa(760,520,'bk_lebar',sd=23,tanah=.80);eropa(350,300,'bk_lebar_hp',sd=33,tanah=.82)
-        jepang(470,590,'bk_jepang');jepang(350,396,'bk_jepang_hp',sd=15);majapahit(470,590,'bk_majapahit');mamluk(470,590,'bk_mamluk')
-    eropa(620,500,'bk_tempur',sd=43,tanah=.80);eropa(350,330,'bk_tempur_hp',sd=53,tanah=.80);eropa(330,440,'bk_kecil',sd=63,tanah=.86);jepang(330,440,'bk_kecil_j',sd=73);kemah(1280,440,'bk_kemah')
-    eropa(171,250,'bk_mini',sd=83,tanah=.85);jepang(171,250,'bk_mini_j',sd=93)
+        eropa(470,590,'background_europe');eropa(350,396,'background_europe_mobile',sd=13,tanah=.86);eropa(760,520,'background_wide',sd=23,tanah=.80);eropa(350,300,'background_wide_mobile',sd=33,tanah=.82)
+        jepang(470,590,'background_japan');jepang(350,396,'background_japan_mobile',sd=15);majapahit(470,590,'background_majapahit');mamluk(470,590,'background_mamluk')
+    eropa(620,500,'background_battle',sd=43,tanah=.80);eropa(350,330,'background_battle_mobile',sd=53,tanah=.80);eropa(330,440,'background_small',sd=63,tanah=.86);jepang(330,440,'background_small_japan',sd=73);kemah(1280,440,'background_camp')
+    eropa(171,250,'background_mini',sd=83,tanah=.85);jepang(171,250,'background_mini_japan',sd=93)

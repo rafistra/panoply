@@ -1,4 +1,4 @@
-import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/masamune'); from bahan import B
+import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/masamune'); from materials import B
 T,D,K='terbukti','ditafsirkan','perkiraan'; L=lambda nama,petak,teks,kenapa,tombol,y:dict(nama=nama,petak=petak,teks=teks,kenapa=kenapa,tombol=tombol,keyakinan=y)
 langkah=[
 L('Baju dan celana dalam',0,'Baju lengan panjang dan celana longgar yang diserut di bawah lutut.','Kain menahan gesekan besi. Pakaian Masamune yang ini tidak tersimpan, jadi bentuk dan warnanya perkiraan kami.','Pakai baju dalam',K),
@@ -85,4 +85,4 @@ z=dict(id='masamune',nama='Date Masamune',tahun=1600,tempat='Sendai, Jepang, sek
  datang=dict(shitagi=[0,.45,.05,1.1],lengandalam=[0,.45,.05,1.1],hakama=[0,-.25,.1,1.08],kyahan=[0,.05,.25,1.05],tabi=[0,-.05,.25,1.05],waraji=[0,-.05,.25,1.05],suneate=[0,0,.32,1.05],haidate=[0,0,.32,1.05],kote=[0,.05,.25,1.08],bahukain=[0,.05,.25,1.08],do=[0,.05,.38,1.12],obi=[0,0,.25,1.12],katana=[.25,.05,.2,1],sarung=[.25,.05,.2,1],wakizashi=[.25,.05,.2,1],selempang=[0,0,.25,1.12],hachimaki=[0,.25,.05,1.1],menpo=[0,-.03,.28,1.05],helm=[0,.42,.05,1.05]),
  sembunyi=dict(lengandalam=[4.94,99]),dekat=[[8.02,10.02]],ruang=[[0,.45,.16],[7,.60,.16],[10,.62,.42],[11,.95,.42]],lambat=[11.02,12],
  langkah=langkah,bongkar=bongkar,bagian=bagian,tur=tur,inventaris=inventaris,banding=banding,sumber=sumber)
-json.dump(z,open('/home/claude/zirah/page/paket/masamune/zirah.json','w'),ensure_ascii=False)
+json.dump(z,open('/home/claude/zirah/page/armours/masamune/armour.json','w'),ensure_ascii=False)

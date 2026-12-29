@@ -1,5 +1,5 @@
-# jubah putih berlengan panjang sekitar 1170, salib kecil di dada kiri.  python3 kain.py [medan]
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
+# jubah putih berlengan panjang sekitar 1170, salib kecil di dada kiri.  python3 cloth.py [medan]
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
 D_=D0+'t1170/'; ts=(10.28,10.52,10.76,11,12)
 if 'medan' in sys.argv:
     with antre(): D1=penghalang(ts=ts,lengan=False,bahu_saja=True); D2=penghalang(ts=ts,bahu_saja=True)

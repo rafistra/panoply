@@ -1,5 +1,5 @@
 import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from data_u import *
-id_='templar1300'; I=I(id_); bh=copy.deepcopy(H['bahan']); bh['wol']['warna']='#e9e1cf'; bh['lambang']['warna']='#8e1f1a'; bh['kainr']=dict(jenis='anyam',tekstur='tenun',ubin=.05,kuat=.9,warna='#7a5a3c',kasar=.95,dua=True); bh['gagang']=dict(bh['gagang'])
+id_='templar1300'; I=I(id_); bh=copy.deepcopy(H['bahan']); bh['wol']['warna']='#e9e1cf'; bh['lambang']['warna']='#8e1f1a'; bh['kainr']=dict(jenis='anyam',tekstur='weave',ubin=.05,kuat=.9,warna='#7a5a3c',kasar=.95,dua=True); bh['gagang']=dict(bh['gagang'])
 z=dict(id=id_,nama='Ksatria Templar, akhir',tahun=1300,tempat='Siprus dan Eropa, sekitar 1300',
  peta=dict(w='eropa',x='Dekat akhir ordo, sekitar 1300. Pelat besi mulai dipakai di badan, lutut, dan tulang kering.'),
  lambang='templar ordo akhir 1300 sugarloaf helm kerucut coat of plates rompi pelat gada turki schynbald poleyn salib merah',
@@ -56,4 +56,4 @@ z=dict(id=id_,nama='Ksatria Templar, akhir',tahun=1300,tempat='Siprus dan Eropa,
   dict(klaim='Fresko akhir abad ke-13 di gereja Templar San Bevignate, Perugia, menggambar panji dan perisai yang putih bersalib di atas dan hitam di bawah.',judul='Wikipedia, Baucent',url='https://en.wikipedia.org/wiki/Baucent'),
   dict(klaim='Patung Santo Mauritius di Katedral Magdeburg termasuk gambaran awal rompi berpelat, dengan tudung rantai di atasnya.',judul='Wikipedia, Coat of plates',url='https://en.wikipedia.org/wiki/Coat_of_plates'),
   dict(klaim='Schynbald adalah pelat besi yang diikat di atas celana rantai dan hanya melindungi tulang kering.',judul='Wikipedia, Schynbald',url='https://en.wikipedia.org/wiki/Schynbald')]+[s for s in copy.deepcopy(H['sumber']) if 'Poleyn' in s['judul'] or 'Modern Chivalry' in s['judul']])
-json.dump(z,open('/home/claude/zirah/page/paket/templar1300/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open('/home/claude/zirah/page/armours/templar1300/armour.json','w'),ensure_ascii=False,indent=1)

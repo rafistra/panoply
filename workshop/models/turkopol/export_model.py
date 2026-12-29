@@ -1,8 +1,8 @@
 # menyusun model.json turkopol
-from gerak import *
+from movement import *
 import importlib.util as iu
 def _muat(n,f): q=iu.spec_from_file_location(n,f); m=iu.module_from_spec(q); q.loader.exec_module(m); return m
-BAHAN=_muat('bh',D_+'bahan.py').BAHAN; import perisai as Ps
+BAHAN=_muat('bh',D_+'materials.py').BAHAN; import shield as Ps
 GN={'hose__wolhose':'celana__wolhose','coif__linen':'topi__linen'}; J_={**{GN.get(n,n):m for n,m in D.items()},**K,**Zb}
 for i,b in enumerate(BK): J_.update(b)
 [J_.pop(n) for n in list(J_) if n.startswith('tarik00')]

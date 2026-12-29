@@ -1,5 +1,5 @@
 # zirah lamelar, pelindung bahu, sabuk, helm -> kaku_a.npy, zirah_s.npz
-from alatku import *
+from my_tools import *
 k=Kaku(); Md=np.load(D_+'medan.npz'); lo,h_=Md['lo'],float(Md['h']); fB,fD=Md['badan'],np.maximum(Md['deel'],Md['kq'])
 ats=lambda F,p:N.map_coordinates(F,((np.asarray(p,float)-lo)/h_).reshape(-1,3).T,order=1,mode='constant',cval=.2).reshape(np.asarray(p).shape[:-1])
 CZ=-.020; Y0,PIT,NB=-.232,.0600,17; YB=Y0-NB*PIT; rng=np.random.default_rng(5)
@@ -29,7 +29,7 @@ LEB=.0205
 def baris(kk,t0,t1,yt,yb,ragam,oT=.0125,oB=.0050):
     ym=(yt+yb)/2; tt=np.linspace(t0,t1,160); q=Sc(tt,ym); s=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(q,axis=0),axis=1))]); n=max(1,int(round(s[-1]/LEB))); w=s[-1]/n; c=(np.arange(n)+.5)*w
     U=np.interp(np.clip(c[:,None]+w*.55*_a4[None],0,s[-1]),s,tt); V=np.repeat((yt-(yt-yb)*_t3)[None,:,None],n,0)*np.ones(4); V=V-_j4*(1-_t3)[None,:,None]; sisik(kk,'zirah__lamelar',Sc,nC,U,V,oT,oB,ragam,rng=rng); return n
-import alatku; _a4,_t3,_j4=alatku._A,alatku._T,alatku._jatuh
+import my_tools as alatku; _a4,_t3,_j4=alatku._A,alatku._T,alatku._jatuh
 NN=0; MERAH={2,5,8,11,14}
 for r in range(-1,NB):
     yt=Y0-r*PIT+.0165; yb=Y0-(r+1)*PIT; ym=(yt+yb)/2; rg=1 if r in MERAH else 0

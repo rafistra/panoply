@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); import bengkel; from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); import modelkit as bengkel; from modelkit import *
 def gabung(A,B):
     o=dict(A)
     for n,m in B.items():

@@ -1,5 +1,5 @@
 # pose dan gerak: lengan menjauh dari sarung, mengambil busur dan anak panah, memasang, menarik -> gerak.npy
-from alatku import *
+from my_tools import *
 G=np.load(D_+'genggam.npy',allow_pickle=True).item(); Zb,BK,dt=np.load(D_+'kaku_b.npy',allow_pickle=True); K=np.load(D_+'kaku_a.npy',allow_pickle=True)[0]; YN,HB_,LP,DT=dt['YN'],dt['HB'],dt['LP'],dt['DT']; NF=len(DT); JAUH=[0,-90.,0]
 with antre(): B=Benda([m for n,m in K.items() if n.startswith(('zirah__lamelar','zirah__bis','kabuto_kubah','sabuk'))]+[m for n,m in np.load(D_+'tirai.npy',allow_pickle=True).item().items() if n.startswith('kabuto_tirai__l')]+[(MANEKIN['manekin'][0],None,MANEKIN['manekin'][2][BOBOT_M['manekin'][MANEKIN['manekin'][2]].min(1)[:,0]>.97])],h=.005,lo=(-.45,-1.0,-.40),hi=(.45,.20,.40))
 bk.at=B.at; _src=bk._p[bk._p.index('def ik('):bk._p.index("# ---- pedang di sarungnya")]; exec(_src.replace("abs(mw@u(mata))<.9","mw@u(mata)<.98").replace("np.arange(0,360,6)","np.arange(0,360,6 if mata is None else 3)"),bk.__dict__); ik=bk.ik      # kepalan tidak boleh berbalik arah

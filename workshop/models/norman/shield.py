@@ -1,5 +1,5 @@
 """perisai layang-layang dan tombak (ruang lokal). Perisai: titik nol di tengah umbo, X kiri pemakai, Y atas, Z keluar"""
-from bantu import *
+from helpers import *
 W_,H_,YT,RC,TK=.56,1.10,.270,.50,.0095     # lebar, tinggi, puncak di atas umbo, jari-jari lengkung, tebal papan
 def leb(y): y=np.asarray(y,float); s=np.clip(-y/(H_-YT),0,1); return np.where(y>=0,W_/2*np.sqrt(np.clip(1-np.abs(y/YT)**2.1,0,1)),W_/2*(1-s)**.74*(1+.56*s))
 def lk(x): return -(RC-np.sqrt(np.maximum(RC**2-np.asarray(x,float)**2,0)))
@@ -65,4 +65,4 @@ def tombak(k,L=2.20,g='tombak'):   # Y ke atas, titik nol di alas batang
     y=ys+.070+np.concatenate([np.linspace(0,.17,20),.17+.045*np.linspace(0,1,8)[1:]]); s=(y-y[0])/(y[-1]-y[0]); w=.0225*np.clip(np.sin(np.pi*np.clip(s,0,1)**.62),0,1)**.85*(1-.10*s)+.0065*(1-s)**2; w[-1]=.0005; q=np.linspace(-1,1,15); z=(.0052*(1-s)**.8+.0012)[:,None]*(1-abs(q)**1.15)[None]*np.clip(w/.006,0,1)[:,None]; A=kisi(np.stack([w[:,None]*q,np.repeat(y[:,None],15,1),z],-1)); A=A if A[1][:,2].sum()>0 else (A[0],-A[1],A[2][:,::-1]); k.tambah(g+'__baja',A); k.tambah(g+'__baja',(A[0]*[1,1,-1],A[1]*[1,1,-1],A[2][:,::-1]))
     for a in(0,np.pi): k.bola(g+'__besi',[.0150*np.cos(a),ys+.022,.0150*np.sin(a)],.0030,(1,1,1),1)
     return k
-if __name__=='__main__': lukis('/home/claude/zirah/page/paket/norman/perisai.jpg')
+if __name__=='__main__': lukis('/home/claude/zirah/page/armours/norman/shield.jpg')

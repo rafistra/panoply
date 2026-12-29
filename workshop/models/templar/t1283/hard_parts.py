@@ -1,5 +1,5 @@
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel/norman']; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
-import bantu as Bt
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel/norman']; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
+import helpers as Bt
 D_=D0+'t1283/'; J=dict(np.load(D_+'kain.npy',allow_pickle=True).item()); Ja=np.load(T0_+'kain_a.npy',allow_pickle=True).item(); J.update(Ja); jb=J['jubah__wolgelap']
 c_=jb[0][jb[2]].mean(1); tb_=(np.abs(c_[:,0])<np.where(c_[:,1]>-.66,.192,.30)) ; jbb=(jb[0],jb[1],jb[2][tb_])
 with antre(): D=Benda([jbb],.004,(-.36,-1.68,-.34),(.36,-.05,.34)); A_=Benda([jb],.005,(-.50,-1.68,-.42),(.50,.05,.36))

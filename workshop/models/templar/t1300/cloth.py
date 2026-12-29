@@ -1,6 +1,6 @@
-# baju luar putih sesudah 1240, dipakai di atas rompi berpelat.  python3 kain.py
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *
-D_=D0+'t1300/'; HELM=pelat_helm(helm('/home/claude/zirah/bengkel/hospitaller/helm/out3/helm_kerucut.glb',.1681,miring=6.5)[0]); ts=(8.5,10.28,10.52,10.76,11,12); RM=[]
+# baju luar putih sesudah 1240, dipakai di atas rompi berpelat.  python3 cloth.py
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *
+D_=D0+'t1300/'; HELM=pelat_helm(helm('/home/claude/zirah/bengkel/hospitaller/helmet/out3/helmet_conical.glb',.1681,miring=6.5)[0]); ts=(8.5,10.28,10.52,10.76,11,12); RM=[]
 ta=time.time()
 if 'medan' in sys.argv:
     with antre(): D1=penghalang(ts=ts,lengan=False,bahu_saja=True,tambah=RM); D2=penghalang(ts=ts,bahu_saja=True,tambah=RM+HELM)

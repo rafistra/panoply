@@ -1,6 +1,6 @@
-"""dua helm pilihan kirasir: 'tutup' (helm tertutup bermuka lancip) dan 'lobster' (zischägge). python3 helm2.py tutup|lobster"""
+"""dua helm pilihan kirasir: 'tutup' (helm tertutup bermuka lancip) dan 'lobster' (zischägge). python3 helmet2.py tutup|lobster"""
 import sys; HLM=sys.argv[1]
-_s=open('/home/claude/zirah/bengkel/kirasir/helm.py').read(); _p=lambda a,b:_s[_s.index(a):_s.index(b)]
+_s=open('/home/claude/zirah/bengkel/kirasir/helmet.py').read(); _p=lambda a,b:_s[_s.index(a):_s.index(b)]
 exec(_p('from alat','# batas batok'))
 def kulit(nm,P_,sg=1): m=kisi(P_); s=(m[1]*lu(m[0])).sum()*sg>0; m=m if s else (m[0],-m[1],m[2][:,::-1]); k.tambah(nm,m); return m
 if HLM=='tutup':
@@ -119,4 +119,4 @@ for n,m in Z.items():
     P=np.asarray(m[0]); N1=u_(np.asarray(m[1])+1e-12); f=np.asarray(m[2]); 
     for j,idx in enumerate(range(0,1)):
         assert len(P)<65536,(n,len(P)); x=TAHAP[n.split('__')[0]]; Jn[n]=dict(p=b64(np.round(P*32000).astype('<i2')),n=b64(np.c_[np.round(N1*127),np.zeros(len(P))].astype('i1')),i=b64(f.reshape(-1).astype('<u2')),x=[x[0],x[1],0,1])
-import os; O_='/home/claude/zirah/src/buku/helm_kr/'; os.makedirs(O_,exist_ok=True); open(O_+HLM+'.json','w').write(json.dumps(dict(skala=32000,jala=Jn),separators=(',',':'))); print(HLM,os.path.getsize(O_+HLM+'.json')//1024,'KB')
+import os; O_='/home/claude/zirah/src/buku/helmets_kirasir/'; os.makedirs(O_,exist_ok=True); open(O_+HLM+'.json','w').write(json.dumps(dict(skala=32000,jala=Jn),separators=(',',':'))); print(HLM,os.path.getsize(O_+HLM+'.json')//1024,'KB')

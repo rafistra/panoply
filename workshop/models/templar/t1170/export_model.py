@@ -1,5 +1,5 @@
-# pose tombak dan perisai panjang (cara mencari letak sama dengan paket norman), lalu model.json.  python3 ekspor.py [gerak]
-import sys; sys.path[:0]=['/home/claude/zirah/bengkel/templar','/home/claude/zirah/bengkel/templar/t1170']; from umum import *; import bengkel, io, contextlib; import perisai11 as P1; Ps=P1.Ps
+# pose tombak dan perisai panjang (cara mencari letak sama dengan paket norman), lalu model.json.  python3 export_model.py [gerak]
+import sys; sys.path[:0]=['/home/claude/zirah/bengkel/templar','/home/claude/zirah/bengkel/templar/t1170']; from common import *; import modelkit as bengkel, io, contextlib; import shield11 as P1; Ps=P1.Ps
 D_=D0+'t1170/'; J,ht=np.load(D_+'kaku.npy',allow_pickle=True); P_,B=pinjam({n:k for n,k in NAMA.items() if not n.startswith('perisai')}); D={**P_,**J}; a_,b_=lengan_ke_tangan(); D.update(a_); B.update(b_)
 for n in('gambeson__lapis','topi__lapis','celana__rantai'): D[n]=licin(D[n][:3],60,.6); B.pop(n,None)
 BB={n:bobot_untuk(n,m,B[n]) for n,m in D.items() if n in B}; BB['gambeson__lapis']=bobot_untuk('gambeson__lapis',D['gambeson__lapis'],'lengan')

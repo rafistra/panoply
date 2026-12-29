@@ -1,9 +1,9 @@
-"""ZIR=<z> python3 klip_z.py : ayunan rok, sarung pedang, dan lengan perisai untuk zirah z. hasil di klip_<z>.pkl"""
-import os; from perisai import *; import buat as BU
+"""ZIR=<z> python3 clip_z.py : ayunan rok, sarung pedang, dan lengan perisai untuk zirah z. hasil di clip_<z>.pkl"""
+import os; from shield import *; import create as BU
 Z=os.environ.get('ZIR','templar'); RB=[i for i,n in enumerate(NM) if n.startswith('rok') or n=='gantung']; BER=Z!='sersan'
 if __name__=='__main__':
     o=[]
-    KK=pickle.load(open('pilih.pkl','rb'))
+    KK=pickle.load(open('selection.pkl','rb'))
     for k in KK:
         if k['n']=='menebas':        # tangan kiri yang kosong menyentuh pedang: diturunkan sedikit ke arah sikap berdiri
             q=k['q']=k['q'].copy(); qa=KK[0]['q'][0]
@@ -16,8 +16,8 @@ if __name__=='__main__':
         print(Z,k['n'],'lengan mm',t,'rok',np.degrees(A1.max()).round(),np.degrees(A2.max()).round())
         if BER: a=dict(berdiri={},berjalan={},menebas=dict(ikut=.45,dy=-.08,lam=.8,tarik=3.,sg=2.2))[k['n']]; r['p']=pasang(k2,**a)['q']
         o.append(r)
-    pickle.dump((RB,o),open(f'klip_{Z}.pkl','wb'))
-    import gambar as GB
+    pickle.dump((RB,o),open(f'clip_{Z}.pkl','wb'))
+    import drawing as GB
     for r in o:
         for P in ([0,1] if BER else [0]):
             D,X=dunia(dict(q=r['p'] if P else r['q'],r=r['r'])); F=np.linspace(0,len(D)-1,7).astype(int); di='tangan' if r['n']=='menebas' else 'sarung'; R=[]

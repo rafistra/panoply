@@ -1,5 +1,5 @@
 """kuku, tapal, telinga, mata, surai, ekor (posisi diam). Keluaran: daftar bagian {nama:(v,f,warna|None,tulang)}"""
-import sys,numpy as np; sys.path.insert(0,'/home/claude/zirah/bengkel/kuda')
+import sys,numpy as np; sys.path.insert(0,'/home/claude/zirah/bengkel/horses')
 from scipy.spatial import cKDTree
 S=1.5/224; pz=lambda x:(650-np.asarray(x,float))*S; py=lambda y:(603-np.asarray(y,float))*S
 K=1.367e-3; Zp,Yp=float(pz(556)),float(py(321)); hz=lambda x:Zp+(np.asarray(x,float)-425)*K; hy=lambda y:Yp-(np.asarray(y,float)-212)*K
@@ -77,8 +77,8 @@ def mata(sisi):                   # bola mata dengan iris cokelat dan pupil mend
     c=np.array([.0700,float(hy(309)),float(hz(501))]); v,f=bola(c*[sisi,1,1],.0222,n=4); d=(v-c*[sisi,1,1])/.0222; pd=u_(np.array([.93*sisi,.10,.34])); e=u_(np.array([0,-.48,.88])); e=u_(e-pd*(e@pd)); g=np.cross(pd,e); a,b,k=d@e,d@g,d@pd; r=np.hypot(a,b)
     iris=np.array([52,30,17.])*(.75+.5*np.clip(1-r/.62,0,1))[:,None]; w=np.where((r<.62)[:,None],iris,np.array([44,30,24.])); p=((a/.36)**2+(b/.17)**2)<1; w=np.where(p[:,None],np.array([6,6,9.]),w); w=np.where(((r>.55)&(r<.66))[:,None],np.array([22,14,10.]),w); return v,f,w
 if __name__=='__main__':
-    from lihat import *
-    B=np.load('/home/claude/zirah/bengkel/kuda/badan.npz'); v,f=B['v'].astype(float),B['f']; ku=Kulit(v,f); L=[(v,f,(70,95,140))]
+    from view import *
+    B=np.load('/home/claude/zirah/bengkel/horses/badan.npz'); v,f=B['v'].astype(float),B['f']; ku=Kulit(v,f); L=[(v,f,(70,95,140))]
     for s in (1,-1):
         for z,x,d in ((float(pz(624.5)),.122,1),(float(pz(817)),.120,0)):
             a,b=kuku(z,x,s,d); L+=[(a[0],a[1],(60,65,70)),(b[0],b[1],(170,170,175))]

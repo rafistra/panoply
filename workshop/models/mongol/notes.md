@@ -9,5 +9,5 @@ topi kempa, pengikat dada, tali dagu, cakram telinga, pola pita helm, hiasan bun
 ## Disederhanakan
 Lempeng model 2,05 x 7,7 cm: 818 badan dan rok, 130 bahu, 146 leher. Busur terpasang 117 cm, anak panah 78 cm. Tarikan 55 cm (tarikan asli lebih panjang), badan tidak ikut berputar, cincin ibu jari tidak dibuat. Jami al-tawarikh dan Moko Shurai hanya dibaca dari uraian, gambarnya tidak dibuka langsung. Halaman nav.shm.ru menyebut abad 14-15 untuk benda itu, tetapi tipe lazim abad 13-14.
 ## Urutan membuat
-kain1.py (berat, perlu > 5 GB) -> kain2.py -> kaku_a.py -> tirai.py, topi.py, kaku_b.py, genggam.py -> gerak.py -> ekspor.py ; data.py menulis zirah.json. ulang.sh mengulang bila kehabisan memori.
+cloth1.py (berat, perlu > 5 GB) -> cloth2.py -> hard_parts_a.py -> curtain.py, hat.py, hard_parts_b.py, grasp.py -> movement.py -> export_model.py ; data.py menulis armour.json. retry.sh mengulang bila kehabisan memori.
 Busur yang ditarik memakai 9 bingkai (tarik01-09) yang ditukar lewat `benda`; bingkai tak terpakai diletakkan di y = -90.

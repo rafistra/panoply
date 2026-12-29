@@ -1,6 +1,6 @@
 # titik lengan, tangan, bilah yang masuk ke badan zirah / sarung wakizashi / sarung katana di tiap saat
-from alat import *
-M,Bb,E,j=buka_glb(AKAR+'/page/paket/masamune/model.json'); q=json.load(open(SINI+'letak.json')); tb=np.load(SINI+'do_tabel.npz')
+from toolkit import *
+M,Bb,E,j=buka_glb(AKAR+'/page/armours/masamune/model.json'); q=json.load(open(SINI+'placement.json')); tb=np.load(SINI+'do_tabel.npz')
 def lk(L,so): R=L**2/(8*so); a0=-L*.5/R; s=np.linspace(0,L+.028,120); a=(s-L*.5)/R; return np.stack([R*(np.cos(a0)-np.cos(a)),R*(np.sin(a)-np.sin(a0)),0*a],-1)
 def dlm(Q,c,R,T,w,t):  # kedalaman di dalam batang
     q_=(Q-T)@R; d,i=cKDTree(c).query(q_); r=q_-c[i]; e=np.sqrt((r[:,0]/w)**2+(r[:,2]/t)**2); ok=(np.abs(r[:,1])<.004); return np.where(ok,(1-e)*t,-1)

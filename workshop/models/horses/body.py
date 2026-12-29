@@ -125,4 +125,4 @@ if __name__=='__main__':
     t=trimesh.Trimesh(v,f,process=False); t=trimesh.intersections.slice_mesh_plane(t,[1,0,0],[0,0,0]); v,f=np.array(t.vertices),np.array(t.faces); v[np.abs(v[:,0])<1e-5,0]=0
     m=v*[-1,1,1]; v2=np.vstack([v,m]); f2=np.vstack([f,f[:,::-1]+len(v)]); t=trimesh.Trimesh(np.round(v2,6),f2,process=True); t.merge_vertices(); c=t.split(only_watertight=False); t=max(c,key=lambda c:len(c.faces)) if not KEP else trimesh.util.concatenate([q for q in c if len(q.faces)>400]); trimesh.repair.fix_normals(t)
     if KEP and (t.face_normals*(t.triangles_center*[1,0,0]))[:, 0].sum()<0: t.invert()
-    np.savez('/home/claude/zirah/bengkel/kuda/'+('kepala.npz' if KEP else 'badan.npz'),v=t.vertices.astype(np.float32),f=t.faces.astype(np.int32)); print(len(t.vertices),len(t.faces),t.is_watertight,t.bounds)
+    np.savez('/home/claude/zirah/bengkel/horses/'+('kepala.npz' if KEP else 'badan.npz'),v=t.vertices.astype(np.float32),f=t.faces.astype(np.int32)); print(len(t.vertices),len(t.faces),t.is_watertight,t.bounds)

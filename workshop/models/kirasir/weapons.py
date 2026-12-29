@@ -1,5 +1,5 @@
 """pedang bergagang keranjang sederhana, sarung dengan tali gantung, sepasang pistol roda"""
-from alat import *
+from toolkit import *
 def batang(k_,nm,p,w,hw,ht,pang=2.4,nj=12,tutup=True):   # batang menyusuri p, w arah lebar
     p=np.asarray(p,float); n=len(p); hw,ht=[np.broadcast_to(np.asarray(q,float),(n,)) for q in(hw,ht)]; t=u_(np.gradient(p,axis=0)); w=np.broadcast_to(np.asarray(w,float),p.shape); w=u_(w-t*(w*t).sum(1,keepdims=True)); h=np.cross(t,w); a=np.arange(nj)*2*np.pi/nj; c,s=np.cos(a),np.sin(a); c=np.sign(c)*abs(c)**(2/pang); s=np.sign(s)*abs(s)**(2/pang); S=p[:,None]+w[:,None]*(hw[:,None]*c)[...,None]+h[:,None]*(ht[:,None]*s)[...,None]; m=kisi(S,True); r=np.repeat(p,nj,0); k_.tambah(nm,m if ((m[0]-r)*m[1]).sum()>0 else (m[0],-m[1],m[2][:,::-1]))
     if tutup:
@@ -51,7 +51,7 @@ def pasang(a,y,ring,l=.0125):
         f=Bb.at(p); p[1:-1]+=(Bb.grad(p)*np.maximum(.0035-f,0)[:,None]*.8)[1:-1]; p[1:-1]=(p[1:-1]*2+p[:-2]+p[2:])/4
     nn=Bb.grad(p); nn=g1(nn,2.,0); t_=u_(np.gradient(p,axis=0)); nn=u_(nn-t_*(nn*t_).sum(1,keepdims=True)); tali(k,'gantungan__tali',p,nn,l,.0026); kepala(k,'gantungan__tepi',p[1]+nn[1]*.0014,nn[1],.0032); kepala(k,'gantungan__tepi',p[-3]+nn[-3]*.0014,nn[-3],.0026); gesper(k,'gantungan__tepi',p[6]+nn[6]*.0020,nn[6],t_[6],l*1.05,.0085)
 pasang(R_(48),-.555,[0,.1105,.0265]); pasang(R_(96),-.545,[0,.1105,-.0265]); pasang(R_(118),-.545,[0,.1955,-.0265])
-simpan('gantungan',k); json.dump({'q':q0.tolist(),'p':T.tolist()},open(D+'letak.json','w'))
+simpan('gantungan',k); json.dump({'q':q0.tolist(),'p':T.tolist()},open(D+'placement.json','w'))
 # ---- pistol roda: sumbu Y = poros genggam, laras condong ke +Z ----
 k=Kaku(); ph=R_(30); bx=np.array([0,np.cos(ph),np.sin(ph)]); tx=np.array([0,np.sin(ph),-np.cos(ph)]); ky=np.array([-1.,0,0])   # tx atas pistol, ky sisi kanan pistol (tempat kunci)
 A0=np.array([0,.052,.004]); s_=lambda s,h=0.,l=0.:A0+bx*s+tx*h+ky*l

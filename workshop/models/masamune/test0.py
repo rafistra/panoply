@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import *
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from modelkit import *
 import time
 print({k:np.round(J[k],3).tolist() for k in J}); print(yW,yH,yC,yK,yA,yF)
 print({k:np.round(P[k],3).tolist() for k in P})

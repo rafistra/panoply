@@ -1,6 +1,6 @@
-# pose, gerak, perisai, tombak, dan model.json ksatria Norman.   python3 ekspor.py
-from bantu import *; import perisai as Ps
-D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abcd']; D.update(muat_lapis('kaku.npy')); QL=json.load(open('letak.json')); RS,TS=np.array(QL['R']),np.array(QL['T']); dr=RS[:,1]
+# pose, gerak, perisai, tombak, dan model.json ksatria Norman.   python3 export_model.py
+from helpers import *; import shield as Ps
+D={}; [D.update(muat_lapis(f'kain_{x}.npy')) for x in'abcd']; D.update(muat_lapis('kaku.npy')); QL=json.load(open('placement.json')); RS,TS=np.array(QL['R']),np.array(QL['T']); dr=RS[:,1]
 g_=Grid((-.47,yF-.04,-.40),(.47,.16,.40),.004); BD=Benda.__new__(Benda); BD.g=g_; BD.d=np.minimum(np.load('/tmp/norman_h_b.npy'),np.load('/tmp/norman_tb.npy')); bengkel.at=lambda p:np.minimum(BD.at(np.asarray(p,float)),.2)
 # ---- bobot
 BB={}; YB_={'baju__rantai':-.400,'empuk__lapis':-.400}

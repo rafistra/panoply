@@ -1,5 +1,5 @@
 """badan zirah: punggung, dada, plackart, fauld, culet, tasset, sandaran tombak"""
-from alat import *
+from toolkit import *
 k=Kaku(); Bk=muat('kaki')[0]; at0=gabung(hD,hR,hK)
 C=lambda y:np.stack([0*np.asarray(y,float),np.asarray(y,float),0*np.asarray(y,float)-.02],-1); O=lambda y:np.broadcast_to([0,0,1.],np.shape(y)+(3,)); Q=lambda y:np.broadcast_to([1.,0,0],np.shape(y)+(3,)); luar=lambda p:(p-[0,0,-.02])*[1,0,1]
 Y_=np.array([-.80,-.75,-.70,-.65,-.60,-.563,-.53,-.48,-.42,-.35,-.28,-.235,-.205])

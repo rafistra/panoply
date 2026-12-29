@@ -1,4 +1,4 @@
-"""Penulis .glb kecil untuk satu benda, dengan peta gambar di dalamnya. Untuk melihat atau mengirim benda lepas; paket zirah tetap lewat ekspor() di bengkel.py."""
+"""Penulis .glb kecil untuk satu benda, dengan peta gambar di dalamnya. Untuk melihat atau mengirim benda lepas; paket zirah tetap lewat ekspor() di modelkit.py."""
 import io,json,struct
 from pathlib import Path
 import numpy as np
@@ -24,6 +24,6 @@ def tulis_glb(f,H,bahan):
         if not np.allclose(c,1): q['COLOR_0']=a(lin(c).astype('<f4'),5126,'VEC3',34962)
         F=F.reshape(-1,1); i=a(F.astype('<u2'),5123,'SCALAR',34963) if len(v)<65536 else a(F.astype('<u4'),5125,'SCALAR',34963); me.append({'name':n,'primitives':[{'attributes':q,'indices':i,'material':mt.index(nb)}]})
     while len(bb)%4: bb.append(0)
-    g={'asset':{'version':'2.0','generator':'bengkel.py'},'scene':0,'scenes':[{'nodes':list(range(len(me)))}],'nodes':[{'name':m['name'],'mesh':i} for i,m in enumerate(me)],'meshes':me,'materials':ml,'buffers':[{'byteLength':len(bb)}],'bufferViews':bv,'accessors':ac}
+    g={'asset':{'version':'2.0','generator':'modelkit.py'},'scene':0,'scenes':[{'nodes':list(range(len(me)))}],'nodes':[{'name':m['name'],'mesh':i} for i,m in enumerate(me)],'meshes':me,'materials':ml,'buffers':[{'byteLength':len(bb)}],'bufferViews':bv,'accessors':ac}
     if im: g|={'textures':[{'extensions':{'EXT_texture_webp':{'source':i}}} for i in range(len(im))],'images':im,'samplers':[{}],'extensionsUsed':['EXT_texture_webp'],'extensionsRequired':['EXT_texture_webp']}
     j=json.dumps(g).encode(); j+=b' '*(-len(j)%4); Path(f).write_bytes(struct.pack('<4sII',b'glTF',2,28+len(j)+len(bb))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(bb),b'BIN\0')+bytes(bb))

@@ -1,5 +1,5 @@
-"""kerah, tirai, dan ekor helm direbahkan di bahu tiap badan lewat kisi 72 x 9; hasil: jatuh.json {helm:{yh,rh,tm,n,z,d:{badan:b64 int8 (0,5 mm)}}}"""
-import re; import katalog; from katalog import *; import dasar
+"""kerah, tirai, dan ekor helm direbahkan di bahu tiap badan lewat kisi 72 x 9; hasil: drape.json {helm:{yh,rh,tm,n,z,d:{badan:b64 int8 (0,5 mm)}}}"""
+import re; import catalog as katalog; from catalog import *; import base as dasar
 _b=dasar.baca
 import functools
 @functools.lru_cache(None)
@@ -94,4 +94,4 @@ if __name__=='__main__':
         print('%-18s'%h+' '.join('%-10s'%('.' if H[k][h][3] is None and H[k][h][0]>-.003 else f"{-1000*H[k][h][0]:.0f}>{max(0,-1000*H[k][h][1]):.0f}({1000*H[k][h][2]:.0f})") for k in ZL))
         o={k:b64(np.clip(np.round(H[k][h][3]*2000),-127,127).astype(np.int8)) for k in ZL if H[k][h][3] is not None} if (b64:=lambda a:base64.b64encode(a.tobytes()).decode()) else 0
         if o: O[h]=dict(yh=round(KS[h]['yh'],4),rh=round(KS[h]['rh'],4),tm=round(KS[h]['tm'],4),r=lentur(h)[0],d=o)
-    json.dump(O,open('jatuh.json','w'),separators=(',',':')); import os; print(os.path.getsize('jatuh.json')//1000,'KB')
+    json.dump(O,open('drape.json','w'),separators=(',',':')); import os; print(os.path.getsize('drape.json')//1000,'KB')

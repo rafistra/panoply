@@ -1,10 +1,10 @@
-# mantel putih menggantung dari bahu, salib kecil di dada kiri.  python3 mantel.py cari ; python3 mantel.py
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from umum import *; from kainsim import _amb
+# mantel putih menggantung dari bahu, salib kecil di dada kiri.  python3 mantle.py cari ; python3 mantle.py
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from common import *; from clothsim import _amb
 D_=D0+'t1283/'; J=np.load(D_+'kain.npy',allow_pickle=True).item(); 
 if 'medan' in sys.argv or not os.path.exists(T0_+'Dm3.npz'):
     with antre(): Dm=padat(Benda([J['jubah__wolgelap'],J['topi__wolputih'],MANEKIN['manekin'],MANEKIN['tangan'],(lambda m:(m[0]+m[1]*.008,m[1],m[2]))(MANEKIN['tangan']),(lambda m:(lambda k:(m[0]+m[1]*.008,m[1],m[2][k]))((np.abs(m[0][m[2]].mean(1)[:,0])>.24)&(m[0][m[2]].mean(1)[:,1]<-.70)))(MANEKIN['manekin'])],.006,(-.62,-1.70,-.62),(.62,.14,.40)))
     np.savez(T0_+'Dm3.npz',d=Dm.d,lo=Dm.g.lo,h=Dm.g.h)
-Dz=np.load(T0_+'Dm3.npz'); d,lo,h=Dz['d'],Dz['lo'],float(Dz['h']); fj=D_+'salib_mantel.json'; cp_=json.load(open(fj)) if os.path.exists(fj) and 'cari' not in sys.argv else None; LM=()
+Dz=np.load(T0_+'Dm3.npz'); d,lo,h=Dz['d'],Dz['lo'],float(Dz['h']); fj=D_+'mantle_cross.json'; cp_=json.load(open(fj)) if os.path.exists(fj) and 'cari' not in sys.argv else None; LM=()
 if cp_: c,th=cp_['pusat'],cp_['putar']; q=salib(0,0,.110,.074,.0135,.40,1.5); R=np.array([[np.cos(th),-np.sin(th)],[np.sin(th),np.cos(th)]]); LM=(q@R.T+c,)
 U,F,X,pj,al,r=mantel(.0145,buka=236,r0=.113,panjang_=1.27,lambang=LM,psin=150,psid=140); print(len(U),len(F)); K=Kain(X,F,panjang=pj,lentur=3e-7,gap=.0085)
 if LM: K.kaku_di(U,np.array(c),.060)

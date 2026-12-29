@@ -1,6 +1,6 @@
-# lempeng lamelar (4 ragam baja, 4 ragam kulit lak), baja helm bersulur, anyaman -> page/paket/mongol
+# lempeng lamelar (4 ragam baja, 4 ragam kulit lak), baja helm bersulur, anyaman -> page/armours/mongol
 import numpy as np, cv2
-O='/home/claude/zirah/page/paket/mongol/'; rng=np.random.default_rng(12)
+O='/home/claude/zirah/page/armours/mongol/'; rng=np.random.default_rng(12)
 def d(s,sh,a=1): x=cv2.GaussianBlur(rng.standard_normal(sh).astype(np.float32),(0,0),s); return x/x.std()*a
 def normal(hh,k):
     hh=hh.astype(np.float32); gx=cv2.Sobel(hh,cv2.CV_32F,1,0,ksize=3)*k; gy=cv2.Sobel(hh,cv2.CV_32F,0,1,ksize=3)*k; n=np.dstack([-gx,-gy,np.ones_like(hh)]); return n/np.linalg.norm(n,axis=2,keepdims=True)
@@ -24,7 +24,7 @@ def cell(r,c):
     col[s],hh[s],ro[s],me[s]=al
 for r in(0,1):
     for c in range(4): cell(r,c)
-cv2.imwrite(O+'lamelar.jpg',np.clip(col,0,255).astype(np.uint8),[1,90]); cv2.imwrite(O+'lamelar_n.jpg',(np.clip(normal(hh,3.2)[...,::-1]*.5+.5,0,1)*255).astype(np.uint8),[1,90]); r_=np.dstack([me*255,ro*255,0*ro]); cv2.imwrite(O+'lamelar_r.jpg',np.clip(r_,0,255).astype(np.uint8),[1,92])
+cv2.imwrite(O+'lamellar.jpg',np.clip(col,0,255).astype(np.uint8),[1,90]); cv2.imwrite(O+'lamellar_n.jpg',(np.clip(normal(hh,3.2)[...,::-1]*.5+.5,0,1)*255).astype(np.uint8),[1,90]); r_=np.dstack([me*255,ro*255,0*ro]); cv2.imwrite(O+'lamellar_r.jpg',np.clip(r_,0,255).astype(np.uint8),[1,92])
 # pita helm: ombak awan berlapis emas di baja gelap, 1024x256
 H2,W2=256,1024; a=np.zeros((H2,W2),np.uint8)
 def garis(p,t): cv2.polylines(a,[np.round(np.array(p)*8).astype(np.int32)],False,255,t,cv2.LINE_AA,3)
@@ -34,4 +34,4 @@ for q in range(-1,9):
     garis([[x0-60,176],[x0-30,160],[x0,184],[x0+30,160],[x0+60,176],[x0+68,176]],8)
 for y0 in(16,H2-17): cv2.line(a,(0,y0),(W2,y0),255,9,cv2.LINE_AA)
 m=cv2.GaussianBlur(a,(0,0),1.1).astype(np.float32)/255; c=np.array([84,170,226],np.float32)*m[...,None]*(1+.06*d(8,(H2,W2)))[...,None]+np.array([70,64,62],np.float32)*(1-m[...,None])*(1+.08*d(12,(H2,W2)))[...,None]
-cv2.imwrite(O+'pita.jpg',np.clip(c,0,255).astype(np.uint8),[1,90]); cv2.imwrite(O+'pita_n.jpg',(np.clip(normal(cv2.GaussianBlur(m,(0,0),2)*1.2,4.)[...,::-1]*.5+.5,0,1)*255).astype(np.uint8),[1,90]); cv2.imwrite(O+'pita_r.jpg',np.clip(np.dstack([np.full_like(m,245),(.46-.18*m)*255,0*m]),0,255).astype(np.uint8),[1,92])
+cv2.imwrite(O+'band.jpg',np.clip(c,0,255).astype(np.uint8),[1,90]); cv2.imwrite(O+'band_n.jpg',(np.clip(normal(cv2.GaussianBlur(m,(0,0),2)*1.2,4.)[...,::-1]*.5+.5,0,1)*255).astype(np.uint8),[1,90]); cv2.imwrite(O+'band_r.jpg',np.clip(np.dstack([np.full_like(m,245),(.46-.18*m)*255,0*m]),0,255).astype(np.uint8),[1,92])

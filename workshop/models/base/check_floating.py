@@ -1,6 +1,6 @@
-# apung.py: jarak tiap potongan terpisah (komponen) ke benda lain, sesudah diposekan
+# check_floating.py: jarak tiap potongan terpisah (komponen) ke benda lain, sesudah diposekan
 import sys,io,contextlib
-with contextlib.redirect_stdout(io.StringIO()): exec(open('mam_ekspor.py').read())
+with contextlib.redirect_stdout(io.StringIO()): exec(open('mam_export.py').read())
 import scipy.sparse as sp; from scipy.sparse.csgraph import connected_components as cc
 from scipy.spatial import cKDTree as KT_
 def komp(V,F):

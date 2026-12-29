@@ -1,6 +1,6 @@
-# zirah.json Hospitaller ±1250: dari paket ±1300, tanpa pelindung lutut, helm datar dari paket Teutonik, kain hitam
+# armour.json Hospitaller ±1250: dari paket ±1300, tanpa pelindung lutut, helm datar dari paket Teutonik, kain hitam
 import json,copy
-P='/home/claude/zirah/page/paket/'; H=json.load(open(P+'hospitaller/zirah.json')); T=json.load(open(P+'teutonik/zirah.json')); I_='hospitaller1250'; TB,D,K='terbukti','ditafsirkan','perkiraan'
+P='/home/claude/zirah/page/armours/'; H=json.load(open(P+'hospitaller/armour.json')); T=json.load(open(P+'teutonik/armour.json')); I_='hospitaller1250'; TB,D,K='terbukti','ditafsirkan','perkiraan'
 z=copy.deepcopy(H); z.update(id=I_,nama='Hospitaller, awal',tahun=1250,tempat='Tanah Suci, sekitar 1250',peta=dict(w='eropa',x='Tanah Suci, sekitar 1250. Kain hitam bersalib putih, sebelum ordo ini memakai merah.'),
  lambang='hospitaller awal santo yohanes yerusalem akko ordo salib putih baju hitam 1250 helm besar datar',pembuka='Sebelum memakai merah, ordo ini berperang dengan kain hitam. Mari pasang zirahnya, sekitar tahun 1250.')
 z['urut']=[u for u in H['urut'] if u!='lutut']; z['datang'].pop('lutut'); z['bahan']['wol']=dict(H['bahan']['wol'],warna='#262629'); z['bahan']['helm']=copy.deepcopy(T['bahan']['helm'])
@@ -38,4 +38,4 @@ S[0]=dict(klaim='Pada 1248 paus mengizinkan baju luar lebar dengan salib di dada
 S.insert(1,dict(klaim='Matthew Paris menggambar panji ordo ini, merah dengan salib putih, dalam naskah yang disiapkan pada 1240-an.',judul="D'A. J. D. Boulton, The Coat of Arms (Heraldry Society)",url='https://www.theheraldrysociety.com/wp-content/uploads/2020/09/Boulton-paper.pdf'))
 S.insert(3,dict(klaim='Rekonstruksi David Nicolle: jubah sempit diganti baju luar hitam, dengan salib berujung delapan. Ia menempatkan salib itu sejak awal abad ke-13.',judul='Knight Hospitaller (1) 1100–1306, Osprey Warrior 33',url='https://epdf.pub/knight-hospitaller-1-1100-1306-warrior.html'))
 S.append(next(s for s in T['sumber'] if s['judul']=='Modern Chivalry, Great Helms')); z['sumber']=S
-json.dump(z,open(P+I_+'/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open(P+I_+'/armour.json','w'),ensure_ascii=False,indent=1)

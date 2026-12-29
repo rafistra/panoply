@@ -1,8 +1,8 @@
-"""rangka lengkap + bobot tubuh di pose ikat yang sama dengan zirah. hasil: gerak/rangka.npz"""
+"""rangka lengkap + bobot tubuh di pose ikat yang sama dengan zirah. hasil: gerak/skeleton.npz"""
 import os,sys; os.chdir('/home/claude/zirah'); sys.path.insert(0,'/home/claude/zirah')
 import io,contextlib,json
 sys.argv=['x','male']
-src=open('rangka.py').read().split('# ---- arah tangan kiri ----')[0]
+src=open('skeleton.py').read().split('# ---- arah tangan kiri ----')[0]
 buf=io.StringIO()
 with contextlib.redirect_stdout(buf): exec(src)
 R=json.load(open('mh/makehuman/data/rigs/default.mhskel')); JN=R['joints']; jt=lambda b,e='head':v[np.array(JN[f'{b}____{e}'])].mean(0)
@@ -36,7 +36,7 @@ for b_,q in W.items():
     t=peta(b_)
     if t: q=np.array(q); T[q[:,0].astype(int),ix2[t]]+=q[:,1]
 bb=np.unique(Fb); s_=T.sum(1); print('titik tubuh',len(bb),'tanpa bobot non-lengan',(s_[bb]<.02).sum())
-np.savez('gerak/rangka.npz',nama=np.array(N_),induk=np.array(I_),pos=P_,v=v[bb],T=T[bb],s=s_[bb],wa=wa[bb],yW=yW,yC=yC,yF=yF)
+np.savez('gerak/skeleton.npz',nama=np.array(N_),induk=np.array(I_),pos=P_,v=v[bb],T=T[bb],s=s_[bb],wa=wa[bb],yW=yW,yC=yC,yF=yF)
 for n,i,p in zip(N_,I_,P_):
     if 'jari' not in n or 'jarik' in n: print(n,N_[i] if i>=0 else '-',p.round(3))
 print('pinggang',yW,'selangkang',yC,'lantai',yF)

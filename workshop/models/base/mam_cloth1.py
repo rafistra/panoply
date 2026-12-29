@@ -1,5 +1,5 @@
 # lapisan lunak Mamluk: linen, bot, baju rantai, mantel berisi -> mam_a.npy, mam_medan.npz
-R_=open('rangka.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
+R_=open('skeleton.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
 import gc; lapis={}; body=trimesh.Trimesh(v,Fb,process=False); aw=wa[Fb].mean(1)>.5
 g=Grid([-.47,yF-.04,-.40],[.47,.16,.40],.004); X,Y,Z=g.X,g.Y,g.Z
 d0=bertanda(g,body); eA=tapis(g,body,aw,d0); eT=tapis(g,body,~aw,d0); dl=d0<0; dA=np.where(dl&(eA<eT),d0,eA); dT=np.where(dl&(eT<=eA),d0,eT); del dl,eT

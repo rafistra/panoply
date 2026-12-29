@@ -1,6 +1,6 @@
 exec(open(__import__('os').path.join(__import__('os').path.expanduser('~'),'Documents','Zirah Richard I','rb.py'),encoding='utf-8').read())
 from mathutils import Quaternion
-bahan2(); D=json.load(open(os.path.join(DIR,'dasar.json'))); sc=bpy.context.scene
+bahan2(); D=json.load(open(os.path.join(DIR,'base.json'))); sc=bpy.context.scene
 qm=lambda q:np.array(Quaternion((q[3],q[0],q[1],q[2])).to_matrix())
 Rs,ps_=qm(D['sarung']['q']),np.array(D['sarung']['p']); Rp,pp=qm(D['perisai']['q']),np.array(D['perisai']['p'])
 def tempat(o,R,p):   # taruh benda (dibuat di ruang lokal situs) pada letak pakainya
@@ -130,7 +130,7 @@ W,YT,YBt,RC=.268,.235,-.555,.60; cam=lambda x:np.sqrt(RC**2-np.clip(x,-RC,RC)**2
 def tepi_w(y):
     k=np.clip((.09-y)/(.09-YBt),0,1); w=W*(1-k**2.25)**.92; a=np.clip((y-(YT-.085))/.085,0,1); return w-(1-np.sqrt(np.clip(1-a**2,0,1)))*.085
 s=np.linspace(0,1,125); ya=YT-(YT-YBt)*(.5*(1-np.cos(np.pi*np.clip(s,0,1)))*.35+s*.65); ya[0]-=.0006; wv=np.maximum(tepi_w(ya),.0015); xs=np.linspace(-1,1,85); X_=wv[:,None]*xs[None]; Y_=np.broadcast_to(ya[:,None],X_.shape)
-im=gb('perisai.jpg'); nm=gb('perisai_r.jpg'); wi,hi=nm.size; px=np.empty(wi*hi*4,np.float32); nm.pixels.foreach_get(px); px=px.reshape(hi,wi,4)[...,2]
+im=gb('shield.jpg'); nm=gb('shield_r.jpg'); wi,hi=nm.size; px=np.empty(wi*hi*4,np.float32); nm.pixels.foreach_get(px); px=px.reshape(hi,wi,4)[...,2]
 for _ in range(3): px=(np.roll(px,1,0)+np.roll(px,-1,0)+np.roll(px,1,1)+np.roll(px,-1,1)+px)/5
 uu=np.clip(X_/.54+.5,0,1); vv=np.clip(1-(YT-Y_)/.84,0,1); rel=px[np.clip((vv*(hi-1)).astype(int),0,hi-1),np.clip((uu*(wi-1)).astype(int),0,wi-1)]
 Z=cam(X_)+.0030*ss(rel*1.3)+.0; S=np.stack([X_,Y_,Z],-1); v,f=kisi(S); o=obj('perisai_muka',v,f,np.stack([uu,vv],-1).reshape(-1,2),'perisai',sudut=0)

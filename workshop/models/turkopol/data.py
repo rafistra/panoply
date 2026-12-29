@@ -1,5 +1,5 @@
 import json,importlib.util as iu
-_s=iu.spec_from_file_location('bh','/home/claude/zirah/bengkel/turkopol/bahan.py'); _m=iu.module_from_spec(_s); _s.loader.exec_module(_m); BAHAN=_m.BAHAN
+_s=iu.spec_from_file_location('bh','/home/claude/zirah/bengkel/turkopol/materials.py'); _m=iu.module_from_spec(_s); _s.loader.exec_module(_m); BAHAN=_m.BAHAN
 URUT=['celana','bot','tunik','baju','sabuk','wadah','tabung','topi','helm','perisai','tombak','ambil','tarik']
 IKUT={'kemeja':'celana','tunikatas':'tunik','busur':'wadah','lidah_wadah':'wadah','lidah_tabung':'tabung','panah':'tabung','selempang':'perisai'}|{f'tarik{i:02d}':'tabung' for i in range(1,10)}
 DATANG={'celana':[0,0,.2,1.1],'kemeja':[0,.45,0,1.1],'bot':[0,0,.25,1],'tunik':[0,.55,0,1.12],'tunikatas':[0,.55,0,1.12],'baju':[0,.55,0,1.12],'sabuk':[0,0,.2,1.25],'wadah':[.25,0,-.2,1],'lidah_wadah':[.25,0,-.2,1],'busur':[.25,0,-.2,1],'tabung':[-.25,0,-.2,1],'lidah_tabung':[-.25,0,-.2,1],'panah':[-.25,0,-.2,1],'topi':[0,.35,0,1],'helm':[0,.42,0,1],'perisai':[0,.05,-.35,1],'selempang':[0,.05,-.35,1],'tombak':[-.35,0,.1,1]}|{f'tarik{i:02d}':[0,0,0,1] for i in range(1,10)}
@@ -85,4 +85,4 @@ Z=dict(id='turkopol',nama='Turkopol Templar',tahun=1250,tempat='Suriah dan Pales
  lambang='turkopol turcopole templar ordo busur panah tombak kavaleri ringan bayaran sinai',pembuka='Turkopol adalah penunggang kuda ringan yang direkrut dan dibayar di Timur. Ia bekerja untuk ordo, tetapi bukan saudara ordo.',
  urut=URUT,ikut=IKUT,datang=DATANG,sembunyi={'braies':[.85,99],'kemeja':[3.05,99],'tubuh':[3.02,99],'tunikatas':[4.02,99]},dekat=[[7.02,9.02]],ruang=[[0,.40,.16],[5,.42,.18],[8,.42,.24],[9,.42,.30],[10,.44,.30],[10.4,.60,.52],[11,.60,.52],[13,.62,.42]],lambat=[11.01,13],
  langkah=LANGKAH,bongkar=BONGKAR,bagian=BAGIAN,tur=TUR,inventaris=INV,banding=BANDING,sumber=SUMBER,bahan=BAHAN)
-if __name__=='__main__': json.dump(Z,open('/home/claude/zirah/page/paket/turkopol/zirah.json','w'),ensure_ascii=False,separators=(',',':'))
+if __name__=='__main__': json.dump(Z,open('/home/claude/zirah/page/armours/turkopol/armour.json','w'),ensure_ascii=False,separators=(',',':'))

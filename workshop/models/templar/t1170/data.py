@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/templar'); from data_u import *
-id_='templar1170'; I=I(id_); NZ=json.load(open('/home/claude/zirah/page/paket/norman/zirah.json')); bh=copy.deepcopy(H['bahan']); [bh.pop(q,None) for q in('helm',)]
-bh['wol']['warna']='#e6decb'; bh['lipit']=dict(bh['wol'],warna='#c9bfa8',warnaTitik=False); bh['lambang']['warna']='#8e1f1a'; bh['tali_kulit']=NZ['bahan']['tali_kulit']; bh['papan']=dict(jenis='polos',warna='#9c7f58',kasar=.85); bh['benang']=dict(jenis='polos',warna='#d8caa6',kasar=.9); bh['kayu']=dict(jenis='anyam',tekstur='baja',ubin=.10,kuat=.3,warna='#9d7c50',kasar=.75); bh['baja']=dict(jenis='anyam',tekstur='baja',ubin=.13,kuat=.30,warna='#b3b6bb',logam=1,kasar=.34); bh['muka']['kasar']=.72
+id_='templar1170'; I=I(id_); NZ=json.load(open('/home/claude/zirah/page/armours/norman/armour.json')); bh=copy.deepcopy(H['bahan']); [bh.pop(q,None) for q in('helm',)]
+bh['wol']['warna']='#e6decb'; bh['lipit']=dict(bh['wol'],warna='#c9bfa8',warnaTitik=False); bh['lambang']['warna']='#8e1f1a'; bh['tali_kulit']=NZ['bahan']['tali_kulit']; bh['papan']=dict(jenis='polos',warna='#9c7f58',kasar=.85); bh['benang']=dict(jenis='polos',warna='#d8caa6',kasar=.9); bh['kayu']=dict(jenis='anyam',tekstur='steel',ubin=.10,kuat=.3,warna='#9d7c50',kasar=.75); bh['baja']=dict(jenis='anyam',tekstur='steel',ubin=.13,kuat=.30,warna='#b3b6bb',logam=1,kasar=.34); bh['muka']['kasar']=.72
 z=dict(id=id_,nama='Ksatria Templar, awal',tahun=1170,tempat='Yerusalem dan Prancis, sekitar 1170',
  peta=dict(w='eropa',x='Setengah abad setelah ordo berdiri. Wajah masih terbuka di balik helm nasal, perisainya panjang.'),
  lambang='templar ordo awal 1170 helm nasal perisai panjang tombak jubah berlengan salib dada kiri cressac',
@@ -54,4 +54,4 @@ z=dict(id=id_,nama='Ksatria Templar, awal',tahun=1170,tempat='Yerusalem dan Pran
   dict(klaim='Helm berpuncak runcing berganti menjadi berpuncak bulat sesudah sekitar 1150, lalu berpuncak datar sesudah sekitar 1180.',judul='Williams dan Edge, Great Helms and Their Development into Helmets, Gladius XXIV (2004)',url='https://doi.org/10.3989/gladius.2004.39'),
   dict(klaim='Perisai layang-layang memendek dan tepi atasnya makin datar sepanjang akhir abad ke-12, sampai menjadi perisai segitiga pada abad ke-13.',judul='Wikipedia, Heater shield',url='https://en.wikipedia.org/wiki/Heater_shield'),
   dict(klaim='Peta Yerusalem dari akhir abad ke-12, kini di Den Haag, menggambar Santo Georgius berkuda dengan perisai dan tombak bertanda salib merah Templar.',judul='Art of the Middle Ages, Map of Jerusalem (KB 76 F 5)',url='https://artofthemiddleages.com/s/main/item/3691')])
-json.dump(z,open('/home/claude/zirah/page/paket/templar1170/zirah.json','w'),ensure_ascii=False,indent=1)
+json.dump(z,open('/home/claude/zirah/page/armours/templar1170/armour.json','w'),ensure_ascii=False,indent=1)

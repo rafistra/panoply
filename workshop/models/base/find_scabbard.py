@@ -1,5 +1,5 @@
 # cari letak sarung yang menempel di pinggul kiri; jubah boleh tertekan sedikit di bagian rok
-import numpy as np,json,itertools,senjata as Sj
+import numpy as np,json,itertools,weapons as Sj
 from scipy import ndimage as N
 M=np.load('medan2_male.npz'); sab=M['sab0'] if 'sab0' in M else M['sab']; lo,h=M['lo'],float(M['h'])
 hL=M['hL']; at=lambda p,F=None:N.map_coordinates(sab if F is None else F,((np.asarray(p)-lo)/h).reshape(-1,3).T,order=1,mode='constant',cval=.2)
@@ -17,4 +17,4 @@ for fi in np.radians(np.arange(28,76,3)):
             if best is None or c<best[0]: best=(c,np.degrees(fi),np.degrees(al),np.degrees(ps),Mm,dr,s)
 c,fi,al,ps,Mm,dr,s=best; print('biaya',round(c,2),'sudut',fi,al,ps,'mulut',Mm.round(3),'arah',dr.round(3)); print('ke rantai mm',(at(Mm+t[:,None]*dr,hL)*1000).round()[::3]); print('jarak ke jubah mm',(s*1000).round()[::3])
 p=Mm+np.linspace(0,.7,40)[:,None]*dr; e=np.eye(3)*.012; n=np.stack([at(p+e[i])-at(p-e[i]) for i in range(3)],1); n/=np.linalg.norm(n,axis=1,keepdims=True); n=n[:22].mean(0); Z=n-dr*(n@dr); Z/=np.linalg.norm(Z)
-json.dump({'mulut':Mm.tolist(),'arah':dr.tolist(),'luar':Z.tolist()},open('sarung.json','w')); print('sisi luar',Z.round(2))
+json.dump({'mulut':Mm.tolist(),'arah':dr.tolist(),'luar':Z.tolist()},open('scabbard.json','w')); print('sisi luar',Z.round(2))

@@ -1,7 +1,7 @@
 # cari letak wakizashi: kedalaman titik badan/tangan/katana di dalam batang wakizashi harus negatif
-from alat import *
+from toolkit import *
 import itertools
-s=open(SINI+'senjata.py').read(); s=s[:s.index("WK=json.load")].replace('from alat import *','',1); exec(s)
+s=open(SINI+'weapons.py').read(); s=s[:s.index("WK=json.load")].replace('from alat import *','',1); exec(s)
 G=np.load(SINI+'titik_gerak.npy'); L_,LT_,so=SP['wakizashi']; tkw=lengkung(L_**2/(8*so),L_)
 ss_=np.linspace(-.012-LT_,L_+.028,150); c=tkw(ss_); wr=np.where(np.abs(ss_+.006)<.012,.033,.0215); tr=np.where(np.abs(ss_+.006)<.012,.031,.0145)
 Z_=np.load(SINI+'titik_gerak.npz'); ks=sorted(Z_.files); nh=12*6; rp=lambda P_:np.unique(np.round(P_[(P_[:,1]>-.75)&(P_[:,1]<-.36)&(P_[:,2]>-.15)]/.003).astype(int),axis=0)*.003
@@ -26,4 +26,4 @@ for x0 in([.008,-.553,.146,91,26],[-.02,-.54,.142,93,20],[.03,-.555,.14,85,10],[
         y=x+np.array([rn.gauss(0,1) for _ in st])*st*(.985**it+.04); f=nilai(y)[0]
         if f<f0: x,f0=y,f
     hsl.append((f0,x)); print(round(f0,1),x.round(3).tolist(),{k:round(float(v_)*1000,1) for k,v_ in nilai(x)[1].items()},flush=True)
-hsl.sort(key=lambda q:q[0]); x=hsl[0][1]; json.dump([x[:3].tolist(),float(x[3]),float(x[4]),.09],open(SINI+'letak_w.json','w'))
+hsl.sort(key=lambda q:q[0]); x=hsl[0][1]; json.dump([x[:3].tolist(),float(x[3]),float(x[4]),.09],open(SINI+'placement_w.json','w'))

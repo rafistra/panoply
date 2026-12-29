@@ -1,4 +1,4 @@
-# tambahan "urai" untuk versi-versi Templar, di atas hasil urai.py.  python3 gerak/urai_templar.py
+# tambahan "urai" untuk versi-versi Templar, di atas hasil exploded.py.  python3 gerak/exploded_templar.py
 import json,copy
 U=json.load(open('/home/claude/zirah/arsip/urai_sebelum_templar.json')); T,D,K='terbukti','ditafsirkan','perkiraan'
 def P(n,t,r,k,s=(),e=None): return dict(n=n,t=t,r=r if isinstance(r,list) else [r],k=k,**({'s':list(s)} if s else {}),**({'e':e} if e else {}))
@@ -61,7 +61,7 @@ U[z+'wadah']=dict(p=[P('Bis emas','Menguatkan mulut dan sisi wadah.','wadah__bis
 q=U['perisai_t']; 
 for i,p in enumerate(q['p']):
     if p['n']=='Muka': q['p'][i]=P('Muka','Hitam di atas dan putih di bawah, warna panji ordo pada abad ke-13.',p['r'],D,['bauc'])
-Iv=json.load(open('/home/claude/zirah/page/data/inventaris.json'))['alat']; b=[a['id'] for a in Iv if a['jala']!='helm' and a['id'] not in U]; print('belum:',b,'lebih:',[u for u in U if u[0]!='_' and u not in {a['id'] for a in Iv}])
+Iv=json.load(open('/home/claude/zirah/page/data/inventory.json'))['alat']; b=[a['id'] for a in Iv if a['jala']!='helm' and a['id'] not in U]; print('belum:',b,'lebih:',[u for u in U if u[0]!='_' and u not in {a['id'] for a in Iv}])
 for i,u in U.items():
     for p in u.get('p',[]): assert len(p['t'])<=170; assert (p['k']==K)==(not p.get('s')),(i,p); assert all(s in S for s in p.get('s',[])),(i,p)
-json.dump(U,open('/home/claude/zirah/page/data/urai.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(U,open('/home/claude/zirah/page/data/exploded.json','w'),ensure_ascii=False,separators=(',',':'))

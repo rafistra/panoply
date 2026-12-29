@@ -1,7 +1,7 @@
 # rangka lengan+jari, bobot kulit untuk tiap lapisan, sarung tangan, sabuk pedang, dan pose
 import sys; sys.argv=['x','male']
 import io,contextlib
-src=open('penuh.py').read().split('# ================= kisi besar')[0]
+src=open('full.py').read().split('# ================= kisi besar')[0]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)
 v0=tubuh(s); Oa=O
 def sendi(n):

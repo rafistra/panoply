@@ -18,4 +18,4 @@ Foto yang dibuka dan dilihat dari dekat: KITLV 87835, KITLV 28301, Krishnayana 2
 Lempeng relief lebih tidak beraturan; ruas daun lebih halus daripada di relief; bagian belakang zirah dan cara menutupnya tidak terlihat pada relief.
 
 ## Skrip
-medan.py (sekali) -> tekstur, kain, kaku1, kaku2, kaku3 -> data.py -> ekspor.py (`bash semua.sh nama ...`). data.py membaca /tmp/maja_keris.json, jadi jalankan sesudah kaku2. coba.py dan coba_json.py hanya percobaan lama dan MENIMPA zirah.json; jangan dijalankan.
+field.py (sekali) -> textures, cloth, hard_parts1, hard_parts2, hard_parts3 -> data.py -> export_model.py (`bash all.sh nama ...`). data.py membaca /tmp/maja_keris.json, jadi jalankan sesudah hard_parts2. trial.py dan trial_json.py hanya percobaan lama dan MENIMPA armour.json; jangan dijalankan.

@@ -1,5 +1,5 @@
 """bagian bersama kedua paket: kain hasil simulasi -> jala, benda pinjaman dari ksatria lama, sabuk, perisai"""
-import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from kainsim import *; from helmku import helm,atlas
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel/teutonik'); from clothsim import *; from my_helmet import helm,atlas
 def rapikan_tepi(d,pilih,D=None,gap=.004,n=14,cincin=6,tahan=None):
     """tepi kain (leher) yang bergerigi diluruskan; geserannya diteruskan pelan ke dalam kain. pilih(X)->topeng titik tepi; tahan: titik yang tidak boleh pindah"""
     X,F=d['X'].copy(),d['F']; E,_,_,bt=rusuk(F); X0=X.copy(); tepi=np.zeros(len(X),bool); tahan=np.zeros(len(X),bool) if tahan is None else tahan

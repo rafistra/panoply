@@ -1,4 +1,4 @@
-R_=open('rangka.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
+R_=open('skeleton.py').read(); exec(R_[:R_.index("# ---- sarung tangan rantai")])
 import struct,base64
 from scipy.spatial.transform import Rotation as Ro
 K_=np.load('sam_kain.npy',allow_pickle=True).item(); Zr_,EX=np.load('sam_zirah.npy',allow_pickle=True)
@@ -18,7 +18,7 @@ for sd in('ki','ka'):
 SG_=20
 siaga={}
 for sd,sg in(('ki',1),('ka',-1)): siaga[f'lengan_{sd}']=sumbu([0,0,1],sg*SG_); siaga[f'siku_{sd}']=sumbu([0,0,1],-sg*8)
-exec(open('genggaman.py').read()); GB_=rancang(.0137,'busur'); GA_=rancang(.0045,'panah',rapat=1); setg(GB_); ki_=ik('ki',[.405,-.620,.285],[.03,1,.04],[[.8,-1,-.3],[1,-.5,-.6],[.6,-1,.1]])[0]; setg(GA_); ka_=ik('ka',[-.425,-.750,.130],[.06,-.30,.95],[[-1,-.4,-.5],[-.8,-1,-.3],[-1,0,-1]])[0]
+exec(open('grip.py').read()); GB_=rancang(.0137,'busur'); GA_=rancang(.0045,'panah',rapat=1); setg(GB_); ki_=ik('ki',[.405,-.620,.285],[.03,1,.04],[[.8,-1,-.3],[1,-.5,-.6],[.6,-1,.1]])[0]; setg(GA_); ka_=ik('ka',[-.425,-.750,.130],[.06,-.30,.95],[[-1,-.4,-.5],[-.8,-1,-.3],[-1,0,-1]])[0]
 akhir={**ki_,**ka_,**GB_['ki'],**GA_['ka']}
 def pegang(sd):
     setg(GB_ if sd=='ki' else GA_); m=np.diag([1. if sd=='ki' else -1.,1,1]); lb,mj=m@PX,m@PM; return np.stack([np.cross(lb,mj),lb,mj],1),(CG@m)-pos[ix['tangan_'+sd]]
@@ -41,7 +41,7 @@ b0=len(nodes)
 for i in range(nb):
     c=[b0+j for j in range(nb) if induk[j]==i]; nodes.append({'name':nama[i],'translation':[round(float(x),6) for x in(pos[i]-(pos[induk[i]] if induk[i]>=0 else 0))]}|({'children':c} if c else {}))
 im=np.tile(np.eye(4),(nb,1,1)); im[:,3,:3]=-pos; ib=ac(tb(im.astype('<f4').tobytes()),5126,nb,'MAT4')
-js=json.dumps({'asset':{'version':'2.0','generator':'sam_ekspor.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(b0+1))}],'nodes':nodes,'skins':[{'joints':list(range(b0,b0+nb)),'inverseBindMatrices':ib,'skeleton':b0}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
+js=json.dumps({'asset':{'version':'2.0','generator':'sam_export.py'},'extensionsUsed':['KHR_mesh_quantization'],'extensionsRequired':['KHR_mesh_quantization'],'scene':0,'scenes':[{'nodes':list(range(b0+1))}],'nodes':nodes,'skins':[{'joints':list(range(b0,b0+nb)),'inverseBindMatrices':ib,'skeleton':b0}],'meshes':mesh,'accessors':acc,'bufferViews':bv,'buffers':[{'byteLength':len(bb)}]},separators=(',',':')).encode(); js+=b' '*(-len(js)%4)
 B_=struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bb; open('samurai.glb','wb').write(B_)
 qt=lambda R:[round(float(x),5) for x in Ro.from_matrix(R).as_quat()]; pk=lambda p:{n:qt(R) for n,R in p.items()}
 pg={}
@@ -53,4 +53,4 @@ for n,sd in(('yumi','ki'),('panah','ka')):
             Q_=RD[h_]@R@Ro.from_euler('y',an,degrees=True).as_matrix(); d=cKDTree(bj).query(L_@Q_.T+RD[h_]@T+TD[h_])[0].min(); c_.append((an,round(d*1000)))
         an=min((a for a,d in c_ if d>=14),key=abs,default=max(c_,key=lambda x:x[1])[0]); print('putar busur',an,c_); R=R@Ro.from_euler('y',an,degrees=True).as_matrix()
     pg[n]={'tulang':'tangan_'+sd,'q':qt(R),'p':[round(float(x),5) for x in T]}
-json.dump({'glb':base64.b64encode(B_).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'pose':{'siaga':pk(siaga),'akhir':pk(akhir)},'pegang':pg},open('page/data/manekin_samurai.json','w')); print('segitiga',nt,'KB',len(B_)//1024)
+json.dump({'glb':base64.b64encode(B_).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'pose':{'siaga':pk(siaga),'akhir':pk(akhir)},'pegang':pg},open('page/data/mannequin_samurai.json','w')); print('segitiga',nt,'KB',len(B_)//1024)
