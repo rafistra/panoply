@@ -62,5 +62,6 @@ Dari akar repo, di Windows maupun Linux: `.venv/Scripts/python -X utf8 workshop/
 
 ## Hasil pemeriksaan
 274.282 segitiga, paket 6,5 MB. `check_armour.py`: LENGKAP. `cek_apung` di t 4,3, 11, 11,6, dan 12: satu bintil tanduk terukur 4,6 mm (batas 4) karena titik contohnya jarang; dilihat dari dekat ia menempel, dan `check.py` yang lebih rapat menyatakan helm menyatu. Lengan baru terangkat di t 5,1, sesudah badan zirah mulai dipasang: kalau lebih awal, baju di ketiak ditembus manekin.
+Bobot tulang baju (`shitagi`) diambil dari kulit manekin di bawahnya (`seperti_kulit`), dan pangkal lengan bajunya ikut badan baju (`panjangkan`), supaya kulit tidak terlihat di ketiak dan leher saat memegang tombak.
 Belum ada: sikap bertempur (pose) dan pilihan di Rakit zirah.
 Sudut gambar badan utuh: `11,22,3,-.53,2.45`.

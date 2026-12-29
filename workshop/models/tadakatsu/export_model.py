@@ -6,11 +6,26 @@ _a=sys.argv; sys.argv=['head.py']; sys.path.insert(0,ZB+'tadakatsu'); import hea
 for n,m in _h.hasil().items(): JL[n]=m[:3]
 exec(pinjam('export_model.py',[('kote__kain_hitam','kote__kain_kesemek'),('kote__rantai_hitam','kote__rantai')],dari='_vl=v[BW',sampai='def besar(m,k)'))
 exec(pinjam('export_model.py',[('shitagi__kain_kuning','shitagi__kain_baju'),('lengandalam__kain_kuning','lengandalam__kain_baju')],dari='def bagi(m,k)',sampai="JL['kote__kain_hitam']=besar"))
+def panjangkan(jarak):      # lengandalam disembunyikan sesudah kote dipakai: pangkal lengannya ikut badan baju supaya kulit di ketiak tetap tertutup
+    a,b=JL['shitagi__kain_baju'],JL['lengandalam__kain_baju']; f=np.asarray(b[2]); d=cKDTree(np.asarray(a[0])[np.unique(a[2])]).query(np.asarray(b[0])[f].mean(1))[0]; k=d<jarak
+    JL['shitagi__kain_baju']=tuple(np.concatenate([a[i],b[i]]) for i in(0,1))+(np.concatenate([a[2],f[k]+len(a[0])]),); JL['lengandalam__kain_baju']=potong(b[:3],~k); print('pangkal lengan baju',k.sum())
+panjangkan(.022)
+def satukan(n):      # titik kembar (letak dan arah sama) dicatat sekali
+    v,nn,f=JL[n][:3]; _,i,g=np.unique(np.round(np.concatenate([v,np.asarray(nn)*.02],1),5),axis=0,return_index=True,return_inverse=True); i=np.asarray(i); f=g.ravel()[np.asarray(f)]; p,q=np.unique(f,return_inverse=True); print('satukan',n,len(v),'->',len(p)); JL[n]=(v[i[p]],nn[i[p]],q.reshape(-1,3))
+for n in('shitagi__kain_baju','lengandalam__kain_baju'): satukan(n)
 def tetap(n,cara):      # pelat kecil ikut tulang sebagai benda kaku: bobot dirata-rata per potongan supaya tidak melar
     import scipy.sparse as sp_; from scipy.sparse.csgraph import connected_components as cc
     m=JL[n]; B=bobot_untuk(n,m,cara); _,g_=np.unique(np.round(m[0],5),axis=0,return_inverse=True); g_=g_.ravel(); f=g_[np.asarray(m[2])]; e=np.concatenate([f[:,[0,1]],f[:,[1,2]]]); k_,l=cc(sp_.coo_matrix((np.ones(len(e)),e.T),(g_.max()+1,)*2),False); l=l[g_]; S=np.zeros((k_,nb)); np.add.at(S,l,B); return (S/np.bincount(l)[:,None])[l]
 BB={n:'lengan' for n in JL if n.startswith(('shitagi','lengandalam','bahukain'))}|{n:'tangan' for n in JL if n.startswith('kote')}
 for n in('kote__lakkrisan',): BB[n]=tetap(n,'tangan')
+def seperti_kulit(m,ulang=2):      # bobot kain diambil dari titik kulit manekin yang tepat di bawahnya, supaya kulit tidak menembus saat lengan terangkat
+    import scipy.sparse as sp_
+    a,_,f=MANEKIN['manekin'][:3]; f=np.asarray(f); L=np.linalg.norm(np.cross(a[f[:,1]]-a[f[:,0]],a[f[:,2]]-a[f[:,0]]),axis=1)/2; i=np.repeat(np.arange(len(f)),np.maximum(3,(L/.0015**2).astype(int))); w=np.random.default_rng(0).dirichlet([1,1,1],len(i)); d,k=cKDTree(np.einsum('kj,kjd->kd',w,a[f[i]])).query(np.asarray(m[0]),k=8); h=1/(d+.001)**2; h/=h.sum(1,keepdims=True); B=np.einsum('nk,nkj,nkjb->nb',h,w[k],BOBOT_M['manekin'][f[i[k]]])
+    _,g=np.unique(np.round(m[0],5),axis=0,return_inverse=True); g=g.ravel(); F=g[np.asarray(m[2])]; k=g.max()+1; G=np.zeros((k,nb)); np.add.at(G,g,B); G/=np.bincount(g)[:,None]; e=np.concatenate([F[:,[0,1]],F[:,[1,2]],F[:,[2,0]]]); A=sp_.coo_matrix((np.ones(len(e)),e.T),(k,k)).tocsr(); A=((A+A.T)>0).astype(float); D=sp_.diags(1/np.maximum(np.asarray(A.sum(1)).ravel(),1))
+    for _ in range(ulang): G=.5*G+.5*(D@A@G)
+    return G[g]
+for n in JL:
+    if n.startswith('shitagi'): BB[n]=seperti_kulit(JL[n])
 siaga={}
 for sd,sg in(('ki',1),('ka',-1)): siaga[f'lengan_{sd}']=sumbu([0,0,1],sg*20); siaga[f'siku_{sd}']=sumbu([0,0,1],-sg*8)
 diam={n:np.eye(3) for n in siaga}
