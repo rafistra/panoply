@@ -1,4 +1,4 @@
-# Kumpulkan semua teks tampilan dari data situs -> translations/id.json (urut, unik)
+# Kumpulkan semua teks tampilan dari data situs (urut, unik). Dipakai dictionary.py; dijalankan sendiri hanya mencetak ringkasan
 import json,glob,re,collections,sys
 KUNCI={'teks','t','klaim','judul','nama','n','kenapa','isi','bahan','tombol','pembuka','x','sebutan','tempat','sub'  ,'pasang'}
 T=collections.OrderedDict(); LAIN=collections.defaultdict(set)
@@ -29,6 +29,5 @@ for f in fs:
     except json.JSONDecodeError as e: raise SystemExit(f'{f} bukan JSON yang benar: {e}')
 L=[(s,k) for s,k in T.items()]
 if __name__=='__main__':
-    json.dump([s for s,_ in L],open('translations/id.json','w',encoding='utf-8',newline='\n'),ensure_ascii=False)
     print(len(L),sum(len(s) for s,_ in L)); print('bertabrakan:',[(s,T[s],LAIN[s]) for s in T if s in LAIN])
     print(collections.Counter(k for _,k in L))

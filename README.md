@@ -32,7 +32,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 | `web/public/`, `web/src/generated/` | Data siap pakai buatan `npm run bangun:data`. Tidak masuk Git, jangan diubah langsung. |
 | `tools/`, `tests/` | Skrip bangun dan uji. `tools/compress/` memadatkan berkas model |
 | `assets/` | Bahan yang dibaca `npm run bangun`: model, tekstur, gambar, huruf. Rinciannya di bawah |
-| `translations/` | Terjemahan Inggris |
+| `translations/` | Terjemahan Inggris. Di berkas `.txt`, satu baris satu teks: `teks Indonesia\|English`. Teks baru ditambahkan di `tambah.txt`. `sama.txt` berisi teks yang sama di kedua bahasa |
 | `workshop/` | Pembuat model, tidak dibaca `npm run bangun`: `models/` untuk model 3D tiap zirah dan panduannya (`PANDUAN.md`), `assembly/` untuk data 19 slot, `motion/` untuk gerak |
 
 Isi `assets/`:

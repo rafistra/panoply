@@ -1,390 +1,390 @@
-414|Samurai, around 1300
-415|This is an ō-yoroi from the late Kamakura period, the great armour of high-ranking samurai who fought as mounted archers. Tap the armour to learn the reason behind each part.
-416|Armour hitatare
-417|A cloth jacket and trousers made to be worn under armour. The trouser ends are tied below the knee so they stay out of the way when riding. The indigo colour here is the modeller's choice.
-418|A soft cloth cap that stays on inside the helmet, held by a white headband. It is folded low so it fits inside the helmet bowl.
-419|Suneate, lacquered iron plates on the front of the shins, and fur boots. The left leg usually came first. The knees and thighs do not have plates of their own yet.
-420|Kote, a cloth sleeve covered with plates. At first it was only worn on the left arm, which holds the bow. Pairs became common around the 13th century, so there are two here.
-422|A separate plate for the right side, worn before the cuirass. The ō-yoroi cuirass is C-shaped and open on the right, and this plate closes it.
-423|The dō, hundreds of lacquered leather and iron scales laced into rows. Smooth leather in front keeps the bowstring from catching. Its boxy shape lets the weight rest on the saddle.
-424|Shoulder and chest guards
-425|Ōsode, two seven-row shields hanging from the shoulders, because an archer's hands cannot hold a shield. Two small plates cover the armpit gaps when the arms are raised.
-426|A curved sword hung with its edge facing down, unlike a katana, which is tucked in with its edge up. Blades of this time were generally 70 to 80 cm.
-428|An arrow case at the right rear of the waist, so the right hand can pull arrows from below. The number of arrows and the shape of the case are simplified here.
-429|A helmet with raised rivets. Its five-row neck guard flares, and the front ends fold outward to protect the lacing. The face is open to give a clear aim.
-430|The yumi, a bow of about 2.2 metres held below its midpoint. The lower part is short, but the reason is still debated. This was the main weapon, not the sword.
-431|Drag the slider to see how this helmet is built, from the outside in.
-432|Kuwagata horns
-433|Thin gilded ornaments on the brow that mark an officer. Takauji's helmet in the Met is later, so the shape of these horns follows the general style.
-434|Brow guard
-435|The mabisashi, a slanted plate riveted to the edge of the bowl and covered with patterned leather.
-436|Neck guard
-437|The shikoro, five rows of laced scales. The folds at its front ends are called fukigaeshi.
-438|Bowl ornaments
-439|Gold strips in front and a ring at the top. There is an air hole at the crown.
-440|Bowl and lining
-441|The bowl is made of iron plates joined by rivets. The rivet heads stick out on purpose, which gives it the name star helmet. The cloth lining inside is an estimate.
-442|Cuirass: two rows at the chest, three at the back, four at the waist. A separate waidate on the right. A four-panel skirt. Seven-row ōsode. The tsurubashiri gives a smooth face for drawing the bow.
-444|The skirt generally has five rows. The left chest plate is iron and protects the chest while shooting, and the right one is scaled so it can bend.
-446|Original example: Ashikaga Takauji's armour, early 14th century, 17.3 kg with its helmet.
-448|The kote goes on before the cuirass, then the waidate. At first only the left arm had one, and pairs became common around the 13th century.
-450|List of equipment for a general in ō-yoroi, from the eboshi to the rattan-wrapped bow.
-451|The Costume Museum, Kyoto
-452|The ōsode and the two chest plates go on after the cuirass. There is no outer belt. Arrow case at the right rear, bow in the left hand.
-453|Tachibana Museum
-454|The left leg and arm come first. This source covers Japanese armour in general, not the year 1300 specifically.
-456|The cuirass had about 83 scales per row in the mid-Kamakura period. Use of the ō-yoroi began to decline in the late 13th century.
-458|The tachi hung with its edge down, with a blade of about 70 to 80 cm.
-460|A yumi is 212 to 245 cm long and is held below its midpoint.
-462|Fukigaeshi protect the lacing from downward cuts.
-463|Anthony Bryant, Sengoku Daimyo, helmet chapter
-464|The hole at the crown was once for the topknot wrapped in the eboshi, later for air.
-466|Iron and leather scales were alternated to balance lightness and strength, then lacquered. The rear cord of the shoulder guard passes through a ring on the shoulder strap.
-467|Kyoto National Museum, armour guide
-468|Rattan strengthens a laminated bow. A grip below the middle is already recorded from the 3rd century.
-469|Several theories about the yumi's asymmetrical shape.
-471|Wood and bamboo cannot bend deeply, so a strong bow has to be long.
-473|Makes the wearer visible and recognisable from afar, especially an officer. Thin and light, not meant to stop blows.
-474|Crown hole
-475|The topknot wrapped in the eboshi once came out through this hole to steady the helmet. Later the hole was kept for air.
-476|Ornamental bowl strips
-477|Gilded strips at the front. Mainly ornament, and they mark which way the helmet faces.
-478|Riveted bowl
-479|Rivets join the iron plates into one bowl. Their heads are left sticking out, which gives it the name star helmet.
-480|Stops cuts to the forehead and shades the eyes, without covering the face used for aiming.
-481|Fukigaeshi folds
-482|The ends of the neck guard fold outward to protect its lacing from downward cuts.
-483|Five flaring rows cover the neck and nape. Because they stand clear of it, the head can still turn while shooting.
-484|Chin cord
-485|Keeps the heavy helmet from shifting when the horse gallops and the head turns.
-486|Cloth that keeps a gap between iron and head. Its shape in this model is an estimate.
-487|A cloth cap that adult men were expected to wear at the time, even under a helmet. The white headband holds it and soaks up sweat.
-488|Upright shoulder plates
-489|These stand on the shoulder straps so the edges of the shoulder guards do not hit the neck when the arms move.
-490|Leather front
-491|Called the tsurubashiri. A rough scaled surface could catch the bowstring, so the front is covered in smooth leather.
-492|Chest and back plates
-493|Solid plates along the top edge. They take the pull of the shoulder straps, so they are not made of scales.
-494|Shoulder straps
-495|They hang the cuirass from the shoulders. On horseback, most of the load moves to the saddle.
-496|Back knot
-497|Called the agemaki. The rear cords of the shoulder guards are tied here so the panels do not swing forward.
-498|Shoulder fastenings
-499|Cords and toggles that join the shoulder straps to the chest plate, so the armour can be opened when dressing.
-500|Red cross-stitching
-501|The lowest row carries no other row. Its cords are locked with cross-stitching so they do not unravel.
-502|Four-panel skirt
-503|Split into four so it can fall around the saddle and cover the thighs. On foot, the gaps between panels are a weak point.
-504|Laced scales
-505|Iron and leather scales could be alternated: strong but not too heavy. The lacquer protects them from damp air.
-506|The cuirass is C-shaped and open on the right. This separate plate closes the gap and goes on first.
-507|Called ōsode. An archer cannot hold a shield, so the shields hang from the shoulders and both hands are free.
-508|Right chest plate
-509|Called the sendan-no-ita. It is scaled so it can bend when the right arm draws the bowstring.
-510|Left chest plate
-511|Called the kyūbi-no-ita. A solid plate, because the left side faces the enemy and is exposed while shooting.
-512|Plates are sewn to a cloth sleeve so the elbow stays flexible. The left arm came first because it holds the bow and faces the enemy.
-513|Shin guards
-514|Three iron plates on the front only. The calf is left open because it rests against the horse.
-515|Fur boots
-516|Fur-covered leather boots for riders, worn by samurai of rank. In later periods people preferred straw sandals.
-517|Clothing made to go under armour. The sleeves are slim and the trousers are tied so they do not catch.
-518|Undergarment
-519|The mannequin wears the same undergarment as the knight to make comparison easier. Samurai wore different underclothes.
-520|Hanging cords
-521|The tachi hangs from two cords at the waist instead of being tucked into the belt, so it can swing freely when riding.
-522|Tachi hilt
-523|Wrapped in cord so it does not slip. On horseback the tachi was usually swung with one hand.
-524|Hung with its edge down. Its curve follows the motion of drawing the sword upward from the hip.
-525|Fletching
-526|Three feathers keep the arrow straight in flight.
-527|The arrows stand feathers up, at the right rear. The right hand takes them without crossing the shoulder guard.
-528|Grip below the middle
-529|The reason is debated: for horseback, for shooting while kneeling, or to reduce vibration. This shape has existed since the 3rd century.
-530|Rattan wrapping
-531|The bow is made of glued layers of wood and bamboo. Rattan wrapping strengthens it so the layers do not separate when it is drawn.
-533|Wood and bamboo cannot bend too deeply. To be strong without breaking, the bow is made long, more than two metres.
-534|Arrows
-535|Light, straight bamboo shafts. Their length matches the draw of the yumi, which goes past the ear.
-536|Mamluk, around 1300
-537|This is a Mamluk horseman, from the core army of the Sultanate of Egypt and Syria. Europeans of the time called their Muslim opponents Saracens, but that was a general label, not the name of one army.
-538|Loose underclothes. The wide trousers, called sirwal, are comfortable for riding and protect the skin from saddle rub.
-539|Leather boots
-540|Called khuff. Mamluk armour of this time usually left the shins uncovered, so these thick boots protected the lower legs. Yellow was worn in winter and white in summer.
-541|Goes on over the head, then is straightened. The sleeve length here is an estimate, because most of it is hidden by the layers above.
-542|A thick padded coat that overlaps in front. The gold bands on the upper arms are called tiraz. A Mamluk training manual mentions a padded layer between the mail and the plate armour; the colour and cut here are interpretation.
-543|Armour made of rows of small plates laced with silk cord. It opens in front and fastens with leather straps. The plates could be iron, horn or hardened leather.
-544|A belt decorated with metal roundels marks high rank. The sword hangs on the left. Most swords of this time were still straight; a slightly curved shape like this began to appear in the early 14th century.
-545|Bow and quiver
-546|This short bow is built from horn, wood and sinew. The bow case is on the left and the arrows on the right. The shapes of both cases are estimates.
-547|Called a kalautah, usually yellow or red. The helmet has its own soft lining, so this cap is extra padding.
-548|Based on Sultan al-Nasir Muhammad's helmet in a Brussels museum, made between 1310 and 1341. Its cone has twelve ribs, the nose guard slides, and a mail curtain covers the neck.
-549|Drawing the sword
-550|The right hand crosses to the left hip and pulls the hilt forward. The Mamluk training manual also places the sword on the left.
-551|Called a turs, made of wood or iron. The left arm goes through one strap and the hand holds a second near the edge. It is 60 cm across here, and its design is invented.
-552|Plume holders
-553|Two small tubes in front that held decorative feathers. The feathers themselves are lost, so they are not modelled.
-554|Nose guard
-555|A steel bar that slides up and down through a clamp at the brow. Its lower end widens like a small shield.
-556|Mail curtain
-557|Hangs from the rim of the helmet and covers the cheeks, neck and nape. The age of the mail on the original helmet is uncertain.
-558|A steel bowl whose original carries a gilded band of Arabic writing. Here the band is only scrollwork. The shape of the cloth lining is an estimate.
-559|Dressing order: mail shirt, padded layer, then jawshan. The shoulder plates leave the armpits open and tie above the elbow. Soldiers were trained to put it on alone. Sword and shield on the left.
-560|The Mamluk Faris, translated training manual
-561|Plate armour in rows was centred on the torso. The Baptistère de Saint Louis basin shows this armour with mail-curtained helmets.
-562|HAMA Association, Mamluk armour
-563|Al-Nasir Muhammad's helmet: twelve ribs, sliding nose guard, two plume holders, 19 cm tall, 1.92 kg with its mail.
-565|Yellow or red cap, gold tiraz, yellow boots in winter, a belt of metal roundels, a shield of wood or iron.
-566|Ian Heath, Mamluk warrior
-567|The shins had no armour. Most surviving swords are straight, and curved ones appear from the early 14th century.
-568|Ian Heath, armoured Mamluks
-569|Saracen was a medieval European name for Muslims.
-571|The plumes made the wearer easy to spot in dust and crowds.
-572|Stops horizontal cuts to the face. It can be raised, so the view stays clear while shooting.
-573|Top finial
-574|Covers the point where all the ribs meet at the top of the helmet.
-575|Decorated band
-576|On the original helmet it holds the sultan's titles in Arabic. In this model it is replaced with scrollwork, so as not to fake the inscription.
-577|Conical bowl
-578|The pointed shape makes blows from above slide off. The ribs add stiffness without thicker steel.
-579|Keeps a gap between steel and head. Its shape here is an estimate.
-580|Protects the neck without locking the head. A mounted archer needs to look sideways and behind.
-581|Soaks up sweat and acts as extra padding under the helmet.
-582|Closing straps
-583|The armour opens in front, so it can be put on without help.
-584|They hang the cuirass from the shoulders. Once the belt is tightened, part of the load moves to the waist.
-585|Thigh plates
-586|Split into four so it can fall on either side of the saddle and cover the thighs and hips.
-587|Rows of plates
-588|Each plate overlaps its neighbour, so two layers take a blow. If one breaks, only that plate has to be replaced.
-589|Shoulder plates
-590|They hang from the shoulders and tie above the elbow. The armpits stay open so the arms are free to shoot.
-591|Belt of metal roundels
-592|Called a hiyasa. Its material and ornaments show rank, while ordinary soldiers wore a cloth sash.
-593|Two straps make the sword hang at an angle beside the horse, and keep it from swinging into the legs.
-594|Curved blade
-595|The curve helps the edge slice when swung from a galloping horse.
-596|Short crossguard
-597|Stops an enemy sword sliding into the hand, but is small enough not to catch.
-598|Leather-wrapped wood for one hand, because the other holds the reins or the shield.
-599|Wood covered in leather. Metal at the mouth and tip protects the parts that wear fastest.
-600|Composite bow
-601|Horn resists compression and sinew resists tension. The result is a short bow that is still strong and easy to use from horseback.
-602|Bow case
-603|The bow is stored ready to use, with its string on. The shape of this case is an estimate.
-604|Quiver
-605|On the right hip, within easy reach of the hand that draws the string. Its shape and the number of arrows are estimates.
-606|Tiraz band
-607|A band woven with gold on the upper arm. Rulers gave out cloth like this, so it marked the wearer's standing.
-608|This thick layer absorbs the blows passed on by the plates, and also cushions the armour so it does not press on the body.
-609|Covers the gaps the plates do not reach, especially the armpits and forearms.
-610|The legs are left light to control the horse freely. The downside is that no metal protects the shins.
-611|Linen clothes
-612|Soak up sweat and keep the mail from rubbing the skin.
-613|One strap for the arm and one for the hand. The long strap above hangs the shield while shooting.
-614|Round and light so it shifts easily from one side of the horse to the other. Its face is domed so arrows and blows glance off.
-615|Clothing
-616|Armour
-617|Braies
-620|Worn innermost. The mail chausses hang from its waist cord.
-622|Padded cloth, vertical quilting
-623|Absorbs blows that still come through the mail.
-625|Padded cloth
-626|Padding between head and iron that also steadies the helm.
-628|Cloth
-629|Worn over the mail. Its purpose is still debated: keeping off heat and rain, or showing arms.
-631|Leather
-632|Tightened so part of the mail's weight moves from the shoulders to the hips.
-634|Iron rings, leather ties
-635|Two separate legs covering the feet, tied below the knee so they do not slip.
-637|Iron rings
-638|The main protection for the body and arms. Goes on over the head, with splits front and back for riding.
-640|Iron rings, leather palm
-641|Bag-shaped, with a slit in the palm to let the hand out. Originals were joined to the hauberk sleeve.
-643|Covers the neck and jaw, the gap the helm does not reach.
-645|Iron
-646|A backup layer, so the head stays protected when the great helm comes off.
-647|great helm
-648|Iron plates, brass cross
-649|Covers the whole head. It gives up sight and breath to protect the face.
-650|Links the helm to the belt so a dropped helm is not lost.
-651|Sword
-653|Steel, leather-covered wooden grip
-654|A one-handed, two-edged sword used with a shield. A sidearm after the lance.
-655|Scabbard and sword belt
-656|Leather-covered wood, brass
-657|The belt wraps the scabbard at two points, so the sword hangs at an angle and stays clear of the legs.
-659|Leather-covered wood
-660|Curved around the body. Rotate it to see the arm and neck straps behind it.
-662|A jacket and trousers made to go under armour, with tied trouser ends.
-664|Lacquered cloth
-665|A soft cap that stays on inside the helmet, held by a white headband.
-667|Furred leather
-668|Boots for riders of rank.
-670|Lacquered iron, cloth
-671|Plates on the front only, because the calf rests against the horse.
-673|Cloth, iron plates
-674|A cloth sleeve covered with plates. At first only for the left arm, which holds the bow.
-676|Iron, leather, silk cord
-677|Closes the open right side of the cuirass. It goes on first.
-679|Iron and leather scales, silk cord
-680|C-shaped and open on the right. Rotate it to that side to see the gap.
-682|Two shields hanging from the shoulders, because an archer's hands cannot hold a shield.
-683|Chest plates
-684|sendan-no-ita and kyūbi-no-ita
-685|Laced scales, leather-covered plate
-686|A pair that is unequal on purpose. The right one bends when the bow is drawn, the left one is rigid.
-688|Riveted iron plates, laced scales
-689|A bowl with raised rivets and a wide neck guard. The face is open for aiming.
-691|Steel, lacquered scabbard
-692|A curved sword hung with its edge facing down. Blades of this time were generally 70 to 80 cm.
-694|Wood, bamboo, cord
-695|The arrows stand feathers up, and the case hangs at the right rear of the waist.
-696|Bow
-698|Wood and bamboo, rattan wrapping
-699|The main weapon of samurai at this time. Held below its midpoint.
-701|Bamboo, feathers, steel
-702|A bamboo shaft with three feathers so it flies straight.
-704|Loose underclothes. The trousers are wide at the thigh for freedom in the saddle.
-706|Thick leather
-707|The main protection for the lower legs, because the shins have no armour. Yellow for winter, white for summer.
-709|Padded cloth, gold woven bands
-710|A soft layer between the mail and the plates. The tiraz bands on the sleeves mark the wearer's standing.
-711|Belt of rank
-713|Leather, gilded metal
-714|Its material and ornaments show rank. Ordinary soldiers wore a cloth sash.
-716|Cloth, gold band
-717|A round yellow or red cap, worn every day and also under the helmet.
-719|Covers the armpits and forearms, gaps the plates do not reach.
-720|Plate-row armour
-722|Iron, horn or hard leather, silk cord
-723|Rows of small overlapping plates. Opens in front and fastens with leather straps.
-724|Plates, silk and leather cord
-725|Hangs from the shoulder straps and ties above the elbow. The armpit is left open.
-727|Gilded steel, iron rings
-728|Based on Sultan al-Nasir Muhammad's helmet in Brussels. Its nose guard slides.
-730|Steel, leather-wrapped grip
-731|The blade is slightly curved. Straight swords were still more common at this time.
-732|Hangs at an angle on the left hip from two straps.
-733|Horn, wood, sinew
-734|Horn on the inside resists compression, sinew on the outside resists tension. Short, but strong.
-735|Leather, metal
-736|Holds the bow with its string already on. Its shape here is an estimate.
-737|Leather, bamboo, feathers
-738|Hangs at the right rear of the waist. Its shape and the number of arrows are estimates.
-740|Wood or iron, leather straps
-741|Domed so blows glance off. Rotate it to see the arm straps behind it.
-742|Templar knight's surcoat
-743|White marks the knight, the red cross marks his order.
-744|Templar sergeant's surcoat
-745|Black or brown, because sergeants had no right to wear white.
-746|Templar closed helm
-747|Iron plates
-748|Same as other great helms, but here the reinforcing cross is plain iron.
-750|The wide brim turns aside blows from above, and the face stays open.
-751|Templar shield
-752|The same shape as other knights' shields. The red cross marks the order.
-753|Two separate legs covering the feet, tied below the knee.
-754|Knee guards
-756|Iron, leather belts
-757|An iron cup over the mail. One of the first plates worn on a knight's body.
-758|Padded jacket
-759|The main protection for the body and arms, split front and back for riding.
-760|Iron rings, leather
-761|A mail bag with a slit leather palm.
-762|Padding between head and iron.
-763|Covers the head, neck and upper shoulders.
-764|Hospitaller surcoat
-765|Wool or linen
-766|Red with a straight white cross, reserved for war from 1259.
-767|One-handed sword
-768|Steel, wood, leather
-769|A sidearm for when the lance is broken or lost.
-770|Helm with a conical top
-772|Iron plates, leather, cloth
-773|The top tapers so blows from above slide off.
-774|Red shield with a white cross
-775|Wood, leather, paint
-776|The colour and cross are the order's emblem.
-777|Loincloth
-779|A narrow cloth wound at the waist and passed between the legs. Worn under a wrap, or as outer clothing.
-780|Woven cloth
-781|Wrapped down to above the knee with pleats in front. Kept plain, as on the reliefs. The colour is an estimate.
-782|Cloth sash
-783|Wound at the waist and tied in a large knot in front, as on the Penataran temple reliefs.
-784|Chest armour
-786|Buffalo hide and shell pieces (presumed)
-787|A short plated vest from the Penataran temple reliefs. Its shape is visible, but its material and name are still interpreted.
-788|Bracelets
-789|Brass (presumed)
-790|Wide-edged bracelets at the wrists, clearly visible on warriors in the Penataran reliefs.
-791|Hair bun and headband
-792|Hair and cloth
-793|Hair tied in a bun at the back, cloth wound at the brow. Based on warriors in the Penataran reliefs, though the winding is interpreted.
-794|Leaf headdress
-796|Lontar palm leaf (presumed)
-797|Blades curving outward, worn by many warriors in the Penataran reliefs. Not a helmet and not a king's crown.
-800|Iron, horn hilt
-801|A stabbing dagger with a wide base. The oldest dated keris, the Knaud Keris, bears the Saka year 1264, or 1342 CE.
-802|Rattan (presumed)
-803|A small shield about 48 cm across. The round shape and raised rim appear in the Penataran reliefs.
-804|Short spear
-806|Wood and iron
-807|A pole weapon for keeping distance, about 1.8 metres. The shape of the head comes from the reliefs, the size is an estimate.
-808|Keris sheath
-810|Wood
-811|A wooden keris sheath. Its top flares so the sash holds it. The shape is an estimate.
-812|Round earrings
-813|A pair of round earrings in the lobes. Warriors on the reliefs wear them.
-814|Shirt and under-trousers
-816|Hemp or silk
-817|A long-sleeved shirt and loose trousers gathered below the knee. Shape and colour are estimates.
-818|Leg wraps and sandals
-820|Cloth, straw
-821|Shin cloths, split-toe socks and straw sandals tied up to the ankle.
-822|Shin guards
-823|Lacquered iron, cloth
-824|Two black plates per leg, joined by dark blue cord. The originals are roughly 35 cm tall.
-825|Thigh guards
-827|An apron with six rows of small boards, eleven columns on each side.
-828|Mail sleeves
-829|Iron, cloth
-830|Mail, six iron splints on the forearm and two plates on the back of the hand. The original is 63 cm long.
-831|Five-plate cuirass
-833|Lacquered iron, silk cord
-834|Five hinged iron plates with a nine-panel skirt. This form became the hallmark of Sendai armour.
-835|Waist cord
-836|Twisted cord
-837|A blue cord wound at the waist and tied in front, following the museum photo.
-840|Steel, lacquered wood
-841|A short sword in its scabbard. A typical example, not one that belonged to Masamune.
-842|Headband
-844|Padding between forehead and helmet. An estimate, not part of the collection.
-845|Iron mask
-847|Lacquered iron, palm fibre
-848|A mask with a detachable nose and a moustache, and a three-row throat guard.
-849|Crescent helmet
-851|Lacquered iron, gilded leather
-852|A 62-plate bowl, a four-row neck guard, and a crescent longer on one side.
-855|Steel, wood, ray skin
-856|A long single-edged sword. Its blade here is about 62 cm, our estimate of a common size at the time.
-857|Arming doublet
-859|Fustian cloth, iron mail
-860|A close-fitting jacket to which the arm plates are tied. It has mail patches at the armpits and elbows.
-863|Wool, linen cord
-864|Tight leggings, one per leg, tied to the doublet with short laces.
-865|Leather shoes
-866|Ankle-high shoes worn under the sabatons.
-867|Sabatons
-868|Mail and steel plates
-869|Mail over the instep, layered plates over the toes.
-870|Greaves
-872|Steel, leather, brass
-873|Two halves that wrap the calf down to the ankle.
-874|Thigh and knee plates
-876|A front thigh plate joined to a winged knee cap.
-877|Mail skirt
-878|Covers the hips and groin beneath the plate skirt.
-879|Mail collar
-881|Covers the neck and base of the shoulders under the helmet and breastplate.
-882|Body armour
+Samurai, sekitar 1300|Samurai, around 1300
+Ini ō-yoroi dari akhir zaman Kamakura, zirah besar samurai berpangkat tinggi yang bertempur sebagai pemanah berkuda. Ketuk zirahnya untuk tahu alasan tiap bagian.|This is an ō-yoroi from the late Kamakura period, the great armour of high-ranking samurai who fought as mounted archers. Tap the armour to learn the reason behind each part.
+Hitatare zirah|Armour hitatare
+Baju dan celana kain yang memang dibuat untuk dipakai di bawah zirah. Ujung celananya diikat di bawah lutut supaya tidak mengganggu saat berkuda. Warna nila di sini pilihan pembuat model.|A cloth jacket and trousers made to be worn under armour. The trouser ends are tied below the knee so they stay out of the way when riding. The indigo colour here is the modeller's choice.
+Topi kain lunak yang tetap dipakai di dalam helm, ditahan ikat kepala putih. Bentuknya dilipat rendah supaya muat di batok helm.|A soft cloth cap that stays on inside the helmet, held by a white headband. It is folded low so it fits inside the helmet bowl.
+Suneate, pelat besi berpernis di depan tulang kering, dan sepatu bulu. Kaki kiri biasanya didahulukan. Lutut dan pahanya belum terlindung pelat sendiri.|Suneate, lacquered iron plates on the front of the shins, and fur boots. The left leg usually came first. The knees and thighs do not have plates of their own yet.
+Kote, lengan kain berlapis pelat. Awalnya hanya dipakai di lengan kiri yang memegang busur. Sepasang mulai umum sekitar abad ke-13, jadi di sini dibuat dua.|Kote, a cloth sleeve covered with plates. At first it was only worn on the left arm, which holds the bow. Pairs became common around the 13th century, so there are two here.
+Pelat terpisah untuk sisi kanan, dipakai sebelum badan zirah. Badan ō-yoroi berbentuk huruf C yang terbuka di kanan, dan pelat inilah yang menutupnya.|A separate plate for the right side, worn before the cuirass. The ō-yoroi cuirass is C-shaped and open on the right, and this plate closes it.
+Dō, ratusan sisik kulit dan besi berpernis yang dianyam tali menjadi baris. Kulit halus di depan menjaga tali busur tidak tersangkut. Bentuk kotaknya membuat beban bertumpu di pelana.|The dō, hundreds of lacquered leather and iron scales laced into rows. Smooth leather in front keeps the bowstring from catching. Its boxy shape lets the weight rest on the saddle.
+Pelindung bahu dan dada|Shoulder and chest guards
+Ōsode, dua perisai tujuh baris yang tergantung di bahu, karena tangan pemanah tidak bisa memegang perisai. Dua pelat kecil menutup celah ketiak saat lengan terangkat.|Ōsode, two seven-row shields hanging from the shoulders, because an archer's hands cannot hold a shield. Two small plates cover the armpit gaps when the arms are raised.
+Pedang melengkung yang digantung dengan sisi tajam ke bawah, berbeda dari katana yang diselipkan dengan sisi tajam ke atas. Bilah masa ini umumnya 70 sampai 80 cm.|A curved sword hung with its edge facing down, unlike a katana, which is tucked in with its edge up. Blades of this time were generally 70 to 80 cm.
+Wadah panah di pinggang kanan belakang, supaya tangan kanan bisa mencabut panah dari bawah. Jumlah panah dan bentuk wadahnya di sini disederhanakan.|An arrow case at the right rear of the waist, so the right hand can pull arrows from below. The number of arrows and the shape of the case are simplified here.
+Helm berpaku menonjol. Lima baris pelindung lehernya melebar, dan ujung depannya dilipat keluar untuk melindungi tali anyamannya. Wajahnya terbuka supaya leluasa membidik.|A helmet with raised rivets. Its five-row neck guard flares, and the front ends fold outward to protect the lacing. The face is open to give a clear aim.
+Yumi, busur sekitar 2,2 meter yang dipegang di bawah titik tengah. Bagian bawahnya pendek, tetapi alasannya masih diperdebatkan. Inilah senjata utamanya, bukan pedang.|The yumi, a bow of about 2.2 metres held below its midpoint. The lower part is short, but the reason is still debated. This was the main weapon, not the sword.
+Geser slider untuk melihat susunan helm ini dari luar ke dalam.|Drag the slider to see how this helmet is built, from the outside in.
+Tanduk kuwagata|Kuwagata horns
+Hiasan tipis berlapis emas di dahi, penanda perwira. Helm Takauji di museum Met lebih baru, jadi bentuk tanduk ini mengikuti gaya umumnya.|Thin gilded ornaments on the brow that mark an officer. Takauji's helmet in the Met is later, so the shape of these horns follows the general style.
+Pelindung dahi|Brow guard
+Mabisashi, pelat miring yang dipaku ke tepi batok dan dilapisi kulit bermotif.|The mabisashi, a slanted plate riveted to the edge of the bowl and covered with patterned leather.
+Pelindung leher|Neck guard
+Shikoro, lima baris sisik beranyam. Lipatan di ujung depannya disebut fukigaeshi.|The shikoro, five rows of laced scales. The folds at its front ends are called fukigaeshi.
+Hiasan batok|Bowl ornaments
+Bilah emas di depan dan cincin di puncak. Di puncaknya ada lubang udara.|Gold strips in front and a ring at the top. There is an air hole at the crown.
+Batok dan lapisan dalam|Bowl and lining
+Batok dari pelat besi yang disambung paku. Kepala pakunya sengaja menonjol, sehingga disebut helm bintang. Lapisan kain di dalamnya perkiraan.|The bowl is made of iron plates joined by rivets. The rivet heads stick out on purpose, which gives it the name star helmet. The cloth lining inside is an estimate.
+Badan zirah: dua baris di dada, tiga di punggung, empat di pinggang. Waidate terpisah di kanan. Rok empat panel. Ōsode tujuh baris. Tsurubashiri memberi muka halus untuk menarik busur.|Cuirass: two rows at the chest, three at the back, four at the waist. A separate waidate on the right. A four-panel skirt. Seven-row ōsode. The tsurubashiri gives a smooth face for drawing the bow.
+Rok umumnya lima baris. Pelat dada kiri dari besi melindungi dada saat memanah, pelat kanan bersisik supaya bisa menekuk.|The skirt generally has five rows. The left chest plate is iron and protects the chest while shooting, and the right one is scaled so it can bend.
+Contoh asli: zirah Ashikaga Takauji, awal abad ke-14, 17,3 kg bersama helmnya.|Original example: Ashikaga Takauji's armour, early 14th century, 17.3 kg with its helmet.
+Kote dipakai sebelum badan zirah, lalu waidate. Awalnya hanya lengan kiri, sepasang mulai umum sekitar abad ke-13.|The kote goes on before the cuirass, then the waidate. At first only the left arm had one, and pairs became common around the 13th century.
+Daftar perlengkapan jenderal berzirah ō-yoroi, dari eboshi sampai busur berlilit rotan.|List of equipment for a general in ō-yoroi, from the eboshi to the rattan-wrapped bow.
+Museum Kostum Kyoto|The Costume Museum, Kyoto
+Ōsode dan dua pelat dada dipasang setelah badan zirah. Tidak ada sabuk luar. Wadah panah di kanan belakang, busur di tangan kiri.|The ōsode and the two chest plates go on after the cuirass. There is no outer belt. Arrow case at the right rear, bow in the left hand.
+Museum Tachibana|Tachibana Museum
+Kaki dan lengan kiri didahulukan. Sumber ini umum untuk zirah Jepang, tidak khusus tahun 1300.|The left leg and arm come first. This source covers Japanese armour in general, not the year 1300 specifically.
+Jumlah sisik badan zirah sekitar 83 per baris pada pertengahan Kamakura. Pemakaian ō-yoroi mulai menurun akhir abad ke-13.|The cuirass had about 83 scales per row in the mid-Kamakura period. Use of the ō-yoroi began to decline in the late 13th century.
+Tachi digantung dengan sisi tajam ke bawah, bilah sekitar 70 sampai 80 cm.|The tachi hung with its edge down, with a blade of about 70 to 80 cm.
+Panjang yumi 212 sampai 245 cm, dipegang di bawah titik tengah.|A yumi is 212 to 245 cm long and is held below its midpoint.
+Fukigaeshi melindungi tali anyaman dari tebasan ke bawah.|Fukigaeshi protect the lacing from downward cuts.
+Anthony Bryant, Sengoku Daimyo, bab helm|Anthony Bryant, Sengoku Daimyo, helmet chapter
+Lubang puncak dulu untuk gelung rambut berbalut eboshi, kemudian untuk udara.|The hole at the crown was once for the topknot wrapped in the eboshi, later for air.
+Sisik besi dan kulit diselang-seling untuk menyeimbangkan ringan dan kuat, lalu dilapisi pernis. Tali belakang pelindung bahu melewati cincin di tali bahu.|Iron and leather scales were alternated to balance lightness and strength, then lacquered. The rear cord of the shoulder guard passes through a ring on the shoulder strap.
+Museum Nasional Kyoto, panduan zirah|Kyoto National Museum, armour guide
+Rotan memperkuat busur berlapis. Pegangan di bawah tengah sudah tercatat sejak abad ke-3.|Rattan strengthens a laminated bow. A grip below the middle is already recorded from the 3rd century.
+Beberapa teori tentang bentuk yumi yang tidak simetris.|Several theories about the yumi's asymmetrical shape.
+Kayu dan bambu tidak bisa ditekuk dalam, jadi busur kuat harus panjang.|Wood and bamboo cannot bend deeply, so a strong bow has to be long.
+Membuat pemakainya terlihat dan dikenali dari jauh, terutama perwira. Tipis dan ringan, bukan untuk menahan pukulan.|Makes the wearer visible and recognisable from afar, especially an officer. Thin and light, not meant to stop blows.
+Lubang puncak|Crown hole
+Dulu gelung rambut berbalut eboshi dikeluarkan lewat lubang ini supaya helm tidak goyah. Kemudian lubangnya dipertahankan untuk udara.|The topknot wrapped in the eboshi once came out through this hole to steady the helmet. Later the hole was kept for air.
+Bilah hias batok|Ornamental bowl strips
+Bilah berlapis emas di sisi depan. Terutama hiasan, dan menandai arah muka helm.|Gilded strips at the front. Mainly ornament, and they mark which way the helmet faces.
+Batok berpaku|Riveted bowl
+Paku menyatukan pelat-pelat besi menjadi satu batok. Kepalanya dibiarkan menonjol, sehingga disebut helm bintang.|Rivets join the iron plates into one bowl. Their heads are left sticking out, which gives it the name star helmet.
+Menahan tebasan ke dahi dan menaungi mata, tanpa menutup wajah yang dipakai membidik.|Stops cuts to the forehead and shades the eyes, without covering the face used for aiming.
+Lipatan fukigaeshi|Fukigaeshi folds
+Ujung pelindung leher dilipat keluar untuk melindungi tali anyamannya dari tebasan ke bawah.|The ends of the neck guard fold outward to protect its lacing from downward cuts.
+Lima baris yang melebar menutup leher dan tengkuk. Karena tidak menempel, kepala tetap bisa menoleh saat memanah.|Five flaring rows cover the neck and nape. Because they stand clear of it, the head can still turn while shooting.
+Tali dagu|Chin cord
+Menahan helm yang berat supaya tidak bergeser saat kuda berlari dan kepala menoleh.|Keeps the heavy helmet from shifting when the horse gallops and the head turns.
+Kain yang memberi jarak antara besi dan kepala. Bentuknya di model ini perkiraan.|Cloth that keeps a gap between iron and head. Its shape in this model is an estimate.
+Topi kain yang wajib dipakai pria dewasa saat itu, juga di bawah helm. Ikat kepala putih menahannya dan menyerap keringat.|A cloth cap that adult men were expected to wear at the time, even under a helmet. The white headband holds it and soaks up sweat.
+Pelat tegak bahu|Upright shoulder plates
+Berdiri di tali bahu supaya tepi pelindung bahu tidak membentur leher saat lengan bergerak.|These stand on the shoulder straps so the edges of the shoulder guards do not hit the neck when the arms move.
+Kulit muka zirah|Leather front
+Disebut tsurubashiri. Permukaan sisik kasar bisa menyangkut tali busur, jadi muka zirah ditutup kulit halus.|Called the tsurubashiri. A rough scaled surface could catch the bowstring, so the front is covered in smooth leather.
+Pelat dada dan punggung|Chest and back plates
+Pelat utuh di tepi atas. Bagian ini menerima tarikan tali bahu, jadi tidak dibuat dari sisik.|Solid plates along the top edge. They take the pull of the shoulder straps, so they are not made of scales.
+Tali bahu|Shoulder straps
+Menggantung badan zirah di pundak. Saat berkuda, sebagian besar bebannya pindah ke pelana.|They hang the cuirass from the shoulders. On horseback, most of the load moves to the saddle.
+Simpul punggung|Back knot
+Disebut agemaki. Tali belakang pelindung bahu diikat di sini supaya pelatnya tidak terlempar ke depan.|Called the agemaki. The rear cords of the shoulder guards are tied here so the panels do not swing forward.
+Pengikat bahu|Shoulder fastenings
+Tali dan kancing yang menyambung tali bahu ke pelat dada, supaya zirah bisa dibuka saat dipakai.|Cords and toggles that join the shoulder straps to the chest plate, so the armour can be opened when dressing.
+Jahitan silang merah|Red cross-stitching
+Baris terbawah tidak menggantung baris lain. Talinya dikunci dengan jahitan silang supaya tidak terurai.|The lowest row carries no other row. Its cords are locked with cross-stitching so they do not unravel.
+Rok empat panel|Four-panel skirt
+Terbelah empat supaya bisa jatuh di sekeliling pelana dan menutup paha. Saat berjalan, celah di antaranya menjadi titik lemah.|Split into four so it can fall around the saddle and cover the thighs. On foot, the gaps between panels are a weak point.
+Sisik beranyam|Laced scales
+Sisik besi dan kulit bisa diselang-seling: kuat tetapi tidak terlalu berat. Pernisnya melindungi dari udara lembap.|Iron and leather scales could be alternated: strong but not too heavy. The lacquer protects them from damp air.
+Badan zirah berbentuk huruf C yang terbuka di kanan. Pelat terpisah ini menutup celahnya, dan dipakai lebih dulu.|The cuirass is C-shaped and open on the right. This separate plate closes the gap and goes on first.
+Disebut ōsode. Pemanah tidak bisa memegang perisai, jadi perisainya digantung di bahu dan kedua tangan bebas.|Called ōsode. An archer cannot hold a shield, so the shields hang from the shoulders and both hands are free.
+Pelat dada kanan|Right chest plate
+Disebut sendan-no-ita. Bersisik supaya bisa menekuk saat lengan kanan menarik tali busur.|Called the sendan-no-ita. It is scaled so it can bend when the right arm draws the bowstring.
+Pelat dada kiri|Left chest plate
+Disebut kyūbi-no-ita. Pelat utuh, karena sisi kiri menghadap lawan dan terbuka saat memanah.|Called the kyūbi-no-ita. A solid plate, because the left side faces the enemy and is exposed while shooting.
+Pelat dijahit pada lengan kain supaya siku tetap lentur. Lengan kiri didahulukan karena memegang busur dan menghadap lawan.|Plates are sewn to a cloth sleeve so the elbow stays flexible. The left arm came first because it holds the bow and faces the enemy.
+Pelindung tulang kering|Shin guards
+Tiga pelat besi di sisi depan saja. Betis dibiarkan terbuka karena menempel ke badan kuda.|Three iron plates on the front only. The calf is left open because it rests against the horse.
+Sepatu bulu|Fur boots
+Sepatu kulit berbulu untuk penunggang kuda, dipakai samurai berpangkat. Zaman berikutnya orang lebih memilih sandal jerami.|Fur-covered leather boots for riders, worn by samurai of rank. In later periods people preferred straw sandals.
+Baju kain yang dibuat khusus untuk di bawah zirah. Lengannya ramping dan celananya diikat supaya tidak tersangkut.|Clothing made to go under armour. The sleeves are slim and the trousers are tied so they do not catch.
+Kain dalam|Undergarment
+Manekin memakai kain dalam yang sama dengan ksatria supaya mudah dibandingkan. Samurai memakai pakaian dalam yang berbeda.|The mannequin wears the same undergarment as the knight to make comparison easier. Samurai wore different underclothes.
+Tali gantungan|Hanging cords
+Tachi digantung pada dua tali di pinggang, bukan diselipkan ke sabuk, supaya bebas berayun saat berkuda.|The tachi hangs from two cords at the waist instead of being tucked into the belt, so it can swing freely when riding.
+Gagang tachi|Tachi hilt
+Dililit tali supaya tidak licin. Di atas kuda, tachi biasanya diayunkan dengan satu tangan.|Wrapped in cord so it does not slip. On horseback the tachi was usually swung with one hand.
+Tergantung dengan sisi tajam ke bawah. Lengkungnya mengikuti gerak menarik pedang ke atas dari sisi pinggang.|Hung with its edge down. Its curve follows the motion of drawing the sword upward from the hip.
+Bulu panah|Fletching
+Tiga helai bulu membuat panah tetap lurus saat terbang.|Three feathers keep the arrow straight in flight.
+Panah berdiri dengan bulu di atas, di sisi kanan belakang. Tangan kanan mengambilnya tanpa melewati pelindung bahu.|The arrows stand feathers up, at the right rear. The right hand takes them without crossing the shoulder guard.
+Pegangan di bawah tengah|Grip below the middle
+Alasannya diperdebatkan: untuk di atas kuda, menembak sambil berlutut, atau mengurangi getaran. Bentuk ini sudah ada sejak abad ke-3.|The reason is debated: for horseback, for shooting while kneeling, or to reduce vibration. This shape has existed since the 3rd century.
+Lilitan rotan|Rattan wrapping
+Busurnya lapisan kayu dan bambu yang direkatkan. Lilitan rotan memperkuatnya supaya tidak terlepas saat ditarik.|The bow is made of glued layers of wood and bamboo. Rattan wrapping strengthens it so the layers do not separate when it is drawn.
+Kayu dan bambu tidak bisa ditekuk terlalu dalam. Supaya kuat tanpa patah, busurnya dibuat panjang, lebih dari dua meter.|Wood and bamboo cannot bend too deeply. To be strong without breaking, the bow is made long, more than two metres.
+Panah|Arrows
+Batang bambu ringan dan lurus. Panjangnya mengikuti tarikan yumi yang melewati telinga.|Light, straight bamboo shafts. Their length matches the draw of the yumi, which goes past the ear.
+Mamluk, sekitar 1300|Mamluk, around 1300
+Ini penunggang kuda Mamluk, tentara inti Kesultanan Mesir dan Suriah. Orang Eropa zaman itu menyebut lawan Muslimnya Saracen, tetapi itu sebutan umum, bukan nama satu pasukan.|This is a Mamluk horseman, from the core army of the Sultanate of Egypt and Syria. Europeans of the time called their Muslim opponents Saracens, but that was a general label, not the name of one army.
+Pakaian dalam yang longgar. Celana lebar disebut sirwal, enak dipakai berkuda dan melindungi kulit dari gesekan pelana.|Loose underclothes. The wide trousers, called sirwal, are comfortable for riding and protect the skin from saddle rub.
+Sepatu bot kulit|Leather boots
+Disebut khuff. Zirah Mamluk masa ini biasanya tidak menutup tulang kering, jadi bot tebal inilah pelindung kaki bawahnya. Kuning dipakai saat musim dingin, putih saat musim panas.|Called khuff. Mamluk armour of this time usually left the shins uncovered, so these thick boots protected the lower legs. Yellow was worn in winter and white in summer.
+Dipakai lewat kepala, lalu dirapikan. Panjang lengannya di sini perkiraan, karena sebagian besar tertutup lapisan di atasnya.|Goes on over the head, then is straightened. The sleeve length here is an estimate, because most of it is hidden by the layers above.
+Mantel tebal berisi yang menumpuk di depan. Pita emas di lengan atas disebut tiraz. Buku latihan Mamluk menyebut lapisan berisi di antara rantai dan zirah lempeng; warna dan potongannya di sini tafsiran.|A thick padded coat that overlaps in front. The gold bands on the upper arms are called tiraz. A Mamluk training manual mentions a padded layer between the mail and the plate armour; the colour and cut here are interpretation.
+Zirah dari lempeng kecil berjajar yang diikat tali sutra. Dibuka di depan, lalu dikunci dengan tali kulit. Lempengnya bisa besi, tanduk, atau kulit yang dikeraskan.|Armour made of rows of small plates laced with silk cord. It opens in front and fastens with leather straps. The plates could be iron, horn or hardened leather.
+Sabuk berhias bulatan logam menandai pangkat tinggi. Pedang tergantung di kiri. Kebanyakan pedang masa ini masih lurus; bentuk agak melengkung seperti ini mulai muncul pada awal abad ke-14.|A belt decorated with metal roundels marks high rank. The sword hangs on the left. Most swords of this time were still straight; a slightly curved shape like this began to appear in the early 14th century.
+Busur dan tabung panah|Bow and quiver
+Busur pendek ini tersusun dari tanduk, kayu, dan urat. Wadah busur di kiri dan panah di kanan. Bentuk kedua wadahnya perkiraan.|This short bow is built from horn, wood and sinew. The bow case is on the left and the arrows on the right. The shapes of both cases are estimates.
+Disebut kalautah, biasanya kuning atau merah. Di dalam helm sendiri ada lapisan empuk, jadi topi ini bantalan tambahan.|Called a kalautah, usually yellow or red. The helmet has its own soft lining, so this cap is extra padding.
+Mengikuti helm Sultan al-Nasir Muhammad di museum Brussel, buatan antara 1310 dan 1341. Kerucutnya dua belas rusuk, pelindung hidungnya bisa digeser, dan tirai rantai menutup leher.|Based on Sultan al-Nasir Muhammad's helmet in a Brussels museum, made between 1310 and 1341. Its cone has twelve ribs, the nose guard slides, and a mail curtain covers the neck.
+Mencabut pedang|Drawing the sword
+Tangan kanan menyilang ke pinggang kiri dan menarik gagangnya ke depan. Buku latihan Mamluk juga menempatkan pedang di kiri.|The right hand crosses to the left hip and pulls the hilt forward. The Mamluk training manual also places the sword on the left.
+Disebut turs, dari kayu atau besi. Lengan kiri masuk ke tali, tangan memegang tali kedua di dekat tepi. Garis tengahnya di sini 60 cm, dan gambarnya rekaan.|Called a turs, made of wood or iron. The left arm goes through one strap and the hand holds a second near the edge. It is 60 cm across here, and its design is invented.
+Tempat bulu|Plume holders
+Dua tabung kecil di depan untuk menancapkan bulu hias. Bulunya sendiri sudah tidak ada, jadi tidak dimodelkan.|Two small tubes in front that held decorative feathers. The feathers themselves are lost, so they are not modelled.
+Pelindung hidung|Nose guard
+Batang baja yang bisa digeser naik dan turun lewat penjepit di dahi. Ujung bawahnya melebar seperti perisai kecil.|A steel bar that slides up and down through a clamp at the brow. Its lower end widens like a small shield.
+Tirai rantai|Mail curtain
+Tergantung di tepi helm dan menutup pipi, leher, dan tengkuk. Umur rantai pada helm aslinya belum pasti.|Hangs from the rim of the helmet and covers the cheeks, neck and nape. The age of the mail on the original helmet is uncertain.
+Batok baja dengan pita bertulisan Arab berlapis emas pada aslinya. Di sini pitanya hanya sulur hias. Bentuk lapisan kainnya perkiraan.|A steel bowl whose original carries a gilded band of Arabic writing. Here the band is only scrollwork. The shape of the cloth lining is an estimate.
+Urutan pakai: baju rantai, lapisan berisi, lalu jawshan. Lempeng bahu tidak menutup ketiak dan diikat di atas siku. Prajurit dilatih memakainya sendiri. Pedang dan perisai di kiri.|Dressing order: mail shirt, padded layer, then jawshan. The shoulder plates leave the armpits open and tie above the elbow. Soldiers were trained to put it on alone. Sword and shield on the left.
+The Mamluk Faris, terjemahan buku latihan|The Mamluk Faris, translated training manual
+Zirah lempeng berjajar berpusat di badan. Baskom Baptistère de Saint Louis memperlihatkan zirah ini bersama helm bertirai rantai.|Plate armour in rows was centred on the torso. The Baptistère de Saint Louis basin shows this armour with mail-curtained helmets.
+HAMA Association, zirah Mamluk|HAMA Association, Mamluk armour
+Helm al-Nasir Muhammad: dua belas rusuk, pelindung hidung geser, dua tempat bulu, tinggi 19 cm, 1,92 kg bersama rantainya.|Al-Nasir Muhammad's helmet: twelve ribs, sliding nose guard, two plume holders, 19 cm tall, 1.92 kg with its mail.
+Topi kuning atau merah, tiraz emas, bot kuning di musim dingin, sabuk bulatan logam, perisai kayu atau besi.|Yellow or red cap, gold tiraz, yellow boots in winter, a belt of metal roundels, a shield of wood or iron.
+Ian Heath, prajurit Mamluk|Ian Heath, Mamluk warrior
+Tulang kering tidak berzirah. Kebanyakan pedang yang tersisa lurus, yang melengkung muncul sejak awal abad ke-14.|The shins had no armour. Most surviving swords are straight, and curved ones appear from the early 14th century.
+Ian Heath, Mamluk berzirah|Ian Heath, armoured Mamluks
+Saracen adalah sebutan orang Eropa abad pertengahan untuk orang Muslim.|Saracen was a medieval European name for Muslims.
+Bulu hias membuat pemakainya mudah dikenali di tengah debu dan keramaian.|The plumes made the wearer easy to spot in dust and crowds.
+Menahan tebasan mendatar ke wajah. Bisa dinaikkan, jadi pandangan tetap lapang saat memanah.|Stops horizontal cuts to the face. It can be raised, so the view stays clear while shooting.
+Kancing puncak|Top finial
+Menutup titik temu semua rusuk di puncak helm.|Covers the point where all the ribs meet at the top of the helmet.
+Pita berhias|Decorated band
+Pada helm aslinya berisi gelar sultan dalam tulisan Arab. Di model ini diganti sulur hias supaya tidak memalsukan tulisannya.|On the original helmet it holds the sultan's titles in Arabic. In this model it is replaced with scrollwork, so as not to fake the inscription.
+Batok kerucut|Conical bowl
+Bentuk runcing membuat pukulan dari atas tergelincir. Rusuknya menambah kaku tanpa menebalkan baja.|The pointed shape makes blows from above slide off. The ribs add stiffness without thicker steel.
+Memberi jarak antara baja dan kepala. Bentuknya di sini perkiraan.|Keeps a gap between steel and head. Its shape here is an estimate.
+Melindungi leher tanpa mengunci kepala. Pemanah berkuda perlu menoleh ke samping dan ke belakang.|Protects the neck without locking the head. A mounted archer needs to look sideways and behind.
+Menyerap keringat dan menjadi bantalan tambahan di bawah helm.|Soaks up sweat and acts as extra padding under the helmet.
+Tali penutup|Closing straps
+Zirahnya terbuka di depan, sehingga bisa dipakai tanpa bantuan orang lain.|The armour opens in front, so it can be put on without help.
+Menggantung badan zirah di pundak. Setelah sabuk dikencangkan, sebagian bebannya pindah ke pinggang.|They hang the cuirass from the shoulders. Once the belt is tightened, part of the load moves to the waist.
+Lempeng paha|Thigh plates
+Terbelah empat supaya bisa jatuh di kiri dan kanan pelana, dan menutup paha serta pinggul.|Split into four so it can fall on either side of the saddle and cover the thighs and hips.
+Lempeng berjajar|Rows of plates
+Tiap lempeng menindih tetangganya, jadi pukulan ditahan dua lapis. Kalau ada yang rusak, cukup lempeng itu yang diganti.|Each plate overlaps its neighbour, so two layers take a blow. If one breaks, only that plate has to be replaced.
+Lempeng bahu|Shoulder plates
+Menggantung dari bahu dan diikat di atas siku. Ketiaknya tetap terbuka, supaya lengan bebas saat memanah.|They hang from the shoulders and tie above the elbow. The armpits stay open so the arms are free to shoot.
+Sabuk bulatan logam|Belt of metal roundels
+Disebut hiyasa. Bahan dan hiasannya menunjukkan pangkat, sedangkan prajurit biasa memakai selempang kain.|Called a hiyasa. Its material and ornaments show rank, while ordinary soldiers wore a cloth sash.
+Dua tali membuat pedang tergantung miring di samping kuda, dan tidak terayun ke kaki.|Two straps make the sword hang at an angle beside the horse, and keep it from swinging into the legs.
+Bilah melengkung|Curved blade
+Lengkungnya membantu mata pedang mengiris saat ditebaskan dari kuda yang berlari.|The curve helps the edge slice when swung from a galloping horse.
+Palang pendek|Short crossguard
+Menahan pedang lawan supaya tidak meluncur ke tangan, tetapi cukup kecil agar tidak tersangkut.|Stops an enemy sword sliding into the hand, but is small enough not to catch.
+Kayu berbalut kulit untuk satu tangan, karena tangan lain memegang kendali atau perisai.|Leather-wrapped wood for one hand, because the other holds the reins or the shield.
+Kayu berlapis kulit. Logam di mulut dan ujungnya menahan bagian yang paling cepat aus.|Wood covered in leather. Metal at the mouth and tip protects the parts that wear fastest.
+Busur komposit|Composite bow
+Tanduk menahan tekanan, urat menahan tarikan. Hasilnya busur pendek yang tetap kuat, dan mudah dipakai dari atas kuda.|Horn resists compression and sinew resists tension. The result is a short bow that is still strong and easy to use from horseback.
+Wadah busur|Bow case
+Busurnya disimpan siap pakai, dengan tali terpasang. Bentuk wadah ini perkiraan.|The bow is stored ready to use, with its string on. The shape of this case is an estimate.
+Tabung panah|Quiver
+Di pinggang kanan supaya mudah dijangkau tangan yang menarik tali busur. Bentuk dan jumlah panahnya perkiraan.|On the right hip, within easy reach of the hand that draws the string. Its shape and the number of arrows are estimates.
+Pita tiraz|Tiraz band
+Pita bertenun emas di lengan atas. Kain seperti ini diberikan penguasa, jadi menandai kedudukan pemakainya.|A band woven with gold on the upper arm. Rulers gave out cloth like this, so it marked the wearer's standing.
+Lapisan tebal ini meredam benturan yang diteruskan lempeng, sekaligus memberi ganjalan supaya zirahnya tidak menekan badan.|This thick layer absorbs the blows passed on by the plates, and also cushions the armour so it does not press on the body.
+Menutup celah yang tidak dijangkau lempeng, terutama ketiak dan lengan bawah.|Covers the gaps the plates do not reach, especially the armpits and forearms.
+Kakinya dibiarkan ringan supaya leluasa mengendalikan kuda. Kekurangannya, tulang kering tidak terlindung logam.|The legs are left light to control the horse freely. The downside is that no metal protects the shins.
+Pakaian linen|Linen clothes
+Menyerap keringat dan mencegah rantai menggesek kulit.|Soak up sweat and keep the mail from rubbing the skin.
+Satu tali untuk lengan, satu untuk tangan. Tali panjang di atasnya untuk menggantung perisai saat memanah.|One strap for the arm and one for the hand. The long strap above hangs the shield while shooting.
+Bulat dan ringan supaya mudah dipindah dari sisi ke sisi kuda. Mukanya cembung agar panah dan pukulan tergelincir.|Round and light so it shifts easily from one side of the horse to the other. Its face is domed so arrows and blows glance off.
+Pakaian|Clothing
+Zirah|Armour
+Celana dalam|Braies
+Dipakai paling dalam. Tali pinggangnya menjadi tempat menggantung celana rantai.|Worn innermost. The mail chausses hang from its waist cord.
+Kain berisi, dijahit tegak|Padded cloth, vertical quilting
+Meredam benturan yang tetap terasa menembus baju rantai.|Absorbs blows that still come through the mail.
+Kain berisi|Padded cloth
+Bantalan antara kepala dan besi, sekaligus menahan helm supaya tidak goyah.|Padding between head and iron that also steadies the helm.
+Kain|Cloth
+Dipakai di luar rantai. Gunanya masih diperdebatkan: menahan panas dan hujan, atau menampilkan lambang.|Worn over the mail. Its purpose is still debated: keeping off heat and rain, or showing arms.
+Kulit|Leather
+Dikencangkan supaya sebagian berat baju rantai pindah dari bahu ke pinggul.|Tightened so part of the mail's weight moves from the shoulders to the hips.
+Cincin besi, tali kulit|Iron rings, leather ties
+Dua kaki terpisah yang menutup sampai telapak, diikat di bawah lutut supaya tidak melorot.|Two separate legs covering the feet, tied below the knee so they do not slip.
+Cincin besi|Iron rings
+Pelindung utama badan dan lengan. Dipakai lewat kepala, dengan belahan depan dan belakang untuk berkuda.|The main protection for the body and arms. Goes on over the head, with splits front and back for riding.
+Cincin besi, telapak kulit|Iron rings, leather palm
+Berbentuk kantong, dengan celah di telapak untuk mengeluarkan tangan. Aslinya menyatu dengan lengan baju rantai.|Bag-shaped, with a slit in the palm to let the hand out. Originals were joined to the hauberk sleeve.
+Menutup leher dan rahang, celah yang tidak terjangkau helm.|Covers the neck and jaw, the gap the helm does not reach.
+Besi|Iron
+Lapisan cadangan, supaya kepala tetap terlindung saat helm besar dilepas.|A backup layer, so the head stays protected when the great helm comes off.
+helm besar|great helm
+Pelat besi, salib kuningan|Iron plates, brass cross
+Menutup seluruh kepala. Pandangan dan napas dikorbankan demi perlindungan wajah.|Covers the whole head. It gives up sight and breath to protect the face.
+Menghubungkan helm ke sabuk supaya helm yang terlepas tidak hilang.|Links the helm to the belt so a dropped helm is not lost.
+Pedang|Sword
+Baja, gagang kayu berlapis kulit|Steel, leather-covered wooden grip
+Pedang satu tangan bermata dua, dipakai bersama perisai. Senjata sampingan setelah tombak.|A one-handed, two-edged sword used with a shield. A sidearm after the lance.
+Sarung dan sabuk pedang|Scabbard and sword belt
+Kayu berlapis kulit, kuningan|Leather-covered wood, brass
+Sabuknya melilit sarung di dua titik, jadi pedang tergantung miring dan tidak menghalangi kaki.|The belt wraps the scabbard at two points, so the sword hangs at an angle and stays clear of the legs.
+Kayu berlapis kulit|Leather-covered wood
+Melengkung mengikuti badan. Putar untuk melihat tali lengan dan tali leher di baliknya.|Curved around the body. Rotate it to see the arm and neck straps behind it.
+Baju dan celana yang dibuat khusus untuk di bawah zirah, dengan ujung celana terikat.|A jacket and trousers made to go under armour, with tied trouser ends.
+Kain berpernis|Lacquered cloth
+Topi lunak yang tetap dipakai di dalam helm, ditahan ikat kepala putih.|A soft cap that stays on inside the helmet, held by a white headband.
+Kulit berbulu|Furred leather
+Sepatu penunggang kuda berpangkat.|Boots for riders of rank.
+Besi berpernis, kain|Lacquered iron, cloth
+Pelat di sisi depan saja, karena betis menempel ke badan kuda.|Plates on the front only, because the calf rests against the horse.
+Kain, pelat besi|Cloth, iron plates
+Lengan kain berlapis pelat. Awalnya hanya untuk lengan kiri yang memegang busur.|A cloth sleeve covered with plates. At first only for the left arm, which holds the bow.
+Besi, kulit, tali sutra|Iron, leather, silk cord
+Menutup sisi kanan yang terbuka pada badan zirah. Dipakai lebih dulu.|Closes the open right side of the cuirass. It goes on first.
+Sisik besi dan kulit, tali sutra|Iron and leather scales, silk cord
+Berbentuk huruf C yang terbuka di kanan. Putar ke sisi itu untuk melihat celahnya.|C-shaped and open on the right. Rotate it to that side to see the gap.
+Dua perisai yang tergantung di bahu, karena tangan pemanah tidak bisa memegang perisai.|Two shields hanging from the shoulders, because an archer's hands cannot hold a shield.
+Pelat dada|Chest plates
+sendan-no-ita dan kyūbi-no-ita|sendan-no-ita and kyūbi-no-ita
+Sisik beranyam, pelat berlapis kulit|Laced scales, leather-covered plate
+Sepasang yang sengaja tidak sama. Yang kanan bisa menekuk saat menarik busur, yang kiri kaku.|A pair that is unequal on purpose. The right one bends when the bow is drawn, the left one is rigid.
+Pelat besi berpaku, sisik beranyam|Riveted iron plates, laced scales
+Batok berpaku menonjol dengan pelindung leher lebar. Wajahnya terbuka untuk membidik.|A bowl with raised rivets and a wide neck guard. The face is open for aiming.
+Baja, sarung berpernis|Steel, lacquered scabbard
+Pedang melengkung yang digantung dengan sisi tajam ke bawah. Bilah masa ini umumnya 70 sampai 80 cm.|A curved sword hung with its edge facing down. Blades of this time were generally 70 to 80 cm.
+Kayu, bambu, tali|Wood, bamboo, cord
+Panah berdiri dengan bulu di atas, tergantung di pinggang kanan belakang.|The arrows stand feathers up, and the case hangs at the right rear of the waist.
+Busur|Bow
+Kayu dan bambu, lilitan rotan|Wood and bamboo, rattan wrapping
+Senjata utama samurai masa ini. Dipegang di bawah titik tengah.|The main weapon of samurai at this time. Held below its midpoint.
+Bambu, bulu burung, baja|Bamboo, feathers, steel
+Batang bambu dengan tiga helai bulu supaya terbang lurus.|A bamboo shaft with three feathers so it flies straight.
+Pakaian dalam longgar. Celananya lebar di paha supaya leluasa di pelana.|Loose underclothes. The trousers are wide at the thigh for freedom in the saddle.
+Kulit tebal|Thick leather
+Pelindung utama kaki bawah, karena tulang keringnya tidak berzirah. Kuning untuk musim dingin, putih untuk musim panas.|The main protection for the lower legs, because the shins have no armour. Yellow for winter, white for summer.
+Kain berisi, pita tenun emas|Padded cloth, gold woven bands
+Lapisan empuk di antara rantai dan lempeng. Pita tiraz di lengan menandai kedudukan pemakainya.|A soft layer between the mail and the plates. The tiraz bands on the sleeves mark the wearer's standing.
+Sabuk pangkat|Belt of rank
+Kulit, logam berlapis emas|Leather, gilded metal
+Bahan dan hiasannya menunjukkan pangkat. Prajurit biasa memakai selempang kain.|Its material and ornaments show rank. Ordinary soldiers wore a cloth sash.
+Kain, pita emas|Cloth, gold band
+Topi bulat kuning atau merah, dipakai sehari-hari dan juga di bawah helm.|A round yellow or red cap, worn every day and also under the helmet.
+Menutup ketiak dan lengan bawah, celah yang tidak dijangkau lempeng.|Covers the armpits and forearms, gaps the plates do not reach.
+Zirah lempeng|Plate-row armour
+Besi, tanduk, atau kulit keras, tali sutra|Iron, horn or hard leather, silk cord
+Lempeng kecil berjajar yang saling menindih. Terbuka di depan dan dikunci tali kulit.|Rows of small overlapping plates. Opens in front and fastens with leather straps.
+Lempeng, tali sutra dan kulit|Plates, silk and leather cord
+Menggantung dari tali bahu dan diikat di atas siku. Ketiaknya dibiarkan terbuka.|Hangs from the shoulder straps and ties above the elbow. The armpit is left open.
+Baja berlapis emas, cincin besi|Gilded steel, iron rings
+Mengikuti helm Sultan al-Nasir Muhammad di Brussel. Pelindung hidungnya bisa digeser.|Based on Sultan al-Nasir Muhammad's helmet in Brussels. Its nose guard slides.
+Baja, gagang berbalut kulit|Steel, leather-wrapped grip
+Bilahnya agak melengkung. Pada masa ini pedang lurus masih lebih umum.|The blade is slightly curved. Straight swords were still more common at this time.
+Tergantung miring di pinggang kiri dengan dua tali.|Hangs at an angle on the left hip from two straps.
+Tanduk, kayu, urat|Horn, wood, sinew
+Tanduk di sisi dalam menahan tekanan, urat di sisi luar menahan tarikan. Pendek, tetapi kuat.|Horn on the inside resists compression, sinew on the outside resists tension. Short, but strong.
+Kulit, logam|Leather, metal
+Menyimpan busur yang talinya sudah terpasang. Bentuknya di sini perkiraan.|Holds the bow with its string already on. Its shape here is an estimate.
+Kulit, bambu, bulu burung|Leather, bamboo, feathers
+Tergantung di pinggang kanan belakang. Bentuk dan jumlah panahnya perkiraan.|Hangs at the right rear of the waist. Its shape and the number of arrows are estimates.
+Kayu atau besi, tali kulit|Wood or iron, leather straps
+Cembung supaya pukulan tergelincir. Putar untuk melihat tali lengan di baliknya.|Domed so blows glance off. Rotate it to see the arm straps behind it.
+Jubah ksatria Templar|Templar knight's surcoat
+Putih menandai ksatria, salib merah menandai ordonya.|White marks the knight, the red cross marks his order.
+Pakaian sersan Templar|Templar sergeant's surcoat
+Hitam atau cokelat, karena sersan tidak berhak memakai putih.|Black or brown, because sergeants had no right to wear white.
+Helm tertutup Templar|Templar closed helm
+Pelat besi|Iron plates
+Sama dengan helm besar lain, tetapi di sini salib penguatnya dibuat dari besi polos.|Same as other great helms, but here the reinforcing cross is plain iron.
+Tepi lebarnya menepis pukulan dari atas, dan wajah tetap terbuka.|The wide brim turns aside blows from above, and the face stays open.
+Perisai Templar|Templar shield
+Bentuknya sama dengan perisai ksatria lain. Salib merahnya menandai ordo.|The same shape as other knights' shields. The red cross marks the order.
+Dua kaki terpisah yang menutup sampai telapak, diikat di bawah lutut.|Two separate legs covering the feet, tied below the knee.
+Pelindung lutut|Knee guards
+Besi, sabuk kulit|Iron, leather belts
+Mangkuk besi di atas rantai. Salah satu pelat pertama yang dipakai di badan ksatria.|An iron cup over the mail. One of the first plates worn on a knight's body.
+Jaket berisi|Padded jacket
+Pelindung utama badan dan lengan, dengan belahan depan dan belakang untuk berkuda.|The main protection for the body and arms, split front and back for riding.
+Cincin besi, kulit|Iron rings, leather
+Kantong rantai dengan telapak kulit bercelah.|A mail bag with a slit leather palm.
+Bantalan antara kepala dan besi.|Padding between head and iron.
+Menutup kepala, leher, dan bahu atas.|Covers the head, neck and upper shoulders.
+Baju luar Hospitaller|Hospitaller surcoat
+Wol atau linen|Wool or linen
+Merah dengan salib putih lurus, khusus untuk perang sejak 1259.|Red with a straight white cross, reserved for war from 1259.
+Pedang satu tangan|One-handed sword
+Baja, kayu, kulit|Steel, wood, leather
+Senjata sampingan saat tombak sudah patah atau tertinggal.|A sidearm for when the lance is broken or lost.
+Helm berpuncak kerucut|Helm with a conical top
+Pelat besi, kulit, kain|Iron plates, leather, cloth
+Puncaknya meruncing supaya pukulan dari atas tergelincir.|The top tapers so blows from above slide off.
+Perisai merah bersalib putih|Red shield with a white cross
+Kayu, kulit, cat|Wood, leather, paint
+Warna dan salibnya adalah lambang ordo.|The colour and cross are the order's emblem.
+Cawat|Loincloth
+Kain sempit yang dililit di pinggang dan lewat di antara kaki. Dipakai di bawah kain, atau sebagai pakaian luar.|A narrow cloth wound at the waist and passed between the legs. Worn under a wrap, or as outer clothing.
+Kain tenun|Woven cloth
+Dililit sampai atas lutut dengan wiru di depan. Dibuat polos seperti pada relief. Warnanya perkiraan.|Wrapped down to above the knee with pleats in front. Kept plain, as on the reliefs. The colour is an estimate.
+Sabuk kain|Cloth sash
+Dililit di pinggang dan disimpul besar di depan, seperti pada relief Candi Penataran.|Wound at the waist and tied in a large knot in front, as on the Penataran temple reliefs.
+Zirah dada|Chest armour
+Kulit kerbau dan keping kerang (dugaan)|Buffalo hide and shell pieces (presumed)
+Rompi pendek berlempeng dari relief Candi Penataran. Bentuknya terlihat, bahan dan namanya masih ditafsirkan.|A short plated vest from the Penataran temple reliefs. Its shape is visible, but its material and name are still interpreted.
+Gelang tangan|Bracelets
+Kuningan (dugaan)|Brass (presumed)
+Gelang bertepi lebar di pergelangan, terlihat jelas pada prajurit di relief Penataran.|Wide-edged bracelets at the wrists, clearly visible on warriors in the Penataran reliefs.
+Gelung dan ikat kepala|Hair bun and headband
+Rambut dan kain|Hair and cloth
+Rambut digelung di belakang, kain dililit di dahi. Mengikuti prajurit pada relief Penataran, lilitannya tafsiran.|Hair tied in a bun at the back, cloth wound at the brow. Based on warriors in the Penataran reliefs, though the winding is interpreted.
+Hiasan kepala daun|Leaf headdress
+Daun lontar (dugaan)|Lontar palm leaf (presumed)
+Bilah-bilah yang melengkung keluar, dipakai banyak prajurit pada relief Penataran. Bukan helm dan bukan mahkota raja.|Blades curving outward, worn by many warriors in the Penataran reliefs. Not a helmet and not a king's crown.
+Besi, gagang tanduk|Iron, horn hilt
+Belati tikam berpangkal lebar. Keris tertua yang bertarikh, Keris Knaud, berangka tahun 1264 Saka atau 1342 Masehi.|A stabbing dagger with a wide base. The oldest dated keris, the Knaud Keris, bears the Saka year 1264, or 1342 CE.
+Rotan (dugaan)|Rattan (presumed)
+Perisai kecil berdiameter sekitar 48 cm. Bentuk bundar dan tepi menonjolnya ada pada relief Penataran.|A small shield about 48 cm across. The round shape and raised rim appear in the Penataran reliefs.
+Tombak pendek|Short spear
+Kayu dan besi|Wood and iron
+Senjata bertangkai untuk menjaga jarak, sekitar 1,8 meter. Bentuk matanya dari relief, ukurannya perkiraan.|A pole weapon for keeping distance, about 1.8 metres. The shape of the head comes from the reliefs, the size is an estimate.
+Warangka|Keris sheath
+Kayu|Wood
+Sarung kayu keris. Bagian atasnya melebar supaya tertahan di sabuk. Bentuknya perkiraan.|A wooden keris sheath. Its top flares so the sash holds it. The shape is an estimate.
+Anting bundar|Round earrings
+Sepasang anting bundar di cuping telinga. Prajurit pada relief memakainya.|A pair of round earrings in the lobes. Warriors on the reliefs wear them.
+Baju dan celana dalam|Shirt and under-trousers
+Rami atau sutra|Hemp or silk
+Baju lengan panjang dan celana longgar yang diserut di bawah lutut. Bentuk dan warnanya perkiraan.|A long-sleeved shirt and loose trousers gathered below the knee. Shape and colour are estimates.
+Pembebat betis dan sandal|Leg wraps and sandals
+Kain, jerami|Cloth, straw
+Kain betis, kaus kaki belah, dan sandal jerami yang diikat sampai pergelangan.|Shin cloths, split-toe socks and straw sandals tied up to the ankle.
+Pelindung betis|Shin guards
+Besi berlak, kain|Lacquered iron, cloth
+Dua pelat hitam per kaki, disambung tali biru tua. Tinggi pelindung betis asli kira-kira 35 cm.|Two black plates per leg, joined by dark blue cord. The originals are roughly 35 cm tall.
+Pelindung paha|Thigh guards
+Celemek dengan enam tingkat papan kecil, sebelas lajur di tiap sisi.|An apron with six rows of small boards, eleven columns on each side.
+Lengan berantai|Mail sleeves
+Besi, kain|Iron, cloth
+Rantai, enam bilah besi di lengan bawah, dan dua pelat punggung tangan. Panjang aslinya 63 cm.|Mail, six iron splints on the forearm and two plates on the back of the hand. The original is 63 cm long.
+Badan lima pelat|Five-plate cuirass
+Besi berlak, tali sutra|Lacquered iron, silk cord
+Lima pelat besi berengsel dengan rok sembilan panel. Bentuk ini lalu menjadi ciri zirah Sendai.|Five hinged iron plates with a nine-panel skirt. This form became the hallmark of Sendai armour.
+Tali pinggang|Waist cord
+Tali pilin|Twisted cord
+Tali biru yang dililit di pinggang dan disimpul di depan, mengikuti foto museum.|A blue cord wound at the waist and tied in front, following the museum photo.
+Baja, kayu berlak|Steel, lacquered wood
+Pedang pendek di dalam sarungnya. Contoh umum, bukan milik Masamune.|A short sword in its scabbard. A typical example, not one that belonged to Masamune.
+Ikat kepala|Headband
+Bantalan di antara dahi dan helm. Perkiraan, tidak ada di koleksi.|Padding between forehead and helmet. An estimate, not part of the collection.
+Topeng besi|Iron mask
+Besi berlak, serat palem|Lacquered iron, palm fibre
+Topeng berhidung lepas dan berkumis, dengan pelindung leher tiga tingkat.|A mask with a detachable nose and a moustache, and a three-row throat guard.
+Helm bulan sabit|Crescent helmet
+Besi berlak, kulit berlapis emas|Lacquered iron, gilded leather
+Mangkuk 62 pelat, pelindung leher empat tingkat, dan bulan sabit yang panjang sebelah.|A 62-plate bowl, a four-row neck guard, and a crescent longer on one side.
+Baja, kayu, kulit pari|Steel, wood, ray skin
+Pedang panjang satu mata. Panjang bilahnya di sini kira-kira 62 cm, ukuran umum zaman itu menurut perkiraan kami.|A long single-edged sword. Its blade here is about 62 cm, our estimate of a common size at the time.
+Doblet zirah|Arming doublet
+Kain fustian, rantai besi|Fustian cloth, iron mail
+Jaket pas badan tempat pelat lengan diikat. Ada tambalan rantai di ketiak dan siku.|A close-fitting jacket to which the arm plates are tied. It has mail patches at the armpits and elbows.
+Wol, tali linen|Wool, linen cord
+Celana ketat, satu untuk tiap kaki, diikat ke doblet dengan tali pendek.|Tight leggings, one per leg, tied to the doublet with short laces.
+Sepatu kulit|Leather shoes
+Alas kaki setinggi mata kaki, dipakai di bawah sabaton.|Ankle-high shoes worn under the sabatons.
+Sabaton|Sabatons
+Rantai dan pelat baja|Mail and steel plates
+Rantai di punggung kaki, pelat bersusun di atas jari.|Mail over the instep, layered plates over the toes.
+Pelat betis|Greaves
+Baja, kulit, kuningan|Steel, leather, brass
+Dua belahan yang membungkus betis sampai mata kaki.|Two halves that wrap the calf down to the ankle.
+Pelat paha dan lutut|Thigh and knee plates
+Pelat depan paha yang menyatu dengan kop lutut bersayap.|A front thigh plate joined to a winged knee cap.
+Rok rantai|Mail skirt
+Menutup pinggul dan selangkangan di bawah rok pelat.|Covers the hips and groin beneath the plate skirt.
+Kerah rantai|Mail collar
+Menutup leher dan pangkal bahu di bawah helm dan pelat dada.|Covers the neck and base of the shoulders under the helmet and breastplate.
+Zirah badan|Body armour

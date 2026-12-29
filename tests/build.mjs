@@ -9,6 +9,8 @@ const tanpaPython={PATH:'',Path:''};
 if(fs.existsSync(SISIH)){console.error('Ada data tersisih di '+SISIH+' dari uji yang terputus. Kembalikan dulu.');process.exit(2)}
 const awal=sidik('situs'),ada=DATA.filter(f=>fs.existsSync(P(f)));fs.mkdirSync(SISIH,{recursive:true});for(const f of ada)fs.renameSync(P(f),nama(f));
 const tiada=SUMBER.filter(f=>!fs.existsSync(P(f)));cek('semua sumber di fingerprint.mjs ada',!tiada.length,tiada);
+// terjemahan dicari lewat teks Indonesianya. Nomor urut bergeser setiap kali data zirah berubah
+const nomor=fs.readdirSync(P('translations')).filter(f=>f.endsWith('.txt')&&f!=='sama.txt').flatMap(f=>fs.readFileSync(P('translations/'+f),'utf8').trimEnd().split('\n').filter(b=>!/^[^|]*[^|\d][^|]*\|/.test(b)).map(b=>f+': '+b));cek('terjemahan memakai teks, bukan nomor',!nomor.length,[nomor.length,...nomor.slice(0,3)]);
 try{
   let r=bangun([],tanpaPython);cek('tanpa data dan tanpa Python: gagal dengan pesan jelas',r.kode!==0&&r.teks.includes('Python 3 tidak ditemukan'),r);cek('situs/ tidak tersentuh saat gagal',sidik('situs')===awal);
   r=bangun();cek('tanpa data: data disiapkan sendiri lalu dibangun',r.kode===0&&DATA.every(f=>fs.existsSync(P(f))),r.teks.slice(-1500));cek('situs/ berisi kode dan data',['index.html','.nojekyll','data/en.json','paket/kirasir/model.json'].every(f=>fs.existsSync(P('situs/'+f))));
@@ -33,6 +35,8 @@ f=open(T/'lama'/'1')
 try:tukar(T/'baru',T/'lama',0)
 except OSError:pass
 f.close();print(sorted((p.name,p.read_text()) for p in (T/'lama').iterdir()))`;
+    const K=path.join(T,'translations'),isiK=()=>fs.readdirSync(K).sort().map(f=>f+fs.readFileSync(path.join(K,f),'utf8')).join();fs.mkdirSync(K);for(const f of fs.readdirSync(P('translations')))if(fs.statSync(P('translations/'+f)).isFile())fs.copyFileSync(P('translations/'+f),path.join(K,f));
+    const k1=isiK(),k=spawnSync(py,['translations/kumpul.py'],{cwd:T,encoding:'utf8',env:{...process.env,PYTHONDONTWRITEBYTECODE:'1',PYTHONIOENCODING:'utf-8'}});cek('kumpul.py tidak mengubah berkas terjemahan',k.status===0&&isiK()===k1,k.stderr);
     const o=spawnSync(py,['-c',kode,T],{cwd:AKAR,encoding:'utf8',env:{...process.env,PYTHONDONTWRITEBYTECODE:'1'}});const isi=(o.stdout.match(/lama|baru/g)??[]).join();cek('penukaran data tidak pernah menyisakan folder terpotong',['lama,lama,lama','baru,baru'].includes(isi),o);
   }finally{fs.rmSync(T,{recursive:true,force:true})}
 

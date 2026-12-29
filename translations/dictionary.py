@@ -12,9 +12,8 @@ SUB_KIRASIR=('Eropa, kavaleri berat','Europe, heavy cavalry')
 
 def susun_kamus():
     """-> (kamus lengkap, kamus awal yang ikut di kode, teks yang belum diterjemahkan)"""
-    teks=[s for s,_ in kumpul.L];nomor=json.load(buka('translations/id.json'));awal=dict(pasangan('translations/initial.txt'));semua={}
-    for k in range(1,8):
-        for n,t in pasangan(f'translations/en_{k}.txt'):semua[nomor[int(n)]]=t
+    teks=[s for s,_ in kumpul.L];awal=dict(pasangan('translations/initial.txt'));semua={}
+    for k in range(1,8):semua.update(pasangan(f'translations/en_{k}.txt'))
     semua.update(pasangan('translations/tambah.txt'));semua.update(awal)
     kamus={s:semua[s] for s in teks if s in semua and s!=semua[s]}
     kirasir=json.load(buka('translations/en_kirasir.json'));z=json.load(buka('assets/site/paket/kirasir/zirah.json'))

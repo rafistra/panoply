@@ -1,389 +1,389 @@
-0|Templar knight
-1|Europe, around 1300
-2|Dressed from the feet up, because the lower body is hard to reach once the torso is covered.
-3|Mail chausses
-4|Two separate legs that cover the feet, then tie below the knee.
-5|A rider's legs are level with a foot soldier's weapon, so they are fully covered.
-6|Put on the mail chausses
-7|Gambeson
-8|A padded cloth jacket with vertical quilting.
-9|Mail stops a blade, but you still feel the blow. This thick cloth absorbs it.
-10|Put on the gambeson
-11|Mail hauberk
-12|Goes on over the head. It is split front and back for riding.
-13|Interlocking rings stop cuts yet stay flexible and follow the body.
-14|Put on the mail hauberk
-15|Mail mittens
-16|Bag-shaped, with a slit leather palm.
-17|Leather grips a hilt better. The slit lets the hand out without taking the hauberk off.
-18|Put on the mail mittens
-19|Arming cap
-20|A padded cap tied under the chin.
-21|Without this cloth, metal hits the head directly and the helm wobbles.
-22|Put on the arming cap
-23|Steel skullcap
-24|A thin layer of iron over the arming cap.
-25|The head stays protected when the great helm comes off for air and a better view.
-26|Put on the steel skullcap
-27|Mail coif
-28|Covers the head, jaw and neck.
-29|The helm does not reach the neck, but the head still has to turn. That is why this part is mail.
-30|Put on the mail coif
-31|Surcoat and belt
-32|Sleeveless cloth over the mail. White marks a Templar knight.
-33|A tight belt moves part of the mail's weight from the shoulders to the hips.
-34|Put on the surcoat
-35|Sword at the waist
-36|The scabbard hangs at an angle on the left hip.
-37|On the left so the right hand can draw it. The angle keeps it clear of the legs.
-38|Strap on the sword
-39|Closed helm
-40|Goes on almost last and covers the whole face.
-41|It gives up sight and breath to protect the face from lances.
-42|Put on the closed helm
-43|Safety chain
-44|Links the helm to the belt.
-45|Helms were often taken off mid-battle. This chain keeps it from getting lost.
-46|Attach the safety chain
-47|Sword drawn
-48|The right hand crosses to the left and pulls the sword forward.
-49|The sword is a sidearm. On horseback the lance usually came first.
-50|Draw the sword
-51|Shield
-52|Wood covered in leather. The arm goes through short straps behind it.
-53|It is curved so blows glance off and the side of the body is covered too.
-54|Take the shield
-55|Templar knights came from the nobility and had the right to wear a white mantle. Sergeants wore black or brown. Both bore a red cross. The iron hat was part of the order's equipment.
-57|Sergeants did not have to be noble and wore black or brown as a mark of rank.
-59|The order's rule mentions the chapeau de fer, a wide-brimmed iron hat.
-61|White surcoat
-62|White marks the Templar knight and the red cross marks his order. The sleeveless cut here follows the common depiction.
-63|Shield face
-64|Curved so blows tend to glance off and the side of the body is covered too. The red cross marks the Templar Order.
-65|Why is it this narrow?
-66|What is this plate for?
-67|Decoration or useful?
-68|Why chain the helm?
-69|Why was this shape abandoned?
-70|A flat surface does not deflect blows from above. Later helms were made rounded.
-71|Templar sergeant
-72|The base layers are the same as the knight's. The outer clothing and the helmet differ.
-73|Black surcoat and belt
-74|Black cloth with a red cross. Sergeants did not wear the white mantle.
-75|Put on the black surcoat
-76|Iron hat
-77|A wide-brimmed steel hat. The face stays open.
-78|The wide brim turns aside blows from above, and nothing blocks the view.
-79|Put on the iron hat
-80|Black surcoat
-81|Sergeants were not noble, so they did not wear white. Theirs was black or brown, with the same red cross.
-82|The wide brim turns aside blows from above. Hats like this were part of the order's equipment, but giving it only to the sergeant is the modeller's choice.
-83|Mounted knight
-84|Europe, around 1310
-85|Sleeveless cloth over the mail. Left plain here.
-86|Wood covered in leather. The arms on its face are invented.
-87|Ō-yoroi samurai
-88|Japan, around 1300
-89|The great armour of high-ranking samurai, who fought as mounted archers.
-90|Hitatare
-91|A cloth jacket and trousers made to go under armour.
-92|The trouser ends are tied below the knee so they stay out of the way when riding.
-93|Put on the hitatare
-94|Eboshi
-95|A soft cloth cap that stays on inside the helmet.
-96|It is folded low so it fits inside the helmet bowl.
-97|Put on the eboshi
-98|Leg guards
-99|Lacquered iron plates on the shins, plus fur boots.
-100|On horseback the shins are the easiest target. The armour skirt will cover the thighs later.
-101|Put on the leg guards
-102|Arm guards
-103|A cloth sleeve covered with plates, called a kote.
-104|At first it was only for the left arm, which holds the bow. Pairs became common around the 13th century.
-105|Put on the arm guards
-106|Right side plate
-107|A separate plate worn before the cuirass.
-108|The cuirass is open on the right side, and this plate closes it.
-109|Put on the right side plate
-110|Cuirass
-111|Hundreds of leather and iron scales laced into rows.
-112|Its boxy shape lets the weight rest on the saddle.
-113|Put on the cuirass
-114|Shoulder guards
-115|Two seven-row shields hanging from the shoulders.
-116|Archery needs two hands, so the shields moved to the shoulders.
-117|Put on the shoulder guards
-118|Tachi
-119|A curved sword hung with its edge facing down.
-120|Hung rather than tucked in like a katana, so it is comfortable on horseback.
-121|Strap on the tachi
-122|Arrow case
-123|Worn at the right rear of the waist.
-124|The right hand can pull arrows from below.
-125|Strap on the arrow case
-126|Kabuto
-127|A helmet with raised rivets and a five-row neck guard.
-128|The face is open to give a clear aim.
-129|Put on the kabuto
-130|Bow and arrow
-131|A bow of about 2.2 metres, held below its midpoint.
-132|This was the main weapon, not the sword.
-133|Take the bow and arrow
-134|What are the horns for?
-135|Why do the ends fold outward?
-136|Why does it flare like a roof?
-137|Five flaring rows cover the neck and nape, yet the head can still turn while shooting.
-138|Why do the rivets stick out?
-139|Why is there a hole at the top?
-140|The topknot once came out through this hole to steady the helmet. Later it was kept for air.
-141|Mounted Mamluk
-142|Egypt and Syria, around 1300
-143|Europeans called their Muslim opponents Saracens, but that was a general label, not the name of one army.
-144|Linen shirt and trousers
-145|Loose underclothes.
-146|Wide trousers are comfortable for riding and protect the skin from saddle rub.
-147|Put on the linen
-148|Leather boots
-149|Thick knee-high boots, called khuff.
-150|The shins had no armour, so these boots were the protection.
-151|Put on the leather boots
-152|Goes on over the head, then is straightened.
-153|This flexible layer covers the gaps between the plates.
-154|Padded coat
-155|A thick coat that overlaps in front, with gold bands on the sleeves.
-156|The padding absorbs blows between the mail and the plates.
-157|Put on the padded coat
-158|Jawshan
-159|Rows of small plates laced with silk cord.
-160|The plates spread the blow, while the lacing lets the armour follow the body.
-161|Put on the jawshan
-162|Belt and sword
-163|A belt with metal ornaments marks high rank.
-164|The sword hangs on the left so the right hand can draw it.
-165|Put on the belt and sword
-166|A short bow of horn, wood and sinew.
-167|Horn and sinew survive deep bending, so the bow can be short and easy to use on horseback.
-168|Usually yellow or red.
-169|Acts as extra padding under the helmet.
-170|Ribbed helmet
-171|Based on Sultan al-Nasir Muhammad's helmet in a Brussels museum.
-172|The pointed shape makes blows from above slide off, and the face stays open for aiming.
-173|Put on the ribbed helmet
-174|The right hand crosses to the left hip and pulls the hilt.
-175|Arrows came first to weaken the enemy, then the sword for close quarters.
-176|Round shield
-177|60 cm across here, and its design is invented.
-178|Easy to shift from one side of the horse to the other, and it can hang free while shooting.
-179|Take the round shield
-180|Why is it pointed?
-181|Why does it slide?
-182|Why mail and not plate?
-183|Ornament or writing?
-184|On the original helmet this holds the sultan's titles in Arabic. Here it is replaced with scrollwork, so as not to fake the inscription.
-185|Whole
-186|Flexible layers that wrap almost the whole body, from the feet to the face.
-187|Scaled panels hanging on the body, open at the face and between the legs.
-188|Rows of plates on the body, shoulders and thighs. The shins and part of the face stay open.
-189|The base armour is the same as the knight's, without the white surcoat and closed helm.
-190|Two mounted warriors of the same age
-191|The knight charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
-192|Two opponents in the Holy Land
-193|Knights relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
-194|Two mounted archers
-195|Both shoot from horseback. The samurai moved his shields to the shoulders, while the Mamluk still carried one for close combat.
-196|One order, two ranks
-197|Knights came from the nobility and wore white. Sergeants were not noble and wore black or brown.
-198|The sergeant charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
-199|Sergeants relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
-200|Same armour, different emblem
-201|The Templar knight wears his order's red cross. The mounted knight's arms here are invented, in the manner of family arms.
-202|Lances came from the front and swords from every side, so almost the whole body was covered.
-203|His job on the battlefield was the same, but his clothing marked a lower rank.
-204|Made for shooting from horseback, so both hands and the view stay free.
-205|Trained to shoot and to fight up close, so his armour is strong on the body but light on the legs.
-206|Helmet
-207|The whole face is covered. In this model the eye slit is only 13 mm high.
-208|Open face. The neck guard has five rows, with the front ends folded outward.
-209|Open face with a nose guard. A mail curtain covers the cheeks and neck.
-210|A wide-brimmed iron hat. The face is open and a mail coif covers the neck.
-211|Closed face or open?
-212|A lance comes straight at the face. An archer has to see his target and draw the string back beside his head.
-213|A closed helm protects against a lance coming straight in, but narrows the view. A mounted archer needs to see in every direction.
-214|Scales or mail at the neck?
-215|Both leave the eyes open for aiming. Rows of scales flare like a roof, while mail falls along the neck and is more compact.
-216|A closed helm is safest against a lance coming straight in. An iron hat gives a freer view and easier breathing.
-217|Both have an open face
-218|The brim of the iron hat turns aside blows from above. The samurai neck guard flares like a roof.
-219|The iron hat relies on its wide brim. The Mamluk helmet uses a nose guard and a mail curtain.
-220|A lance straight to the face was the main danger when two lines of cavalry met.
-221|Free sight and breath were worth more than a fully covered face.
-222|An archer has to see his target and draw the string back beside his head.
-223|A mounted archer needs to look in every direction, so flexible mail is enough for the neck.
-224|Body
-225|Interlocking iron rings over a padded jacket. The hauberk alone weighs about 13.5 kg.
-226|Leather and iron scales laced together. The example in the Met weighs 17.3 kg with its helmet.
-227|Small plates laced with silk cord, worn over a padded coat and a mail shirt.
-228|Same as the knight: iron rings over a padded jacket.
-229|Iron rings or laced scales?
-230|Mail follows the body and hangs from the shoulders and belt. The boxy armour rests on the saddle, and its empty space keeps a distance if an arrow gets through.
-231|Mail alone or with plates on top?
-232|Mail stops cuts, but the blow still comes through. Plates on top spread it, at the price of more weight and more layers.
-233|Both are small pieces laced together
-234|The method is similar but the shape differs. Samurai armour is a box resting on the saddle, while the jawshan follows the body and is held by a belt.
-235|Here both are the same
-236|Both wear a mail hauberk and padded jacket. Only the outer cloth differs.
-237|Iron rings stop cuts and follow movement, and the jacket below absorbs the blow.
-238|The boxy shape rests on the saddle, and the empty space inside keeps a distance if an arrow gets through.
-239|One wooden shield covered in leather on the left arm. It can be aimed, but it takes up a hand.
-240|Two seven-row panels hang from the shoulders. Both hands stay free.
-241|A 60 cm round shield in the left hand. Plates also cover the shoulders down to above the elbow.
-242|No shield in this example.
-243|Shield in the hand or on the shoulder?
-244|Pointed shield or round?
-245|The knight's shield covers the left side of the body in a straight charge. A round shield moves more easily in any direction and can hang free while shooting.
-246|The samurai needs two hands to shoot, so his shields are fixed to the shoulders. The Mamluk hangs his shield while shooting, then holds it when using the sword.
-247|A shield does not mark rank
-248|Sergeants could carry shields too. This example has none, so that the black surcoat is visible.
-249|This sergeant carries no shield
-250|The samurai moved his shields to the shoulders, because archery needs two hands.
-251|The Mamluk carries a round shield that shifts easily and can hang free while shooting.
-252|Covers the left side of the body in a straight charge with the lance in the right hand.
-253|Sergeants could carry shields too. It is left out here so that the black surcoat is visible.
-254|Round and light, easy to shift from one side of the horse to the other, and it can hang free while shooting.
-255|Legs
-256|Mail covers everything from the thighs to the soles.
-257|Plates only on the shins. A four-panel skirt covers the thighs.
-258|Plates cover the thighs. Below the knee there are only thick leather boots.
-259|Legs wrapped or partly covered?
-260|A skirt split into four can fall on either side of the saddle. On horseback it also protects the thighs.
-261|Mail to the soles or leather boots?
-262|Knights were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
-263|A split skirt in two lands
-264|Both split the skirt into four so it falls around the saddle. The samurai adds shin plates, while the Mamluk makes do with thick boots.
-265|A rider's legs are within easy reach of foot soldiers, so both cover them fully.
-266|Sergeants were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
-267|A rider's legs are within easy reach of foot soldiers, so they are fully covered.
-268|A skirt split into four falls on either side of the saddle, so it also protects the thighs.
-269|Light legs make it easier to control the horse and to dismount.
-270|Weapons
-271|A straight two-edged sword with a 73.5 cm blade. The lance is not in this model yet.
-272|A bow of about 2.2 metres. A curved tachi hangs ready for close quarters.
-273|A short bow of horn, wood and sinew, then a slightly curved sword.
-274|The same one-handed sword as the knight. Here it is still in its scabbard.
-275|Both carry a sword, but not as the main weapon
-276|What shaped these two armours was the first weapon used: the lance for the knight, the bow for the samurai.
-277|Lance first or bow first?
-278|The knight seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
-279|Long bow or short bow?
-280|The material decides. Wood and bamboo cannot bend deeply, so the bow is long. Horn and sinew survive bending, so the bow can be short.
-281|The swords are the same
-282|The sword is a sidearm for both. On horseback the lance came first.
-283|What shaped these two armours was the first weapon used: the lance for the sergeant, the bow for the samurai.
-284|The sergeant seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
-285|The lance came first for the clash, then the sword for close quarters.
-286|Wood and bamboo do not survive deep bending, so the bow has to be long.
-287|Horn and sinew survive deep bending, so the bow can be short and nimble on horseback.
-288|A mail shirt weighs about 13.5 kg, mostly borne by the shoulders, and a belt can ease the load.
-289|World History Encyclopedia, English knight's armour
-290|The ō-yoroi was designed for archery. It fits loosely, leaving empty space if an arrow gets through.
-291|TheCollector, evolution of samurai armour
-292|Date Masamune's black five-plate armour is an Important Cultural Property kept in the Sendai City Museum. The crescent on its helmet is asymmetrical.
-294|He lost the sight in his right eye to smallpox as a child.
-296|The original armour is shown in rotation at the Sendai City Museum.
-298|Knight, around 1310
-299|Mannequin
-300|This knight is dressed from the feet up, because the lower body is hard to reach once the torso is covered. Tap the armour to learn the reason behind each part.
-301|Called chausses. Two separate legs covering the feet, hung from the braies and tied below the knee so they do not slip. Some sources put them on after the gambeson.
-302|A padded cloth jacket. Mail stops a blade, but you still feel the blow. This thick cloth is what absorbs it.
-303|Called a hauberk, it goes on over the head. Splits front and back make riding possible.
-304|Around 1300 it was still a mitten, joined to the hauberk sleeve. The slit leather palm lets the hand out without taking the hauberk off. It is separate here so you can see it.
-305|Padded arming cap
-306|Absorbs blows and keeps metal from rubbing the head. Tied under the chin so it does not shift.
-307|Called a cervelliere. The head stays protected when the great helm comes off. Some wore it over the mail coif, so this order is one possibility.
-308|Covers the neck, which the helm does not reach. For many knights the coif was part of the hauberk. It is separate here so its shape is visible.
-309|The surcoat, sleeveless cloth over the mail. It usually carries the owner's arms, but is left plain here. A tight belt helps carry the mail, so the shoulders do not bear it all.
-310|On the left hip so the right hand can draw it. The belt wraps the scabbard at two points. The blade is 73.5 cm with a wheel pommel, common from about 1270 to 1340.
-312|Goes on last because it limits sight and breath. Knights often took it off again after the first clash of lances.
-313|Its toggle end goes into the cross-shaped hole and locks inside, so a dropped helm is not lost. The other end hooks to the belt. Some hooked it to the body armour instead.
-314|The right hand crosses to the left hip and pulls the sword forward. The sword is a sidearm. On horseback the lance usually came first.
-315|Wood covered in leather, curved around the body. The arm goes through short straps behind it, and the long strap hangs from the neck. The chevron is invented and belongs to no real family.
-316|Whole helm
-317|Drag the slider to see how the maker assembled this helm.
-318|Reinforcing cross
-319|One brass plate covering the face seams. Its rivets go through the plates beneath.
-320|Top plate
-321|Overlaps the outside of the helm's body and is riveted on, like the Dargen and Bolzano helms.
-322|Face plates
-323|These overlap the back plates. The eye slits form where the upper and lower plates meet.
-324|Back plates
-325|Two plates joined by a horizontal row of rivets above the nape.
-326|Lining
-327|Leather bands are riveted inside the helm, and cloth padding is sewn to them. The shape of the padding is an estimate.
-328|Mail chausses cover the feet and tie below the knee. The gambeson goes under the mail and the surcoat over it. The steel cap sits between the arming cap and the mail coif.
-329|University of Wisconsin–Milwaukee, 13th-century English knight's armour
-330|Mail chausses go on first, as two separate legs. A belt takes part of the mail's weight off the shoulders. Mittens are joined to the hauberk, with slit leather palms. Sword on the left. The wood and leather shield has short straps and a neck strap.
-332|Another source puts the gambeson on first, then the mail chausses.
-333|Worcester Polytechnic Institute, armour project
-334|In 1300 the most common hand protection was a mail mitten joined to the sleeve. Separate gauntlets only began to appear in the late 13th century.
-336|The type XIV sword with a wheel pommel is typical of about 1270 to 1340.
-338|From the 13th to the early 14th century, scabbards hung from the belt at two points, with a crossing or Z-shaped tie between them.
-340|The sword's size follows original type XIV examples: a blade of about 74 cm and a guard about 23 cm wide. The guard in this model is 20 cm.
-342|Heater shields were generally thin wood covered in leather. The 72 x 58 cm size here is an estimate. The older Seedorf shield is 87 cm tall.
-344|The steel cap was sometimes worn under the mail coif and sometimes over it.
-346|A padded cap under the great helm, with 13th-century images as examples.
-348|The great helm was often taken off after the first clash of lances, to see and move freely.
-350|Safety chains first appear in images around 1305, hooked to the belt or body armour. The Madeln helm has the cross-shaped hole for the chain's end.
-352|A chain with a toggle end links the helm to the breastplate.
-354|A flat top made helms more vulnerable, and images of the time show helms split by blows. Holes in the face plate helped breathing.
-356|The lining could be adjusted with a cord so the eyes lined up with the slits.
-358|The purpose of the surcoat is uncertain. Many were plain and split front and back.
-359|The surcoat shielded from the sun and displayed arms.
-361|A blade's fuller makes it lighter without weakening it, and has nothing to do with blood.
-363|What the crossguard, pommel and grip do.
-365|The mannequin's body was adapted from the MakeHuman base model, CC0 licence.
-367|Eye slits
-368|Kept narrow so a point can hardly get in. As a result the downward view is almost gone. In this model they are 13 mm high.
-369|Cross-shaped hole
-370|Where the toggle of the safety chain locks. Holes in the face also help breathing, though a helm like this still gets hot fast.
-371|Flat top
-372|A flat surface does not deflect blows from above. Images of the time show split helms, and later shapes were rounded.
-373|Covers the seams of the face plates and thickens the side facing the enemy. Other examples use iron bars for the same purpose.
-374|The front plates overlap the back ones, so the edges of the seams do not face the enemy.
-375|The body of the helm is made of several riveted plates, not a single sheet. Large iron sheets were hard to forge in one piece.
-376|Inner padding
-377|Keeps a gap between steel and head. A lining like this could be adjusted with a cord so the slits sat right in front of the eyes.
-378|Helms were often taken off mid-battle to see. A chain to the belt kept them from getting lost.
-379|Covers the neck and jaw, the gap the helm does not reach. It is mail because the neck still has to turn.
-380|A backup layer. When the great helm comes off for air and a better view, steel still covers the head.
-381|Absorbs blows and steadies the helm. Without this cloth, metal hits the skull directly.
-382|Surcoat split
-383|Open front and back so the cloth falls on either side of the saddle when riding.
-384|Surcoat
-385|Its purpose is still debated. The usual guesses: it kept off heat and rain, and it showed arms because the helm hid the face.
-386|Waist belt
-387|Tightened after raising the arms, so part of the mail's weight moves from the shoulders to the hips.
-388|Sword belt
-389|Wraps the scabbard at two points, so the sword hangs at an angle and stays clear of the legs.
-390|Interlocking rings stop a blade yet stay flexible. Their weakness is that you still feel the blow, so thick cloth is needed underneath.
-391|Absorbs the blows that pass through the mail. Vertical stitching keeps the stuffing from clumping at the bottom.
-392|Leather palm
-393|Leather grips a hilt better than iron rings. The slit lets the hand out without taking the hauberk off.
-394|Mail mitten
-395|The fingers share one bag because that is easier to make than five fingers of iron rings. Fingers held together also protect each other.
-396|A rider's legs are level with a foot soldier's weapon, so they are covered right down to the feet.
-397|Knee tie
-398|Holds the weight of the mail below the knee, so it does not slide to the ankle.
-400|Loose linen drawers with a waist cord. The mail chausses hang from here, as they have no waist of their own.
-401|Blade fuller
-402|The groove down the middle makes the sword lighter without losing much strength. The name "blood groove" is a mistake.
-403|Crossguard
-404|Stops an enemy sword sliding down the blade into the hand.
-405|Wheel pommel
-406|A weight at the end of the grip that balances the blade and makes the sword easier to control.
-407|Grip
-408|Wood wrapped in leather so it does not slip. It is only long enough for one hand, because the other holds the shield.
-409|Scabbard
-410|Two slats of wood covered in leather. Metal at the mouth and tip protects the parts that wear fastest.
-411|Shield straps
-412|Short straps for the arm and hand in battle. The long strap above hangs the shield from the neck.
-413|Curved so blows tend to glance off and the side of the body is covered too. The arms here are invented.
+Ksatria Templar|Templar knight
+Eropa, sekitar 1300|Europe, around 1300
+Dipasangi dari kaki ke kepala, karena bagian bawah sulit dijangkau setelah badan tertutup.|Dressed from the feet up, because the lower body is hard to reach once the torso is covered.
+Celana rantai|Mail chausses
+Dua kaki terpisah yang menutup sampai telapak, lalu diikat di bawah lutut.|Two separate legs that cover the feet, then tie below the knee.
+Kaki penunggang kuda sejajar dengan senjata prajurit pejalan kaki, jadi ditutup penuh.|A rider's legs are level with a foot soldier's weapon, so they are fully covered.
+Pasang celana rantai|Put on the mail chausses
+Gambeson|Gambeson
+Jaket kain berisi yang dijahit tegak.|A padded cloth jacket with vertical quilting.
+Rantai menahan mata pedang, tetapi benturannya tetap terasa. Kain tebal ini yang meredamnya.|Mail stops a blade, but you still feel the blow. This thick cloth absorbs it.
+Pasang gambeson|Put on the gambeson
+Baju rantai|Mail hauberk
+Masuk lewat kepala. Depan dan belakangnya terbelah untuk berkuda.|Goes on over the head. It is split front and back for riding.
+Cincin yang saling mengait menahan tebasan dan tetap lentur mengikuti gerak badan.|Interlocking rings stop cuts yet stay flexible and follow the body.
+Pasang baju rantai|Put on the mail hauberk
+Sarung tangan rantai|Mail mittens
+Bentuknya kantong dengan telapak kulit bercelah.|Bag-shaped, with a slit leather palm.
+Kulit lebih mudah menggenggam gagang. Celahnya untuk mengeluarkan tangan tanpa melepas baju.|Leather grips a hilt better. The slit lets the hand out without taking the hauberk off.
+Pasang sarung tangan rantai|Put on the mail mittens
+Topi kain|Arming cap
+Topi berisi yang diikat di bawah dagu.|A padded cap tied under the chin.
+Tanpa kain ini, logam langsung membentur kepala dan helm mudah goyah.|Without this cloth, metal hits the head directly and the helm wobbles.
+Pasang topi kain|Put on the arming cap
+Topi baja kecil|Steel skullcap
+Lapisan besi tipis di atas topi kain.|A thin layer of iron over the arming cap.
+Kepala tetap terlindung saat helm besar dilepas untuk bernapas dan melihat.|The head stays protected when the great helm comes off for air and a better view.
+Pasang topi baja kecil|Put on the steel skullcap
+Tudung rantai|Mail coif
+Menutup kepala, rahang, dan leher.|Covers the head, jaw and neck.
+Leher tidak terjangkau helm, tetapi harus tetap bisa menoleh. Karena itu bahannya rantai.|The helm does not reach the neck, but the head still has to turn. That is why this part is mail.
+Pasang tudung rantai|Put on the mail coif
+Jubah dan sabuk|Surcoat and belt
+Kain tanpa lengan di luar rantai. Warna putih menandai ksatria Templar.|Sleeveless cloth over the mail. White marks a Templar knight.
+Sabuk yang kencang memindahkan sebagian berat baju rantai dari bahu ke pinggul.|A tight belt moves part of the mail's weight from the shoulders to the hips.
+Pasang jubah|Put on the surcoat
+Pedang di pinggang|Sword at the waist
+Sarungnya tergantung miring di pinggang kiri.|The scabbard hangs at an angle on the left hip.
+Di kiri supaya bisa dicabut tangan kanan. Posisi miring tidak menghalangi kaki.|On the left so the right hand can draw it. The angle keeps it clear of the legs.
+Pasang pedang|Strap on the sword
+Helm tertutup|Closed helm
+Dipasang hampir paling akhir dan menutup seluruh wajah.|Goes on almost last and covers the whole face.
+Pandangan dan napas dikorbankan demi melindungi wajah dari tombak.|It gives up sight and breath to protect the face from lances.
+Pasang helm tertutup|Put on the closed helm
+Rantai pengaman|Safety chain
+Mengaitkan helm ke sabuk.|Links the helm to the belt.
+Helm sering dilepas di tengah pertempuran. Rantai ini menjaganya tidak hilang.|Helms were often taken off mid-battle. This chain keeps it from getting lost.
+Pasang rantai pengaman|Attach the safety chain
+Pedang dicabut|Sword drawn
+Tangan kanan menyilang ke kiri, lalu menarik pedang ke depan.|The right hand crosses to the left and pulls the sword forward.
+Pedang adalah senjata sampingan. Di atas kuda, tombak biasanya dipakai lebih dulu.|The sword is a sidearm. On horseback the lance usually came first.
+Cabut pedang|Draw the sword
+Perisai|Shield
+Kayu berlapis kulit. Lengan masuk ke tali pendek di baliknya.|Wood covered in leather. The arm goes through short straps behind it.
+Bentuknya melengkung supaya pukulan tergelincir dan sisi badan ikut tertutup.|It is curved so blows glance off and the side of the body is covered too.
+Pasang perisai|Take the shield
+Ksatria Templar berasal dari kaum bangsawan dan berhak memakai jubah putih. Sersan memakai warna hitam atau cokelat. Keduanya bersalib merah. Topi besi termasuk perlengkapan ordo.|Templar knights came from the nobility and had the right to wear a white mantle. Sergeants wore black or brown. Both bore a red cross. The iron hat was part of the order's equipment.
+Sersan tidak harus bangsawan dan memakai jubah hitam atau cokelat sebagai tanda pangkat.|Sergeants did not have to be noble and wore black or brown as a mark of rank.
+Aturan ordo menyebut chapeau de fer, topi besi bertepi lebar.|The order's rule mentions the chapeau de fer, a wide-brimmed iron hat.
+Jubah putih|White surcoat
+Putih menandai ksatria Templar, dan salib merah menandai ordonya. Bentuk kain tanpa lengan di sini mengikuti gambaran umum.|White marks the Templar knight and the red cross marks his order. The sleeveless cut here follows the common depiction.
+Muka perisai|Shield face
+Melengkung supaya pukulan cenderung tergelincir dan sisi badan ikut tertutup. Salib merah menandai Ordo Templar.|Curved so blows tend to glance off and the side of the body is covered too. The red cross marks the Templar Order.
+Kenapa sesempit ini?|Why is it this narrow?
+Pelat ini untuk apa?|What is this plate for?
+Hiasan atau berguna?|Decoration or useful?
+Kenapa helm perlu dirantai?|Why chain the helm?
+Kenapa bentuk ini ditinggalkan?|Why was this shape abandoned?
+Permukaan datar tidak menyimpangkan pukulan dari atas. Helm masa sesudahnya dibuat melengkung.|A flat surface does not deflect blows from above. Later helms were made rounded.
+Sersan Templar|Templar sergeant
+Lapisan dasarnya sama dengan ksatria. Yang berbeda adalah pakaian luar dan helmnya.|The base layers are the same as the knight's. The outer clothing and the helmet differ.
+Pakaian hitam dan sabuk|Black surcoat and belt
+Kain hitam bersalib merah. Sersan tidak memakai jubah putih.|Black cloth with a red cross. Sergeants did not wear the white mantle.
+Pasang pakaian hitam|Put on the black surcoat
+Topi besi|Iron hat
+Topi baja bertepi lebar. Wajahnya tetap terbuka.|A wide-brimmed steel hat. The face stays open.
+Tepi lebarnya menepis pukulan dari atas, dan pandangan tidak terhalang.|The wide brim turns aside blows from above, and nothing blocks the view.
+Pasang topi besi|Put on the iron hat
+Pakaian hitam|Black surcoat
+Sersan bukan bangsawan, jadi tidak memakai jubah putih. Warnanya hitam atau cokelat, dengan salib merah yang sama.|Sergeants were not noble, so they did not wear white. Theirs was black or brown, with the same red cross.
+Tepi lebarnya menepis pukulan dari atas. Topi seperti ini memang perlengkapan ordo, tetapi memberikannya khusus kepada sersan adalah pilihan pembuat model.|The wide brim turns aside blows from above. Hats like this were part of the order's equipment, but giving it only to the sergeant is the modeller's choice.
+Ksatria berkuda|Mounted knight
+Eropa, sekitar 1310|Europe, around 1310
+Kain tanpa lengan di luar rantai. Di sini dibiarkan polos.|Sleeveless cloth over the mail. Left plain here.
+Kayu berlapis kulit. Lambang di mukanya rekaan.|Wood covered in leather. The arms on its face are invented.
+Samurai ō-yoroi|Ō-yoroi samurai
+Jepang, sekitar 1300|Japan, around 1300
+Zirah besar samurai berpangkat tinggi, yang bertempur sebagai pemanah berkuda.|The great armour of high-ranking samurai, who fought as mounted archers.
+Hitatare|Hitatare
+Baju dan celana kain yang dibuat khusus untuk di bawah zirah.|A cloth jacket and trousers made to go under armour.
+Ujung celananya diikat di bawah lutut supaya tidak mengganggu saat berkuda.|The trouser ends are tied below the knee so they stay out of the way when riding.
+Pasang hitatare|Put on the hitatare
+Eboshi|Eboshi
+Topi kain lunak yang tetap dipakai di dalam helm.|A soft cloth cap that stays on inside the helmet.
+Bentuknya dilipat rendah supaya muat di batok helm.|It is folded low so it fits inside the helmet bowl.
+Pasang eboshi|Put on the eboshi
+Pelindung kaki|Leg guards
+Pelat besi berpernis di tulang kering, ditambah sepatu bulu.|Lacquered iron plates on the shins, plus fur boots.
+Di atas kuda, tulang kering paling mudah terkena. Pahanya nanti ditutup rok zirah.|On horseback the shins are the easiest target. The armour skirt will cover the thighs later.
+Pasang pelindung kaki|Put on the leg guards
+Pelindung lengan|Arm guards
+Lengan kain berlapis pelat, disebut kote.|A cloth sleeve covered with plates, called a kote.
+Awalnya hanya untuk lengan kiri yang memegang busur. Sepasang mulai umum sekitar abad ke-13.|At first it was only for the left arm, which holds the bow. Pairs became common around the 13th century.
+Pasang pelindung lengan|Put on the arm guards
+Pelat sisi kanan|Right side plate
+Pelat terpisah yang dipakai sebelum badan zirah.|A separate plate worn before the cuirass.
+Badan zirahnya terbuka di sisi kanan, dan pelat inilah yang menutupnya.|The cuirass is open on the right side, and this plate closes it.
+Pasang pelat sisi kanan|Put on the right side plate
+Badan zirah|Cuirass
+Ratusan sisik kulit dan besi yang dianyam tali menjadi baris.|Hundreds of leather and iron scales laced into rows.
+Bentuk kotaknya membuat beban bertumpu di pelana.|Its boxy shape lets the weight rest on the saddle.
+Pasang badan zirah|Put on the cuirass
+Pelindung bahu|Shoulder guards
+Dua perisai tujuh baris yang tergantung di bahu.|Two seven-row shields hanging from the shoulders.
+Memanah butuh dua tangan, jadi perisainya dipindahkan ke bahu.|Archery needs two hands, so the shields moved to the shoulders.
+Pasang pelindung bahu|Put on the shoulder guards
+Tachi|Tachi
+Pedang melengkung yang digantung dengan sisi tajam ke bawah.|A curved sword hung with its edge facing down.
+Digantung, bukan diselipkan seperti katana, sehingga nyaman saat berkuda.|Hung rather than tucked in like a katana, so it is comfortable on horseback.
+Pasang tachi|Strap on the tachi
+Wadah panah|Arrow case
+Terpasang di pinggang kanan belakang.|Worn at the right rear of the waist.
+Tangan kanan bisa mencabut panah dari bawah.|The right hand can pull arrows from below.
+Pasang wadah panah|Strap on the arrow case
+Kabuto|Kabuto
+Helm berpaku menonjol dengan lima baris pelindung leher.|A helmet with raised rivets and a five-row neck guard.
+Wajahnya terbuka supaya leluasa membidik.|The face is open to give a clear aim.
+Pasang kabuto|Put on the kabuto
+Busur dan panah|Bow and arrow
+Busur sekitar 2,2 meter yang dipegang di bawah titik tengah.|A bow of about 2.2 metres, held below its midpoint.
+Inilah senjata utamanya, bukan pedang.|This was the main weapon, not the sword.
+Pasang busur dan panah|Take the bow and arrow
+Tanduk untuk apa?|What are the horns for?
+Kenapa ujungnya dilipat keluar?|Why do the ends fold outward?
+Kenapa melebar seperti atap?|Why does it flare like a roof?
+Lima baris yang melebar menutup leher dan tengkuk, tetapi kepala tetap bisa menoleh saat memanah.|Five flaring rows cover the neck and nape, yet the head can still turn while shooting.
+Kenapa pakunya menonjol?|Why do the rivets stick out?
+Kenapa ada lubang di puncak?|Why is there a hole at the top?
+Dulu gelung rambut dikeluarkan lewat lubang ini supaya helm tidak goyah. Kemudian dipertahankan untuk udara.|The topknot once came out through this hole to steady the helmet. Later it was kept for air.
+Mamluk berkuda|Mounted Mamluk
+Mesir dan Suriah, sekitar 1300|Egypt and Syria, around 1300
+Orang Eropa menyebut lawan Muslimnya Saracen, tetapi itu sebutan umum, bukan nama satu pasukan.|Europeans called their Muslim opponents Saracens, but that was a general label, not the name of one army.
+Baju dan celana linen|Linen shirt and trousers
+Pakaian dalam yang longgar.|Loose underclothes.
+Celana lebar enak dipakai berkuda dan melindungi kulit dari gesekan pelana.|Wide trousers are comfortable for riding and protect the skin from saddle rub.
+Pasang linen|Put on the linen
+Bot kulit|Leather boots
+Bot tebal setinggi lutut, disebut khuff.|Thick knee-high boots, called khuff.
+Tulang keringnya tidak ditutup zirah, jadi bot inilah pelindungnya.|The shins had no armour, so these boots were the protection.
+Pasang bot kulit|Put on the leather boots
+Dipakai lewat kepala, lalu dirapikan.|Goes on over the head, then is straightened.
+Lapisan lentur ini menutup celah di antara lempeng.|This flexible layer covers the gaps between the plates.
+Mantel berisi|Padded coat
+Mantel tebal yang menumpuk di depan, dengan pita emas di lengan.|A thick coat that overlaps in front, with gold bands on the sleeves.
+Kain berisinya meredam benturan di antara rantai dan lempeng.|The padding absorbs blows between the mail and the plates.
+Pasang mantel berisi|Put on the padded coat
+Jawshan|Jawshan
+Lempeng kecil berjajar yang diikat tali sutra.|Rows of small plates laced with silk cord.
+Lempeng menyebarkan pukulan, sedangkan ikatannya membuat zirah tetap mengikuti badan.|The plates spread the blow, while the lacing lets the armour follow the body.
+Pasang jawshan|Put on the jawshan
+Sabuk dan pedang|Belt and sword
+Sabuk berhias logam menandai pangkat tinggi.|A belt with metal ornaments marks high rank.
+Pedang tergantung di kiri supaya bisa dicabut tangan kanan.|The sword hangs on the left so the right hand can draw it.
+Pasang sabuk dan pedang|Put on the belt and sword
+Busur pendek dari tanduk, kayu, dan urat.|A short bow of horn, wood and sinew.
+Tanduk dan urat tahan ditekuk dalam, jadi busurnya bisa pendek dan mudah dipakai di atas kuda.|Horn and sinew survive deep bending, so the bow can be short and easy to use on horseback.
+Biasanya kuning atau merah.|Usually yellow or red.
+Menjadi bantalan tambahan di bawah helm.|Acts as extra padding under the helmet.
+Helm berusuk|Ribbed helmet
+Mengikuti helm Sultan al-Nasir Muhammad di museum Brussel.|Based on Sultan al-Nasir Muhammad's helmet in a Brussels museum.
+Bentuk runcing membuat pukulan dari atas tergelincir, dan wajah tetap terbuka untuk membidik.|The pointed shape makes blows from above slide off, and the face stays open for aiming.
+Pasang helm berusuk|Put on the ribbed helmet
+Tangan kanan menyilang ke pinggang kiri dan menarik gagangnya.|The right hand crosses to the left hip and pulls the hilt.
+Panah dipakai lebih dulu untuk melemahkan lawan, lalu pedang untuk jarak dekat.|Arrows came first to weaken the enemy, then the sword for close quarters.
+Perisai bundar|Round shield
+Garis tengahnya di sini 60 cm, dan gambarnya rekaan.|60 cm across here, and its design is invented.
+Mudah dipindah dari sisi ke sisi kuda, dan bisa digantung saat memanah.|Easy to shift from one side of the horse to the other, and it can hang free while shooting.
+Pasang perisai bundar|Take the round shield
+Kenapa runcing?|Why is it pointed?
+Kenapa bisa digeser?|Why does it slide?
+Kenapa rantai, bukan pelat?|Why mail and not plate?
+Hiasan atau tulisan?|Ornament or writing?
+Pada helm aslinya berisi gelar sultan dalam tulisan Arab. Di sini diganti sulur supaya tidak memalsukan tulisannya.|On the original helmet this holds the sultan's titles in Arabic. Here it is replaced with scrollwork, so as not to fake the inscription.
+Utuh|Whole
+Lapisan lentur yang membungkus hampir seluruh tubuh, dari telapak kaki sampai wajah.|Flexible layers that wrap almost the whole body, from the feet to the face.
+Pelat bersisik yang menggantung di badan, terbuka di wajah dan sela kaki.|Scaled panels hanging on the body, open at the face and between the legs.
+Lempeng berjajar di badan, bahu, dan paha. Tulang kering dan sebagian wajah tetap terbuka.|Rows of plates on the body, shoulders and thighs. The shins and part of the face stay open.
+Zirah dasarnya sama dengan ksatria, tanpa jubah putih dan helm tertutup.|The base armour is the same as the knight's, without the white surcoat and closed helm.
+Dua prajurit berkuda yang sezaman|Two mounted warriors of the same age
+Ksatria menerjang dengan tombak lalu bertarung jarak dekat. Samurai masa ini terutama memanah dari atas kuda.|The knight charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
+Dua lawan di Tanah Suci|Two opponents in the Holy Land
+Ksatria mengandalkan serbuan tombak yang rapat. Mamluk dilatih memanah dari atas kuda lalu beralih ke tombak atau pedang, jadi zirahnya harus memberi ruang bergerak.|Knights relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
+Dua pemanah berkuda|Two mounted archers
+Sama-sama memanah dari atas kuda. Samurai memindahkan perisainya ke bahu, sedangkan Mamluk tetap membawa perisai untuk pertarungan jarak dekat.|Both shoot from horseback. The samurai moved his shields to the shoulders, while the Mamluk still carried one for close combat.
+Satu ordo, dua kedudukan|One order, two ranks
+Ksatria berasal dari kaum bangsawan dan berjubah putih. Sersan bukan bangsawan dan memakai hitam atau cokelat.|Knights came from the nobility and wore white. Sergeants were not noble and wore black or brown.
+Sersan menerjang dengan tombak lalu bertarung jarak dekat. Samurai masa ini terutama memanah dari atas kuda.|The sergeant charges with a lance, then fights up close. The samurai of this time mainly shot arrows from horseback.
+Sersan mengandalkan serbuan tombak yang rapat. Mamluk dilatih memanah dari atas kuda lalu beralih ke tombak atau pedang, jadi zirahnya harus memberi ruang bergerak.|Sergeants relied on a tight lance charge. Mamluks trained to shoot from horseback and then switch to lance or sword, so their armour had to allow movement.
+Zirahnya sama, lambangnya berbeda|Same armour, different emblem
+Ksatria Templar memakai salib merah milik ordonya. Lambang ksatria berkuda di sini rekaan, seperti lambang keluarga.|The Templar knight wears his order's red cross. The mounted knight's arms here are invented, in the manner of family arms.
+Tombak datang dari depan dan pedang dari segala arah, jadi hampir seluruh tubuh ditutup.|Lances came from the front and swords from every side, so almost the whole body was covered.
+Tugasnya sama di medan perang, tetapi pakaiannya menandai kedudukan yang lebih rendah.|His job on the battlefield was the same, but his clothing marked a lower rank.
+Dibuat untuk memanah dari atas kuda, jadi kedua tangan dan pandangannya dibiarkan bebas.|Made for shooting from horseback, so both hands and the view stay free.
+Dilatih memanah dan bertarung dekat, jadi zirahnya kuat di badan tetapi ringan di kaki.|Trained to shoot and to fight up close, so his armour is strong on the body but light on the legs.
+Helm|Helmet
+Seluruh wajah tertutup. Di model ini celah matanya hanya 13 mm.|The whole face is covered. In this model the eye slit is only 13 mm high.
+Wajah terbuka. Pelindung lehernya lima baris, ujung depannya terlipat keluar.|Open face. The neck guard has five rows, with the front ends folded outward.
+Wajah terbuka dengan pelindung hidung. Tirai rantai menutup pipi dan leher.|Open face with a nose guard. A mail curtain covers the cheeks and neck.
+Topi besi bertepi lebar. Wajah terbuka, leher ditutup tudung rantai.|A wide-brimmed iron hat. The face is open and a mail coif covers the neck.
+Wajah tertutup atau terbuka?|Closed face or open?
+Tombak datang lurus ke wajah. Pemanah harus melihat sasaran dan menarik tali busur sampai ke samping kepala.|A lance comes straight at the face. An archer has to see his target and draw the string back beside his head.
+Helm tertutup melindungi dari tombak yang datang lurus, tetapi menyempitkan pandangan. Pemanah berkuda perlu melihat ke segala arah.|A closed helm protects against a lance coming straight in, but narrows the view. A mounted archer needs to see in every direction.
+Sisik atau rantai di leher?|Scales or mail at the neck?
+Keduanya membiarkan mata terbuka untuk membidik. Baris bersisik melebar seperti atap, sedangkan rantai jatuh mengikuti leher dan lebih ringkas.|Both leave the eyes open for aiming. Rows of scales flare like a roof, while mail falls along the neck and is more compact.
+Helm tertutup paling aman dari tombak yang datang lurus. Topi besi memberi pandangan dan napas yang lebih lega.|A closed helm is safest against a lance coming straight in. An iron hat gives a freer view and easier breathing.
+Sama-sama berwajah terbuka|Both have an open face
+Tepi topi besi menepis pukulan dari atas. Pelindung leher samurai melebar seperti atap.|The brim of the iron hat turns aside blows from above. The samurai neck guard flares like a roof.
+Topi besi mengandalkan tepi lebarnya. Helm Mamluk memakai pelindung hidung dan tirai rantai.|The iron hat relies on its wide brim. The Mamluk helmet uses a nose guard and a mail curtain.
+Tombak lurus ke wajah adalah ancaman utama saat dua barisan berkuda bertabrakan.|A lance straight to the face was the main danger when two lines of cavalry met.
+Pandangan dan napas yang lega lebih berguna daripada wajah yang tertutup rapat.|Free sight and breath were worth more than a fully covered face.
+Pemanah harus melihat sasaran dan menarik tali busur sampai ke samping kepala.|An archer has to see his target and draw the string back beside his head.
+Pemanah berkuda perlu menoleh ke segala arah, jadi lehernya cukup ditutup rantai yang lentur.|A mounted archer needs to look in every direction, so flexible mail is enough for the neck.
+Badan|Body
+Cincin besi saling mengait di atas jaket berisi. Bajunya saja sekitar 13,5 kg.|Interlocking iron rings over a padded jacket. The hauberk alone weighs about 13.5 kg.
+Sisik kulit dan besi dianyam tali. Contoh di museum Met 17,3 kg bersama helmnya.|Leather and iron scales laced together. The example in the Met weighs 17.3 kg with its helmet.
+Lempeng kecil diikat tali sutra, dipakai di atas mantel berisi dan baju rantai.|Small plates laced with silk cord, worn over a padded coat and a mail shirt.
+Sama seperti ksatria: cincin besi di atas jaket berisi.|Same as the knight: iron rings over a padded jacket.
+Cincin besi atau sisik beranyam?|Iron rings or laced scales?
+Rantai mengikuti gerak tubuh, bebannya di bahu dan sabuk. Zirah kotak bertumpu di pelana, dan ruang kosongnya memberi jarak kalau panah tembus.|Mail follows the body and hangs from the shoulders and belt. The boxy armour rests on the saddle, and its empty space keeps a distance if an arrow gets through.
+Rantai saja atau ditambah lempeng?|Mail alone or with plates on top?
+Rantai menahan tebasan, tetapi benturannya masih terasa. Lempeng di atasnya menyebarkan pukulan, dengan imbalan beban dan lapisan yang lebih banyak.|Mail stops cuts, but the blow still comes through. Plates on top spread it, at the price of more weight and more layers.
+Sama-sama keping yang diikat tali|Both are small pieces laced together
+Caranya serupa, tetapi bentuknya berbeda. Zirah samurai berupa kotak yang bertumpu di pelana, sedangkan jawshan mengikuti badan dan ditahan sabuk.|The method is similar but the shape differs. Samurai armour is a box resting on the saddle, while the jawshan follows the body and is held by a belt.
+Di sini keduanya sama|Here both are the same
+Baju rantai dan jaket berisi dipakai keduanya. Yang berbeda hanya kain luarnya.|Both wear a mail hauberk and padded jacket. Only the outer cloth differs.
+Cincin besi menahan tebasan dan mengikuti gerak, jaket di bawahnya meredam benturan.|Iron rings stop cuts and follow movement, and the jacket below absorbs the blow.
+Bentuk kotaknya bertumpu di pelana, dan ruang kosong di dalamnya memberi jarak kalau panah tembus.|The boxy shape rests on the saddle, and the empty space inside keeps a distance if an arrow gets through.
+Satu perisai kayu berlapis kulit di lengan kiri. Bisa diarahkan, tetapi memakai satu tangan.|One wooden shield covered in leather on the left arm. It can be aimed, but it takes up a hand.
+Dua pelat tujuh baris tergantung di bahu. Kedua tangan tetap bebas.|Two seven-row panels hang from the shoulders. Both hands stay free.
+Perisai bundar 60 cm di tangan kiri. Bahunya juga ditutup lempeng sampai di atas siku.|A 60 cm round shield in the left hand. Plates also cover the shoulders down to above the elbow.
+Di contoh ini tanpa perisai.|No shield in this example.
+Perisai di tangan atau di bahu?|Shield in the hand or on the shoulder?
+Perisai lancip atau bundar?|Pointed shield or round?
+Perisai ksatria menutup sisi kiri badan saat menyerbu lurus. Perisai bundar lebih mudah dipindah ke segala arah dan digantung saat memanah.|The knight's shield covers the left side of the body in a straight charge. A round shield moves more easily in any direction and can hang free while shooting.
+Samurai memakai dua tangan untuk memanah, jadi perisainya menempel di bahu. Mamluk menggantung perisainya saat memanah, lalu memegangnya saat memakai pedang.|The samurai needs two hands to shoot, so his shields are fixed to the shoulders. The Mamluk hangs his shield while shooting, then holds it when using the sword.
+Perisai bukan pembeda pangkat|A shield does not mark rank
+Sersan juga bisa membawa perisai. Contoh ini tanpa perisai supaya pakaian hitamnya terlihat.|Sergeants could carry shields too. This example has none, so that the black surcoat is visible.
+Contoh sersan ini tanpa perisai|This sergeant carries no shield
+Samurai memindahkan perisainya ke bahu, karena memanah butuh dua tangan.|The samurai moved his shields to the shoulders, because archery needs two hands.
+Mamluk membawa perisai bundar yang mudah dipindah dan bisa digantung saat memanah.|The Mamluk carries a round shield that shifts easily and can hang free while shooting.
+Menutup sisi kiri badan saat menyerbu lurus dengan tombak di tangan kanan.|Covers the left side of the body in a straight charge with the lance in the right hand.
+Sersan juga bisa membawa perisai. Di sini ditiadakan supaya pakaian hitamnya terlihat.|Sergeants could carry shields too. It is left out here so that the black surcoat is visible.
+Bundar dan ringan, mudah dipindah dari sisi ke sisi kuda dan bisa digantung saat memanah.|Round and light, easy to shift from one side of the horse to the other, and it can hang free while shooting.
+Kaki|Legs
+Rantai menutup dari paha sampai telapak kaki.|Mail covers everything from the thighs to the soles.
+Pelat hanya di tulang kering. Paha ditutup rok empat panel.|Plates only on the shins. A four-panel skirt covers the thighs.
+Lempeng menutup paha. Di bawah lutut hanya ada bot kulit yang tebal.|Plates cover the thighs. Below the knee there are only thick leather boots.
+Kaki dibungkus atau ditutup sebagian?|Legs wrapped or partly covered?
+Rok yang terbelah empat bisa jatuh di kiri dan kanan pelana. Di atas kuda, ia ikut melindungi paha.|A skirt split into four can fall on either side of the saddle. On horseback it also protects the thighs.
+Rantai sampai telapak atau bot kulit?|Mail to the soles or leather boots?
+Ksatria sering dikepung prajurit pejalan kaki, jadi kakinya ditutup penuh. Kaki yang ringan memudahkan Mamluk mengendalikan kuda dan turun dari pelana.|Knights were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
+Rok terbelah di dua negeri|A split skirt in two lands
+Keduanya membelah rok menjadi empat supaya jatuh di sekeliling pelana. Samurai menambah pelat di tulang kering, Mamluk cukup dengan bot tebal.|Both split the skirt into four so it falls around the saddle. The samurai adds shin plates, while the Mamluk makes do with thick boots.
+Kaki penunggang kuda mudah dijangkau prajurit pejalan kaki, jadi keduanya ditutup penuh.|A rider's legs are within easy reach of foot soldiers, so both cover them fully.
+Sersan sering dikepung prajurit pejalan kaki, jadi kakinya ditutup penuh. Kaki yang ringan memudahkan Mamluk mengendalikan kuda dan turun dari pelana.|Sergeants were often surrounded by foot soldiers, so their legs are fully covered. Light legs help the Mamluk control his horse and dismount.
+Kaki penunggang kuda mudah dijangkau prajurit pejalan kaki, jadi ditutup penuh.|A rider's legs are within easy reach of foot soldiers, so they are fully covered.
+Rok yang terbelah empat jatuh di kiri dan kanan pelana, jadi ikut melindungi paha.|A skirt split into four falls on either side of the saddle, so it also protects the thighs.
+Kaki yang ringan memudahkan mengendalikan kuda dan turun dari pelana.|Light legs make it easier to control the horse and to dismount.
+Senjata|Weapons
+Pedang lurus bermata dua, bilah 73,5 cm. Tombaknya belum ada di model ini.|A straight two-edged sword with a 73.5 cm blade. The lance is not in this model yet.
+Busur sekitar 2,2 meter. Tachi melengkung tergantung untuk jarak dekat.|A bow of about 2.2 metres. A curved tachi hangs ready for close quarters.
+Busur pendek dari tanduk, kayu, dan urat, lalu pedang yang agak melengkung.|A short bow of horn, wood and sinew, then a slightly curved sword.
+Pedang satu tangan yang sama dengan ksatria. Di sini masih di sarungnya.|The same one-handed sword as the knight. Here it is still in its scabbard.
+Dua-duanya membawa pedang, tetapi bukan yang utama|Both carry a sword, but not as the main weapon
+Yang membentuk kedua zirah ini adalah senjata pertamanya: tombak untuk ksatria, busur untuk samurai.|What shaped these two armours was the first weapon used: the lance for the knight, the bow for the samurai.
+Tombak atau busur lebih dulu?|Lance first or bow first?
+Ksatria mencari benturan langsung. Mamluk melemahkan lawan dengan panah lebih dulu, lalu mendekat.|The knight seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
+Busur panjang atau pendek?|Long bow or short bow?
+Bahannya yang menentukan. Kayu dan bambu tidak bisa ditekuk dalam, jadi busurnya panjang. Tanduk dan urat tahan ditekuk, jadi busurnya bisa pendek.|The material decides. Wood and bamboo cannot bend deeply, so the bow is long. Horn and sinew survive bending, so the bow can be short.
+Pedangnya sama|The swords are the same
+Pedang adalah senjata sampingan bagi keduanya. Di atas kuda, tombak dipakai lebih dulu.|The sword is a sidearm for both. On horseback the lance came first.
+Yang membentuk kedua zirah ini adalah senjata pertamanya: tombak untuk sersan, busur untuk samurai.|What shaped these two armours was the first weapon used: the lance for the sergeant, the bow for the samurai.
+Sersan mencari benturan langsung. Mamluk melemahkan lawan dengan panah lebih dulu, lalu mendekat.|The sergeant seeks a direct clash. The Mamluk weakens his enemy with arrows first, then closes in.
+Tombak dipakai lebih dulu untuk benturan, lalu pedang untuk jarak dekat.|The lance came first for the clash, then the sword for close quarters.
+Kayu dan bambu tidak tahan ditekuk dalam, jadi busurnya harus panjang.|Wood and bamboo do not survive deep bending, so the bow has to be long.
+Tanduk dan urat tahan ditekuk dalam, jadi busurnya bisa pendek dan lincah di atas kuda.|Horn and sinew survive deep bending, so the bow can be short and nimble on horseback.
+Baju rantai sekitar 13,5 kg, bebannya terutama di bahu dan bisa dikurangi dengan sabuk.|A mail shirt weighs about 13.5 kg, mostly borne by the shoulders, and a belt can ease the load.
+World History Encyclopedia, zirah ksatria Inggris|World History Encyclopedia, English knight's armour
+Ō-yoroi dirancang untuk memanah. Zirahnya longgar, jadi ada ruang kosong bila panah menembus.|The ō-yoroi was designed for archery. It fits loosely, leaving empty space if an arrow gets through.
+TheCollector, evolusi zirah samurai|TheCollector, evolution of samurai armour
+Zirah hitam lima pelat Date Masamune berstatus Properti Budaya Penting dan disimpan di Museum Kota Sendai. Bulan sabit di helmnya tidak simetris.|Date Masamune's black five-plate armour is an Important Cultural Property kept in the Sendai City Museum. The crescent on its helmet is asymmetrical.
+Ia kehilangan penglihatan mata kanan karena cacar saat kecil.|He lost the sight in his right eye to smallpox as a child.
+Zirah aslinya dipajang bergantian di Museum Kota Sendai.|The original armour is shown in rotation at the Sendai City Museum.
+Ksatria, sekitar 1310|Knight, around 1310
+Manekin|Mannequin
+Ksatria ini dipasangi dari kaki ke kepala, karena bagian bawah sulit dijangkau setelah badan tertutup. Ketuk zirahnya untuk tahu alasan tiap bagian.|This knight is dressed from the feet up, because the lower body is hard to reach once the torso is covered. Tap the armour to learn the reason behind each part.
+Disebut chausses. Dua kaki terpisah yang menutup sampai telapak, digantung pada celana dalam dan diikat di bawah lutut supaya tidak melorot. Sebagian sumber menaruhnya setelah gambeson.|Called chausses. Two separate legs covering the feet, hung from the braies and tied below the knee so they do not slip. Some sources put them on after the gambeson.
+Jaket kain berisi. Rantai menahan mata pedang, tetapi benturannya tetap terasa. Kain tebal inilah yang meredamnya.|A padded cloth jacket. Mail stops a blade, but you still feel the blow. This thick cloth is what absorbs it.
+Disebut hauberk, masuk lewat kepala. Belahan di depan dan belakang membuatnya bisa dipakai menunggang kuda.|Called a hauberk, it goes on over the head. Splits front and back make riding possible.
+Sekitar tahun 1300 bentuknya masih kantong, menyatu dengan lengan baju rantai. Telapaknya kulit bercelah, jadi tangan bisa keluar tanpa melepas baju. Di sini dipisah supaya terlihat.|Around 1300 it was still a mitten, joined to the hauberk sleeve. The slit leather palm lets the hand out without taking the hauberk off. It is separate here so you can see it.
+Topi kain berisi|Padded arming cap
+Meredam pukulan dan mencegah logam menggesek kepala. Diikat di bawah dagu supaya tidak bergeser.|Absorbs blows and keeps metal from rubbing the head. Tied under the chin so it does not shift.
+Disebut cervelliere. Kepala tetap terlindung saat helm besar dilepas. Ada juga yang memakainya di luar tudung rantai, jadi urutan ini salah satu kemungkinan.|Called a cervelliere. The head stays protected when the great helm comes off. Some wore it over the mail coif, so this order is one possibility.
+Menutup leher, bagian yang tidak terjangkau helm. Pada banyak ksatria tudung ini menyatu dengan baju rantai. Di sini dipisah supaya bentuknya terlihat.|Covers the neck, which the helm does not reach. For many knights the coif was part of the hauberk. It is separate here so its shape is visible.
+Surcoat, kain tanpa lengan di luar rantai. Biasanya memuat lambang pemiliknya, di sini dibiarkan polos. Sabuk yang kencang ikut menahan berat baju rantai, jadi bahu tidak memikul semuanya.|The surcoat, sleeveless cloth over the mail. It usually carries the owner's arms, but is left plain here. A tight belt helps carry the mail, so the shoulders do not bear it all.
+Di pinggang kiri supaya bisa dicabut tangan kanan. Sabuknya melilit sarung di dua titik. Bilahnya 73,5 cm dengan hulu berbentuk roda, umum sekitar 1270 sampai 1340.|On the left hip so the right hand can draw it. The belt wraps the scabbard at two points. The blade is 73.5 cm with a wheel pommel, common from about 1270 to 1340.
+Dipasang paling akhir karena membatasi pandangan dan napas. Ksatria sering melepasnya lagi setelah benturan tombak pertama.|Goes on last because it limits sight and breath. Knights often took it off again after the first clash of lances.
+Ujungnya yang berbentuk palang masuk ke lubang salib lalu terkunci di dalam, supaya helm yang terlepas tidak hilang. Ujung satunya dikaitkan ke sabuk. Ada juga yang mengaitkannya ke zirah dada.|Its toggle end goes into the cross-shaped hole and locks inside, so a dropped helm is not lost. The other end hooks to the belt. Some hooked it to the body armour instead.
+Tangan kanan menyilang ke pinggang kiri lalu menarik pedang ke depan. Pedang adalah senjata sampingan. Di atas kuda, tombak biasanya dipakai lebih dulu.|The right hand crosses to the left hip and pulls the sword forward. The sword is a sidearm. On horseback the lance usually came first.
+Kayu berlapis kulit, melengkung mengikuti badan. Lengan masuk ke tali pendek di baliknya, tali panjangnya untuk digantung di leher. Lambang chevron ini rekaan, bukan milik keluarga nyata.|Wood covered in leather, curved around the body. The arm goes through short straps behind it, and the long strap hangs from the neck. The chevron is invented and belongs to no real family.
+Helm utuh|Whole helm
+Geser slider untuk melihat bagaimana pembuatnya merakit helm ini.|Drag the slider to see how the maker assembled this helm.
+Salib penguat|Reinforcing cross
+Satu pelat kuningan yang menutup sambungan muka. Pakunya menembus pelat di bawahnya.|One brass plate covering the face seams. Its rivets go through the plates beneath.
+Tutup|Top plate
+Menumpang di luar badan helm lalu dipaku, seperti helm Dargen dan Bolzano.|Overlaps the outside of the helm's body and is riveted on, like the Dargen and Bolzano helms.
+Pelat muka|Face plates
+Menindih pelat belakang. Celah mata terbentuk di pertemuan pelat atas dan bawah.|These overlap the back plates. The eye slits form where the upper and lower plates meet.
+Pelat belakang|Back plates
+Dua pelat disatukan sebaris paku mendatar di atas tengkuk.|Two plates joined by a horizontal row of rivets above the nape.
+Lapisan dalam|Lining
+Pita kulit dipaku di dalam helm, lalu bantalan kain dijahit padanya. Bentuk bantalannya perkiraan.|Leather bands are riveted inside the helm, and cloth padding is sewn to them. The shape of the padding is an estimate.
+Celana rantai menutup telapak kaki dan diikat di bawah lutut. Gambeson dipakai di bawah rantai, jubah di luarnya. Topi baja berada di antara topi kain dan tudung rantai.|Mail chausses cover the feet and tie below the knee. The gambeson goes under the mail and the surcoat over it. The steel cap sits between the arming cap and the mail coif.
+University of Wisconsin–Milwaukee, zirah ksatria Inggris abad ke-13|University of Wisconsin–Milwaukee, 13th-century English knight's armour
+Celana rantai dipasang paling dulu, dua kaki terpisah. Sabuk memindahkan sebagian berat baju rantai dari bahu. Sarung tangan menyatu dengan baju rantai, bertelapak kulit bercelah. Pedang di kiri. Perisai kayu dan kulit punya tali pendek dan tali leher.|Mail chausses go on first, as two separate legs. A belt takes part of the mail's weight off the shoulders. Mittens are joined to the hauberk, with slit leather palms. Sword on the left. The wood and leather shield has short straps and a neck strap.
+Sumber lain menaruh gambeson lebih dulu, baru celana rantai.|Another source puts the gambeson on first, then the mail chausses.
+Worcester Polytechnic Institute, proyek zirah|Worcester Polytechnic Institute, armour project
+Pada tahun 1300 pelindung tangan yang paling umum adalah mitten rantai yang menyatu dengan lengan baju. Sarung tangan terpisah baru mulai muncul akhir abad ke-13.|In 1300 the most common hand protection was a mail mitten joined to the sleeve. Separate gauntlets only began to appear in the late 13th century.
+Pedang tipe XIV dengan hulu roda khas sekitar 1270 sampai 1340.|The type XIV sword with a wheel pommel is typical of about 1270 to 1340.
+Sarung pedang abad ke-13 sampai awal abad ke-14 digantung pada sabuk di dua titik, dengan ikatan menyilang atau berbentuk Z di antaranya.|From the 13th to the early 14th century, scabbards hung from the belt at two points, with a crossing or Z-shaped tie between them.
+Ukuran pedang mengikuti contoh asli tipe XIV: bilah sekitar 74 cm, lebar palang sekitar 23 cm. Palang di model ini dibuat 20 cm.|The sword's size follows original type XIV examples: a blade of about 74 cm and a guard about 23 cm wide. The guard in this model is 20 cm.
+Perisai heater umumnya kayu tipis berlapis kulit. Ukuran 72 x 58 cm di sini perkiraan. Perisai Seedorf yang lebih tua tingginya 87 cm.|Heater shields were generally thin wood covered in leather. The 72 x 58 cm size here is an estimate. The older Seedorf shield is 87 cm tall.
+Topi baja kadang dipakai di bawah, kadang di atas tudung rantai.|The steel cap was sometimes worn under the mail coif and sometimes over it.
+Topi kain berisi di bawah great helm, dengan contoh gambar abad ke-13.|A padded cap under the great helm, with 13th-century images as examples.
+Great helm sering dilepas setelah benturan tombak pertama supaya bisa melihat dan bergerak bebas.|The great helm was often taken off after the first clash of lances, to see and move freely.
+Rantai pengaman baru muncul di gambar sekitar 1305, dikaitkan ke sabuk atau zirah badan. Lubang salib untuk ujungnya ada pada helm Madeln.|Safety chains first appear in images around 1305, hooked to the belt or body armour. The Madeln helm has the cross-shaped hole for the chain's end.
+Rantai berujung palang mengaitkan helm ke pelat dada.|A chain with a toggle end links the helm to the breastplate.
+Puncak datar membuat helm lebih rentan, dan gambar sezaman menunjukkan helm terbelah pukulan. Lubang di pelat muka memudahkan bernapas.|A flat top made helms more vulnerable, and images of the time show helms split by blows. Holes in the face plate helped breathing.
+Lapisan dalam helm bisa disetel dengan tali supaya mata sejajar dengan celahnya.|The lining could be adjusted with a cord so the eyes lined up with the slits.
+Guna jubah luar tidak pasti. Banyak yang polos, terbelah di depan dan belakang.|The purpose of the surcoat is uncertain. Many were plain and split front and back.
+Jubah luar melindungi dari matahari dan menampilkan lambang.|The surcoat shielded from the sun and displayed arms.
+Alur bilah meringankan tanpa melemahkan, tidak ada hubungannya dengan darah.|A blade's fuller makes it lighter without weakening it, and has nothing to do with blood.
+Guna palang, hulu, dan gagang pedang.|What the crossguard, pommel and grip do.
+Bentuk tubuh manekin diolah dari model dasar MakeHuman, lisensi CC0.|The mannequin's body was adapted from the MakeHuman base model, CC0 licence.
+Celah mata|Eye slits
+Sengaja sempit supaya ujung senjata sulit masuk. Akibatnya pandangan ke bawah hampir hilang. Di model ini tingginya 13 mm.|Kept narrow so a point can hardly get in. As a result the downward view is almost gone. In this model they are 13 mm high.
+Lubang salib|Cross-shaped hole
+Tempat ujung rantai pengaman dikunci. Lubang di bagian muka juga membantu bernapas, walau helm seperti ini tetap cepat panas.|Where the toggle of the safety chain locks. Holes in the face also help breathing, though a helm like this still gets hot fast.
+Puncak datar|Flat top
+Permukaan datar tidak menyimpangkan pukulan dari atas. Gambar sezaman memperlihatkan helm terbelah, dan bentuk sesudahnya dibuat melengkung.|A flat surface does not deflect blows from above. Images of the time show split helms, and later shapes were rounded.
+Menutup sambungan pelat muka sekaligus menebalkan sisi yang menghadap lawan. Contoh lain memakai palang besi dengan guna yang sama.|Covers the seams of the face plates and thickens the side facing the enemy. Other examples use iron bars for the same purpose.
+Pelat depan menindih pelat belakang, jadi tepi sambungannya tidak menghadap lawan.|The front plates overlap the back ones, so the edges of the seams do not face the enemy.
+Badan helm disusun dari beberapa pelat yang dipaku, bukan satu lembar. Lembar besi besar sulit ditempa utuh.|The body of the helm is made of several riveted plates, not a single sheet. Large iron sheets were hard to forge in one piece.
+Bantalan dalam|Inner padding
+Memberi jarak antara baja dan kepala. Lapisan seperti ini bisa disetel dengan tali supaya celahnya tepat di depan mata.|Keeps a gap between steel and head. A lining like this could be adjusted with a cord so the slits sat right in front of the eyes.
+Helm sering dilepas di tengah pertempuran supaya bisa melihat. Rantai ke sabuk menjaganya tidak hilang.|Helms were often taken off mid-battle to see. A chain to the belt kept them from getting lost.
+Menutup leher dan rahang, celah yang tidak terjangkau helm. Bahannya rantai karena leher harus tetap bisa menoleh.|Covers the neck and jaw, the gap the helm does not reach. It is mail because the neck still has to turn.
+Lapisan cadangan. Saat helm besar dilepas supaya bisa bernapas dan melihat, kepala masih terlindung baja.|A backup layer. When the great helm comes off for air and a better view, steel still covers the head.
+Meredam pukulan dan membuat helm tidak goyah. Tanpa kain ini, logam langsung membentur tengkorak.|Absorbs blows and steadies the helm. Without this cloth, metal hits the skull directly.
+Belahan jubah|Surcoat split
+Terbuka di depan dan belakang supaya kainnya jatuh di kiri dan kanan pelana saat berkuda.|Open front and back so the cloth falls on either side of the saddle when riding.
+Jubah luar|Surcoat
+Gunanya masih diperdebatkan. Dugaan umum: menahan panas dan hujan, serta menampilkan lambang karena wajahnya tertutup helm.|Its purpose is still debated. The usual guesses: it kept off heat and rain, and it showed arms because the helm hid the face.
+Sabuk pinggang|Waist belt
+Dikencangkan setelah lengan diangkat, sehingga sebagian berat baju rantai pindah dari bahu ke pinggul.|Tightened after raising the arms, so part of the mail's weight moves from the shoulders to the hips.
+Sabuk pedang|Sword belt
+Melilit sarung di dua titik, jadi pedang tergantung miring dan tidak menghalangi kaki.|Wraps the scabbard at two points, so the sword hangs at an angle and stays clear of the legs.
+Cincin yang saling mengait menahan mata pedang tetapi tetap lentur. Kelemahannya benturan tetap terasa, sehingga perlu kain tebal di bawahnya.|Interlocking rings stop a blade yet stay flexible. Their weakness is that you still feel the blow, so thick cloth is needed underneath.
+Meredam benturan yang lolos dari rantai. Jahitan tegaknya menjaga isian tidak menggumpal ke bawah.|Absorbs the blows that pass through the mail. Vertical stitching keeps the stuffing from clumping at the bottom.
+Telapak kulit|Leather palm
+Kulit lebih mudah menggenggam gagang daripada cincin besi. Celahnya untuk mengeluarkan tangan tanpa melepas baju.|Leather grips a hilt better than iron rings. The slit lets the hand out without taking the hauberk off.
+Mitten rantai|Mail mitten
+Jari disatukan karena satu kantong lebih mudah dibuat daripada lima jari dari cincin besi. Jari yang rapat juga saling melindungi.|The fingers share one bag because that is easier to make than five fingers of iron rings. Fingers held together also protect each other.
+Kaki penunggang kuda sejajar dengan senjata prajurit pejalan kaki, jadi ditutup sampai ke telapak.|A rider's legs are level with a foot soldier's weapon, so they are covered right down to the feet.
+Ikatan lutut|Knee tie
+Menahan berat rantai di bawah lutut, supaya tidak melorot ke mata kaki.|Holds the weight of the mail below the knee, so it does not slide to the ankle.
+Celana linen longgar dengan tali pinggang. Celana rantai digantung di sini, karena tidak punya pinggang sendiri.|Loose linen drawers with a waist cord. The mail chausses hang from here, as they have no waist of their own.
+Alur bilah|Blade fuller
+Alur di tengah meringankan pedang tanpa banyak mengurangi kekuatannya. Sebutan alur darah itu keliru.|The groove down the middle makes the sword lighter without losing much strength. The name "blood groove" is a mistake.
+Palang pedang|Crossguard
+Mencegah pedang lawan meluncur di sepanjang bilah sampai mengenai tangan.|Stops an enemy sword sliding down the blade into the hand.
+Hulu roda|Wheel pommel
+Pemberat di ujung gagang untuk mengimbangi bilah, jadi pedang lebih mudah dikendalikan.|A weight at the end of the grip that balances the blade and makes the sword easier to control.
+Gagang|Grip
+Kayu berbalut kulit supaya tidak licin. Panjangnya hanya untuk satu tangan, karena tangan lain memegang perisai.|Wood wrapped in leather so it does not slip. It is only long enough for one hand, because the other holds the shield.
+Sarung pedang|Scabbard
+Dua bilah kayu berlapis kulit. Logam di mulut dan ujungnya menahan bagian yang paling cepat rusak.|Two slats of wood covered in leather. Metal at the mouth and tip protects the parts that wear fastest.
+Tali pegangan|Shield straps
+Tali pendek untuk lengan dan tangan saat bertempur. Tali panjang di atasnya untuk menggantung perisai di leher.|Short straps for the arm and hand in battle. The long strap above hangs the shield from the neck.
+Melengkung supaya pukulan cenderung tergelincir dan sisi badan ikut tertutup. Lambang di sini rekaan.|Curved so blows tend to glance off and the side of the body is covered too. The arms here are invented.
