@@ -3,15 +3,16 @@ Koordinat meter. Y ke atas, titik nol di antara mata, +Z depan, +X kiri pemakai.
 Lihat GUIDE.md untuk kontrak lengkap."""
 import os,sys,io,json,struct,base64,contextlib,fcntl,time
 AKAR='/home/claude/zirah'; _cwd=os.getcwd(); os.chdir(AKAR); sys.path.insert(0,AKAR); _argv=sys.argv
-_R=open('skeleton.py').read()
-with contextlib.redirect_stdout(io.StringIO()): exec(_R[:_R.index("# ---- sarung tangan rantai")])
+_R=open('skeleton.py').read(); _MH=os.path.exists('mh/makehuman/data/3dobjs/base.obj')   # tanpa data MakeHuman, badan dibaca dari model yang sudah jadi
+with contextlib.redirect_stdout(io.StringIO()): exec(_R[:_R.index("# ---- sarung tangan rantai")] if _MH else open('stored_body.py').read())
 sys.argv=_argv
 from scipy.spatial.transform import Rotation as Ro
 from scipy.interpolate import CubicSpline as Cs
 import trimesh, cv2
 import weapons as Sj
 from weapons import kisi,nor,gab,pita,luarkan
-_i=_R.index("tg=MW[:"); _j=_R.index("# ---- bobot pakaian"); exec(_R[_i:_j])
+_i=_R.index("tg=MW[:"); _j=_R.index("# ---- bobot pakaian")
+if _MH: exec(_R[_i:_j])
 _i=_j; _j=_R.index("for n in('gambeson','baju_rantai')"); exec(_R[_i:_j]); exec(_R[_R.index("# ---- pose ----"):])
 MANEKIN={n:lapis_[n] for n in('manekin','tangan','braies')}; BOBOT_M={n:bobot[n] for n in('manekin','tangan')}
 lapis={}                       # hasil jala(): nama -> (titik, normal, segitiga)

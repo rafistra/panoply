@@ -38,13 +38,13 @@ t6=np.linspace(0,2*np.pi,73)[:-1]
 K.tambah('kabuto_batok__lak',tutupkan(Bw(t6[:,None],np.linspace(0,FT,14)[None],-.0030),lambda Q:-rk(Q)))
 # tehen: cincin rendah bertingkat di puncak
 for f,r in((83,.0026),(85.6,.0020)): K.pipa('kabuto_batok__tepi_lak',Bw(t6[::2],0*t6[::2]+W(f),.0012),r,True,ns=8)
-K.bola('kabuto_batok__lak',[0,YP-.0030,C[2]],.0125,(1,.26,1),3)
+K.bola('kabuto_batok__lak',[0,YP-.0030,C[2]],.0125,(1,.26,1),2)
 # ikat pinggang mangkuk (koshimaki)
 def SK(a,v): a,v=np.broadcast_arrays(np.asarray(a,float),np.asarray(v,float)); return Bw(a,0*a)*[1,0,1]+np.stack([np.sin(a)*.0014,.052-(.052-YB)*v,np.cos(a)*.0014],-1)
 a=np.linspace(0,2*np.pi,73); rs0=lambda Q:(Q-C)*[1,0,1]; K.lembar('kabuto_batok__lak',SK,a,np.linspace(0,1,4),-.0030,.0056,rs0)
 for v_ in(0,1.): q=SK(a[:-1],v_); q=q+u_(rs0(q))*.0018; K.pipa('kabuto_batok__tepi_lak',q,.0019,True,ns=6)
 # paku kecil di kaki tiap rusuk
-for i in range(NP): K.bola('kabuto_batok__lak',SK((i+.47)*2*np.pi/NP,.45)+u_(rs0(SK((i+.47)*2*np.pi/NP,.45)))*.0028,.0030,(1,1,1),2)
+for i in range(NP): K.bola('kabuto_batok__lak',SK((i+.47)*2*np.pi/NP,.45)+u_(rs0(SK((i+.47)*2*np.pi/NP,.45)))*.0028,.0030,(1,1,1),1)
 
 # ================= mabizashi: lebar, bibirnya hampir datar =================
 def Sv(a,v):
@@ -52,7 +52,7 @@ def Sv(a,v):
     return q+[0,.004,0]+d*(v*(.024+.044*np.cos(a*1.20)**.5))[...,None]+np.stack([0*t,.006*np.sin(np.pi*v),0*t],-1)
 rv=lambda Q:np.array([0,1,.4])+0*Q; us=np.linspace(-1,1,45); vs=np.linspace(0,1,9); K.lembar('kabuto_visor__lak',Sv,us,vs,0.,.0024,rv)
 A_,V_=tepian(Sv,us,vs); q,_=tata(Sv,A_,V_,.0012,rv); K.pipa('kabuto_visor__tepi_lak',q,.0022,True,ns=6)
-for a in(-.70,-.35,0,.35,.70): q,_=tata(Sv,a,.15,.0026,rv); K.bola('kabuto_visor__lak',q,.0034,(1,1,1),2)
+for a in(-.70,-.35,0,.35,.70): q,_=tata(Sv,a,.15,.0026,rv); K.bola('kabuto_visor__lak',q,.0034,(1,1,1),1)
 
 # ================= shikoro: 4 tingkat, kulit hitam berkerut, tali hitam jarang =================
 TS=W(60)
@@ -61,7 +61,7 @@ def Sk(a,v):
     rx=ax-.0020+(.190-ax)*e; rf=azf-.0020+(.148-azf)*e; rb=azb-.0020+(.194-azb)*e; return np.stack([rx*np.sin(t),y,C[2]+np.where(np.cos(t)>0,rf,rb)*np.cos(t)],-1)
 rs=lambda Q:(Q-np.array([0,-.30,0])); tirai(K,'kabuto_shikoro',Sk,np.linspace(0,1,5),rs,nu=57,kolom=np.linspace(-.88,.88,15),tindih=.14,mimi=.975,silang=1,teb=.0024,tumpuk=.0052,rm=.0026,rt=.0019,lak='kulit_hitam',nila='tali_hitam',moegi='tali_hitam')
 # paku yang mengikat shikoro ke koshimaki
-for a in np.linspace(-.92,.92,11): q,_=tata(Sk,a,.045,.0082,rs); K.bola('kabuto_shikoro__lak',q,.0030,(1,1,1),2)
+for a in np.linspace(-.92,.92,11): q,_=tata(Sk,a,.045,.0082,rs); K.bola('kabuto_shikoro__lak',q,.0030,(1,1,1),1)
 
 # ================= fukigaeshi: sayap kecil runcing, kulit sama =================
 for sg in(1,-1):
@@ -69,10 +69,10 @@ for sg in(1,-1):
     def Sf(a,v,E=E,mj=mj,at_=at_,nr=nr):
         a,v=np.broadcast_arrays(np.asarray(a,float),np.clip(np.asarray(v,float),-.002,None)); v0=np.clip(v,0,None); w=.0165*(1-.72*v0**1.6); return E+mj*(.050*v)[...,None]+at_*(a*w+.004+.017*v0**1.7)[...,None]+nr*(.004+.014*np.sin(np.clip(v*1.15,0,1)*np.pi/2))[...,None]
     rf=lambda Q,nr=nr:nr+0*Q; us=np.linspace(-1,1,11); vs=np.linspace(0,1,14); K.lembar('kabuto_fukigaeshi__kulit_hitam',Sf,us,vs,0.,.0024,rf); A_,V_=tepian(Sf,us,vs); q,_=tata(Sf,A_,V_,.0012,rf); K.pipa('kabuto_fukigaeshi__tepi_lak',q,.0018,True,ns=6)
-    for v_ in(.12,.42): q,_=tata(Sf,0.,v_,.0028,rf); K.bola('kabuto_fukigaeshi__lak',q,.0028,(1,1,1),2)
+    for v_ in(.12,.42): q,_=tata(Sf,0.,v_,.0028,rf); K.bola('kabuto_fukigaeshi__lak',q,.0028,(1,1,1),1)
 
 # ================= lapisan dalam: rami biru muda, dijahit rapat =================
-for o,rj in((-.0068,lambda Q:-rk(Q)),(-.0040,rk)): K.tambah('kabuto_dalam__rami_biru',tutupkan(Bw(t6[:,None],np.linspace(W(1),W(89.6),16)[None],o),rj))
+for o,rj in((-.0068,lambda Q:-rk(Q)),(-.0040,rk)): K.tambah('kabuto_dalam__rami_biru',tutupkan(Bw(t6[:,None],np.linspace(W(1),W(89.6),11)[None],o),rj))
 K.pipa('kabuto_dalam__rami_biru',Bw(t6,0*t6+W(1),-.0054),.0024,True,ns=6)
 
 # ================= benda pahat: medan jarak -> jala =================
@@ -103,9 +103,9 @@ BAWAH=[ke(552,592,.052,30),ke(605,560,.062,23),ke(645,517,.070,18),ke(672,470,.0
 def tanduk():
     m=Medan([.010,.050,-.030],[.245,.640,.110],.00165); P=m.P; f=rantai(P,UTAMA,.60,9,.0009)
     for T in(DALAM,ATAS,BAWAH): f=smin(f,rantai(P,T,.72,7,.0008),.014)
-    return m.jala(np.maximum(f,-(luar(P)-.0004)),12000)
+    return m.jala(np.maximum(f,-(luar(P)-.0004)),4400)
 def bintil(Tn):    # berderet mengikuti batang bawah, seperti pada foto; separuh bola yang menempel di permukaan
-    T=np.array(UTAMA); c=Cs(np.linspace(0,1,len(T)),T); kt=cKDTree(Tn[0]); X,_=trimesh.sample.sample_surface(trimesh.Trimesh(Tn[0],Tn[2],process=False),250000,seed=1); kx=cKDTree(X); t=trimesh.creation.icosphere(subdivisions=2); V=np.array(t.vertices); F=np.array(t.faces); F=F[(V[F][...,2]>-.3).all(1)]; i_,F=np.unique(F,return_inverse=True); V=V[i_]; F=F.reshape(-1,3); o=[]
+    T=np.array(UTAMA); c=Cs(np.linspace(0,1,len(T)),T); kt=cKDTree(Tn[0]); X,_=trimesh.sample.sample_surface(trimesh.Trimesh(Tn[0],Tn[2],process=False),250000,seed=1); kx=cKDTree(X); a_=np.arange(6)*np.pi/3; V=np.concatenate([np.stack([np.cos(a_)*r_,np.sin(a_)*r_,0*a_+z_],1) for r_,z_ in((.97,-.25),(.72,.69))]+[[[0,0,1.]]]); j_=np.arange(6); q_=(j_+1)%6; F=np.concatenate([np.stack([j_,q_,j_+6],1),np.stack([q_,q_+6,j_+6],1),np.stack([j_+6,q_+6,0*j_+12],1)]); o=[]
     for j,sx in enumerate((-.86,-.60,-.31,0,.31,.60,.86)):
         for x in np.arange(.05+.009*(j%2),.50,.018):
             q=c(x); d=u_(c(x+.01)[:3]-c(x-.01)[:3]); L=u_(np.cross(d,[0,0,1.])); D=np.cross(L,d)
@@ -137,7 +137,7 @@ def singa():
     for i,(a,r) in enumerate(((-52,.0105),(-22,.0115),(6,.0120),(33,.0115),(58,.0105),(82,.0095))):      # surai ikal
         c=np.array([.041*np.cos(W(a))+.008,.004+.027*np.sin(W(a)),-.002]); d=np.hypot(aX-c[0],Y-c[1]); g=np.sqrt(d**2+((Z-c[2])*.75)**2)-r; f=smin(f,g+.0013*np.sin(d*1500+np.arctan2(Y-c[1],aX-c[0])),.0025)
     f=U(el((.050,.017,.004),(.0135,.0065,.0055)),.003)                 # telinga
-    f=np.maximum(f,-(luar(m.P)-.0003)); return m.jala(f,13000)
+    f=np.maximum(f,-(luar(m.P)-.0003)); return m.jala(f,7400)
 K.tambah('kabuto_singa__lak_singa',singa())
 for sg in(1,-1):
     e=CS+[sg*.0185,.0062,.0165]; K.bola('kabuto_singa__emas',e,.0070,(1.08,.74,.80),3); K.bola('kabuto_singa__lak',e+[0,-.0003,.0047],.0024,(1,1,.55),2)

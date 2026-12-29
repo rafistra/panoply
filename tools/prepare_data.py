@@ -32,7 +32,10 @@ def inventaris():
     for a in v['alat']:
         if a['zirah']=='ksatria' and a['id']=='celana':a['jala']='^(celana_rantai|ikat_lutut|taji_)'
     L=[a for a in v['alat'] if a['zirah']!='kirasir'];i=next(n for n,a in enumerate(L) if a['zirah']=='milan')
-    L[i:i]=[{**a,'zirah':'kirasir','petak':n} for n,a in enumerate(baca('assets/site/armours/kirasir/armour.json')['inventaris'])];v['alat']=L;tulis(O/'data/inventory.json',v)
+    L[i:i]=[{**a,'zirah':'kirasir','petak':n} for n,a in enumerate(baca('assets/site/armours/kirasir/armour.json')['inventaris'])];ada={a['zirah'] for a in L}
+    for z in baca('web/src/data/armours.json'):   # zirah yang bendanya hanya ditulis di armour.json
+        if z not in ada and z not in('templar1170','templar1283','templar1300'):L+=[{**a,'zirah':z,'petak':n} for n,a in enumerate(baca(f'assets/site/armours/{z}/armour.json').get('inventaris',[]))]
+    v['alat']=L;tulis(O/'data/inventory.json',v)
     u=baca('assets/site/data/exploded.json');u.update(URAI);u['_sumber'].update(USB);tulis(O/'data/exploded.json',u)
 
 def bagian():
@@ -62,7 +65,7 @@ def pose():
 
 def ringkasan():
     """Isi armour.json yang dibutuhkan sebelum zirahnya dibuka, menurut urutan di web/src/data/armours.json"""
-    kunci='id nama tahun tempat peta lambang urut ikut tunda datang sembunyi dekat ruang lambat bahan sub'.split();L=[]
+    kunci='id nama tahun tempat peta lambang urut ikut tunda datang sembunyi dekat atas_dekat ruang lambat bahan sub'.split();L=[]
     for id_ in baca('web/src/data/armours.json'):
         z=baca(f'assets/site/armours/{id_}/armour.json')
         if z['id']!=id_:raise SystemExit(f"assets/site/armours/{id_}/armour.json memuat id {z['id']}, seharusnya {id_}")

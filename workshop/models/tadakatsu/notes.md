@@ -1,6 +1,6 @@
 # Catatan riset: Honda Tadakatsu (1548–1610), sekitar 1600
 
-Helmnya sudah dibuat (`head.py`), bagian lain belum, dan belum masuk situs. ID yang diusulkan: `tadakatsu`. Tahun zirah tidak tertulis di sumber (hanya "zaman Momoyama"); 1600 = angka patokan situs.
+Zirah lengkap, ID `tadakatsu`, 12 langkah. Tahun zirah tidak tertulis di sumber (hanya "zaman Momoyama"); 1600 = angka patokan situs.
 
 Rujukan utama: 黒糸威胴丸具足〈鹿角脇立兜・小具足付〉, Properti Budaya Penting no. 02409, ditetapkan 11 Juni 1977, Prefektur Aichi. Milik pribadi, dititipkan di museum Ieyasu, Okazaki (menurut Wikimedia Commons).
 
@@ -45,5 +45,22 @@ Capung yang terbelah (asal nama, legenda); rusa penunjuk jalan; tasbih untuk men
 - Terbukti: ukuran mangkuk, 12 bidang, mabizashi, shikoro 4 tingkat berkulit hitam, singa bertanduk dua dengan mata dan gigi logam, tanduk lak berpasak, lapisan rami biru muda.
 - Diukur dari foto 1915: garis tengah dan lebar tiap cabang tanduk (0,88 mm per piksel, dari tinggi badan 39,0 cm), jalur tanduk tipis singa, bentuk fukigaeshi, garis bibir mabizashi. Ketelitiannya kira-kira 10%, karena jarak kamera tidak diketahui.
 - Perkiraan: seluruh kedalaman tanduk (foto hanya dari depan), raut muka singa, warna emas mata dan gigi, pasak kuningan, bintil dan alur tanduk yang disederhanakan, tutup puncak mangkuk, jumlah tali shikoro.
-- Belum ada: tali dagu, karena letaknya mengikuti topeng.
+- Tali dagu ditambahkan mengikuti cara pakai umum; letaknya perkiraan.
 - Di foto puncak mangkuk tampak lebih rendah daripada di model; model mengikuti ukuran tertulis 17,8 cm.
+
+## Zirah lengkap: cara membuat
+Dari akar repo, di Windows maupun Linux: `.venv/Scripts/python -X utf8 workshop/models/run.py workshop/models/tadakatsu/<skrip>.py`. Urutannya: `cloth`, `mask`, `textures`, lalu `legs`, `kote`, `shoulders`, `body`, `carry`, `export_model`, `data`. Hasil antara ada di `.workshop/` (tidak masuk Git). Periksa dengan `check.py`, `check_floating.py <t ...>`, dan `../check_armour.py tadakatsu`.
+- Badan, baju, hakama, tabi, dan sandal meminjam bentuk Masamune; `run.py` mengambil manekin dari paket yang sudah ada (`base/stored_body.py`), jadi berkas bantu besar tidak diperlukan.
+- `exploded.json` untuk halaman urai disunting langsung, karena `workshop/motion/exploded.py` tidak jalan (`KeyError` di `evidence.py`, sudah begitu sebelum zirah ini).
+
+## Zirah lengkap: apa yang bukan bukti
+- Keliling badan model 98,6 cm, catatan 122,5 cm: model mengikuti badan manekin.
+- Punggung tidak punya foto rujukan; susunannya mengikuti catatan tertulis (atas belakang 4 tingkat, bawah 5).
+- Panjang gagang 3,94 m ditafsirkan (catatan lain 6 m). Letak kerang mutiara perkiraan. Ukiran bilah tidak dibuat, karena rinciannya belum terverifikasi.
+- Perkiraan: pedang (contoh umum sekitar 1600), pakaian dalam, sandal, simpul-simpul, ukuran tiap manik, jumlah bilah suneate, tata letak pelat kote.
+- Engsel di kiri dan bukaan di kanan mengikuti kebiasaan; sisinya tidak tertulis di sumber.
+
+## Hasil pemeriksaan
+274.282 segitiga, paket 6,5 MB. `check_armour.py`: LENGKAP. `cek_apung` di t 4,3, 11, 11,6, dan 12: satu bintil tanduk terukur 4,6 mm (batas 4) karena titik contohnya jarang; dilihat dari dekat ia menempel, dan `check.py` yang lebih rapat menyatakan helm menyatu. Lengan baru terangkat di t 5,1, sesudah badan zirah mulai dipasang: kalau lebih awal, baju di ketiak ditembus manekin.
+Belum ada: sikap bertempur (pose) dan pilihan di Rakit zirah.
+Sudut gambar badan utuh: `11,22,3,-.53,2.45`.

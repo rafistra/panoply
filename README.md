@@ -20,7 +20,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 1. Ubah sumbernya (lihat tabel di bawah), bukan isi `dist/`.
 2. `npm run dev` membuka situs yang memuat ulang sendiri setiap kali kode disimpan.
 3. `npm run build` menyusun `dist/`. Kalau model, gambar, data, atau terjemahannya berubah (juga sesudah `git pull`), datanya disiapkan ulang dulu, sekitar satu menit. `npm run build:data` memaksanya.
-4. `npm run test` membuka 51 halaman di ukuran laptop dan HP. `npm run test:motion` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
+4. `npm run test` membuka 52 halaman di ukuran laptop dan HP. `npm run test:motion` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
 5. Untuk memastikan tampilan tidak berubah: `npm run reference` sekali, lalu `npm run test:visual`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run reference -- <commit>`.
 
 `npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run test:build` memeriksa perintah bangunnya sendiri, dan `npm run test:modules` memeriksa susunan modul kodenya.
@@ -87,4 +87,4 @@ GitHub Pages: buka Settings, Pages, lalu pilih Source: **GitHub Actions**. Alurn
 
 ## Membuat model baru
 
-Skrip di `workshop/` dibuat di Linux dan masih memakai alamat folder lama (`/home/claude/...`). Di Windows, pakai WSL lalu jalankan `bash tools/setup-workshop.sh`, yang menyusun alamat itu dari tautan. Padanannya ada di awal `workshop/models/GUIDE.md`. Tautannya sudah diuji, tetapi skripnya sendiri belum dijalankan di luar lingkungan asalnya. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.
+Skrip di `workshop/` dibuat di Linux dan masih memakai alamat folder lama (`/home/claude/...`). Di Windows, pakai WSL lalu jalankan `bash tools/setup-workshop.sh`, yang menyusun alamat itu dari tautan. Padanannya ada di awal `workshop/models/GUIDE.md`. Tautannya sudah diuji, tetapi kebanyakan skripnya belum dijalankan di luar lingkungan asalnya. Tanpa WSL, skrip `workshop/models/tadakatsu/` jalan lewat `workshop/models/run.py`; caranya ada di `notes.md` folder itu. Berkas bantu besar (medan jarak badan) tidak ada di repositori ini. Simpan `panoply-bahan-mentah.zip` di komputer, lalu ekstrak isinya ke `/home/claude/zirah/` setelah menjalankan skrip di atas.

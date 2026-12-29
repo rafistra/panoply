@@ -48,6 +48,6 @@ pilihan($('zs'));
 const UJI=false;
 // ---- bab di halaman tiap zirah ----
 const BABB=[['siapa',['Siapa dia','Who he was']],['zirah',['Memakai zirahnya','Putting it on']],['pose',['Bertempur','In battle']],['sumber',['Dari mana kita tahu','How we know']]];
-const FAM=[KELUARGA,['hospitaller1250','hospitaller'],['samurai','masamune']];
+const FAM=[KELUARGA,['hospitaller1250','hospitaller'],['samurai','masamune','tadakatsu']];
 
 export {dariAlamat,UJI,BABB,FAM};
