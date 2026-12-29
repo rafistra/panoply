@@ -10,6 +10,8 @@ import numpy as np
 AKAR='/home/claude/zirah';BG=AKAR+'/page/parts';_CT={5126:'<f4',5120:'i1',5121:'u1',5122:'<i2',5123:'<u2',5125:'<u4'};_NC={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4,'MAT4':16}
 TETAP={'skeleton','spurs-ksatria'}   # taji dipasang tools/prepare_data.py, jadi tidak ada di resep mana pun
 NAMA=AKAR+'/bengkel/part_names.json'
+# jenis bagian -> awal nama berkasnya
+JENIS_EN=dict(celana='chausses',baju='shirt',mitten='mittens',topi='cap',topi_baja='steel-cap',tudung='coif',sarung='scabbard',pedang='sword',perisai='shield',busur='bow',helm='helmet',jubah='surcoat',sabuk='belt',mantel='mantle',taji='spurs',lutut='poleyns',manekin='mannequin',janggut='beard',sepatu='shoes',tombak='spear',gada='mace')
 berkas=lambda id_:AKAR+'/page/data/mannequin_male.json' if id_=='ksatria' else f'{AKAR}/page/armours/{id_}/model.json'
 def semua():return ['ksatria']+[os.path.basename(os.path.dirname(f)) for f in sorted(glob.glob(AKAR+'/page/armours/*/model.json'))]
 def jenis(n):
@@ -96,7 +98,7 @@ def pecah(ids):
         for c in L:G.setdefault((jenis(c['n']),tuple(sorted({i for i,_ in c['p']}))),[]).append(c)
     N=json.load(open(NAMA)) if os.path.exists(NAMA) else {}
     for (jn,pk),L in G.items():
-        a=N.get(jn+'|'+'+'.join(pk)) or (f'{jn}-{pk[0]}' if len(pk)==1 else f'{jn}-{len(pk)}x-{pk[0]}');a=a.replace('_','-');b=a;i=2
+        a=N.get(jn+'|'+'+'.join(pk)) or (f'{JENIS_EN.get(jn,jn)}-{pk[0]}' if len(pk)==1 else f'{JENIS_EN.get(jn,jn)}-{len(pk)}x-{pk[0]}');a=a.replace('_','-');b=a;i=2
         while os.path.exists(f'{BG}/{b}.json'):b=f'{a}-{i}';i+=1
         U={}
         for c in L:
