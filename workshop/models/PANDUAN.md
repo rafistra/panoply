@@ -42,6 +42,15 @@ import sys; sys.path.insert(0,'/home/claude/zirah/bengkel'); from bengkel import
 - `ekspor(id, jala, bobot, helm_tahap, gerak, benda)`; batas 260.000 segitiga termasuk manekin (±34.000), tiap jala < 65.536 titik.
 - Bobot: kain berlengan `'lengan'`, sarung tangan `'tangan'`, tak bergerak tak perlu bobot, pelat lengan atas `'lengan_ki'`, pelat hasta: matriks sendiri atau `'hasta_ki'`.
 
+## Ukiran dan benda lepas
+Berkas ini tidak butuh manekin atau alamat lama, jadi jalan juga di Windows (`py`), cukup dengan numpy dan Pillow.
+- `relief.py`: gambar ukiran dalam milimeter, lalu jadikan peta gambar. `P=Panel(lebar,tinggi,piksel_per_mm)`; `P.kelompok([goresan,...])` untuk bagian yang menyatu, misalnya badan dan kaki hewan (goresan = `[(x,y,setengah lebar),...]`); kelompok berikutnya lewat di atasnya dengan celah gelap. `P.gores` bingkai, `P.isi` bidang, `P.anyam(anyaman(...),w)` simpul (pakai nx dan ny genap dengan `geser=1` supaya tidak ada utas buntu), `P.lubang` tembus.
+- `peta(P,'<folder>/<nama>')` menulis `_c.png`, `_n.png`, `_r.png`. Untuk paket zirah, pakai sebagai `peta`, `normal`, dan `orm` pada bahan `ubin`; jalanya harus punya UV.
+- `rigid.py`: bagian benda kaku dari `bengkel.py` saja (`Kaku`, `lembar`, `putar_bubut`, ...). Isinya dibaca dari `bengkel.py`, jadi jangan ubah komentar pembatas bagian di sana. `Kaku.bola` tetap butuh trimesh.
+- `glb.py`: `tulis_glb(berkas,hasil,bahan)` menyimpan satu benda lepas beserta petanya, untuk dilihat atau dikirim. Paket zirah tetap lewat `ekspor()`.
+- Contoh: `uji/relief_sample.py <folder>`. Sesudah mengubah alat ini: `python3 workshop/models/uji/test_relief.py` dari akar repo.
+- Motif dari foto barang toko jangan dimasukkan ke repo. Pakai motif dari temuan museum atau rancangan sendiri.
+
 ## Nama jala: `grup__bahan`
 Grup = benda yang datang bersama. Bagian helm (muncul di fitur Bongkar helm): `kabuto_<x>__<bahan>`, semuanya masuk grup `helm`, tiap x punya `helm_tahap['kabuto_x']=(tahap 1.., [geser x,y,z], mulai, selesai)`; tahap = urutan dibongkar.
 Bahan bawaan: kain kerah tali bulu kulit besi(hitam lak) emas baja(polos terang) linen lapis(gambeson merah) tiraz kuninglah kuning rantai hitam merah tanduk tali_kulit sutra putih bambu bulu_panah rotan. **Lebih baik definisikan bahanmu sendiri** di `zirah.json` → `bahan`:
