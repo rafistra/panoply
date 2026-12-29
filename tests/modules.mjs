@@ -1,5 +1,5 @@
-// memeriksa susunan modul di web/src/: npm run uji:modul   (beberapa detik, tanpa peramban)
-// Batasnya: urutan antarpembungkus fungsi yang sama, dan fungsi yang dipanggil tidak langsung saat dimuat, tidak diperiksa. Sesudah memindah modul di main.js, jalankan juga uji dan uji:rupa
+// memeriksa susunan modul di web/src/: npm run test:modules   (beberapa detik, tanpa peramban)
+// Batasnya: urutan antarpembungkus fungsi yang sama, dan fungsi yang dipanggil tidak langsung saat dimuat, tidak diperiksa. Sesudah memindah modul di main.js, jalankan juga test dan test:visual
 // Urutan impor di main.js adalah urutan jalannya. Modul hanya boleh mengimpor modul yang lebih awal; arah sebaliknya lewat aksi dan state.js
 import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {parse} from 'acorn';import {analyze} from 'eslint-scope';import {AKAR} from '../tools/serve.mjs';
 const PERAMBAN=new Set(`Array ArrayBuffer Blob Boolean DataView Date Error Float32Array Image Infinity Int16Array Int32Array Int8Array Intl JSON Map Math NaN NodeFilter Number Object Option Promise Reflect RegExp ResizeObserver Set String Symbol

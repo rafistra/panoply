@@ -40,5 +40,5 @@ DG.richard=DGU({benda:'pedang',perisai:true,gantung:{srg:['sarung']},sembunyi:['
 DG.masamune=DGU({benda:'katana',gantung:{srg:['sarung','wakizashi']}},{pegang:{katana:'tangan_ka'},kaku:{katana:0,sarung:0,wakizashi:0,obi:0,selempang:0},rok:['do','shitagi']});
 DG.teutonik=DGU({benda:'pedang',perisai:true,gantung:{srg:['sarung']},sembunyi:['mantel']},{pegang:{pedang:'tangan_ka',perisai:'hasta_ki'},kaku:{pedang:0,perisai:1,sarung:0},rok:['gambeson','baju','jubah'],susut:{manekin:.05,tangan:0,gambeson:.034,baju:.02}});
 DG.ksatria={...DG.templar}; // dasar modelnya sama, jadi kain yang sudah dijatuhkan dipakai bersama
-DG.ksatria_kuda={...DG.templar_kuda};
-pasangSikap('panah','norman','richard','masamune','ksatria','teutonik','ksatria_kuda');
+DG.ksatria_mounted={...DG.templar_mounted};
+pasangSikap('panah','norman','richard','masamune','ksatria','teutonik','ksatria_mounted');

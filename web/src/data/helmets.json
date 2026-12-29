@@ -78,11 +78,13 @@
      ]
     }
    },
-   "g": "ht_"
+   "g": "helmet_teutonik_",
+   "f": {"baja": "steel", "emas": "gold_cross", "lengkung": "horns", "bola": "gold_balls", "sirip": "fins", "kipas": "fans", "ular": "snakes"}
   },
   "kirasir": {
    "u": ["baja", "tutup", "lobster"],
-   "g": "ht_kr_",
+   "g": "helmet_kirasir_",
+   "f": {"baja": "steel", "tutup": "closed", "lobster": "lobster"},
    "h": {
     "baja": {"c": ["Tengkorak", "Skull"], "n": ["Helm tengkorak", "Death’s-head helmet"], "y": "h"},
     "tutup": {

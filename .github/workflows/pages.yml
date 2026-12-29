@@ -2,7 +2,7 @@ name: Pasang situs
 on:
   push:
     branches: [main]
-    paths: ['situs/**', '.github/workflows/pages.yml']
+    paths: ['dist/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,6 +21,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: situs
+          path: dist
       - id: pasang
         uses: actions/deploy-pages@v4

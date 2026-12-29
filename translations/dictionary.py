@@ -1,6 +1,6 @@
 """Menyusun kamus Indonesia ke Inggris dari translations/*.txt dan data zirah."""
 import json
-import kumpul
+import collect
 from cuirassier_text import EN2
 
 buka=lambda f:open(f,encoding='utf-8')
@@ -12,16 +12,16 @@ SUB_KIRASIR=('Eropa, kavaleri berat','Europe, heavy cavalry')
 
 def susun_kamus():
     """-> (kamus lengkap, kamus awal yang ikut di kode, teks yang belum diterjemahkan)"""
-    teks=[s for s,_ in kumpul.L];awal=dict(pasangan('translations/initial.txt'));semua={}
+    teks=[s for s,_ in collect.L];awal=dict(pasangan('translations/initial.txt'));semua={}
     for k in range(1,8):semua.update(pasangan(f'translations/en_{k}.txt'))
-    semua.update(pasangan('translations/tambah.txt'));semua.update(awal)
+    semua.update(pasangan('translations/additions.txt'));semua.update(awal)
     kamus={s:semua[s] for s in teks if s in semua and s!=semua[s]}
-    kirasir=json.load(buka('translations/en_kirasir.json'));z=json.load(buka('assets/site/paket/kirasir/zirah.json'))
+    kirasir=json.load(buka('translations/en_kirasir.json'));z=json.load(buka('assets/site/armours/kirasir/armour.json'))
     kamus.update({'Taji':'Spurs',TAJI[0]:TAJI[1],**kirasir,**EN2,SUB_KIRASIR[0]:SUB_KIRASIR[1]})
     muka={z[k]:kirasir.get(z[k],z[k]) for k in('nama','tempat','pembuka')}
     muka|={z['peta']['x']:kirasir[z['peta']['x']],SUB_KIRASIR[0]:SUB_KIRASIR[1]}
     # teks kartu tiap zirah tampil sebelum en.json dimuat
-    kartu=[s for i in json.load(buka('web/src/data/armours.json')) for z in [json.load(buka(f'assets/site/paket/{i}/zirah.json'))] for s in (z['nama'],z['tempat'],z.get('sub'),z['peta']['x'])]
+    kartu=[s for i in json.load(buka('web/src/data/armours.json')) for z in [json.load(buka(f'assets/site/armours/{i}/armour.json'))] for s in (z['nama'],z['tempat'],z.get('sub'),z['peta']['x'])]
     muka|={s:semua[s] for s in kartu if s in semua}|awal
-    sama=set(buka('translations/sama.txt').read().split('\n'))
+    sama=set(buka('translations/unchanged.txt').read().split('\n'))
     return kamus,muka,[s for s in teks if s and s not in semua and s not in kamus and s not in sama and not s.endswith('.jpg')]

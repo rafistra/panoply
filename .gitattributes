@@ -3,4 +3,4 @@
 *.json linguist-generated
 # data yang disunting tangan
 web/src/data/*.json -linguist-generated
-situs/** linguist-generated
+dist/** linguist-generated

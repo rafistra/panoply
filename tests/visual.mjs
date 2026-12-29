@@ -1,8 +1,8 @@
-// membandingkan rupa dua hasil bangun piksel demi piksel: node tests/visual.mjs <acuan> <baru> [--semua] [--lebar 1280|390] [--bagian i/n]
+// membandingkan rupa dua hasil bangun piksel demi piksel: node tests/visual.mjs <acuan> <baru> [--all] [--width 1280|390] [--part i/n]
 import fs from 'node:fs';import path from 'node:path';import pixelmatch from 'pixelmatch';import {PNG} from 'pngjs';import {server,AKAR} from '../tools/serve.mjs';import {luncurkan} from './launch.mjs';import {SEMUA,RINGKAS,UKURAN} from './routes.mjs';
 const A=process.argv.slice(2),opsi=n=>{const i=A.indexOf(n);return i<0?null:A.splice(i,2)[1]},ada=n=>{const i=A.indexOf(n);return i>=0&&!!A.splice(i,1)};
-const semua=ada('--semua'),lebar=+(opsi('--lebar')??0),[bi,bn]=(opsi('--bagian')??'1/1').split('/').map(Number),F=A.map(f=>path.resolve(f));
-if(F.length!==2||F.some(f=>!fs.existsSync(path.join(f,'index.html')))){console.error('PAKAI: node tests/visual.mjs <acuan> <baru>. Keduanya harus berisi index.html. Acuan dibuat dengan: npm run acuan');process.exit(2)}
+const semua=ada('--all'),lebar=+(opsi('--width')??0),[bi,bn]=(opsi('--part')??'1/1').split('/').map(Number),F=A.map(f=>path.resolve(f));
+if(F.length!==2||F.some(f=>!fs.existsSync(path.join(f,'index.html')))){console.error('PAKAI: node tests/visual.mjs <acuan> <baru>. Keduanya harus berisi index.html. Acuan dibuat dengan: npm run reference');process.exit(2)}
 const BEDA=path.join(AKAR,'.reference/diff'),lama=ms=>new Promise(r=>setTimeout(r,ms));let buruk=0,jumlah=0,ulang=0;const b=await luncurkan();
 
 // tiap sisi dilayani dari folder induknya, jadi situs selalu dibuka di subfolder seperti di GitHub Pages

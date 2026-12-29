@@ -1,4 +1,4 @@
-// menyusun situs/ dari web/.  --data: siapkan ulang dulu web/public/ dan web/src/generated/.  --dev: jalankan server pengembangan
+// menyusun dist/ dari web/.  --data: siapkan ulang dulu web/public/ dan web/src/generated/.  --dev: jalankan server pengembangan
 import {spawnSync} from 'node:child_process';import fs from 'node:fs';import path from 'node:path';import {AKAR} from './serve.mjs';import {sidikData} from './fingerprint.mjs';
 const A=process.argv.slice(2),ada=n=>A.includes(n),P=f=>path.join(AKAR,f);
 const jalan=(c,a,env=process.env)=>{const r=spawnSync(c,a,{cwd:AKAR,env,stdio:'inherit'});if(r.status!==0)process.exit(r.status??1)},vite=a=>jalan(process.execPath,[P('node_modules/vite/bin/vite.js'),...a]);
@@ -16,9 +16,9 @@ if(ada('--data')||cap!==sidik||!DATA.every(f=>fs.existsSync(P(f)))){
 
 if(ada('--dev'))vite(A.filter(a=>a!=='--dev'&&a!=='--data'));
 else{
-  // situs/ baru diganti setelah semua langkah berhasil
+  // dist/ baru diganti setelah semua langkah berhasil
   const S=P('.build');fs.rmSync(S,{recursive:true,force:true});vite(['build','--outDir','../.build','--emptyOutDir','--logLevel','warn']);
   const tua=P('.build-old');fs.rmSync(tua,{recursive:true,force:true});
-  try{if(fs.existsSync(P('situs')))pindah(P('situs'),tua);pindah(S,P('situs'))}
-  catch(e){if(!fs.existsSync(P('situs'))&&fs.existsSync(tua))pindah(tua,P('situs'));console.error(`situs/ tidak bisa diganti (${e.code}), mungkin sedang dibuka program lain. Isinya tidak berubah. Tutup program itu, lalu ulangi.`);process.exit(1)}
-  fs.rmSync(tua,{recursive:true,force:true});console.log('selesai: situs/')}
+  try{if(fs.existsSync(P('dist')))pindah(P('dist'),tua);pindah(S,P('dist'))}
+  catch(e){if(!fs.existsSync(P('dist'))&&fs.existsSync(tua))pindah(tua,P('dist'));console.error(`dist/ tidak bisa diganti (${e.code}), mungkin sedang dibuka program lain. Isinya tidak berubah. Tutup program itu, lalu ulangi.`);process.exit(1)}
+  fs.rmSync(tua,{recursive:true,force:true});console.log('selesai: dist/')}

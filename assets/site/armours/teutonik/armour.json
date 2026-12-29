@@ -1,0 +1,935 @@
+{
+ "id": "teutonik",
+ "nama": "Ksatria Teutonik",
+ "tahun": 1300,
+ "tempat": "Prusia dan Baltik, sekitar 1300",
+ "sub": "Eropa, Ordo Teutonik",
+ "peta": {
+  "w": "eropa",
+  "x": "Prusia dan Baltik, sekitar 1300. Mantel putih bersalib hitam di bahu kiri menandai ordonya."
+ },
+ "lambang": "teutonik jerman ordo salib hitam mantel putih prusia baltik helm tanduk",
+ "pembuka": "Lapisan zirahnya sama dengan ksatria lain. Yang menandai ordonya adalah kain putih dan salib hitam.",
+ "urut": [
+  "celana",
+  "gambeson",
+  "baju",
+  "mitten",
+  "topi",
+  "tudung",
+  "jubah",
+  "sarung",
+  "mantel",
+  "helm",
+  "cabut",
+  "perisai"
+ ],
+ "ikut": {
+  "pedang": "sarung",
+  "sarung_sabuk": "sarung"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.05,
+   0.12,
+   1.06
+  ],
+  "gambeson": [
+   0,
+   0.05,
+   0.1,
+   1.16
+  ],
+  "baju": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "mitten": [
+   0,
+   -0.24,
+   0.05,
+   1
+  ],
+  "topi": [
+   0,
+   0.2,
+   0,
+   1.05
+  ],
+  "tudung": [
+   0,
+   0.26,
+   0,
+   1.22
+  ],
+  "jubah": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "pedang": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung_sabuk": [
+   0,
+   0,
+   0.06,
+   1.35
+  ],
+  "mantel": [
+   0,
+   0.1,
+   -0.42,
+   1.04
+  ],
+  "helm": [
+   0,
+   0.34,
+   0,
+   1
+  ],
+  "perisai": [
+   0.41,
+   -0.05,
+   0.29,
+   1
+  ]
+ },
+ "sembunyi": {
+  "gambeson": [
+   10.01,
+   99
+  ],
+  "tangan": [
+   4,
+   99
+  ],
+  "topi": [
+   9.99,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   6.02
+  ],
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.38,
+   0.14
+  ],
+  [
+   8,
+   0.44,
+   0.16
+  ],
+  [
+   10.2,
+   0.46,
+   0.22
+  ],
+  [
+   10.8,
+   0.5,
+   0.34
+  ]
+ ],
+ "lambat": [
+  10,
+  11
+ ],
+ "bahan": {
+  "wol": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.055,
+   "kuat": 0.8,
+   "warna": "#ddd3bf",
+   "kasar": 0.95,
+   "dua": true,
+   "warnaTitik": true
+  },
+  "wolm": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.07,
+   "kuat": 0.9,
+   "warna": "#e3dccb",
+   "kasar": 0.97,
+   "dua": true,
+   "warnaTitik": true
+  },
+  "lambang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.06,
+   "kuat": 0.6,
+   "warna": "#1b1a1c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#bca684",
+   "kasar": 0.92
+  },
+  "sabuk": {
+   "jenis": "polos",
+   "warna": "#5f3a22",
+   "kasar": 0.62
+  },
+  "tali": {
+   "jenis": "polos",
+   "warna": "#d9cdb2",
+   "kasar": 0.9
+  },
+  "timah": {
+   "jenis": "polos",
+   "warna": "#b4b6b8",
+   "logam": 1,
+   "kasar": 0.42
+  },
+  "besi": {
+   "jenis": "polos",
+   "warna": "#a2a5aa",
+   "logam": 1,
+   "kasar": 0.36
+  },
+  "bilah": {
+   "jenis": "polos",
+   "warna": "#d6d9de",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "gagang": {
+   "jenis": "polos",
+   "warna": "#3d2416",
+   "kasar": 0.7
+  },
+  "kulit": {
+   "jenis": "polos",
+   "warna": "#4a2d1b",
+   "kasar": 0.6
+  },
+  "logam": {
+   "jenis": "polos",
+   "warna": "#9da0a4",
+   "logam": 1,
+   "kasar": 0.4
+  },
+  "helm": {
+   "jenis": "ubin",
+   "peta": "helmet_w.jpg",
+   "normal": "helmet_n.jpg",
+   "orm": "helmet_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "kuat": 1
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.62
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#a48660",
+   "kasar": 0.85
+  },
+  "tepi": {
+   "jenis": "polos",
+   "warna": "#c9b68f",
+   "kasar": 0.75
+  },
+  "paku": {
+   "jenis": "polos",
+   "warna": "#8d9298",
+   "logam": 1,
+   "kasar": 0.4
+  }
+ },
+ "langkah": [
+  {
+   "nama": "Celana rantai",
+   "petak": 0,
+   "teks": "Dua kaki rantai terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "kenapa": "Dipasang paling awal, karena kaki sulit dijangkau setelah badan tertutup rantai.",
+   "tombol": "Pasang celana rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket berisi",
+   "petak": 1,
+   "teks": "Namanya gambeson, jaket kain tebal yang dijahit tegak berjalur.",
+   "kenapa": "Rantai menahan mata pedang, tetapi benturannya tetap terasa. Kain inilah yang meredamnya.",
+   "tombol": "Pasang jaket berisi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 2,
+   "teks": "Baju dari cincin besi yang saling mengait, dipakai lewat kepala.",
+   "kenapa": "Belahan di depan dan belakang membuatnya bisa dipakai duduk di pelana.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan rantai",
+   "petak": 3,
+   "teks": "Bentuknya kantong, dengan telapak kulit yang bercelah.",
+   "kenapa": "Celah itu membuat tangan bisa keluar tanpa melepas baju. Aslinya menyatu dengan lengan baju, di sini dipisah supaya terlihat.",
+   "tombol": "Pasang sarung tangan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi kain berisi",
+   "petak": 4,
+   "teks": "Bantalan kepala yang diikat di bawah dagu.",
+   "kenapa": "Mencegah besi menggesek kepala dan menahan helm supaya tidak goyah.",
+   "tombol": "Pasang topi kain",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tudung rantai",
+   "petak": 5,
+   "teks": "Menutup kepala, leher, dan bahu bagian atas.",
+   "kenapa": "Leher tidak terjangkau helm, jadi harus dilindungi sendiri.",
+   "tombol": "Pasang tudung rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju luar bersalib hitam",
+   "petak": 6,
+   "teks": "Kain putih tanpa lengan di atas rantai, namanya surcoat, dengan salib hitam di dada.",
+   "kenapa": "Aturan ordo meminta salib hitam pada mantel dan juga pada baju luar zirah. Panjang dan potongannya perkiraan dari gambar sezaman.",
+   "tombol": "Pasang baju luar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang di pinggang",
+   "petak": 7,
+   "teks": "Pedang satu tangan dalam sarung kulit, digantung di pinggang kiri.",
+   "kenapa": "Di kiri supaya mudah dicabut tangan kanan. Logamnya dibiarkan besi polos, sejalan dengan aturan ordo yang melarang kemewahan.",
+   "tombol": "Gantung pedang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Mantel putih",
+   "petak": 8,
+   "teks": "Mantel panjang yang diikat tali di dada, bersalib hitam di bahu kiri.",
+   "kenapa": "Mantel putih hanya untuk saudara ksatria. Anggota lain memakai warna yang berbeda. Di sini tersibak ke belakang supaya lengan bebas.",
+   "tombol": "Pasang mantel putih",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm besar",
+   "petak": 9,
+   "teks": "Helm tertutup dari pelat besi, polos, tanpa tanduk dan tanpa sayap.",
+   "kenapa": "Tanduk dan sayap adalah hiasan turnamen bangsawan, atau khayalan zaman kemudian. Bentuk helm ini mendekati helm dari Dargen, Pomerania.",
+   "tombol": "Pasang helm",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang dicabut",
+   "petak": 7,
+   "teks": "Tangan kanan menyilang ke pinggang kiri, lalu menarik pedang ke depan.",
+   "kenapa": "Pedang adalah senjata sampingan. Di atas kuda, tombak biasanya dipakai lebih dulu.",
+   "tombol": "Cabut pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai bersalib hitam",
+   "petak": 10,
+   "teks": "Perisai kayu berlapis kulit, putih dengan salib hitam sampai ke tepi.",
+   "kenapa": "Lengkungnya membuat pukulan tergelincir. Aturan ordo melarang perisai dicat emas, perak, atau warna mewah tanpa perlu.",
+   "tombol": "Pasang perisai",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Salib penguat",
+   "teks": "Pelat besi berbentuk salib menutup sambungan muka dan menguatkan tepi celah mata. Bentuk ujungnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tutup datar",
+   "teks": "Pelat puncak menumpang di luar badan helm, lalu dipaku keliling. Helm Dargen juga berpuncak datar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat muka",
+   "teks": "Dua pelat depan. Celah mata terbentuk di pertemuannya, dan lubang napas dibuat di pelat bawah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat belakang",
+   "teks": "Dua pelat belakang disatukan sebaris paku di atas tengkuk.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dipaku di dalam, lalu bantalan kain dijahit padanya. Bentuk bantalannya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "salib_mantel",
+   "nama": "Salib di bahu kiri",
+   "teks": "Lukisan penyair Tannhäuser dari awal abad ke-14 memperlihatkan mantel putih bersalib hitam milik ordo ini. Ukuran salib di sini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^mantel__lambang"
+    ]
+   ]
+  },
+  {
+   "id": "tali_mantel",
+   "nama": "Tali mantel",
+   "teks": "Mantel masa itu lazim diikat tali di dada, bukan dikancing rapat, jadi kedua lengan bebas. Bentuk kancing dan jumbainya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^mantel__(tali|timah)"
+    ]
+   ]
+  },
+  {
+   "id": "mantel",
+   "nama": "Mantel putih",
+   "teks": "Tanda pangkat ksatria ordo. Pakaian lainnya berwarna sederhana seperti saudara yang lain. Bulu pelapis yang boleh dipakai hanya bulu domba atau kambing.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^mantel__wolm"
+    ]
+   ]
+  },
+  {
+   "id": "salib_dada",
+   "nama": "Salib di dada",
+   "teks": "Salib hitam juga diwajibkan pada baju luar zirah. Bentuk lurus dengan ujung sedikit melebar ini tafsiran. Salib besi berlekuk yang terkenal jauh lebih muda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__lambang"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Baju luar putih",
+   "teks": "Kain tanpa lengan dengan belahan depan dan belakang untuk berkuda. Gunanya masih diperdebatkan: menahan panas dan hujan, atau menandai pasukan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__wol"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pinggang",
+   "teks": "Dikencangkan supaya sebagian berat baju rantai pindah dari bahu ke pinggul. Gespernya besi polos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__(sabuk|besi)"
+    ]
+   ]
+  },
+  {
+   "id": "puncak",
+   "nama": "Kenapa tidak bertanduk?",
+   "teks": "Ksatria ordo dengan helm bertanduk atau bersayap adalah gambaran kemudian. Hiasan seperti itu milik bangsawan di turnamen, misalnya helm Prankh. Aturan ordo justru melarang perlengkapan bercat emas dan perak.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(tutup|paku_tutup)"
+    ]
+   ]
+  },
+  {
+   "id": "celah",
+   "nama": "Celah mata",
+   "teks": "Dibuat sesempit mungkin supaya ujung tombak tidak masuk. Tepinya dikuatkan pelat salib.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(salib|paku_list|muka_atas)"
+    ]
+   ]
+  },
+  {
+   "id": "lubang",
+   "nama": "Lubang napas",
+   "teks": "Deretan lubang di pelat bawah memberi udara. Letaknya di bawah mata, karena tombak lebih sering datang dari depan atas. Polanya di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_muka_bawah"
+    ]
+   ]
+  },
+  {
+   "id": "strip",
+   "nama": "Penguat samping dan paku",
+   "teks": "Pelat muka menindih pelat belakang, lalu dipaku. Strip kecil di pelipis menguatkan sambungan itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_(strip_samping|paku_samping|paku_sabuk|paku_lapisan)"
+    ]
+   ]
+  },
+  {
+   "id": "belakang",
+   "nama": "Pelat belakang",
+   "teks": "Melindungi tengkuk. Pelat atas dan bawah bertemu di garis paku.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_belakang"
+    ]
+   ]
+  },
+  {
+   "id": "dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dan bantalan kain menjaga jarak antara besi dan kepala.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_(pita_kulit|bantalan)"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung rantai",
+   "teks": "Menutup leher dan bahu atas. Pada banyak ksatria tudung ini menyatu dengan baju rantai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tudung"
+    ]
+   ]
+  },
+  {
+   "id": "topi",
+   "nama": "Topi kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^topi"
+    ]
+   ]
+  },
+  {
+   "id": "baju",
+   "nama": "Baju rantai",
+   "teks": "Pelindung utama badan dan lengan. Beratnya belasan kilogram, sebagian ditopang sabuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^baju"
+    ]
+   ]
+  },
+  {
+   "id": "gambeson",
+   "nama": "Jaket berisi",
+   "teks": "Kain berlapis yang dijahit tegak supaya isinya tidak bergeser.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gambeson"
+    ]
+   ]
+  },
+  {
+   "id": "mitten",
+   "nama": "Sarung tangan rantai",
+   "teks": "Punggung tangan tertutup rantai, telapaknya kulit supaya genggaman tidak licin.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^mitten"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana rantai",
+   "teks": "Diikat di bawah lutut supaya beratnya tidak menarik ke bawah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Bilah dua mata sekitar 73 cm dengan hulu berbentuk roda, bentuk yang umum sekitar 1270 sampai 1340.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung dan sabuk pedang",
+   "teks": "Sabuk melilit sarung di dua titik supaya pedang menggantung miring dan tidak menyandung kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarung"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai",
+   "teks": "Papan kayu tipis berlapis kulit. Salib hitam di atas putih adalah lambang seluruh ordo, bukan lambang keluarga pemiliknya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__(muka|tepi|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "perisai_dalam",
+   "nama": "Tali perisai",
+   "teks": "Lengan bawah masuk ke tali pendek, dan tangan menggenggam tali kedua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__(kayu|sabuk)"
+    ]
+   ]
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "puncak",
+    "Mana tanduknya?",
+    [
+     0,
+     0.15,
+     0.03
+    ],
+    0.45,
+    0.3,
+    0.95
+   ],
+   [
+    "celah",
+    "Kenapa sesempit ini?",
+    [
+     0.045,
+     0,
+     0.15
+    ],
+    0.42,
+    0.05,
+    0.66
+   ],
+   [
+    "lubang",
+    "Untuk apa lubang ini?",
+    [
+     0.08,
+     -0.095,
+     0.11
+    ],
+    0.8,
+    0.0,
+    0.58
+   ],
+   [
+    "salib_mantel",
+    "Kenapa salibnya di bahu?",
+    [
+     0.285,
+     -0.31,
+     -0.02
+    ],
+    1.35,
+    0.1,
+    0.85
+   ],
+   [
+    "tali_mantel",
+    "Bagaimana mantel ini menempel?",
+    [
+     0,
+     -0.225,
+     0.1
+    ],
+    0.15,
+    0.1,
+    0.75
+   ]
+  ]
+ },
+ "inventaris": [
+  {
+   "id": "teutonik_celana",
+   "kat": "zirah",
+   "nama": "Celana rantai",
+   "sebutan": "chausses",
+   "jala": "^celana",
+   "langkah": 1,
+   "bahan": "Cincin besi, tali kulit",
+   "teks": "Dua kaki terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "teutonik_gambeson",
+   "kat": "pakaian",
+   "nama": "Jaket berisi",
+   "sebutan": "gambeson",
+   "jala": "^gambeson",
+   "langkah": 2,
+   "bahan": "Kain berisi, dijahit tegak",
+   "teks": "Meredam benturan yang tetap terasa menembus baju rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "teutonik_baju",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "hauberk",
+   "jala": "^baju",
+   "langkah": 3,
+   "bahan": "Cincin besi",
+   "teks": "Pelindung utama badan dan lengan, dengan belahan depan dan belakang untuk berkuda.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "teutonik_mitten",
+   "kat": "zirah",
+   "nama": "Sarung tangan rantai",
+   "sebutan": "mitten",
+   "jala": "^mitten",
+   "langkah": 4,
+   "bahan": "Cincin besi, kulit",
+   "teks": "Kantong rantai dengan telapak kulit bercelah.",
+   "keyakinan": "terbukti",
+   "az": 0.6,
+   "el": 0.1
+  },
+  {
+   "id": "teutonik_topi",
+   "kat": "pakaian",
+   "nama": "Topi kain berisi",
+   "sebutan": "",
+   "jala": "^topi",
+   "langkah": 5,
+   "bahan": "Kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "teutonik_tudung",
+   "kat": "zirah",
+   "nama": "Tudung rantai",
+   "sebutan": "coif",
+   "jala": "^tudung",
+   "langkah": 6,
+   "bahan": "Cincin besi",
+   "teks": "Menutup kepala, leher, dan bahu atas.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "teutonik_jubah",
+   "kat": "pakaian",
+   "nama": "Baju luar Teutonik",
+   "sebutan": "surcoat",
+   "jala": "^jubah",
+   "langkah": 7,
+   "bahan": "Wol atau linen",
+   "teks": "Putih dengan salib hitam di dada, seperti yang diwajibkan aturan ordo.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.4,
+   "el": 0.06
+  },
+  {
+   "id": "teutonik_pedang",
+   "kat": "senjata",
+   "nama": "Pedang satu tangan",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Baja, kayu, kulit",
+   "teks": "Senjata sampingan saat tombak sudah patah atau tertinggal.",
+   "keyakinan": "terbukti",
+   "az": 0.3,
+   "el": 0.1,
+   "gulir": -0.75
+  },
+  {
+   "id": "teutonik_mantel",
+   "kat": "pakaian",
+   "nama": "Mantel putih ordo",
+   "sebutan": "",
+   "jala": "^mantel",
+   "langkah": 9,
+   "bahan": "Wol",
+   "teks": "Tanda saudara ksatria. Salib hitamnya di bahu kiri, seperti pada gambar Tannhäuser.",
+   "keyakinan": "ditafsirkan",
+   "az": 1.0,
+   "el": 0.08
+  },
+  {
+   "id": "teutonik_helm",
+   "kat": "helm",
+   "nama": "Helm besar polos",
+   "sebutan": "great helm",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Pelat besi, kulit, kain",
+   "teks": "Tanpa hiasan. Helm bertanduk yang sering digambarkan lebih cocok untuk turnamen bangsawan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "teutonik_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bersalib hitam",
+   "sebutan": "",
+   "jala": "^perisai",
+   "langkah": 12,
+   "bahan": "Kayu, kulit, cat",
+   "teks": "Putih dengan salib hitam, lambang seluruh ordo.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.45,
+   "el": 0.05
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Rantai dari kepala sampai kaki, tertutup kain putih bersalib hitam.",
+   "kenapa": "Zirahnya mirip ksatria Eropa lain. Pakaiannya yang seragam membuat pasukan ordo mudah dikenali.",
+   "t": 12
+  },
+  "helm": {
+   "isi": "Helm tertutup polos dengan puncak datar.",
+   "kenapa": "Tanduk dan sayap adalah hiasan turnamen. Aturan ordo melarang perlengkapan berhias emas dan perak.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Baju rantai di atas jaket berisi, ditambah baju luar dan mantel.",
+   "kenapa": "Rantai menahan sayatan, jaket meredam benturan, mantel menahan dingin Baltik.",
+   "t": 9
+  },
+  "perisai": {
+   "isi": "Perisai kayu runcing ke bawah, putih bersalib hitam.",
+   "kenapa": "Menutup badan dan paha kiri saat berkuda, sekaligus menunjukkan ordonya.",
+   "t": 12
+  },
+  "kaki": {
+   "isi": "Celana rantai sampai telapak kaki.",
+   "kenapa": "Kaki penunggang kuda mudah dijangkau lawan yang berjalan kaki.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang satu tangan berhulu roda.",
+   "kenapa": "Dipakai setelah serbuan tombak, saat jarak sudah dekat.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Saudara ksatria bermantel putih. Setiap saudara membawa salib hitam pada mantel dan baju luar zirahnya. Perisai, pelana, dan kekang tidak boleh dicat emas, perak, atau warna duniawi tanpa perlu (aturan 11 dan 22).",
+   "judul": "ORB, The Rule of the Teutonic Order",
+   "url": "https://the-orb.arlima.net/encyclop/religion/monastic/tk_rule.html"
+  },
+  {
+   "klaim": "Tannhäuser digambar memakai pakaian Ordo Teutonik dalam Codex Manesse, Zürich, sekitar 1310 sampai 1340.",
+   "judul": "Album / akg-images, Codex Manesse, Cod. Pal. germ. 848",
+   "url": "https://www.album-online.com/detail/en/Mzc0MmYyMA/anonymous-illumination-zurich-c-1310-1340-tanhauser-costume-deutschordensritter-teutonic-alb5662108"
+  },
+  {
+   "klaim": "Helm dari Dargen dekat Köslin, Pomerania, dibuat pada paruh kedua abad ke-13 dan mungkin milik ksatria Jerman.",
+   "judul": "Deutsches Historisches Museum, W 1003",
+   "url": "https://dhm.de/archiv/ausstellungen/staendige-ausstellung/1jhdvchr-1500/AK204778_en.html"
+  },
+  {
+   "klaim": "Helm Dargen berpuncak datar yang dipaku ke badannya, dengan penguat baja di sekitar mata.",
+   "judul": "Modern Chivalry, Great Helms",
+   "url": "https://modernchivalry.org/greathelms"
+  },
+  {
+   "klaim": "Helm Prankh bertanduk dipakai untuk permainan perang, bukan pertempuran. Tanduknya dari kulit, linen, dan kapur yang dilapisi emas dan perak. Helmnya dari sekitar 1330, hiasannya dari abad ke-15.",
+   "judul": "Kunsthistorisches Museum Wien, Prankher Helm",
+   "url": "https://www.khm.at/en/artworks/prankher-helm-373606"
+  },
+  {
+   "klaim": "Pembahasan tentang hiasan helm Ordo Teutonik: tidak ada hiasan khas ordo sekitar 1300, dan gambaran populernya banyak dipengaruhi film Alexander Nevsky.",
+   "judul": "myArmoury, forum tentang helm Ordo Teutonik",
+   "url": "https://myarmoury.com/talk/viewtopic.php?p=299603"
+  },
+  {
+   "klaim": "Pelat muka helm besar diberi lubang napas. Di dalamnya ada pita kulit yang dipaku sebagai tempat bantalan.",
+   "judul": "myArmoury, The Great Helm",
+   "url": "https://myarmoury.com/feature_spot_ghelm.html"
+  },
+  {
+   "klaim": "Urutan pakai: celana rantai lebih dulu. Sabuk memindahkan sebagian berat baju rantai. Sarung tangan menyatu dengan baju dan bertelapak kulit bercelah.",
+   "judul": "Catherine Hanley, Arming a knight in the 13th century",
+   "url": "https://catherinehanley.co.uk/historical-background/arming-a-knight-in-the-13th-century/"
+  }
+ ]
+}

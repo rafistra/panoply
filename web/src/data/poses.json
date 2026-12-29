@@ -2,7 +2,7 @@
  "templar": {
   "pose": [
    {
-    "id": "bahu",
+    "id": "shoulder",
     "jenis": 0,
     "pinggul": [0, -0.11, 0, -35],
     "dada": [-28, 16, 0],
@@ -28,7 +28,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "kepala",
+    "id": "head",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.02, -30],
     "dada": [-25, 16, 0],
@@ -55,7 +55,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "dada",
+    "id": "chest",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.02, -35],
     "dada": [-30, 18, 0],
@@ -81,7 +81,7 @@
     "ps": [0, 0.12]
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.06, 15],
     "dada": [22, 16, 0],
@@ -376,7 +376,7 @@
   "ruang": [0.95, 0.62],
   "pose": [
    {
-    "id": "lutut",
+    "id": "kneeling",
     "jenis": 0,
     "pinggul": [0, -0.41, -0.02, -14],
     "dada": [-8, 8, 0],
@@ -403,7 +403,7 @@
     "pegang": 0.985
    },
    {
-    "id": "jepit",
+    "id": "couched",
     "jenis": 0,
     "pinggul": [0, -0.1, 0.02, -34],
     "dada": [-30, 8, 0],
@@ -430,7 +430,7 @@
     "pegang": 0.8
    },
    {
-    "id": "atas",
+    "id": "high",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.04, -28],
     "dada": [-22, 14, 0],
@@ -465,7 +465,7 @@
   "ruang": [0.8, 0.5],
   "pose": [
    {
-    "id": "bahu",
+    "id": "shoulder",
     "jenis": 0,
     "pinggul": [0, -0.11, 0, -35],
     "dada": [-28, 12, 0],
@@ -491,7 +491,7 @@
     "ps": [0, 0]
    },
    {
-    "id": "angkat",
+    "id": "raised",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.02, -30],
     "dada": [-25, 12, 0],
@@ -518,7 +518,7 @@
     "ps": [0, 0]
    },
    {
-    "id": "pukul",
+    "id": "strike",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.06, 15],
     "dada": [22, 14, 0],
@@ -545,12 +545,12 @@
    }
   ]
  },
- "templar1170_kuda": {
+ "templar1170_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
     "j": ["Kudanya", "The horse"],
@@ -563,10 +563,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+    "kuda": {"m": "stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
     "j": ["Perlengkapan", "Tack"],
@@ -579,10 +579,10 @@
     "az": -0.9,
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
-    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+    "kuda": {"m": "stand", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
    },
    {
-    "id": "tali",
+    "id": "straps",
     "jenis": 0,
     "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
     "j": ["Perlengkapan", "Tack"],
@@ -596,7 +596,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
      "polos": true,
      "sendiri": true,
@@ -604,7 +604,7 @@
     }
    },
    {
-    "id": "kekang",
+    "id": "bridle",
     "jenis": 0,
     "n": ["Kekang dan tali kendali", "Bridle and reins"],
     "j": ["Perlengkapan", "Tack"],
@@ -618,7 +618,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -626,7 +626,7 @@
     }
    },
    {
-    "id": "zirah",
+    "id": "barding",
     "jenis": 0,
     "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
     "j": ["Pilihan", "Optional"],
@@ -637,7 +637,7 @@
     "ruang": [1.25, 0.6],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -646,7 +646,7 @@
     }
    },
    {
-    "id": "naik",
+    "id": "riding",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, -3, 0],
@@ -672,7 +672,7 @@
     "ruang": [1.3, 1.12],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -680,7 +680,7 @@
     }
    },
    {
-    "id": "serbu",
+    "id": "charge",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [-14, 9, 0],
@@ -706,7 +706,7 @@
     "ps": [0, 0.35],
     "pegang": 0.8,
     "kuda": {
-     "m": "serbu",
+     "m": "charge",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -715,12 +715,12 @@
    }
   ]
  },
- "templar_kuda": {
+ "templar_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
     "j": ["Kudanya", "The horse"],
@@ -733,10 +733,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+    "kuda": {"m": "stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
     "j": ["Perlengkapan", "Tack"],
@@ -749,10 +749,10 @@
     "az": -0.9,
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
-    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+    "kuda": {"m": "stand", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
    },
    {
-    "id": "tali",
+    "id": "straps",
     "jenis": 0,
     "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
     "j": ["Perlengkapan", "Tack"],
@@ -766,7 +766,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
      "polos": true,
      "sendiri": true,
@@ -774,7 +774,7 @@
     }
    },
    {
-    "id": "kekang",
+    "id": "bridle",
     "jenis": 0,
     "n": ["Kekang dan tali kendali", "Bridle and reins"],
     "j": ["Perlengkapan", "Tack"],
@@ -788,7 +788,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -796,7 +796,7 @@
     }
    },
    {
-    "id": "zirah",
+    "id": "barding",
     "jenis": 0,
     "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
     "j": ["Pilihan", "Optional"],
@@ -807,7 +807,7 @@
     "ruang": [1.25, 0.6],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -816,7 +816,7 @@
     }
    },
    {
-    "id": "naik",
+    "id": "riding",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, -2, 0],
@@ -841,7 +841,7 @@
     "ruang": [1.3, 0.62],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -849,7 +849,7 @@
     }
    },
    {
-    "id": "serbu",
+    "id": "charge",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [-22, 12, 0],
@@ -874,7 +874,7 @@
     "ruang": [1.55, 0.86],
     "ps": [0, 0.35],
     "kuda": {
-     "m": "serbu",
+     "m": "charge",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -883,12 +883,12 @@
    }
   ]
  },
- "templar1300_kuda": {
+ "templar1300_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
     "j": ["Kudanya", "The horse"],
@@ -901,10 +901,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+    "kuda": {"m": "stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
     "j": ["Perlengkapan", "Tack"],
@@ -917,10 +917,10 @@
     "az": -0.9,
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
-    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+    "kuda": {"m": "stand", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
    },
    {
-    "id": "tali",
+    "id": "straps",
     "jenis": 0,
     "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
     "j": ["Perlengkapan", "Tack"],
@@ -934,7 +934,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
      "polos": true,
      "sendiri": true,
@@ -942,7 +942,7 @@
     }
    },
    {
-    "id": "kekang",
+    "id": "bridle",
     "jenis": 0,
     "n": ["Kekang dan tali kendali", "Bridle and reins"],
     "j": ["Perlengkapan", "Tack"],
@@ -956,7 +956,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -964,7 +964,7 @@
     }
    },
    {
-    "id": "zirah",
+    "id": "barding",
     "jenis": 0,
     "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
     "j": ["Pilihan", "Optional"],
@@ -975,7 +975,7 @@
     "ruang": [1.25, 0.6],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -984,7 +984,7 @@
     }
    },
    {
-    "id": "naik",
+    "id": "riding",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, -2, 0],
@@ -1009,7 +1009,7 @@
     "ruang": [1.3, 0.55],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -1017,7 +1017,7 @@
     }
    },
    {
-    "id": "serbu",
+    "id": "charge",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [-22, 12, 0],
@@ -1042,7 +1042,7 @@
     "ruang": [1.55, 0.72],
     "ps": [0, 0.35],
     "kuda": {
-     "m": "serbu",
+     "m": "charge",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -1051,12 +1051,12 @@
    }
   ]
  },
- "turkopol_kuda": {
+ "turkopol_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Kuda ringan, 147 cm", "Light horse, 147 cm"],
     "j": ["Kudanya", "The horse"],
@@ -1069,10 +1069,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "r_diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": 1.47, "alasX": 0.42}
+    "kuda": {"m": "light_stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": 1.47, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Pelana tinggi", "High saddle"],
     "j": ["Perlengkapan", "Tack"],
@@ -1086,7 +1086,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "r_diam",
+     "m": "light_stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_n", "sanggurdi_n", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -1094,7 +1094,7 @@
     }
    },
    {
-    "id": "tombak",
+    "id": "spear",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, -3, 0],
@@ -1120,14 +1120,14 @@
     "ruang": [1.3, 1.12],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "r_diam",
+     "m": "light_stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.722,
      "di": [0, 0.268]
     }
    },
    {
-    "id": "panah",
+    "id": "archery",
     "jenis": 0,
     "busur": true,
     "pinggul": [0, 0.045, 0, 0],
@@ -1149,7 +1149,7 @@
     "ruang": [1.35, 0.7],
     "ps": [0, 0.1],
     "kuda": {
-     "m": "r_serbu",
+     "m": "light_charge",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.722,
      "di": [0, 0.268]
@@ -1162,7 +1162,7 @@
   "ruang": [0.8, 0.5],
   "pose": [
    {
-    "id": "tahan",
+    "id": "guard",
     "jenis": 0,
     "pinggul": [0, -0.11, 0, -35],
     "dada": [-28, 16, 0],
@@ -1188,7 +1188,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "siap",
+    "id": "ready",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.02, -30],
     "dada": [-25, 16, 0],
@@ -1215,7 +1215,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.06, 15],
     "dada": [22, 16, 0],
@@ -1247,7 +1247,7 @@
   "ruang": [0.8, 0.5],
   "pose": [
    {
-    "id": "tahan",
+    "id": "guard",
     "jenis": 0,
     "pinggul": [0, -0.11, 0, -35],
     "dada": [-28, 16, 0],
@@ -1273,7 +1273,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "siap",
+    "id": "ready",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.02, -30],
     "dada": [-25, 16, 0],
@@ -1300,7 +1300,7 @@
     "ps": [0, -0.05]
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.06, 15],
     "dada": [22, 16, 0],
@@ -1332,7 +1332,7 @@
   "ruang": [0.8, 0.45],
   "pose": [
    {
-    "id": "siaga",
+    "id": "alert",
     "pinggul": [0, -0.012, 0, -12],
     "dada": [-10, 2, 0],
     "kepala": [0.12, 0, 1],
@@ -1354,7 +1354,7 @@
      "A warrior in the Ramayana relief at Penataran stands like this: a long-handled weapon on the right shoulder and a round shield on the left arm."
     ],
     "g": [
-     "maja_siaga",
+     "majapahit_alert",
      [
       "Relief Ramayana, Candi Penataran, foto Isidore van Kinsbergen, 1867 (KITLV 28301)",
       "Ramayana relief, Candi Penataran, photo Isidore van Kinsbergen, 1867 (KITLV 28301)"
@@ -1363,7 +1363,7 @@
     "bahu_ka": [0, 0, 0]
    },
    {
-    "id": "tusuk",
+    "id": "thrust",
     "pinggul": [0, -0.1, 0.06, -18],
     "dada": [8, 14, 0],
     "kepala": [0.05, 0.02, 1],
@@ -1385,7 +1385,7 @@
      "A wide step, with the spear level along the top of the shield. The stance comes from the Krishnayana relief. We worked out where the right hand goes."
     ],
     "g": [
-     "maja_tusuk",
+     "majapahit_thrust",
      [
       "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
       "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
@@ -1394,7 +1394,7 @@
     "balik": true
    },
    {
-    "id": "tikam",
+    "id": "stab",
     "keris": 1,
     "pinggul": [0, -0.12, 0.05, 14],
     "dada": [22, 16, 0],
@@ -1416,7 +1416,7 @@
      "In the same relief, an armoured warrior grips a dagger at waist height with the point up. The step is our reading."
     ],
     "g": [
-     "maja_tikam",
+     "majapahit_stab",
      [
       "Relief Krishnayana, Candi Penataran, foto Anandajoti Bhikkhu (CC BY 2.0, dipotong)",
       "Krishnayana relief, Candi Penataran, photo Anandajoti Bhikkhu (CC BY 2.0, cropped)"
@@ -1430,7 +1430,7 @@
   "ruang": [0.8, 0.45],
   "pose": [
    {
-    "id": "atas",
+    "id": "high",
     "pinggul": [0, -0.06, 0, -22],
     "dada": [-16, 6, 0],
     "kepala": [0, 0, 1],
@@ -1450,11 +1450,11 @@
      "A rider in the 1371 manuscript lifts his hilt above his head, with the blade falling behind."
     ],
     "k": "ditafsirkan",
-    "s": ["mk_kuda"],
+    "s": ["mk_mounted"],
     "r_ka": 5,
     "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.08651, -0.02289, 0, 1],
     "g": [
-     "mamluk_atas",
+     "mamluk_high",
      [
       "Naskah Nihāyat al-suʾl, lembar 140 depan, 1371, British Library Add MS 18866 (domain publik, dipotong)",
       "Nihāyat al-suʾl manuscript, folio 140 recto, 1371, British Library Add MS 18866 (public domain, cropped)"
@@ -1463,7 +1463,7 @@
     "az": -1.2
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "pinggul": [0, -0.11, 0.05, 12],
     "dada": [24, 14, 0],
     "kepala": [0, 0.02, 1],
@@ -1482,11 +1482,11 @@
      "Halfway through a downward swing. We interpreted the feet, because the manuscript only shows riders."
     ],
     "k": "ditafsirkan",
-    "s": ["mk_kuda", "mk_latih"],
+    "s": ["mk_mounted", "mk_latih"],
     "r_ka": -15,
     "srg": [0.99027, 0.13917, 0, 0, -0.13917, 0.99027, 0, 0, 0, 0, 1, 0, -0.07786, -0.03206, 0, 1],
     "g": [
-     "mamluk_tebas",
+     "mamluk_cut",
      [
       "Naskah Nihāyat al-suʾl, lembar 125, 1371, British Library Add MS 18866 (domain publik, dipotong)",
       "Nihāyat al-suʾl manuscript, folio 125, 1371, British Library Add MS 18866 (public domain, cropped)"
@@ -1495,7 +1495,7 @@
     "az": -0.95
    },
    {
-    "id": "panah",
+    "id": "archery",
     "tarik9": 1,
     "pinggul": [0, -0.04, 0, 0],
     "dada": [0, 0, 0],
@@ -1525,7 +1525,7 @@
   "ruang": [0.8, 0.42],
   "pose": [
    {
-    "id": "pasang",
+    "id": "nock",
     "pasang": 1,
     "pinggul": [0, -0.05, 0, 25],
     "dada": [22, 6, 0],
@@ -1546,7 +1546,7 @@
     "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.0298, 0, -0.00346, 1]
    },
    {
-    "id": "tarik",
+    "id": "draw",
     "pinggul": [0, -0.05, 0, 0],
     "dada": [0, 0, 0],
     "kepala": [0.95, 0.03, 0.3],
@@ -1565,7 +1565,7 @@
     "srg": [0.96126, 0.27564, 0, 0, -0.27564, 0.96126, 0, 0, 0, 0, 1, 0, -0.17363, -0.06854, -0, 1],
     "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.01294, 0, -0.00759, 1],
     "g": [
-     "mongol_tarik",
+     "mongol_draw",
      [
       "Lukisan Persia dari Album Diez, fol. 70 hlm. 60, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
       "Persian painting in the Diez Albums, fol. 70 p. 60, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
@@ -1573,7 +1573,7 @@
     ]
    },
    {
-    "id": "pedang",
+    "id": "sword",
     "pedang": 1,
     "pinggul": [0, -0.08, 0.02, -10],
     "dada": [-6, 8, 0],
@@ -1595,7 +1595,7 @@
     "srg": [0.96126, 0.27564, 0, 0, -0.27564, 0.96126, 0, 0, 0, 0, 1, 0, -0.18272, -0.06389, -0, 1],
     "trg": [0.99745, -0.07133, -0.00179, 0, 0.07133, 0.99619, 0.05008, 0, -0.00179, -0.05008, 0.99874, 0, 0.03535, -0.01964, 0.02482, 1],
     "g": [
-     "mongol_pedang",
+     "mongol_sword",
      [
       "Lukisan Persia dari Album Diez, fol. 70 hlm. 59, awal abad ke-14, Staatsbibliothek Berlin (domain publik, dipotong)",
       "Persian painting in the Diez Albums, fol. 70 p. 59, early 14th century, Staatsbibliothek Berlin (public domain, cropped)"
@@ -1610,7 +1610,7 @@
   "ruang": [0.8, 0.35],
   "pose": [
    {
-    "id": "pasang",
+    "id": "nock",
     "pinggul": [0, -0.16, -0.17, 0, 42],
     "dada": [0, 74, 0],
     "kepala": [0.12, -0.93, 0.35],
@@ -1631,7 +1631,7 @@
     "trg": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.015, 0, 0, 1]
    },
    {
-    "id": "bidik",
+    "id": "aim",
     "pinggul": [0, -0.05, 0, 15],
     "dada": [16, 2, 0],
     "kepala": [0.72, -0.04, 0.7],
@@ -1651,7 +1651,7 @@
     "srg": [0.99092, 0.13443, 0.00243, 0, -0.13443, 0.99027, 0.03602, 0, 0.00243, -0.03602, 0.99935, 0, -0.06466, -0.02455, 0.01733, 1],
     "trg": [0.99898, -0.04494, -0.0038, 0, 0.04494, 0.98481, 0.16773, 0, -0.0038, -0.16773, 0.98583, 0, 0.0257, -0.02606, 0.09593, 1],
     "g": [
-     "panah_bidik",
+     "panah_aim",
      [
       "Tacuinum Sanitatis, Casanatense 4182, Italia, abad ke-14 (domain publik, dipotong)",
       "Tacuinum Sanitatis, Casanatense 4182, Italy, 14th century (public domain, cropped)"
@@ -1659,7 +1659,7 @@
     ]
    },
    {
-    "id": "pedang",
+    "id": "sword",
     "pedang": 1,
     "pinggul": [0, -0.1, 0.02, -10],
     "dada": [-8, 14, 0],
@@ -1687,7 +1687,7 @@
   "ruang": [0.85, 0.4],
   "pose": [
    {
-    "id": "tombak",
+    "id": "spear",
     "senjata": "tombak",
     "pegang": 1.05,
     "pinggul": [0, -0.08, 0.02, -15],
@@ -1711,12 +1711,12 @@
     "s": ["nm_bay"],
     "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.06847, -0.0233, -0.01835, 1],
     "g": [
-     "norman_tombak",
+     "norman_spear",
      ["Permadani Bayeux, adegan 52, abad ke-11 (domain publik, dipotong)", "Bayeux Tapestry, scene 52, 11th century (public domain, cropped)"]
     ]
    },
    {
-    "id": "pedang",
+    "id": "sword",
     "pinggul": [0, -0.08, 0.02, -15],
     "dada": [-20, 8, 0],
     "kepala": [0, 0, 1],
@@ -1736,12 +1736,12 @@
     "s": ["nm_bay"],
     "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.06847, -0.0233, -0.01835, 1],
     "g": [
-     "norman_pedang",
+     "norman_sword",
      ["Permadani Bayeux, adegan 52, abad ke-11 (domain publik, dipotong)", "Bayeux Tapestry, scene 52, 11th century (public domain, cropped)"]
     ]
    },
    {
-    "id": "kepit",
+    "id": "couched",
     "senjata": "tombak",
     "pegang": 0.8,
     "pinggul": [0, -0.08, 0.03, -20],
@@ -1772,7 +1772,7 @@
   "ruang": [0.8, 0.42],
   "pose": [
    {
-    "id": "segel",
+    "id": "seal",
     "pinggul": [0, -0.04, 0, -15],
     "dada": [-12, 2, 0],
     "kepala": [0, 0, 1],
@@ -1792,12 +1792,12 @@
     "s": ["ri_seg"],
     "srg": [0.99092, 0.13443, -0.00243, 0, -0.13443, 0.99027, -0.03602, 0, -0.00243, 0.03602, 0.99935, 0, -0.08863, -0.02758, -0.02375, 1],
     "g": [
-     "richard_segel",
+     "richard_seal",
      ["Stempel balik Richard I, 1195, foto: Selbymay (domain publik)", "Counter-seal of Richard I, 1195, photo: Selbymay (public domain)"]
     ]
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "pinggul": [0, -0.05, 0.03, 12],
     "dada": [20, 10, 0],
     "kepala": [0, 0, 1],
@@ -1818,7 +1818,7 @@
     "srg": [0.99069, 0.13613, 0.00198, 0, -0.13613, 0.99027, 0.02894, 0, 0.00198, -0.02894, 0.99958, 0, -0.09104, -0.02876, 0.01935, 1]
    },
    {
-    "id": "tahan",
+    "id": "guard",
     "pinggul": [0, -0.06, 0, -20],
     "dada": [-18, 10, 0],
     "kepala": [0, -0.02, 1],
@@ -1911,7 +1911,7 @@
   "ruang": [0.8, 0.5],
   "pose": [
    {
-    "id": "kepala",
+    "id": "head",
     "jenis": 1,
     "pinggul": [0, -0.12, 0.02, -30],
     "dada": [-25, 16, 0],
@@ -1934,12 +1934,12 @@
     "ruang": [0.86, 0.42],
     "ps": [0, -0.05],
     "g": [
-     "ksatria_kepala",
+     "ksatria_head",
      ["Alkitab Bergambar Morgan, sekitar 1250 (domain publik, dipotong)", "Morgan Picture Bible, about 1250 (public domain, cropped)"]
     ]
    },
    {
-    "id": "dada",
+    "id": "chest",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.02, -35],
     "dada": [-30, 18, 0],
@@ -1962,7 +1962,7 @@
     "ps": [0, 0.12]
    },
    {
-    "id": "tebas",
+    "id": "cut",
     "jenis": 1,
     "pinggul": [0, -0.13, 0.06, 15],
     "dada": [22, 16, 0],
@@ -1991,7 +1991,7 @@
   "ruang": [0.86, 0.42],
   "pose": [
    {
-    "id": "angkat",
+    "id": "raised",
     "pinggul": [0, -0.08, 0.02, -18],
     "dada": [-18, 10, 0],
     "kepala": [0, 0, 1],
@@ -2011,12 +2011,12 @@
     "s": ["ks_mor"],
     "srg": [0.9218, 0.38683, -0.02541, 0, -0.38683, 0.91355, -0.12569, 0, -0.02541, 0.12569, 0.99174, 0, -0.26189, -0.12499, -0.08509, 1],
     "g": [
-     "teutonik_angkat",
+     "teutonik_raised",
      ["Alkitab Bergambar Morgan, sekitar 1250 (domain publik, dipotong)", "Morgan Picture Bible, about 1250 (public domain, cropped)"]
     ]
    },
    {
-    "id": "tusuk",
+    "id": "thrust",
     "pinggul": [0, -0.1, 0.03, -30],
     "dada": [-28, 14, 0],
     "kepala": [0, -0.03, 1],
@@ -2037,7 +2037,7 @@
     "srg": [0.88604, 0.45892, -0.0658, 0, -0.45892, 0.84805, -0.26496, 0, -0.0658, 0.26496, 0.96201, 0, -0.31415, -0.19544, -0.18137, 1]
    },
    {
-    "id": "tahan",
+    "id": "guard",
     "pinggul": [0, -0.09, 0, -28],
     "dada": [-24, 12, 0],
     "kepala": [0, 0.02, 1],
@@ -2059,12 +2059,12 @@
    }
   ]
  },
- "ksatria_kuda": {
+ "ksatria_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Destrier, 150 cm", "Destrier, 150 cm"],
     "j": ["Kudanya", "The horse"],
@@ -2077,10 +2077,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
+    "kuda": {"m": "stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.72, -0.78], "ukur": true, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Alas dan pelana tinggi", "Blanket and high saddle"],
     "j": ["Perlengkapan", "Tack"],
@@ -2093,10 +2093,10 @@
     "az": -0.9,
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
-    "kuda": {"m": "diam", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
+    "kuda": {"m": "stand", "pakai": ["alas", "dudukan", "busur"], "polos": true, "sendiri": true, "di": [0, 0]}
    },
    {
-    "id": "tali",
+    "id": "straps",
     "jenis": 0,
     "n": ["Tali perut, dada, sanggurdi", "Girths, breast strap, stirrups"],
     "j": ["Perlengkapan", "Tack"],
@@ -2107,7 +2107,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi"],
      "polos": true,
      "sendiri": true,
@@ -2115,7 +2115,7 @@
     }
    },
    {
-    "id": "kekang",
+    "id": "bridle",
     "jenis": 0,
     "n": ["Kekang dan tali kendali", "Bridle and reins"],
     "j": ["Perlengkapan", "Tack"],
@@ -2126,7 +2126,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -2134,7 +2134,7 @@
     }
    },
    {
-    "id": "zirah",
+    "id": "barding",
     "jenis": 0,
     "n": ["Zirah kuda, pilihan", "Horse armour, optional"],
     "j": ["Pilihan", "Optional"],
@@ -2145,7 +2145,7 @@
     "ruang": [1.25, 0.6],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "tali_kaki", "sanggurdi", "kekang", "besi_kekang", "kendali"],
      "polos": true,
      "sendiri": true,
@@ -2154,7 +2154,7 @@
     }
    },
    {
-    "id": "naik",
+    "id": "riding",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, -2, 0],
@@ -2176,7 +2176,7 @@
     "ruang": [1.3, 0.62],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "diam",
+     "m": "stand",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
@@ -2184,7 +2184,7 @@
     }
    },
    {
-    "id": "serbu",
+    "id": "charge",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [-22, 12, 0],
@@ -2209,14 +2209,14 @@
     "ruang": [1.55, 0.86],
     "ps": [0, 0.35],
     "kuda": {
-     "m": "serbu",
+     "m": "charge",
      "pakai": ["alas", "dudukan", "busur", "perut", "besi", "dada", "kekang", "besi_kekang", "tali_n", "sanggurdi_n", "kendali_n"],
      "angkat": 0.752,
      "di": [0, 0.275],
      "zk": true
     },
     "g": [
-     "ksatria_serbu",
+     "ksatria_charge",
      ["Codex Manesse, sekitar 1305 sampai 1315 (domain publik, dipotong)", "Codex Manesse, about 1305 to 1315 (public domain, cropped)"]
     ]
    }
@@ -2227,7 +2227,7 @@
   "ruang": [0.8, 0.5],
   "pose": [
    {
-    "id": "dua",
+    "id": "pair",
     "pinggul": [0, 0, 0, 0],
     "dada": [0, 0, 0],
     "kepala": [0, 0, 1],
@@ -2244,10 +2244,10 @@
     "t": ["Kedua pistol terangkat, laras ke atas.", "Both pistols raised, barrels up."],
     "k": "terbukti",
     "s": ["kr_dua"],
-    "g": ["kirasir_dua", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+    "g": ["kirasir_pair", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
    },
    {
-    "id": "bidik",
+    "id": "aim",
     "pinggul": [0, 0, 0, 0],
     "dada": [0, 0, 0],
     "kepala": [0, 0, 1],
@@ -2264,10 +2264,10 @@
     "t": ["Lengan lurus ke depan, laras hampir setinggi bahu.", "Arm straight out, barrel just below shoulder height."],
     "k": "terbukti",
     "s": ["kr_bidik"],
-    "g": ["kirasir_bidik", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+    "g": ["kirasir_aim", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
    },
    {
-    "id": "pedang",
+    "id": "sword",
     "pinggul": [0, 0, 0, 0],
     "dada": [0, 0, 0],
     "kepala": [0, 0, 1],
@@ -2286,16 +2286,16 @@
     "t": ["Pedang tegak di depan, tangan kiri di tempat kendali.", "Sword upright in front, left hand where the reins would be."],
     "k": "terbukti",
     "s": ["kr_pedang"],
-    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+    "g": ["kirasir_sword", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
    }
   ]
  },
- "kirasir_kuda": {
+ "kirasir_mounted": {
   "az": -0.8,
   "ruang": [1.25, 0.42],
   "pose": [
    {
-    "id": "badan",
+    "id": "body",
     "jenis": 0,
     "n": ["Kuda 152 cm", "Horse, 152 cm"],
     "j": ["Kudanya", "The horse"],
@@ -2308,10 +2308,10 @@
     "az": -1.15,
     "ruang": [1.5, 0.44],
     "ps": [0.34, -0.72],
-    "kuda": {"m": "k_diam", "pakai": [], "polos": true, "sendiri": false, "di": [0.74, -0.8], "ukur": 1.524, "alasX": 0.42}
+    "kuda": {"m": "kirasir_stand", "pakai": [], "polos": true, "sendiri": false, "di": [0.74, -0.8], "ukur": 1.524, "alasX": 0.42}
    },
    {
-    "id": "pelana",
+    "id": "saddle",
     "jenis": 0,
     "n": ["Pelana dan dua sarung pistol", "Saddle and two holsters"],
     "j": ["Perlengkapan", "Tack"],
@@ -2325,7 +2325,7 @@
     "ruang": [1.25, 0.42],
     "ps": [0, -0.05],
     "kuda": {
-     "m": "k_diam",
+     "m": "kirasir_stand",
      "pakai": [
       "alas",
       "lis_alas",
@@ -2352,10 +2352,10 @@
      "sendiri": true,
      "di": [0, 0]
     },
-    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
+    "g": ["kirasir_sword", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]]
    },
    {
-    "id": "bidik",
+    "id": "aim",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, 0, 0],
@@ -2375,12 +2375,12 @@
     ],
     "k": "terbukti",
     "s": ["kr_bidik", "kr_pedang"],
-    "g": ["kirasir_bidik", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
+    "g": ["kirasir_aim", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
     "az": -0.95,
     "ruang": [1.3, 0.55],
     "ps": [0, 0.05],
     "kuda": {
-     "m": "k_diam",
+     "m": "kirasir_stand",
      "pakai": [
       "alas",
       "lis_alas",
@@ -2407,7 +2407,7 @@
     }
    },
    {
-    "id": "pedang",
+    "id": "sword",
     "jenis": 0,
     "pinggul": [0, 0, 0, 0],
     "dada": [0, 0, 0],
@@ -2428,12 +2428,12 @@
     ],
     "k": "terbukti",
     "s": ["kr_pedang", "kk_cruso"],
-    "g": ["kirasir_pedang", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
+    "g": ["kirasir_sword", ["Wallhausen, 1616 (domain publik, dipotong)", "Wallhausen, 1616 (public domain, cropped)"]],
     "az": -1.2,
     "ruang": [1.35, 0.95],
     "ps": [0, 0.08],
     "kuda": {
-     "m": "k_diam",
+     "m": "kirasir_stand",
      "pakai": [
       "alas",
       "lis_alas",

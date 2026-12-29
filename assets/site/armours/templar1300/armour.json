@@ -1,0 +1,1098 @@
+{
+ "id": "templar1300",
+ "nama": "Ksatria Templar, akhir",
+ "tahun": 1300,
+ "tempat": "Siprus dan Eropa, sekitar 1300",
+ "sub": "Eropa, Ordo Templar",
+ "peta": {
+  "w": "eropa",
+  "x": "Dekat akhir ordo, sekitar 1300. Pelat besi mulai dipakai di badan, lutut, dan tulang kering."
+ },
+ "lambang": "templar ordo akhir 1300 sugarloaf helm kerucut coat of plates rompi pelat gada turki schynbald poleyn salib merah",
+ "pembuka": "Akko jatuh pada 1291 dan ordo ini dibubarkan pada 1312. Mari pasang zirah ksatrianya di antara dua tahun itu.",
+ "urut": [
+  "celana",
+  "kering",
+  "gambeson",
+  "baju",
+  "mitten",
+  "topi",
+  "rompi",
+  "tudung",
+  "jubah",
+  "sarung",
+  "helm",
+  "gada",
+  "perisai"
+ ],
+ "ikut": {
+  "pedang": "sarung",
+  "sarung_sabuk": "sarung",
+  "lutut": "kering",
+  "rompiatas": "rompi",
+  "tudungr": "tudung",
+  "tudungb": "tudung"
+ },
+ "tunda": [
+  "perisai",
+  "gada"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.05,
+   0.12,
+   1.06
+  ],
+  "kering": [
+   0,
+   0.0,
+   0.22,
+   1.03
+  ],
+  "lutut": [
+   0,
+   0.02,
+   0.22,
+   1.03
+  ],
+  "gambeson": [
+   0,
+   0.05,
+   0.1,
+   1.16
+  ],
+  "baju": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "mitten": [
+   0,
+   -0.24,
+   0.05,
+   1
+  ],
+  "topi": [
+   0,
+   0.2,
+   0,
+   1.05
+  ],
+  "rompi": [
+   0,
+   0.05,
+   0.3,
+   1.06
+  ],
+  "tudung": [
+   0,
+   0.26,
+   0,
+   1.22
+  ],
+  "tudungr": [
+   0,
+   0.26,
+   0,
+   1.22
+  ],
+  "tudungb": [
+   0,
+   0.26,
+   0,
+   1.22
+  ],
+  "rompiatas": [
+   0,
+   0.05,
+   0.3,
+   1.06
+  ],
+  "jubah": [
+   0,
+   0.55,
+   0,
+   1.12
+  ],
+  "pedang": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung": [
+   0.3,
+   0.06,
+   0.14,
+   1
+  ],
+  "sarung_sabuk": [
+   0,
+   0,
+   0.06,
+   1.35
+  ],
+  "helm": [
+   0,
+   0.34,
+   0,
+   1
+  ],
+  "gada": [
+   -0.12,
+   0.22,
+   0.16,
+   1
+  ],
+  "perisai": [
+   0.41,
+   -0.05,
+   0.29,
+   1
+  ]
+ },
+ "sembunyi": {
+  "gambeson": [
+   7.96,
+   99
+  ],
+  "tangan": [
+   5,
+   99
+  ],
+  "topi": [
+   7.99,
+   99
+  ],
+  "rompi": [
+   8.8,
+   99
+  ],
+  "rompiatas": [
+   7.94,
+   99
+  ],
+  "tudungr": [
+   8.8,
+   99
+  ],
+  "tudungb": [
+   0,
+   8.8
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ],
+  [
+   7.02,
+   8.02
+  ],
+  [
+   10.02,
+   11.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.38,
+   0.14
+  ],
+  [
+   10,
+   0.4,
+   0.18
+  ],
+  [
+   11.2,
+   0.46,
+   0.3
+  ],
+  [
+   11.8,
+   0.5,
+   0.4
+  ]
+ ],
+ "lambat": [
+  11,
+  12
+ ],
+ "bahan": {
+  "wol": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.055,
+   "kuat": 0.8,
+   "warna": "#e9e1cf",
+   "kasar": 0.95,
+   "dua": true,
+   "warnaTitik": true
+  },
+  "lambang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.06,
+   "kuat": 0.6,
+   "warna": "#8e1f1a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#bca684",
+   "kasar": 0.92
+  },
+  "sabuk": {
+   "jenis": "polos",
+   "warna": "#5f3a22",
+   "kasar": 0.62
+  },
+  "tali": {
+   "jenis": "polos",
+   "warna": "#d9cdb2",
+   "kasar": 0.9
+  },
+  "besi": {
+   "jenis": "polos",
+   "warna": "#a2a5aa",
+   "logam": 1,
+   "kasar": 0.36
+  },
+  "bilah": {
+   "jenis": "polos",
+   "warna": "#d6d9de",
+   "logam": 1,
+   "kasar": 0.2
+  },
+  "gagang": {
+   "jenis": "polos",
+   "warna": "#3d2416",
+   "kasar": 0.7
+  },
+  "kulit": {
+   "jenis": "polos",
+   "warna": "#4a2d1b",
+   "kasar": 0.6
+  },
+  "logam": {
+   "jenis": "polos",
+   "warna": "#9da0a4",
+   "logam": 1,
+   "kasar": 0.4
+  },
+  "helm": {
+   "jenis": "ubin",
+   "peta": "helmet_w.jpg",
+   "normal": "helmet_n.jpg",
+   "orm": "helmet_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "kuat": 1
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.62
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#a08159",
+   "kasar": 0.85
+  },
+  "tepi": {
+   "jenis": "polos",
+   "warna": "#6b4a32",
+   "kasar": 0.75
+  },
+  "paku": {
+   "jenis": "polos",
+   "warna": "#8d9298",
+   "logam": 1,
+   "kasar": 0.4
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.11,
+   "kuat": 0.3,
+   "warna": "#b2b5ba",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "kainr": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.9,
+   "warna": "#7a5a3c",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "langkah": [
+  {
+   "nama": "Celana rantai",
+   "petak": 0,
+   "teks": "Dua kaki rantai terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "kenapa": "Ikatan di bawah lutut menahan berat rantai supaya tidak melorot saat berjalan.",
+   "tombol": "Pasang celana rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat lutut dan tulang kering",
+   "petak": 1,
+   "teks": "Mangkuk besi di lutut dan satu pelat di depan tiap tulang kering, diikat sabuk di atas rantai.",
+   "kenapa": "Kaki penunggang kuda mudah dijangkau prajurit yang berjalan kaki. Pelat tulang kering ini, schynbald, sudah digambar sejak abad ke-13.",
+   "tombol": "Pasang pelat kaki",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket berisi",
+   "petak": 2,
+   "teks": "Namanya gambeson, jaket kain tebal yang dijahit tegak berjalur.",
+   "kenapa": "Rantai menahan mata pedang, tetapi benturannya tetap terasa. Kain inilah yang meredamnya.",
+   "tombol": "Pasang jaket berisi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Baju dari cincin besi yang saling mengait, dipakai lewat kepala.",
+   "kenapa": "Aturan ordo menyebutnya paling awal dalam daftar perlengkapan ksatria.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan rantai",
+   "petak": 4,
+   "teks": "Bentuknya kantong, dengan telapak kulit yang bercelah.",
+   "kenapa": "Lewat celah itu tangan bisa keluar. Aslinya menyatu dengan lengan baju, di sini dipisah supaya terlihat.",
+   "tombol": "Pasang sarung tangan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi kain berisi",
+   "petak": 5,
+   "teks": "Bantalan kepala yang diikat di bawah dagu.",
+   "kenapa": "Mencegah besi menggesek kepala dan menahan helm supaya tidak goyah.",
+   "tombol": "Pasang topi kain",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rompi berpelat",
+   "petak": 6,
+   "teks": "Pelat besi tegak dipaku di balik kain, dikencangkan tiga sabuk di punggung.",
+   "kenapa": "Yang terlihat hanya deretan paku. Contohnya patung Santo Mauritius di Magdeburg. Belum ada bukti langsung ksatria Templar memakainya.",
+   "tombol": "Pasang rompi berpelat",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tudung rantai",
+   "petak": 7,
+   "teks": "Menutup kepala, leher, dan bahu bagian atas.",
+   "kenapa": "Di patung Magdeburg tudung ini dipakai di atas rompi, jadi urutannya di sini sama.",
+   "tombol": "Pasang tudung rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju luar putih",
+   "petak": 8,
+   "teks": "Kain putih tanpa lengan bersalib merah, dipakai paling luar.",
+   "kenapa": "Baju luar lebar di atas zirah baru diizinkan paus untuk Templar pada 1240. Panjang kain dan besar salibnya perkiraan.",
+   "tombol": "Pasang baju luar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang di pinggang",
+   "petak": 9,
+   "teks": "Pedang satu tangan dalam sarung kulit, digantung di pinggang kiri.",
+   "kenapa": "Di kiri supaya mudah dicabut tangan kanan. Logamnya polos, karena aturan ordo melarang hiasan.",
+   "tombol": "Gantung pedang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm berpuncak kerucut",
+   "petak": 10,
+   "teks": "Helm tertutup dengan puncak meruncing, sering disebut sugarloaf, artinya kerucut gula.",
+   "kenapa": "Pukulan dari atas lebih mudah tergelincir di puncak miring. Bentuk ini paling banyak digambar antara 1295 dan 1330.",
+   "tombol": "Pasang helm",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Gada Turki",
+   "petak": 11,
+   "teks": "Gada berkepala besi bersirip, tercantum dalam aturan ordo dengan nama gada Turki.",
+   "kenapa": "Hantamannya tetap terasa menembus rantai. Kepala gada besi selebar 7,5 cm ditemukan di benteng Templar Vadum Jacob.",
+   "tombol": "Pegang gada",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai putih hitam",
+   "petak": 12,
+   "teks": "Putih bersalib di atas dan hitam di bawah, seperti di fresko San Bevignate, Perugia.",
+   "kenapa": "Warnanya mengikuti panji ordo yang hitam putih. Salib di fresko itu kini tampak gelap, jadi warna merah di sini tafsiran.",
+   "tombol": "Pasang perisai",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Salib penguat",
+   "teks": "Pelat besi berbentuk salib menutup sambungan muka dan menguatkan tepi celah mata. Bentuknya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Puncak kerucut",
+   "teks": "Satu pelat yang ditempa meruncing, menumpang di luar badan helm, lalu dipaku keliling.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelat muka",
+   "teks": "Dua pelat depan. Celah mata terbentuk di pertemuannya, dan lubang napas dibuat di pelat bawah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat belakang",
+   "teks": "Dua pelat belakang disatukan sebaris paku di atas tengkuk.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dipaku di dalam, lalu bantalan kain dijahit padanya. Bentuk bantalannya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "janggut",
+   "nama": "Janggut dan kumis",
+   "teks": "Aturan ordo dari sekitar 1138 meminta para saudara berjanggut dan berkumis, tetapi tidak berlebihan. Imam ordo justru bercukur. Bentuk dan panjangnya di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^janggut"
+    ]
+   ]
+  },
+  {
+   "id": "salib_dada",
+   "nama": "Salib merah",
+   "teks": "Paus Eugenius III memberi Templar salib merah pada 1147. Letak dan besarnya berubah dari gambar ke gambar, jadi ukuran di dada ini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__lambang"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Baju luar putih",
+   "teks": "Putih hanya untuk ksatria. Sersan memakai hitam atau cokelat. Sebelum 1240 ksatria Templar masih memakai jubah biara berlengan di atas zirah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__wol"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pinggang",
+   "teks": "Dikencangkan supaya sebagian berat baju rantai pindah dari bahu ke pinggul. Gespernya besi polos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__(sabuk|besi)"
+    ]
+   ]
+  },
+  {
+   "id": "rompi",
+   "nama": "Rompi berpelat",
+   "teks": "Pelat besi tegak dipaku di balik kain. Paku di luar menunjukkan letak pelatnya. Bentuk ini mengikuti patung Santo Mauritius di Katedral Magdeburg, abad ke-13.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rompi(atas)?__(kainr|paku|tepi)"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk_rompi",
+   "nama": "Sabuk punggung",
+   "teks": "Rompi ini dibuka di belakang dan dikencangkan tiga sabuk, jadi pemakainya butuh bantuan orang lain.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rompi(atas)?__(sabuk|logam)"
+    ]
+   ]
+  },
+  {
+   "id": "kering",
+   "nama": "Pelat tulang kering",
+   "teks": "Schynbald hanya menutup bagian depan. Betisnya masih dilindungi rantai saja. Pelat yang memeluk seluruh kaki baru umum pada abad ke-14.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kering__(baja|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk_kering",
+   "nama": "Sabuk pelat kaki",
+   "teks": "Dua sabuk kulit melingkar di betis. Jumlah dan bentuk gespernya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kering__sabuk"
+    ]
+   ]
+  },
+  {
+   "id": "lutut",
+   "nama": "Pelindung lutut",
+   "teks": "Poleyn mula-mula diikatkan di atas celana rantai. Batu nisan logam Sir John Daubernon di Inggris, 1277, sudah memperlihatkannya. Bentuk mangkuk polos ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lutut__(baja|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk_lutut",
+   "nama": "Sabuk lutut",
+   "teks": "Dua sabuk kulit bergesper melingkar ke belakang lutut, jadi mangkuk besinya tetap di tempat saat lutut ditekuk. Jumlah dan letaknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^lutut__(sabuk|logam)"
+    ]
+   ]
+  },
+  {
+   "id": "puncak",
+   "nama": "Kenapa meruncing?",
+   "teks": "Pada puncak datar, pukulan dari atas jatuh telak. Pada puncak kerucut, pukulan lebih mudah tergelincir. Helm Madeln dari Swiss sudah mulai meruncing seperti ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(tutup|paku_tutup)"
+    ]
+   ]
+  },
+  {
+   "id": "celah",
+   "nama": "Celah mata",
+   "teks": "Dibuat sesempit mungkin supaya ujung tombak tidak masuk. Tepinya dikuatkan pelat salib.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(salib|paku_list|muka_atas)"
+    ]
+   ]
+  },
+  {
+   "id": "lubang",
+   "nama": "Celah dan lubang napas",
+   "teks": "Memberi udara di dalam helm yang pengap. Pola celah tegak dan lubang bulat di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_muka_bawah"
+    ]
+   ]
+  },
+  {
+   "id": "paku_helm",
+   "nama": "Paku helm",
+   "teks": "Setiap pelat ditindihkan lalu dipaku. Sebagian paku juga memegang pita kulit di dalam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_(strip_samping|paku_samping|paku_sabuk|paku_lapisan)"
+    ]
+   ]
+  },
+  {
+   "id": "belakang",
+   "nama": "Pelat belakang",
+   "teks": "Melindungi tengkuk. Pelat atas dan bawah bertemu di garis paku.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_belakang"
+    ]
+   ]
+  },
+  {
+   "id": "dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Pita kulit dan bantalan kain menjaga jarak antara besi dan kepala.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_(pita_kulit|bantalan)"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung rantai",
+   "teks": "Menutup leher dan bahu atas. Pada banyak ksatria tudung ini menyatu dengan baju rantai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tudung"
+    ]
+   ]
+  },
+  {
+   "id": "topi",
+   "nama": "Topi kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^topi"
+    ]
+   ]
+  },
+  {
+   "id": "baju",
+   "nama": "Baju rantai",
+   "teks": "Pelindung utama badan dan lengan. Beratnya belasan kilogram, sebagian ditopang sabuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^baju"
+    ]
+   ]
+  },
+  {
+   "id": "gambeson",
+   "nama": "Jaket berisi",
+   "teks": "Kain berlapis yang dijahit tegak supaya isinya tidak bergeser.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gambeson"
+    ]
+   ]
+  },
+  {
+   "id": "mitten",
+   "nama": "Sarung tangan rantai",
+   "teks": "Punggung tangan tertutup rantai, telapaknya kulit supaya genggaman tidak licin.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^mitten"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana rantai",
+   "teks": "Diikat di bawah lutut supaya beratnya tidak menarik ke bawah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Bilah dua mata sekitar 73 cm dengan hulu berbentuk roda, bentuk yang umum sekitar 1270 sampai 1340.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung dan sabuk pedang",
+   "teks": "Sabuk melilit sarung di dua titik supaya pedang menggantung miring dan tidak menyandung kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarung"
+    ]
+   ]
+  },
+  {
+   "id": "gada",
+   "nama": "Gada Turki",
+   "teks": "Nama ini dipakai aturan ordo sendiri. Kepala bersirip dibuat pandai besi di dunia Islam sejak abad ke-12 dan ke-13. Panjang gagangnya di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^gada__(besi|kayu)"
+    ]
+   ]
+  },
+  {
+   "id": "gada_gagang",
+   "nama": "Lilitan gagang",
+   "teks": "Tali kulit membuat genggaman tidak licin. Bagian ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^gada__gagang"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai putih hitam",
+   "teks": "Fresko gereja San Bevignate milik Templar di Perugia, dari paruh kedua abad ke-13, memperlihatkan bagian atas putih bersalib dan bagian bawah hitam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__(muka|tepi|paku)"
+    ]
+   ]
+  },
+  {
+   "id": "perisai_dalam",
+   "nama": "Tali perisai",
+   "teks": "Lengan bawah masuk ke tali pendek, dan tangan menggenggam tali kedua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__(kayu|sabuk)"
+    ]
+   ]
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "puncak",
+    "Kenapa puncaknya runcing?",
+    [
+     0,
+     0.2,
+     0.02
+    ],
+    0.5,
+    0.18,
+    1.0
+   ],
+   [
+    "celah",
+    "Kenapa sesempit ini?",
+    [
+     0.045,
+     0.004,
+     0.15
+    ],
+    0.42,
+    0.05,
+    0.66
+   ],
+   [
+    "salib_dada",
+    "Kenapa merah?",
+    [
+     0,
+     -0.4,
+     0.12
+    ],
+    0.2,
+    0.05,
+    1.0
+   ],
+   [
+    "kering",
+    "Kenapa hanya bagian depan?",
+    [
+     0.165,
+     -1.34,
+     0.03
+    ],
+    0.45,
+    0.05,
+    0.75
+   ]
+  ]
+ },
+ "inventaris": [
+  {
+   "id": "templar1300_celana",
+   "kat": "zirah",
+   "nama": "Celana rantai",
+   "sebutan": "chausses",
+   "jala": "^celana",
+   "langkah": 1,
+   "bahan": "Cincin besi, tali kulit",
+   "teks": "Dua kaki terpisah yang menutup sampai telapak, diikat di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "templar1300_kaki",
+   "kat": "zirah",
+   "nama": "Pelat lutut dan tulang kering",
+   "sebutan": "poleyn, schynbald",
+   "jala": "^(lutut|kering)",
+   "langkah": 2,
+   "bahan": "Besi, sabuk kulit",
+   "teks": "Pelat pertama yang dipakai di kaki ksatria, diikat di atas celana rantai.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.5,
+   "el": 0.08
+  },
+  {
+   "id": "templar1300_gambeson",
+   "kat": "pakaian",
+   "nama": "Jaket berisi",
+   "sebutan": "gambeson",
+   "jala": "^gambeson",
+   "langkah": 3,
+   "bahan": "Kain berisi, dijahit tegak",
+   "teks": "Meredam benturan yang tetap terasa menembus baju rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "templar1300_baju",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "hauberk",
+   "jala": "^baju",
+   "langkah": 4,
+   "bahan": "Cincin besi",
+   "teks": "Pelindung utama badan dan lengan, dengan belahan depan dan belakang untuk berkuda.",
+   "keyakinan": "terbukti",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "templar1300_mitten",
+   "kat": "zirah",
+   "nama": "Sarung tangan rantai",
+   "sebutan": "mitten",
+   "jala": "^mitten",
+   "langkah": 5,
+   "bahan": "Cincin besi, kulit",
+   "teks": "Kantong rantai dengan telapak kulit bercelah.",
+   "keyakinan": "terbukti",
+   "az": 0.6,
+   "el": 0.1
+  },
+  {
+   "id": "templar1300_topi",
+   "kat": "pakaian",
+   "nama": "Topi kain berisi",
+   "sebutan": "",
+   "jala": "^topi",
+   "langkah": 6,
+   "bahan": "Kain berisi",
+   "teks": "Bantalan antara kepala dan besi.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "templar1300_rompi",
+   "kat": "zirah",
+   "nama": "Rompi berpelat",
+   "sebutan": "coat of plates",
+   "jala": "^rompi",
+   "langkah": 7,
+   "bahan": "Kain, pelat besi, sabuk kulit",
+   "teks": "Pelat besi dipaku di balik kain. Dari luar hanya pakunya yang terlihat.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.45,
+   "el": 0.08
+  },
+  {
+   "id": "templar1300_tudung",
+   "kat": "zirah",
+   "nama": "Tudung rantai",
+   "sebutan": "coif",
+   "jala": "^tudung",
+   "langkah": 8,
+   "bahan": "Cincin besi",
+   "teks": "Menutup kepala, leher, dan bahu atas.",
+   "keyakinan": "terbukti",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "templar1300_jubah",
+   "kat": "pakaian",
+   "nama": "Baju luar Templar, setelah 1240",
+   "sebutan": "surcoat",
+   "jala": "^jubah",
+   "langkah": 9,
+   "bahan": "Wol atau linen",
+   "teks": "Kain putih tanpa lengan bersalib merah, dipakai di atas zirah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.4,
+   "el": 0.06
+  },
+  {
+   "id": "templar1300_pedang",
+   "kat": "senjata",
+   "nama": "Pedang satu tangan",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 10,
+   "bahan": "Baja, kayu, kulit",
+   "teks": "Senjata sampingan saat tombak sudah patah atau tertinggal.",
+   "keyakinan": "terbukti",
+   "az": 0.3,
+   "el": 0.1,
+   "gulir": -0.75
+  },
+  {
+   "id": "templar1300_helm",
+   "kat": "helm",
+   "nama": "Helm berpuncak kerucut",
+   "sebutan": "sugarloaf",
+   "jala": "helm",
+   "langkah": 11,
+   "bahan": "Pelat besi, kulit, kain",
+   "teks": "Puncaknya meruncing supaya pukulan dari atas tergelincir.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.5,
+   "el": 0.1
+  },
+  {
+   "id": "templar1300_gada",
+   "kat": "senjata",
+   "nama": "Gada Turki",
+   "sebutan": "",
+   "jala": "^gada__",
+   "langkah": 12,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Gada bersirip yang disebut dalam aturan ordo. Kepalanya selebar 7,5 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.3,
+   "el": 0.1,
+   "gulir": -0.75
+  },
+  {
+   "id": "templar1300_perisai",
+   "kat": "senjata",
+   "nama": "Perisai putih hitam",
+   "sebutan": "",
+   "jala": "^perisai",
+   "langkah": 13,
+   "bahan": "Kayu, kulit, cat",
+   "teks": "Pola putih di atas dan hitam di bawah, dari fresko San Bevignate.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.45,
+   "el": 0.05
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Rantai dengan tambahan pelat di badan, lutut, dan tulang kering, lalu kain putih bersalib merah.",
+   "kenapa": "Senjata makin kuat, jadi rantai mulai dibantu pelat di bagian yang sering terpukul.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Helm tertutup dengan puncak kerucut.",
+   "kenapa": "Puncak miring membuat pukulan dari atas lebih mudah tergelincir.",
+   "t": 11
+  },
+  "badan": {
+   "isi": "Jaket berisi, baju rantai, rompi berpelat, lalu baju luar putih.",
+   "kenapa": "Pelat menahan tusukan tombak yang masih bisa mendesak rantai.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Perisai kayu runcing ke bawah, putih di atas dan hitam di bawah.",
+   "kenapa": "Warnanya mengikuti panji ordo, jadi kawan mudah berkumpul.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Celana rantai dengan mangkuk lutut dan pelat tulang kering.",
+   "kenapa": "Kaki penunggang kuda paling mudah dijangkau lawan yang berjalan kaki.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Gada bersirip di tangan, pedang di pinggang.",
+   "kenapa": "Gada tetap menyakitkan walau lawan memakai rantai.",
+   "t": 12
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Aturan Latin tahun 1129 melarang janggut dan kumis yang berlebihan. Versi Prancisnya, sekitar 1138, mewajibkan keduanya, sedangkan imam harus bercukur.",
+   "judul": "Templars Now, Did Knights Templar wear beards?",
+   "url": "https://www.templarsnow.com/2019/11/did-knights-templar-wear-beards.html"
+  },
+  {
+   "klaim": "Aturan Templar mendaftar perlengkapan ksatria: baju dan celana rantai, helm atau topi besi, pedang, perisai, tombak, gada Turki, baju luar, jaket berisi, sepatu rantai, dan tiga pisau.",
+   "judul": "La Règle du Temple, edisi Henri de Curzon (1886), pasal 138",
+   "url": "https://yorkritetexas.org/sandbox-kt/wp-content/uploads/sites/5/2022/10/La_regle_du_Temple-1.pdf"
+  },
+  {
+   "klaim": "Templar mendapat mantel putih pada Konsili Troyes 1129. Salib merah ditambahkan pada masa Perang Salib kedua, sekitar 1147.",
+   "judul": "Wikipedia, Knights Templar",
+   "url": "https://en.wikipedia.org/wiki/Knights_Templar"
+  },
+  {
+   "klaim": "Pada Februari 1240 Paus Gregorius IX mengizinkan ksatria Templar memakai baju luar lebar bersalib saat keadaan berbahaya, karena jubah biaranya menghambat gerak lengan.",
+   "judul": "Templar Sources 1240, Universität Hamburg",
+   "url": "https://www.spaetmittelalter.uni-hamburg.de/templar-sources/TemplarSources/Templar1240.html"
+  },
+  {
+   "klaim": "Kepala gada besi bergaris tengah 7,5 cm ditemukan di Vadum Jacob, benteng yang dijaga ksatria Templar pada abad ke-12.",
+   "judul": "Israel Museum, kepala gada",
+   "url": "https://www.imj.org.il/en/collections/370443"
+  },
+  {
+   "klaim": "Fresko akhir abad ke-13 di gereja Templar San Bevignate, Perugia, menggambar panji dan perisai yang putih bersalib di atas dan hitam di bawah.",
+   "judul": "Wikipedia, Baucent",
+   "url": "https://en.wikipedia.org/wiki/Baucent"
+  },
+  {
+   "klaim": "Patung Santo Mauritius di Katedral Magdeburg termasuk gambaran awal rompi berpelat, dengan tudung rantai di atasnya.",
+   "judul": "Wikipedia, Coat of plates",
+   "url": "https://en.wikipedia.org/wiki/Coat_of_plates"
+  },
+  {
+   "klaim": "Schynbald adalah pelat besi yang diikat di atas celana rantai dan hanya melindungi tulang kering.",
+   "judul": "Wikipedia, Schynbald",
+   "url": "https://en.wikipedia.org/wiki/Schynbald"
+  },
+  {
+   "klaim": "Pelindung lutut mula-mula diikat di atas celana rantai, dan sudah digambar Villard de Honnecourt sekitar 1230.",
+   "judul": "Wikipedia, Poleyn",
+   "url": "https://en.wikipedia.org/wiki/Poleyn"
+  },
+  {
+   "klaim": "Helm sugarloaf paling banyak digambar antara 1295 dan 1330. Helm Madeln kedua sudah mulai meruncing di puncaknya.",
+   "judul": "Modern Chivalry, Great Helms",
+   "url": "https://modernchivalry.org/greathelms"
+  }
+ ]
+}

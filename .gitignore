@@ -6,10 +6,10 @@ __pycache__/
 .DS_Store
 # hasil sementara pembuatan model
 workshop/motion/sim_*.pkl
-workshop/motion/hasil/z0_*.json
-workshop/motion/hasil/dasar0.json
+workshop/motion/results/z0_*.json
+workshop/motion/results/base0.json
 assets/motion/*0.json
-!assets/motion/z_hospitaller1250.json
+!assets/motion/hospitaller1250.json
 workshop/assembly/mentah/
 workshop/assembly/tenang/
 workshop/models/**/*.npz

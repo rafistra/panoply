@@ -9,15 +9,15 @@
   },
   "scripts": {
     "dev": "node tools/build.mjs --dev",
-    "bangun": "node tools/build.mjs",
-    "bangun:data": "node tools/build.mjs --data",
-    "layani": "node tools/serve.mjs",
-    "uji": "node tests/pages.mjs",
-    "uji:gerak": "node tests/motion.mjs",
-    "uji:bangun": "node tests/build.mjs",
-    "uji:modul": "node tests/modules.mjs",
-    "acuan": "node tools/reference.mjs",
-    "uji:rupa": "node tests/visual.mjs .reference/situs situs"
+    "build": "node tools/build.mjs",
+    "build:data": "node tools/build.mjs --data",
+    "serve": "node tools/serve.mjs",
+    "test": "node tests/pages.mjs",
+    "test:motion": "node tests/motion.mjs",
+    "test:build": "node tests/build.mjs",
+    "test:modules": "node tests/modules.mjs",
+    "reference": "node tools/reference.mjs",
+    "test:visual": "node tests/visual.mjs .reference/dist dist"
   },
   "dependencies": {
     "meshoptimizer": "^1.3.0",
