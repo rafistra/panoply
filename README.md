@@ -20,7 +20,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 1. Ubah sumbernya (lihat tabel di bawah), bukan isi `dist/`.
 2. `npm run dev` membuka situs yang memuat ulang sendiri setiap kali kode disimpan.
 3. `npm run build` menyusun `dist/`. Kalau model, gambar, data, atau terjemahannya berubah (juga sesudah `git pull`), datanya disiapkan ulang dulu, sekitar satu menit. `npm run build:data` memaksanya.
-4. `npm run test` membuka 54 halaman di ukuran laptop dan HP. `npm run test:motion` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
+4. `npm run test` membuka 55 halaman di ukuran laptop dan HP. `npm run test:motion` memeriksa zirah bergerak. Keduanya memakai Chrome atau Edge yang sudah terpasang.
 5. Untuk memastikan tampilan tidak berubah: `npm run reference` sekali, lalu `npm run test:visual`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run reference -- <commit>`.
 
 `npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run test:build` memeriksa perintah bangunnya sendiri, dan `npm run test:modules` memeriksa susunan modul kodenya.
