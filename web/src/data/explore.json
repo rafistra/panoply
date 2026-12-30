@@ -1,0 +1,44 @@
+{
+ "mughal": {
+  "lapis": [
+   {
+    "n": ["Tembus pelat", "Past the plates"],
+    "t": ["Pelat baja dan emas dibuat tembus. Di baliknya tampak rantai dan kain. Rantai penuh di balik pelat dada adalah perkiraan kami.", "The steel and gilded plates are see-through. Mail and cloth show behind them. The unbroken mail behind the chest plates is our estimate."],
+    "y": "perkiraan",
+    "lepas": "^(pelat|dastana__(emas|pelat_lengan|tali_kulit)|kabuto_(kubah|dahi|duri|bulu|hidung|rumah))",
+    "buka": [],
+    "sisa": 0.28,
+    "lihat": 3
+   },
+   {
+    "n": ["Tembus rantai", "Past the mail"],
+    "t": ["Rantai dan pelat dibuat tembus. Di bawahnya ada jama, baju panjang bermotif bunga.", "The mail and plates are see-through. Beneath them is the jama, a long coat with a flower pattern."],
+    "y": "ditafsirkan",
+    "lepas": "^(pelat|baju|lenganr|dastana|kabuto_)",
+    "buka": ["jamabadan"],
+    "sisa": 0.28,
+    "lihat": 2
+   },
+   {
+    "n": ["Kain saja", "Cloth only"],
+    "t": ["Tinggal pakaiannya: celana sutra, jama, dan selempang. Warna dan motifnya perkiraan kami.", "Only his clothes are left: silk trousers, the jama and the sash. The colours and patterns are our estimate."],
+    "y": "perkiraan",
+    "lepas": "^(pelat|baju|lenganr|dastana|kabuto_|sarung|pedang|perisai)",
+    "buka": ["jamabadan"],
+    "sisa": 0,
+    "lihat": 2
+   }
+  ],
+  "titik": [
+   {"p": [-0.183, -1.42, 0.005], "n": [0, 0, 1], "arah": 14, "tinggi": [-1.65, -1.08]},
+   {"p": [-0.1, -1, 0.129], "n": [0.1, 0, 1], "arah": 10},
+   {"p": [-0.07, -0.42, 0.104], "n": [-0.1, 0, 1], "arah": -8},
+   {"p": [0.05, -0.75, 0.128], "n": [0.1, 0, 1], "arah": 10},
+   {"p": [0.214, -0.75, -0.032], "n": [0.6, 0, -0.8], "arah": 118},
+   {"p": [-0.407, -0.507, 0.086], "n": [-0.8, 0, 0.5], "arah": -55},
+   {"p": [0.009, 0.1, 0.088], "n": [0, 0.3, 0.9], "arah": 22},
+   {"p": [-0.426, -0.2, 0.33], "n": [0, 0, 1], "arah": -32},
+   {"p": [0.328, -0.5, 0.335], "n": [0.8, 0, 0.55], "arah": 50}
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import {pilihan as HTT} from '../data/helmets.json';
 import {aksi} from '../actions.js';
-import {D,u_D,Z,u_Z,org,u_org,mode,u_mode,t,u_t,tuju,u_tuju,jarak,u_jarak,zum,u_zum,dekat,u_dekat,u_kotor,u_daftarSumber,IV,u_IV,alat,u_alat,u_Dt,kz,u_kz,dariS,u_dariS,slotKe,u_slotKe,kunciTulis,u_kunciTulis,u_tMau,otomatis,u_otomatis,terpilih,u_terpilih,pernahKetuk,u_pernahKetuk,kam,u_kam,duo,u_duo,benda,u_benda,iP,subK,tkS,tkT,didalam,tanpa,rute,sebelum,grK} from '../state.js';
+import {D,u_D,Z,u_Z,org,u_org,mode,u_mode,t,u_t,tuju,u_tuju,jarak,u_jarak,zum,u_zum,dekat,u_dekat,u_kotor,u_daftarSumber,IV,u_IV,alat,u_alat,u_Dt,kz,u_kz,dariS,u_dariS,slotKe,u_slotKe,kunciTulis,u_kunciTulis,u_tMau,otomatis,u_otomatis,terpilih,u_terpilih,pernahKetuk,u_pernahKetuk,kam,u_kam,duo,u_duo,benda,u_benda,iP,subK,tkS,tkT,didalam,tanpa,rute,sebelum,bab,grK} from '../state.js';
 import {$,V3,BHS,Dw,pinB,tenang,renderer,scene,camera,kontrol,bayang,berbayang,kas,B,buangBahan} from './base.js';
 import {usangBenda,BV,dandan,ambil,ZIRAH,halus,bahanP,orang,muat} from './wear.js';
 import {lega,tata} from './dressing.js';
@@ -89,7 +89,7 @@ function cariJala(cam,akar,x,y){const L=[],asli=[],vis=akar.visible,v={...cam.vi
   const c=[];for(let j=0;j<N;j++)for(let i=0;i<N;i++){const id=pixK[(j*N+i)*4],d=(i-RJ)**2+(j-RJ)**2;if(id&&d<=RJ*RJ)c.push({d,id,x:x+i-RJ+.5,y:y-(j-RJ)+.5})}if(!c.length)return null;
   c.sort((a,b)=>a.d-b.d);const id=c[0].id;return{n:L[id-1],coba:c.filter(a=>a.id===id).slice(0,12)}}
 function kena(b,n,q){for(const [pola,B] of b.kena){if(!new RegExp(pola).test(n))continue;if(!B)return true;if(!q)continue;const v={x:q.x,y:q.y,z:q.z,ax:Math.abs(q.x)};if(Object.entries(B).every(([k,[a,c]])=>v[k]>=a&&v[k]<=c))return true}return false}
-function ketuk(cx,cy){if(mode==='pose')return aksi.ketukP(cx,cy);if(didalam||mode==='tukar'||mode==='rakit'||mode==='bergerak'||!org||mode==='layar'||mode==='dalam'||((mode==='alat'||mode==='urai')&&!benda)||(mode==='banding'&&sisiB.p<1))return null;
+function ketuk(cx,cy){if(mode==='pose')return aksi.ketukP(cx,cy);if(bab==='jelajah')return aksi.ketukJ(cx,cy);if(didalam||mode==='tukar'||mode==='rakit'||mode==='bergerak'||!org||mode==='layar'||mode==='dalam'||((mode==='alat'||mode==='urai')&&!benda)||(mode==='banding'&&sisiB.p<1))return null;
   let cam=camera,sisi=0,x=cx,w=innerWidth,o=org,Dt=D;if(mode==='banding'){const F=aksi.ptkB();w=F.w;sisi=cx<F.x[0]+F.w+8?0:1;x=cx-F.x[sisi];if(x<0||x>w||cy<F.t||cy>F.b)return null;cam=kamB;o=sisiSiap(sisi).o;Dt=sisiB[sisi].D}
   const R=mode==='alat'||mode==='urai'?benda.G:o.g;cam.updateMatrixWorld();const h=cariJala(cam,R,x,cy);if(!h)return hapusPilih();
   if(h.n.isSkinnedMesh)h.n.boundingSphere=null;const vis=R.visible;R.visible=true;let k;for(const c of h.coba){sinar.setFromCamera(new THREE.Vector2(c.x/w*2-1,1-c.y/innerHeight*2),cam);if(k=sinar.intersectObject(h.n,false)[0])break}R.visible=vis;
@@ -162,4 +162,4 @@ async function bukaAlat(id){const ini=rute;hapusPilih();u_tuju(null);aturMode('a
   catch(e){delete orang[ZIRAH[alat?.zirah]?.dasar??alat?.zirah];if(rute===ini)gagal(e)}}
 const geserAlat=d=>{const A=IV.alat.filter(a=>a.kat===alat.kat);aksi.pergi('benda/'+A[(A.indexOf(alat)+d+A.length)%A.length].id,true)};
 
-export {henti,area,dataZ,muatan,siapkan,hemat,tunggu3D,gagal,aturMode,sembunyi,tT,kecil,isiTeks,terap,maks,zumT,letakLantai,setT,arahkan,menuju,laju,kamB,RJ,rtK,kena,ketuk,hapusPilih,letakTitik,bukaTur,keHenti,majuKam,vT,titikTur,topik,sisiB,kunciB,UB,isiB,pilihTopik,majuB,sisiSiap,lebarB,susun,bukaAlat};
+export {henti,area,dataZ,muatan,siapkan,hemat,tunggu3D,gagal,aturMode,sembunyi,tT,kecil,isiTeks,terap,maks,zumT,letakLantai,setT,arahkan,menuju,laju,kamB,RJ,rtK,kena,cariJala,ketuk,hapusPilih,letakTitik,bukaTur,keHenti,majuKam,vT,titikTur,topik,sisiB,kunciB,UB,isiB,pilihTopik,majuB,sisiSiap,lebarB,susun,bukaAlat};

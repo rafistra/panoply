@@ -29,7 +29,7 @@ function gambar(kini){const lama=Math.min(.45,(kini-lalu)/1000),dt=Math.min(.12,
   if(mode==='banding'){if(!sisiB)return;let u=kontrol.update();if(sisiB.p<1){majuB(dt);u=true}if(u||kotor){u_kotor(false);aksi.gambarB()}return}
   if(mode==='pakai'){const z=zumT();if(z!==zum){const l=dt*1.5;u_zum(Math.abs(z-zum)<=l?z:zum+Math.sign(z-zum)*l);terap()}}
   if(mode==='tur'&&kam)majuKam(dt);
-  if(kontrol.update()||kotor){u_kotor(false);renderer.render(scene,camera);if(mode==='pakai')letakLantai();if(terpilih)letakTitik(camera,0,innerWidth);else titikTur()}}aksi.gambar=gambar;
+  if(kontrol.update()||kotor){u_kotor(false);if(!aksi.gambarJ())renderer.render(scene,camera);if(mode==='pakai')letakLantai();if(terpilih)letakTitik(camera,0,innerWidth);else titikTur()}}aksi.gambar=gambar;
 u_rute('');u_sebelum('');const kembaliKe=r=>{$('kb').href='#'+r;$('kb').dataset.ke=r};aksi.kembaliKe=kembaliKe;
 function pergi(r,ganti){if(r===rute)return;try{history[ganti?'replaceState':'pushState'](null,'','#'+r)}catch{}aksi.tampil(r)}aksi.pergi=pergi;
 const LAMA={samurai:'zirah/samurai',mamluk:'zirah/mamluk',ksatria:'zirah/ksatria'};
@@ -47,7 +47,7 @@ daftarkan('KET',{KET:Object.values(KET).map(o=>o)});daftarkan('WIL',{isi:WIL});d
 pilihan($('zs'));
 const UJI=false;
 // ---- bab di halaman tiap zirah ----
-const BABB=[['siapa',['Siapa dia','Who he was']],['zirah',['Memakai zirahnya','Putting it on']],['pose',['Bertempur','In battle']],['sumber',['Dari mana kita tahu','How we know']]];
+const BABB=[['siapa',['Siapa dia','Who he was']],['jelajah',['Jelajahi','Explore']],['zirah',['Memakai zirahnya','Putting it on']],['pose',['Bertempur','In battle']],['sumber',['Dari mana kita tahu','How we know']]];
 const FAM=[KELUARGA,['hospitaller1250','hospitaller'],['samurai','masamune','tadakatsu']];
 
 export {dariAlamat,UJI,BABB,FAM};

@@ -16,6 +16,7 @@
     "test:motion": "node tests/motion.mjs",
     "test:build": "node tests/build.mjs",
     "test:modules": "node tests/modules.mjs",
+    "test:explore": "node tests/explore.mjs",
     "reference": "node tools/reference.mjs",
     "test:visual": "node tests/visual.mjs .reference/dist dist"
   },
