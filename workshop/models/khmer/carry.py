@@ -1,0 +1,11 @@
+# tombak bermata daun kecil dan perisai tinggi melengkung bertepi manik -> tombak.npy, perisai.npy, perisai.json (ukuran untuk export_model.py)
+from toolkit import *
+K=Kaku(); YP,YU=-1.115,.640; tombak_lengkap(K,YP,YU,.190,.0105,'khmer',lilit=((.585,6),),bentuk=((0,.16,.26,.48,.80,1),(.0060,.0062,.0120,.0165,.0110,.0006)),tebal=.0056); simpan('tombak.npy',{n:x[:3] for n,x in K.hasil().items()}); al=np.concatenate([x[0] for x in K.hasil().values()]); print('tombak cm',round(np.ptp(al[:,1])*100,1))
+# titik nol di tengah muka depan, y ke atas, z keluar
+H=.475; TK=.0070; wf=lambda y:.110+.030*np.abs(np.asarray(y)/H)**2.6; zf=lambda x,y:-.055*(np.asarray(x)/.14)**2+.060*np.abs(np.asarray(y)/H)**3.4
+KS=Kaku(); a=np.linspace(-1,1,29); y=np.linspace(-H,H,61); A,Y=np.meshgrid(a,y,indexing='ij'); X=A*wf(Y); lr=lambda Q:0*Q+[0,0,1.]; S=lambda u,v:np.stack([u*wf(v),v,zf(u*wf(v),v)],-1)
+KS.lembar('perisai__kulit_perisai',S,a,y,-.0008,.0010,lr,uv=lambda u,v:np.stack([u*.5+.5,.5-v/(2*H)],-1),tepi=False); KS.lembar('perisai__kayu_dalam',S,a,y,-TK,TK-.0010,lr)
+kl=np.concatenate([np.stack([-wf(y),y],1),np.stack([np.linspace(-1,1,21)[1:-1]*wf(H),0*np.linspace(-1,1,21)[1:-1]+H],1),np.stack([wf(y),y],1)[::-1],np.stack([np.linspace(1,-1,21)[1:-1]*wf(H),0*np.linspace(-1,1,21)[1:-1]-H],1)]); t3=lambda q,o:np.stack([q[:,0],q[:,1],zf(q[:,0],q[:,1])+o],1); KS.pipa('perisai__tepi_perisai',t3(kl,-TK/2),.0058,True,ns=8)
+dl=kl*[1-.013/.125,1-.013/H]; s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(np.vstack([dl,dl[:1]]),axis=0),axis=1))]; n=int(s[-1]/.0185); ss_=np.arange(n)*s[-1]/n; q=np.stack([np.interp(ss_,s,np.r_[dl[:,i],dl[0,i]]) for i in(0,1)],1); P_=t3(q,.0002); N_=u_(np.stack([.110*q[:,0]/.14**2,-.060*3.4*np.sign(q[:,1])*np.abs(q[:,1]/H)**2.4/H,1+0*q[:,0]],1)); paku(KS,'perisai__manik',P_,N_,.0056,.0042)
+HG=-.054; e=np.linspace(0,1,27); b=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); p=np.stack([0*e,.082*np.cos(np.pi*e),(-TK-.001)*(1-b)+HG*b],1); KS.pipa('perisai__tali_pegangan',p,.0098,ns=11); [KS.bola('perisai__manik',[0,sy*.082,.0010],.0085,(1,1,.55),2) for sy in(1,-1)]
+simpan('perisai.npy',{n:(x[:4] if n.endswith('__kulit_perisai') else x[:3]) for n,x in KS.hasil().items()}); jumlah(KS.hasil())
