@@ -6,15 +6,15 @@ L('Cawat',0,'Kain sempit yang lewat di antara kaki. Lidah kainnya menjuntai di d
 L('Gulungan pinggang',1,'Lilitan kain setebal kira-kira delapan sentimeter di pinggang.','Gulungan ini menahan cawat tetap di tempat. Di relief bentuknya menonjol jelas.','Lilitkan gulungan',T),
 L('Anting berat',2,'Anting perunggu kecil di cuping telinga.','Cuping yang panjang terlihat di relief. Bentuk antingnya tafsiran kami.','Pasang anting',D),
 L('Tali pilin silang',3,'Dua tali pilin tebal, dari bahu menyilang di dada dan punggung.','Mungkin tali ini meredam sabetan. Sumber yang kami baca tidak sepakat soal kegunaannya.','Silangkan tali',D),
-L('Tali leher',4,'Satu lingkar tali tebal di leher, dengan ujung yang menjuntai di dada.','Hampir semua prajurit di bagian relief ini memakainya. Bahan seratnya perkiraan.','Kalungkan tali',T),
+L('Tali di leher',4,'Satu lingkar tali tebal di leher, dengan ujung yang menjuntai di dada.','Hampir semua prajurit di bagian relief ini memakainya. Bahan seratnya perkiraan.','Kalungkan tali',T),
 L('Memegang tombak',5,'Tombak bergagang tipis dengan mata kecil berbentuk daun.','Bentuk matanya dari relief. Panjang 193 cm adalah perkiraan, karena ukuran di relief tidak tepat.','Ambil tombak',D),
 L('Perisai tinggi',6,'Perisai sempit yang melengkung, dengan ujung melebar dan tepi bermanik.','Bentuknya menutupi badan dari bahu sampai paha. Pegangan di baliknya perkiraan kami.','Angkat perisai',D)]
 b=lambda id,nama,teks,y,*kena:dict(id=id,nama=nama,teks=teks,keyakinan=y,kena=[list(k) if isinstance(k,tuple) else [k] for k in kena])
 bagian=[
 b('rambut','Rambut pendek','Dipotong pendek dan disisir ke belakang, dengan garis rambut yang tegas. Prajurit ini tidak memakai helm.',T,'^rambut'),
-b('anting','Anting','Cuping panjang seperti ini lazim di relief Khmer. Perunggu dan bentuk tetesnya tafsiran kami.',D,'^anting'),
+b('anting','Sepasang anting','Cuping panjang seperti ini lazim di relief Khmer. Perunggu dan bentuk tetesnya tafsiran kami.',D,'^anting'),
 b('ikatan','Ikatan tali','Lilitan serat gelap yang menyatukan tali leher. Rinciannya perkiraan.',K,'^tali__serat_gelap'),
-b('leher','Tali leher','Dibuat dari tiga utas yang dipilin. Ujung yang menjuntai juga terlihat di relief.',T,'^tali'),
+b('leher','Tali di leher','Dibuat dari tiga utas yang dipilin. Ujung yang menjuntai juga terlihat di relief.',T,'^tali'),
 b('silang','Tali pilin silang','Dulu ada yang mengira orang bertali ini tawanan. Keterangan foto reliefnya menolak dugaan itu: tali ini bagian dari pakaian.',D,'^silang'),
 b('gulungan','Gulungan pinggang','Kain yang dililit beberapa kali sampai tebal.',T,'^gulungan'),
 b('lidah','Lidah cawat','Ujung kain yang sempit di depan dan belakang. Garis merahnya perkiraan.',T,'^lidah'),
@@ -31,7 +31,7 @@ iv('cawat','pakaian','Cawat Khmer','','^(cawat|lidah)__',1,'Kain','Cawat dengan 
 iv('gulungan','pakaian','Gulungan pinggang','','^gulungan__',2,'Kain','Lilitan kain tebal yang menahan cawat.',T,.35,.25),
 iv('anting','pakaian','Anting berat','','^anting__',3,'Perunggu','Sepasang anting berbentuk tetes. Bentuknya tafsiran.',D,.40,.10),
 iv('silang','zirah','Tali pilin silang','','^silang__',4,'Serat tumbuhan','Dua tali pilin tebal yang menyilang di dada dan punggung.',D,.35,.10),
-iv('leher','zirah','Tali leher','','^tali__',5,'Serat tumbuhan','Lingkar tali tebal dengan ujung menjuntai.',T,.30,.10),
+iv('leher','zirah','Tali di leher','','^tali__',5,'Serat tumbuhan','Lingkar tali tebal dengan ujung menjuntai.',T,.30,.10),
 iv('tombak','senjata','Tombak Khmer','','^tombak__',6,'Kayu, besi','Tombak bergagang tipis dengan mata daun kecil.',D,.3,.05,gulir=.6),
 iv('perisai','senjata','Perisai tinggi Khmer','','^perisai__',7,'Kayu, kulit','Perisai melengkung setinggi 95 cm dengan tepi bermanik. Bahannya perkiraan.',D,.50,.05)]
 banding=dict(

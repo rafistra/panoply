@@ -83,8 +83,8 @@ def berkas():
 
 def gambar():
     zirah='templar1170 templar1300 samurai majapahit mamluk mongol panah norman richard masamune milan kirasir hospitaller hospitaller1250 teutonik ksatria'.split()
-    tetap=['map_world']+['background_'+x for x in 'europe battle japan japan_battle majapahit majapahit_battle mamluk mamluk_battle mongol mongol_battle china india coast angkor hills pagoda'.split()]
-    nama={x+s for x in tetap for s in('','_mobile')}|set('paper map_europe_wide map_europe_mobile templar_closed_helm templar_steel_cap pose_shoulder pose_head pose_chest pose_cut'.split())
+    tetap=['map_world']+['background_'+x for x in 'europe battle japan japan_battle majapahit majapahit_battle mamluk mamluk_battle mongol mongol_battle china india nias ottoman joseon mexica coast angkor hills pagoda'.split()]
+    nama={x+s for x in tetap for s in('','_mobile')}|set('paper map_mexico map_europe_wide map_europe_mobile templar_closed_helm templar_steel_cap pose_shoulder pose_head pose_chest pose_cut'.split())
     nama|={f.stem for f in Path('assets/images').glob('*.webp') if f.stem.startswith(('head_','figure_','helmet_')) or f.stem.startswith('pose_') and f.stem.split('_')[1] in zirah}
     for f in nama:salin(f'assets/images/{f}.webp',O/'pages'/f'{f}.webp')
     for d,w,g in [('grenze',400,'normal'),('grenze',500,'normal'),('grenze',600,'normal'),('grenze',400,'italic'),('grenze-gotisch',500,'normal'),('grenze-gotisch',600,'normal')]:
