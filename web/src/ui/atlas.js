@@ -48,7 +48,7 @@ const isiH=(id,x)=>{const e=$(id);if(e&&e._x!==x){e._x=x;e.innerHTML=x}};
 const kudaT=()=>poseK().id==='zirah'?zkI(zkT):null;
 const alatB=b=>{const A=IS().A;if(A)return A[b.id];const n=/^\^\(?([a-z]+)/.exec(b.kena?.[0]?.[0]??'')?.[1];return!n?null:n==='kabuto'?ZIRAH[zB].helm===false?null:'!':IV?.alat.find(a=>a.zirah===zB&&a.jala[0]==='^'&&new RegExp(a.jala).test(n+'__'))?.id};
 const lanjB=s=>`<div class="lanjB">${s?tlB(Dw('Lihat sumbernya','See the sources'),'r:'+keA('sumber')):''}${tlB(Dw('Bandingkan','Compare'),'bandingZ')}${TKA[zB]?tlB(Dw('Tukar bagian','Swap parts'),'r:tukar/'+zB):''}${KELUARGA.includes(zB)?tlB(Dw('Susunan ordo','Ranks'),'r:susunan'):''}</div>`;
-function tulisB(){if(bab==='peta'||bab==='sumber'||!$('bk')||aksi.FITUR2.includes(bab))return;if(aksi.FITUR3.includes(bab))return aksi.tulisF();if(!org){return}if(bab==='jelajah')return aksi.tulisJ();
+function tulisB(){if(bab==='peta'||bab==='sumber'||!$('bk')||aksi.FITUR2.includes(bab))return;if(aksi.FITUR3.includes(bab))return aksi.tulisF();if(bab==='jelajah')return aksi.tulisJ();if(!org)return;
   if(uraiB&&mode==='urai'&&alat){uraiB=false;const z=alat.zirah;if(ISI[z]&&z!==zB){u_zB(z);rangkaB();kiniB();document.title=`${Tb(IS().n)} ${IS().th}, Panoply`}}
   const n=mode==='pakai'||mode==='bongkar'?maks():mode==='urai'?benda?.n??0:0,i=mode==='pakai'||mode==='bongkar'||mode==='urai'?Math.min(n,Math.max(0,Math.ceil(t-.03))):0,oto=tuju!==null&&otomatis;
   const k=[bab,mode,kz,i,n,terpilih?.b.id,BHS,iP,zkT,zkB,zkH,subK,hP.v,org?.ht,alat?.id,siapaP,oto,tanpa,lebar()].join('|');if(k===kunciB_)return;u_kunciB_(k);

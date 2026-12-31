@@ -50,7 +50,7 @@ Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap
 | Berkas | Isi |
 |---|---|
 | `content.js` | Tanya jawab, titik ketuk, dan keterangan di halaman tiap zirah |
-| `explore.json` | Halaman Jelajahi: lapisan yang dibuat tembus, dan titik bernomor tiap bagian. Zirah tanpa data di sini tidak punya halaman itu |
+| `explore.json` | Halaman Jelajahi: lapisan yang dibuat tembus, dan titik bernomor tiap bagian. Zirah tanpa data di sini tidak punya halaman itu. Bagian `diam` ditulis oleh `npm run still`, yang memotret model 3D menjadi gambar yang tampil selama halamannya memuat (`assets/site/images/explore_<id>.webp`). Jalankan lagi bila model zirahnya berubah |
 | `stories.json` | Kisah pendek beserta sumbernya |
 | `poses.json`, `sources.json` | Pose bertempur, dan sumber yang dirujuknya |
 | `horse-parts.json`, `helmets.json` | Bagian kuda, dan pilihan helm Teutonik dan Kirasir |

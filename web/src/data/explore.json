@@ -1,5 +1,6 @@
 {
  "mughal": {
+  "diam": {"kotak": [-1.6481, 0.2923, 1.2477], "petak": [-0.5751, -1.0009, 0.9682, 2.0007]},
   "lapis": [
    {
     "n": ["Tembus pelat", "Past the plates"],
