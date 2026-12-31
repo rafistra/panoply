@@ -1,7 +1,7 @@
 import {ISI} from '../data/content.js';
 import {aksi} from '../actions.js';
 import {D,org,mode,jarak,IV,u_IV,alat,u_tMau,terpilih,duo,u_duo,benda,tkS,u_tkS,tkT,u_tkT,u_tkL,susP,u_susP,rute,zB,u_zB,bab,bkR,u_siapaP,kunciB_,u_kunciB_,rkY,u_rkY,arL,u_arL} from '../state.js';
-import {$,BHS,Dw,renderer,scene,camera,kontrol,bayang} from '../engine/base.js';
+import {$,BHS,Dw,tulisTahun,renderer,scene,camera,kontrol,bayang} from '../engine/base.js';
 import {ambil,ZIRAH} from '../engine/wear.js';
 import {lebar,el,letak,S,KET,WIL,pasangan,kalimatZ,CARI,rata,NZ} from './collection.js';
 import {area,kecil,kamB,hapusPilih,letakTitik,topik,sisiB,kunciB,UB,isiB,pilihTopik,sisiSiap} from '../engine/stage.js';
@@ -13,7 +13,7 @@ import {bkE,Tb,esc,YB,intanB,ikB,KIRIB,BAWAHB,SILANG,segelB,hurufB,prkB,tbB,lata
 const FITUR3=['banding','benda','tukar','rakit','bergerak'],FITUR2=['daftar','rak','susunan'];aksi.FITUR3=FITUR3;aksi.FITUR2=FITUR2;
 const ND={templar1170:['Ksatria, awal','Knight, early'],templar:['Ksatria','Knight'],templar1300:['Ksatria, akhir','Knight, late'],templar1283:['Ksatria di biara','Knight in the monastery'],sersan:['Sersan','Sergeant'],turkopol:['Turkopol','Turcopole'],hospitaller1250:['Hospitaller, awal','Hospitaller, early']},nd=k=>Tb(ND[k]??ISI[k].n);
 const np=k=>k==='templar1283'?Dw('Templar di biara','Templar in the monastery'):`${Tb(ISI[k].n)}, ${ISI[k].th}`;
-const GD=[[['Ordo Templar','The Templars'],['templar1170','templar','templar1300','templar1283','sersan','turkopol'],1],[['Hospitaller dan Teutonik','Hospitallers and Teutonic Order'],['hospitaller1250','hospitaller','teutonik']],[['Eropa di luar ordo','Other European armour'],['legiuner','vendel','gjermundbu','norman','ksatria','panah','milan','kirasir']],[['Asia dan Mesir','Asia and Egypt'],['mamluk','mongol','majapahit','mughal','samurai']],[['Zirah tokoh','Famous people’s armour'],['richard','masamune','tadakatsu','guanyu'],2]];
+const GD=[[['Ordo Templar','The Templars'],['templar1170','templar','templar1300','templar1283','sersan','turkopol'],1],[['Hospitaller dan Teutonik','Hospitallers and Teutonic Order'],['hospitaller1250','hospitaller','teutonik']],[['Eropa di luar ordo','Other European armour'],['dendra','legiuner','vendel','gjermundbu','norman','ksatria','panah','milan','kirasir']],[['Asia dan Mesir','Asia and Egypt'],['mamluk','mongol','majapahit','mughal','samurai']],[['Zirah tokoh','Famous people’s armour'],['richard','masamune','tadakatsu','guanyu'],2]];
 const cariB=(id,v,t)=>`<label class="cariB">${ikB('M10.500 4a6.500 6.500 0 1 1 0 13 6.500 6.500 0 0 1 0-13zM15.500 15.500L20 20',20)}<input id="${id}" type="search" value="${esc(v)}" placeholder="${t}" aria-label="${t}" autocomplete="off"></label>`;
 const navH=()=>`<nav id="navH" class="hanyaH" aria-label="${Dw('Menu utama','Main menu')}">${NAV.map(([k,a,b])=>`<a href="#${k}" data-r="${k}"${navK()===k?' data-kini':''}>${Dw(...b??a)}</a>`).join('')}</nav>`;aksi.navH=navH;
 // ---- daftar isi ----
@@ -57,7 +57,7 @@ aksi.gambarB=()=>{if(!$('bkF0'))return;const F=ptkB(),W=innerWidth,H=innerHeight
   renderer.setScissorTest(false);renderer.setViewport(0,0,W,H);for(const s of sisiB)s.o.g.visible=false;if(terpilih)letakTitik(kamB,F.x[terpilih.sisi],w)};
 const tampilPilih0=aksi.tampilPilih;aksi.tampilPilih=()=>{tampilPilih0();if(mode==='banding'){u_kunciB_('');aksi.tulisF()}};
 const banding0=aksi.banding;aksi.banding=async()=>{if(bab==='banding')aksi.tulisF();await banding0();if(bab==='banding'){u_kunciB_('');aksi.tulisF()}};
-const pilihK=i=>`<label class="gtB"><span class="sr">${Dw('Ganti zirah','Change armour')}</span><select data-sisi="${i}">${GD.map(([j,L])=>`<optgroup label="${Tb(j)}">${L.filter(k=>ISI[k]).map(k=>`<option value="${k}"${k===duo[i]?' selected':''}>${nd(k)}, ${KET[k].th}</option>`).join('')}</optgroup>`).join('')}</select>${ikB(BAWAHB,18)}</label>`;
+const pilihK=i=>`<label class="gtB"><span class="sr">${Dw('Ganti zirah','Change armour')}</span><select data-sisi="${i}">${GD.map(([j,L])=>`<optgroup label="${Tb(j)}">${L.filter(k=>ISI[k]).map(k=>`<option value="${k}"${k===duo[i]?' selected':''}>${nd(k)}, ${tulisTahun(KET[k].th)}</option>`).join('')}</optgroup>`).join('')}</select>${ikB(BAWAHB,18)}</label>`;
 bkE.addEventListener('change',e=>{const s=e.target.closest('[data-sisi]');if(!s)return;const i=+s.dataset.sisi,k=s.value,l=duo[i];u_duo(duo.slice());if(duo[1-i]===k)duo[1-i]=l;duo[i]=k;u_kunciB_('');rangkaF();letakB();aksi.banding()});
 // ---- rangka ----
 function rangkaF(){const F=i=>`<div class="bdF"><div id="bkF${i}" class="bdL"></div><div class="bdK">${pilihK(i)}<p id="bdI${i}"></p></div></div>`;
