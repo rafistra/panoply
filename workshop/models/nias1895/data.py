@@ -1,5 +1,5 @@
 # teks paket (bahasa Indonesia) dan bahan -> armour.json. Terjemahan Inggrisnya di translations/
-import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/nias'); from materials import B
+import json,sys; sys.path.insert(0,'/home/claude/zirah/bengkel/nias1895'); from materials import B
 T,D,K='terbukti','ditafsirkan','perkiraan'; L=lambda nama,petak,teks,kenapa,tombol,y:dict(nama=nama,petak=petak,teks=teks,kenapa=kenapa,tombol=tombol,keyakinan=y)
 langkah=[
 L('Cawat',0,'Kain dililit di pinggang dan lewat di antara kaki. Ujungnya yang panjang menjuntai di depan.','Bentuk dan motif pucatnya terlihat di foto. Warnanya perkiraan kami, karena fotonya hitam putih.','Lilitkan cawat',T),
@@ -50,7 +50,7 @@ b('tonjolan','Tonjolan tengah','Ruang di baliknya memberi tempat bagi kepalan ta
 b('rotan','Lilitan rotan','Rotan melingkari papan dari depan sampai belakang. Kalau kayunya retak, papan tetap menyatu.',T,'^perisai__rotan'),
 b('perisai','Baluse','Dua contoh di Singapura panjangnya 125 dan 128 cm. Bentuk daun dengan ekor panjang ini khas Nias Selatan.',T,'^perisai')]
 tur=dict(t=9,henti=[['rompi','Apakah ini zirah besi?',[.10,-.42,.12],.35,.05,.75,'Belum tentu. Di foto terlihat lembar logam tipis, dan contoh di museum Belanda dibuat dari timah bercat.'],['kumis','Kenapa memakai kumis logam?',[0,-.06,.12],.30,.02,.42],['jimat','Apa isi bola di pinggangnya?',[.02,-.69,.20],.15,.08,.50,'Benda-benda kecil yang dipercaya melindungi pemakainya. Bola seperti ini selalu ada di mulut sarung pedang.'],['gerigi','Untuk apa gerigi di punggungnya?',[0,-.40,-.16],3.5,.05,.85],['dahan','Dari mana kita tahu bentuk helmnya?',[0,.25,-.02],.25,.02,.95,'Dari dua foto studio yang dibuat antara 1892 dan 1922. Foto itu memperlihatkan helmnya dari depan dan samping.']])
-iv=lambda id,kat,nama,sebutan,jala,langkah,bahan,teks,y,az=.5,el=.1,**k:dict(id='nias_'+id,kat=kat,nama=nama,sebutan=sebutan,jala=jala,langkah=langkah,bahan=bahan,teks=teks,keyakinan=y,az=az,el=el)|k
+iv=lambda id,kat,nama,sebutan,jala,langkah,bahan,teks,y,az=.5,el=.1,**k:dict(id='nias1895_'+id,kat=kat,nama=nama,sebutan=sebutan,jala=jala,langkah=langkah,bahan=bahan,teks=teks,keyakinan=y,az=az,el=el)|k
 inventaris=[
 iv('cawat','pakaian','Cawat Nias','','^(cawat|ujung)__',1,'Kain tenun','Kain pinggang dengan ujung bermotif yang menjuntai sampai lutut.',T,.30,.05),
 iv('baju','pakaian','Baju lengan panjang','','^baju__',2,'Kain tenun','Baju gelap terbuka dengan manset segitiga, dipakai di bawah rompi.',T,.35,.05),
@@ -83,11 +83,11 @@ S('Pedang Nias 57,6 cm dan bentuk hulu yang umum.','Roots.gov.sg, koleksi nasion
 S('Tombak toho dari kayu, besi, dan rotan.','Weltmuseum Wien: Hunting spear 90767','https://www.weltmuseumwien.at/en/objects/hunting-spear-426546'),
 S('Kalung kalabubu: cakram tempurung kelapa, ukuran, dan maknanya. Halaman pedagang yang mengutip Feldman (1990) dan Rodgers (1995).','Michael Backman Ltd: Nias kalabubu','https://michaelbackmanltd.com/object/nias-kalabubu/')]
 g=dict(cawat=[0,0,.25,1.1],ujung=[0,0,.25,1.1],baju=[0,.45,.05,1.1],pinggang=[0,0,.22,1.15],rompi=[0,.50,.05,1.12],kalung=[0,.40,.05,1.05],gelang=[-.10,-.22,.05,1],pedang=[.05,-.05,.30,1],kumis=[0,0,.22,1.05],helm=[0,.46,.05,1.05],tombak=[-.25,.05,.15,1],perisai=[.12,0,.35,1])
-z=dict(id='nias',nama='Prajurit bangsawan Nias',tahun=1895,tempat='Nias Selatan, sekitar 1895',sub='Nias Selatan',
+z=dict(id='nias1895',nama='Prajurit bangsawan Nias',tahun=1895,tempat='Nias Selatan, sekitar 1895',sub='Nias Selatan',
  peta=dict(w='nusantara',x='Prajurit bangsawan dari Nias Selatan pada akhir abad ke-19, dengan rompi berpanel logam, helm berdahan, kalung kalabubu, dan perisai baluse.'),
  lambang='nias south nias sumatra sumatera indonesia nusantara prajurit bangsawan noble warrior baru oroba rompi zirah armour jacket kalabubu kalung neck ring balato pedang sword baluse perisai shield toho tombak spear helm helmet kumis logam moustache jimat amulet tropenmuseum nieuwenhuis',
  pembuka='Susunan ini mengikuti dua foto studio dari Nias Selatan, yang dibuat antara tahun 1892 dan 1922. Karena fotonya hitam putih, warna kainnya perkiraan.',
  bahan=B,urut=['cawat','baju','pinggang','rompi','kalung','gelang','pedang','kumis','helm','tombak','perisai'],ikut=dict(ujung='cawat'),tunda=['perisai'],datang=g,
  sembunyi=dict(tubuh=[2.05,99],braies=[.98,99]),dekat=[[7.02,9.02]],atas_dekat=.62,ruang=[[0,.45,.16],[3,.50,.18],[8,.55,.55],[9.4,.62,.56]],
  langkah=langkah,bongkar=bongkar,bagian=bagian,tur=tur,inventaris=inventaris,banding=banding,sumber=sumber)
-json.dump(z,open('/home/claude/zirah/page/armours/nias/armour.json','w'),ensure_ascii=False)
+json.dump(z,open('/home/claude/zirah/page/armours/nias1895/armour.json','w'),ensure_ascii=False)

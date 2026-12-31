@@ -1,6 +1,6 @@
 # tekstur buatan sendiri: lembar timah berkerut, manset segitiga, kain cawat, ujung cawat
 import numpy as np,cv2,os,sys
-D='/home/claude/zirah/page/armours/nias/'; os.makedirs(D,exist_ok=True); rng=np.random.default_rng(18)
+D='/home/claude/zirah/page/armours/nias1895/'; os.makedirs(D,exist_ok=True); rng=np.random.default_rng(18)
 nz=lambda h,w,sx,sy=None:(lambda x:x/x.std())(cv2.GaussianBlur(np.pad(rng.standard_normal((h,w)).astype(np.float32),int(4*max(sx,sy or sx))+1,mode='wrap'),(0,0),sigmaX=sx,sigmaY=sy or sx)[tuple(slice(int(4*max(sx,sy or sx))+1,-int(4*max(sx,sy or sx))-1) for _ in(0,1))])
 tulis=lambda f,im,q:open(D+f,'wb').write(cv2.imencode('.jpg',im,[1,q])[1].tobytes()); simpan=lambda f,im,q=80:tulis(f,np.clip(im[...,::-1],0,255).astype(np.uint8),q)
 def normal(f,h,k,q=80): gx=(np.roll(h,-1,1)-np.roll(h,1,1))*k; gy=(np.roll(h,-1,0)-np.roll(h,1,0))*k; n=np.stack([-gx,gy,np.ones_like(h)],-1); n/=np.linalg.norm(n,axis=-1,keepdims=True); tulis(f,np.clip((n*.5+.5)*255,0,255).astype(np.uint8)[...,::-1],q)

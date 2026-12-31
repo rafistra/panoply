@@ -39,4 +39,4 @@ JKI=[{'t':NZ+.1,'pose':{n:I3 for n in sk}|nk},{'t':NZ+.7,'pose':sk|nk},{'t':NP,'
 HT=dict(kabuto_tangkai=(1,[0,.10,-.16],0,1),kabuto_cabang=(2,[0,.16,.06],0,1),kabuto_samping=(3,[0,.05,.14],0,1),kabuto_dahan=(4,[0,.24,0],0,1),kabuto_mangkuk=(5,[0,.11,0],0,1),kabuto_lapis=(6,[0,0,0],0,1))
 UB=tuple('__'+k for k,b in BH.items() if b['jenis']=='ubin'); JL={n:tuple(m if n.endswith(UB) else m[:3]) for n,m in JL.items()}
 if 'cepat' in sys.argv: sys.exit()
-ekspor('nias',JL|MB,BB|BM,HT,[JKA,JKI],{},batas=290000)
+ekspor('nias1895',JL|MB,BB|BM,HT,[JKA,JKI],{},batas=290000)
