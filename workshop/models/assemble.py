@@ -74,3 +74,39 @@ pos_=lambda i:pos[i]
 def pegang_kiri(KI,El,gp,po,Z,G,NZ,NS,sk,mundur=.07):      # jalur lengan kiri: siaga pada langkah NZ, menggenggam pada langkah NS
     setg(G); KD=ik('ki',(np.array(gp)-np.asarray(Z)*mundur).tolist(),list(po),[(El-P['shoulder']).tolist()])[0]; nk={n:I3 for n in G['ki']}|{'hasta_ki':I3,'tangan_ki':I3}
     return [{'t':NZ+.1,'pose':{n:I3 for n in sk}|nk},{'t':NZ+.7,'pose':sk|nk},{'t':NS,'pose':sk|nk},{'t':NS+.45,'pose':KD|buka(G['ki'],.35)},{'t':NS+.70,'pose':KI|buka(G['ki'],.55)},{'t':NS+.9,'pose':KI}]
+class TabungBadan:      # permukaan zirah kaku di sekeliling badan: S(t,y), t = sudut dari depan (kiri pemakai positif). Selalu di luar kain bd, dan paling sedikit selonjong ax x az (fungsi y)
+    def __init__(s,bd,lo,h,CZ,y0,y1,ruang=.004,ax=None,az=None,pang=2.5,atas=-.25,halus=(3.,2.5),tegak=0.):
+        from scipy.interpolate import RegularGridInterpolator as RG; s.CZ=CZ; r_=tabel_(bd,lo,h,CZ,y0,y1,3.,3.); s.Y=np.linspace(y0,y1,int((y1-y0)/.006)); s.A=np.linspace(0,2*np.pi,145); R=r_(s.A[None],s.Y[:,None])+ruang; s.ax,s.az,s.pang=ax,az,pang
+        if ax: R=np.maximum(R,s.lonjong(s.A[None],ax(s.Y)[:,None],az(s.Y)[:,None])*np.where(s.Y>atas,0.,1.)[:,None])
+        if tegak: C=N.minimum_filter1d(N.maximum_filter1d(np.concatenate([R[:1]]*30+[R]),45,axis=0),45,axis=0)[30:]; R=np.where(s.Y[:,None]<-.34,np.maximum(R,(1-tegak)*R+tegak*C),R)
+        s.R=N.gaussian_filter(np.concatenate([R[:,:-1]]*3,1),halus,mode='nearest')[:,144:289]; s.f=RG((s.Y,s.A),s.R,bounds_error=False,fill_value=None)
+    def lonjong(s,t,a,b): return (np.abs(np.sin(t)/a)**s.pang+np.abs(np.cos(t)/b)**s.pang)**(-1/s.pang)
+    def r(s,t,y):
+        t,y=np.broadcast_arrays(np.asarray(t,float),np.asarray(y,float)); r=s.f(np.stack([np.clip(y,s.Y[0],s.Y[-1]),np.mod(t,2*np.pi)],-1)).reshape(t.shape); return np.where(y<s.Y[0]+.02,np.maximum(r,s.lonjong(t,s.ax(y),s.az(y))),r) if s.ax else r
+    def __call__(s,t,y,o=0.): t,y=np.broadcast_arrays(np.asarray(t,float),np.asarray(y,float)); r=s.r(t,y)+o; return np.stack([r*np.sin(t),y,s.CZ+r*np.cos(t)],-1)
+    def luar(s,Q): return (Q-[0,0,s.CZ])*[1,0,1]
+class TabungAnggota:      # permukaan halus di sekeliling lengan atau tungkai: S(t,x), x = jarak dari pus sepanjang arah, t = sudut dari uu ke vv
+    def __init__(s,F_,lo,h,pus,arah,uu,vv,x0,x1,lebih,n=41,halus=(4,3),rmaks=.12):
+        from scipy.interpolate import RegularGridInterpolator as RG; s.p,s.d,s.u,s.v,s.x0,s.x1=np.asarray(pus,float),arah,uu,vv,x0,x1; x=np.linspace(x0,x1,n); a=np.linspace(0,2*np.pi,73); A,X=np.meshgrid(a,x); D=np.cos(A)[...,None]*uu+np.sin(A)[...,None]*vv; R=radius(F_,lo,h,s.p+X[...,None]*arah,D,rmaks); s.R=N.gaussian_filter(np.concatenate([N.maximum_filter(R,(3,3))[:,:-1]]*3,1),halus,mode='nearest')[:,72:145]+lebih; s.g=RG((x,a),s.R,bounds_error=False,fill_value=None)
+    def r(s,t,x): t,x=np.broadcast_arrays(np.asarray(t,float),np.asarray(x,float)); return s.g(np.stack([np.clip(x,s.x0,s.x1),np.mod(t,2*np.pi)],-1)).reshape(t.shape)
+    def __call__(s,t,x,o=0.): t,x=np.broadcast_arrays(np.asarray(t,float),np.asarray(x,float)); r=s.r(t,x)+o; return s.p+x[...,None]*s.d+r[...,None]*(np.cos(t)[...,None]*s.u+np.sin(t)[...,None]*s.v)
+    def luar(s,Q): return Q-(s.p+((Q-s.p)@s.d)[...,None]*s.d)
+def sumbu_anggota(a,b,acuan):      # arah a ke b, lalu dua sumbu tegak lurus; yang pertama paling dekat dengan acuan
+    f=u_(np.asarray(b)-a); u=u_(np.asarray(acuan,float)-f*(np.asarray(acuan,float)@f)); return f,u,np.cross(f,u)
+def garis_tepi(G,n=60):      # titik parameter keliling bujur sangkar -1..1
+    e=np.linspace(-1,1,n); return np.concatenate([e,0*e[1:]+1,e[::-1][1:],0*e[1:-1]-1]),np.concatenate([0*e-1,e[1:],0*e[1:]+1,e[::-1][1:-1]])
+def pelat_tepi(kk,nm,F,off,rujuk,jns,nu=25,nv=21,sudut=(.05,.05),pk=10,teb=.0012,gulung=0.,jns_gulung=None,kelim=None,rk=.0016,paku_=None):
+    """satu pelat: F(a,b) memetakan bujur sangkar -1..1 ke permukaan; sudutnya dibulatkan. gulung = jari-jari tepi yang digulung; kelim = nama bahan kelim di sisi dalam; paku_ = (bahan, jarak, masuk, r, h). Hasil G(a,b) sesudah pembulatan"""
+    G=lambda a,b:F(a*(1-sudut[0]*np.abs(b)**pk),b*(1-sudut[1]*np.abs(a)**pk)); c_=lambda n:np.sin(np.linspace(-np.pi/2,np.pi/2,n))*.35+np.linspace(-1,1,n)*.65; kk.lembar(f'{nm}__{jns}',G,c_(nu),c_(nv),off,teb,rujuk)
+    A,B=garis_tepi(G); P_=G(A,B); arah=lambda a,b,Q:(lambda n:n*np.sign((n*rujuk(Q)).sum(-1,keepdims=True)))(normal(G,np.clip(a,-.998,.998),np.clip(b,-.998,.998))); nn=arah(A,B,P_); L=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(np.vstack([P_,P_[:1]]),axis=0),axis=1))]); s_=np.linspace(0,L[-1],max(int(L[-1]/.0085),12)+1)[:-1]; cl=lambda V:np.stack([np.interp(s_,L,np.append(V[...,i],V[0,i])) for i in range(3)],1); pe,pn=cl(P_+nn*off),cl(nn)
+    if kelim: kk.pipa(f'{nm}__{kelim}',pe-pn*.0004,rk,True,ns=6)
+    if gulung: kk.pipa(f'{nm}__{jns_gulung or jns}',pe+pn*teb*.5,gulung,True,ns=6)
+    if paku_:
+        bh,jarak,masuk,r,h=paku_; La=np.linalg.norm(G(np.array(1.),B)-G(np.array(-1.),B),axis=1)/2; Lb=np.linalg.norm(G(A,np.array(1.))-G(A,np.array(-1.)),axis=1)/2; a2,b2=np.clip(A,-(1-masuk/La),1-masuk/La),np.clip(B,-(1-masuk/Lb),1-masuk/Lb); Q=G(a2,b2); l2=np.concatenate([[0],np.cumsum(np.linalg.norm(np.diff(np.vstack([Q,Q[:1]]),axis=0),axis=1))]); j=np.clip(np.searchsorted(l2,np.linspace(0,l2[-1],int(l2[-1]/jarak)+1)[:-1]),0,len(Q)-1); n2=arah(a2,b2,Q); paku(kk,f'{nm}__{bh}',(Q+n2*(off+teb))[j],n2[j],r,h)
+    return G
+def sarung_kulit(tebal=.0014,bagi=None,lengan=0.):      # sarung tangan kulit tipis: kulit tangan manekin yang digembungkan, dengan bobot yang sama. bagi(v) memilih titik yang dipakai; lengan = panjang sambungan ke atas pergelangan (m)
+    m,B=MANEKIN['tangan'],BOBOT_M['tangan']; v,n,f=[np.asarray(a) for a in m[:3]]
+    if lengan: a,an,af=[np.asarray(q) for q in MANEKIN['manekin'][:3]]; w=np.where(a[:,:1]>0,1.,-1.)*[1.,0,0]+[0,1.,1.]; s=(a*w-P['elbow'])@u_(P['hand']-P['elbow'])-np.linalg.norm(P['hand']-P['elbow']); k=(s>-lengan)&(np.abs(a[:,0])>.24)&(a[:,1]<-.55)&(a[:,1]>-.80); af=af[k[af].all(1)]; f=np.concatenate([f,af+len(v)]); v=np.concatenate([v,a]); n=np.concatenate([n,an]); B=np.concatenate([B,BOBOT_M['manekin']]); u,f=np.unique(f,return_inverse=True); f=f.reshape(-1,3); v,n,B=v[u],n[u],B[u]
+    _,g=np.unique(np.round(v,5),axis=0,return_inverse=True); g=g.ravel(); s=np.zeros((g.max()+1,3)); np.add.at(s,g,n); n2=u_(s)[g]
+    if bagi is not None: f=f[bagi(v)[f].all(1)]; u,f=np.unique(f,return_inverse=True); f=f.reshape(-1,3); v,n2,B=v[u],n2[u],B[u]
+    return (v+n2*tebal,n2,f),B
