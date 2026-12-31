@@ -24,7 +24,7 @@ def palang(az):
 palang(0.); palang(np.pi/2); K.bola('kabuto_palang__kuningan',Hh(0.,0.,TB+.0042),.0075,(1,.42,1),2)
 # bulan sabit kuningan di antara palang, seperti pada helm dari Hebron
 for i in range(4):
-    a0=(i+.5)*np.pi/2; ke=di_atas(Hh,a0,.52,TB,rj); q=np.linspace(-1.05,1.05,17); L=np.concatenate([np.stack([.0165*np.sin(q*1.35),-.0165*np.cos(q*1.35)],1),np.stack([.0135*np.sin(q[::-1]*1.25),.0052-.0135*np.cos(q[::-1]*1.25)],1)]); keping(K,'kabuto_palang__kuningan',L*[1,-1],0.,.0011,lambda v,ke=ke:ke(v*[1,1,1]),.0003); c=ke(np.array([[0,.0140,.0010]])); paku(K,'kabuto_palang__kuningan',c,rj(c),.0022,.0014)
+    a0=(i+.5)*np.pi/2; ke=di_atas(Hh,a0,.52,TB,rj); q=np.linspace(-1.05,1.05,17); L=np.concatenate([np.stack([.0215*np.sin(q*1.35),-.0215*np.cos(q*1.35)],1),np.stack([.0178*np.sin(q[::-1]*1.25),.0068-.0178*np.cos(q[::-1]*1.25)],1)]); keping(K,'kabuto_palang__kuningan',L*[1,-1],0.,.0011,lambda v,ke=ke:ke(v*[1,1,1]),.0003); c=ke(np.array([[0,.0180,.0010]])); paku(K,'kabuto_palang__kuningan',c,rj(c),.0022,.0014)
 # pegangan jinjing di sirip tengkuk
 g=np.linspace(0,np.pi,13); c=Sn(np.pi,.60)+[0,TB,0]; K.pipa('kabuto_tengkuk__kuningan',c+np.stack([.021*np.cos(g),.0135*np.sin(g)**.8+.0005,0*g-.003*np.sin(g)],1),.0019,ns=7); [paku(K,'kabuto_tengkuk__kuningan',(c+[s_*.021,.0002,0])[None],[0,1,.2],.0042,.0024) for s_ in(1,-1)]
 # pelindung telinga
@@ -46,5 +46,7 @@ for s_ in(1,-1):
     for nm,M_ in G: K.isi(nm,M_ if s_>0 else cermin(M_))
 # lapisan dalam: kain tebal menempel di sisi dalam kubah
 K.lembar('kabuto_dalam__lapis',lambda t,v:Hh(t,v*.965),np.linspace(-np.pi,np.pi,61),np.linspace(0,1,18),-.0040,.0036,rj)
-# rambut pendek di pelipis dan tengkuk
+# rambut dipotong pendek
+m=irisan(-.16,.16,('dT','no')); g=m.g; X,Y,Z=m.X,m.Y,m.Z; th=np.arctan2(X,Z+.012); garis=np.interp(np.abs(th),[0,.55,.95,1.25,1.50,1.75,2.10,3.15],[.066,.062,.044,.004,.022,-.012,-.060,-.072]); rb=g.S(np.minimum(m.dT,.1),.003)-.0042-.0007*np.sin(th*46+4*np.sin(Y*40))-.0005*np.sin(Y*230+th*9); rb=np.where(np.abs(X)<.125,rb,.1); jala(g,'janggut__rambut_kepala',np.maximum(np.maximum(rb,-(rb+.0068)),garis-Y).astype(F4),4600)
+for n,v_ in lapis.items(): K.tambah(n,v_[:3])
 simpan('kepala.npy',K.hasil()); jumlah(K.hasil())

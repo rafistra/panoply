@@ -12,10 +12,10 @@ with antre():
     bd2=np.where((Y<-.38)&(aX>.10),np.maximum(bdn,.004-lg),bdn); ba=np.minimum(bd2,lg); jk=np.minimum(g.S(ba,.004),ba+.002).astype(F4); del ba,bd2,lebar; gc.collect()
     blk=Y-(-.112-.12*np.clip(Z,-.08,.05)); ujung=np.where(aX>.12,s1-(L1-.030),-.2); sel=np.where((lg<bdn-.001)&(aX>.12),ujung,-.2); buang=np.maximum(blk,sel)
     K.buat(g,'tunik__wol_tunik',mx(jk,-(jk+.0060),buang,KB-Y),13000)
-    K.buat(g,'tunik__pinggir',mx(jk-.0012,-(jk+.0070),np.abs(Y-KB-.0040)-.0046),2400)      # kelim bawah
-    K.buat(g,'tunik__pinggir',mx(lg-.0012,-(lg+.0068),np.abs(ujung+.0040)-.0044,.12-aX),1500)
+    K.buat(g,'tunik__pinggir',np.hypot(jk+.0030,Y-KB-.0040)-.0052,2600)      # kelim bawah
+    K.buat(g,'tunik__pinggir',np.maximum(np.hypot(g.S(lg,.004)+.0030,ujung+.0040)-.0052,.12-aX),2400)
     np.savez(SINI+'luar_atas.npz',jk=jk,bdn=bdn,lg=lg,lo=g.lo,h=g.h)
     # kain leher: dua lilitan tebal dengan simpul kecil di depan
     lh=g.S(g.tutup(np.maximum(dT,Y+.060),.050,.004,2,True),.006); yl=Y+.128+.26*np.clip(Z,-.07,.06); lip=.0032*np.sin(yl*2*np.pi/.0175+ang*1.0)+.0014*np.sin(ang*7+no); q=lh-.0150-lip+.55*np.maximum(np.abs(yl)-.018,0)**1.0*.9
-    q=np.maximum(q,np.abs(yl)-.036); q=np.maximum(q,-(jk-.0008)*0-1); fk=np.where(aX<.13,q,.2); K.buat(g,'fokal__wol_fokal',np.maximum(g.S(fk.astype(F4),.002),-(dT-.0012)),7000); np.savez(SINI+'luar_leher.npz',fk=np.minimum(fk,.05).astype(F4),lo=g.lo,h=g.h)
+    q=np.maximum(q,np.abs(yl)-.036); q=np.maximum(q,-(jk-.0008)*0-1); fk=np.where(aX<.13,q,.2); K.buat(g,'fokal__wol_fokal',np.maximum(g.S(fk.astype(F4),.003),-(lh+.010)),7000); np.savez(SINI+'luar_leher.npz',fk=np.minimum(fk,.05).astype(F4),lo=g.lo,h=g.h)
 simpan('kain.npy',K.o); jumlah(K.o)

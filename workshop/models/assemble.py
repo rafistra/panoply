@@ -44,7 +44,7 @@ def sambung(L):      # beberapa jala menjadi satu
 def di_atas(S,a0,b0,off=0.,rujuk=lambda q:q*[1,0,1],putar_=0.,e=1e-3):      # ke(q): titik datar (x,y,z) dalam meter menjadi titik di permukaan S(a,b) sekitar (a0,b0); z = tinggi dari permukaan
     da=np.linalg.norm(S(np.array(a0+e),np.array(b0))-S(np.array(a0-e),np.array(b0)))/(2*e); db=np.linalg.norm(S(np.array(a0),np.array(b0+e))-S(np.array(a0),np.array(b0-e)))/(2*e); c,s=np.cos(putar_),np.sin(putar_)
     def ke(q):
-        q=np.asarray(q,float); x,y=q[...,0]*c-q[...,1]*s,q[...,0]*s+q[...,1]*c; a,b=a0+x/da,b0+y/db; n=normal(S,a,b); p=S(a,b); n=n*np.sign((n*rujuk(p)).sum(-1,keepdims=True)); return p+n*(q[...,2:]+(off(a,b)[...,None] if callable(off) else off))
+        q=np.asarray(q,float); x,y=q[...,0]*c-q[...,1]*s,q[...,0]*s+q[...,1]*c; a,b=a0+x/da,b0+y/db; n=normal(S,a,b); p=S(a,b); n=n*np.sign((n*rujuk(p)).sum(-1,keepdims=True)); return p+n*(q[...,2:]+(np.broadcast_to(off(a,b),np.shape(a))[...,None] if callable(off) else off))
     return ke
 def bulatkan(w,h,r,n=5):      # garis tepi persegi w x h bersudut bulat, berlawanan arah jarum jam
     o=[]
@@ -53,3 +53,24 @@ def bulatkan(w,h,r,n=5):      # garis tepi persegi w x h bersudut bulat, berlawa
     return np.array(o)
 def bilah_tepi(k,nm,S,us,vs,off,teb,rujuk,bentuk=None,tepi=None,uv=None):      # lembar satu lapis bertebal; bentuk(U,V) menggeser titik parameter (sudut bulat, tepi lengkung). tepi = jari-jari gulungan tepi
     S2=(lambda a,b:S(*bentuk(a,b))) if bentuk else S; k.lembar(nm,S2,us,vs,off,teb,rujuk,uv=uv)
+def cari_pegangan(PRS,masuk,G,titik,gps,pos,kutub,HZ,poros=(0,1,0),hadap=45,putar_=range(-180,180,10),nilai=lambda *a:0.,tegak=6.):
+    """letak perisai yang digenggam tangan kiri. masuk(L): seberapa dalam (m) titik L (ruang perisai) menembus papan. poros: arah pegangan di ruang perisai. HZ: [x,y,z] titik genggam di ruang perisai. titik(KI): titik badan pada pose itu. Hasil (KI,Rm,Tm,siku,gp,po)"""
+    setg(G); best=None; a3=np.asarray(poros,float); i=ix['tangan_ki']
+    for gp in gps:
+        for po in pos:
+            with contextlib.redirect_stdout(io.StringIO()): r_=ik('ki',list(gp),list(po),kutub)
+            KI={**r_[0],**G['ki']}; R,T=dunia(KI); Rh=R[i]; gw=Rh@(G['CG']-pos_(i))+T[i]; ax=u_(Rh@G['PX']); ax=ax*np.sign(ax@np.asarray(po,float)); m0=Rh@G['PM']; m0=u_(m0-ax*(m0@ax)); pts=None
+            for ro in putar_:
+                z=sumbu(ax,ro)@m0
+                if a3[1]>.5: Rm=np.stack([np.cross(ax,z),ax,z],1)
+                else: x=ax*np.sign(a3[0]); Rm=np.stack([x,np.cross(z,x),z],1)
+                hd=np.degrees(np.arctan2(z[0],z[2])); b0=abs((hd-hadap+180)%360-180)*.03+abs(Rm[1,2])*tegak+max(0,1-Rm[1,1])*tegak*3
+                if best is not None and b0>best[0]: continue
+                if pts is None: pts=titik(KI)
+                Tm=gw-Rm@np.asarray(HZ,float); L=(pts-Tm)@Rm; d=masuk(L); b_=b0+np.maximum(d,0).max()*400+(d>0).sum()*.02+nilai(gp,Rm,Tm,KI)
+                if best is None or b_<best[0]: best=(b_,KI,Rm,Tm,r_[1],gp,po,ro,float(np.maximum(d,0).max()),int((d>0).sum()),float(hd))
+    b_,KI,Rm,Tm,El,gp,po,ro,dm,nt,hd=best; print('perisai nilai %.2f'%b_,'genggam',gp,'poros',po,'putar',ro,'tembus mm',round(dm*1000,1),'titik',nt,'hadap',round(hd),'normal',Rm[:,2].round(2),'pusat',Tm.round(3)); return KI,Rm,Tm,El,gp,po
+pos_=lambda i:pos[i]
+def pegang_kiri(KI,El,gp,po,Z,G,NZ,NS,sk,mundur=.07):      # jalur lengan kiri: siaga pada langkah NZ, menggenggam pada langkah NS
+    setg(G); KD=ik('ki',(np.array(gp)-np.asarray(Z)*mundur).tolist(),list(po),[(El-P['shoulder']).tolist()])[0]; nk={n:I3 for n in G['ki']}|{'hasta_ki':I3,'tangan_ki':I3}
+    return [{'t':NZ+.1,'pose':{n:I3 for n in sk}|nk},{'t':NZ+.7,'pose':sk|nk},{'t':NS,'pose':sk|nk},{'t':NS+.45,'pose':KD|buka(G['ki'],.35)},{'t':NS+.70,'pose':KI|buka(G['ki'],.55)},{'t':NS+.9,'pose':KI}]
