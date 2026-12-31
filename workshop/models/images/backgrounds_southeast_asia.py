@@ -1,4 +1,5 @@
-# latar halaman bergaya gambar tangan: pesisir (Nias, Bugis, Moro) dan candi (Khmer). Jalankan dari akar repo.
+# latar halaman bergaya gambar tangan: pesisir (Nias, Bugis, Moro, Champa, Jawa), candi (Khmer),
+# perbukitan (Toraja, Alor, Kayan), dan pagoda (Burma). Jalankan dari akar repo; tambahkan nama latar untuk membuat sebagian saja.
 import numpy as np,cv2
 from PIL import Image
 OUT='assets/images/background_%s.webp'; INK=(38,30,24)
@@ -63,4 +64,39 @@ def candi(w,h,nm):
     s.bidang([(20,m+h*.006),(w*.3,m-h*.008),(w*.65,m+h*.006),(w-20,m-h*.004),(w-20,h-20),(20,h-20)],(126,132,74),4)
     for x,q in((.08,1.),(.155,.8),(.92,1.),(.845,.8)): teratai(s,w*x,m-h*.045*q,h*.017*q+4)
     s.bingkai((112,60,38),(196,150,70),segitiga); s.simpan(nm)
-pesisir(940,1180,'coast'); pesisir(700,700,'coast_mobile'); candi(940,1180,'angkor'); candi(700,700,'angkor_mobile')
+def bambu(s,x,y,t,cond):
+    for j,(dx,q) in enumerate(((-16,.82),(0,1.),(15,.72))):
+        u=np.linspace(0,1,10); cx=x+dx+cond*q*u**2.2; cy=y-t*q*u; w=np.interp(u,[0,1],[5,2.4])*t/300; s.bidang(np.concatenate([np.stack([cx-w,cy],1),np.stack([cx+w,cy],1)[::-1]]),(134,146,78),2,a=.6)
+        for i in range(1,9): s.garis([(cx[i]-w[i],cy[i]),(cx[i]+w[i],cy[i])],INK,2)
+        for i in range(4,10):
+            for g in(-1,1): a=np.radians(-20+g*(38+7*i)+90); L=t*.105; d=np.array([np.cos(a)*g*g,abs(np.sin(a))*.35+.25]); d[0]=g*abs(d[0])+g*.45; d/=np.hypot(*d); n=np.array([-d[1],d[0]]); o=np.array([cx[i],cy[i]]); s.bidang([o,o+d*L*.45+n*L*.11,o+d*L,o+d*L*.45-n*L*.11],(100,122,62),2,a=.5)
+def perbukitan(w,h,nm):
+    s=Latar(w,h,33); l=h*.70; m=h*.86; awan(s,w*.18,h*.13,20); awan(s,w*.80,h*.10,21); awan(s,w*.12,h*.31,16); awan(s,w*.86,h*.30,17); x=np.linspace(0,1,60)
+    for y0,A,f,c in((.52,.085,(1.3,2.9),(150,150,112)),(.60,.060,(1.8,.6),(128,140,88)),(.675,.040,(2.3,4.1),(112,130,72))):
+        y=h*(y0-A*np.sin(x*f[0]*2*np.pi+f[1])-A*.35*np.sin(x*f[0]*5*np.pi+f[1]*2)); s.bidang(np.concatenate([np.stack([20+x*(w-40),y],1),[(w-20,m),(20,m)]]),c,4,a=1.4)
+        for j in range(5,57,9): s.garis([(20+x[j]*(w-40),y[j]+h*.012),(20+x[j]*(w-40)+w*.012,y[j]+h*.034),(20+x[j]*(w-40)+w*.006,y[j]+h*.052)],(84,92,54),2)
+    c=lambda v:w*(.52+.10*np.sin(v*5.2)*(1-v*.3)); v=np.linspace(0,1,24); y=h*(.655+.215*v); b=w*(.010+.085*v**1.5); s.bidang(np.concatenate([np.stack([c(v)-b,y],1),np.stack([c(v)+b,y],1)[::-1]]),(132,170,150),4,a=1)      # sungai di lembah
+    for q in(.45,.62,.78,.90): u=np.linspace(0,1,14); s.garis(np.stack([c(q)-20+u*40,h*(.655+.215*q)-5*np.sin(u*2*np.pi)],1),(58,104,100),3)
+    for sg,x0 in((-1,.04),(1,.96)):      # petak sawah bertingkat di kedua tepi
+        for k in range(4): r=w*(.30-.055*k); a=np.linspace(0,1,16); yb=h*(.842-.030*k); s.bidang(np.concatenate([np.stack([w*x0-sg*r*a,yb-h*.016*np.sqrt(1-a**2)],1),[(w*x0-sg*r,yb+h*.026),(w*x0,yb+h*.026)]]),((156,160,84),(140,150,76))[k%2],3,a=1)
+    s.bidang([(20,m+h*.004),(w*.3,m-h*.008),(w*.65,m+h*.006),(w-20,m-h*.004),(w-20,h-20),(20,h-20)],(122,130,70),4)
+    for q in np.linspace(.08,.92,13): y=m+h*(.03+.06*s.rng.uniform()); [s.garis([(w*q+d,y),(w*q+d*1.7,y-9)],(82,92,46),3) for d in(-4,0,4)]
+    k=h/1180*min(1,w/h*1.25); bambu(s,w*.105,m+h*.035,430*k,w*.05); bambu(s,w*.90,m+h*.04,370*k,-w*.045); s.bingkai((70,58,40),(196,150,70),wajik); s.simpan(nm)
+def stupa(s,x,y,b,t):      # stupa emas: undakan, genta, cincin, dan payung di puncak
+    E=(208,166,78)
+    for i in range(3): W=b*(1-.16*i); s.bidang([(x-W,y-t*.07*i),(x-W,y-t*.07*(i+1)),(x+W,y-t*.07*(i+1)),(x+W,y-t*.07*i)],(222,206,166),3,a=1)
+    u=np.linspace(0,1,18); r=b*np.interp(u,[0,.12,.35,.62,.82,1],[.60,.56,.42,.27,.12,.05]); yy=y-t*(.21+.60*u); s.bidang(np.concatenate([np.stack([x-r,yy],1),np.stack([x+r,yy],1)[::-1]]),E,4,a=1)
+    for i in(2,3,8,9,10,11,12,13,14): s.garis([(x-r[i],yy[i]),(x,yy[i]+3),(x+r[i],yy[i])],INK,2)
+    s.bidang([(x-b*.10,y-t*.81),(x-b*.055,y-t*.87),(x+b*.055,y-t*.87),(x+b*.10,y-t*.81)],E,3,a=.5); s.garis([(x,y-t*.87),(x,y-t)],INK,4); s.bidang([(x,y-t*.985),(x+b*.12,y-t*.965),(x,y-t*.945)],(150,62,44),2,a=.4)
+def pagoda(w,h,nm):
+    s=Latar(w,h,44); g=h*.72; m=h*.83; awan(s,w*.17,h*.12,20); awan(s,w*.84,h*.14,22); awan(s,w*.13,h*.33,16); awan(s,w*.88,h*.35,17); x=np.linspace(0,1,40); y=h*(.60-.030*np.sin(x*9+1)-.022*np.sin(x*4+2)); s.bidang(np.concatenate([np.stack([20+x*(w-40),y],1),[(w-20,g),(20,g)]]),(142,146,104),3)
+    for q in np.linspace(.06,.94,12): r=w*.05; a=np.linspace(np.pi,2*np.pi,12); s.bidang(np.stack([w*q+r*np.cos(a),g+r*1.1*np.sin(a)],1),(116,130,74),3)
+    for q,b,t in((.15,.085,.24),(.85,.085,.24),(.31,.105,.32),(.69,.105,.32),(.50,.150,.46)): stupa(s,w*q,g-h*.012,w*b,h*t)
+    s.bidang([(w*.04,g-h*.030),(w*.96,g-h*.030),(w*.96,g+h*.012),(w*.04,g+h*.012)],(170,84,60),4)
+    for q in np.linspace(.055,.945,34): s.bidang([(w*q-7,g-h*.030),(w*q-7,g-h*.042),(w*q+7,g-h*.042),(w*q+7,g-h*.030)],(170,84,60),2,a=.4)
+    s.bidang([(20,g+h*.012),(w-20,g+h*.012),(w-20,m),(20,m)],(134,166,146),4,a=1); ombak(s,g+h*.012,m); s.bidang([(20,m+h*.006),(w*.3,m-h*.008),(w*.65,m+h*.006),(w-20,m-h*.004),(w-20,h-20),(20,h-20)],(140,134,80),4)
+    for q,r in((.08,1.),(.155,.8),(.92,1.),(.845,.8)): teratai(s,w*q,m-h*.045*r,h*.017*r+4)
+    s.bingkai((122,44,40),(204,160,74),segitiga); s.simpan(nm)
+import sys
+for f,nm in((pesisir,'coast'),(candi,'angkor'),(perbukitan,'hills'),(pagoda,'pagoda')):
+    if len(sys.argv)<2 or nm in sys.argv[1:]: f(940,1180,nm); f(700,700,nm+'_mobile')

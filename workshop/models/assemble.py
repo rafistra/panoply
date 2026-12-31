@@ -13,6 +13,8 @@ def seperti_kulit(m,ulang=2):      # bobot diambil dari titik kulit manekin yang
     return G[g]
 def bagi_badan(m,B):      # bagian badan di bawah ketiak tidak ikut lengan yang tergantung di sampingnya
     q=_medan(); v=np.asarray(m[0]); k=(v[:,1]<-.392)&(sampel(q['dT'],_LO,.004,v)<sampel(q['dA'],_LO,.004,v)-.002); B=B.copy(); B[k]=0; B[k,0]=1; return B
+def ke_badan(m,B,y0=-.43,l=.05):      # di bawah y0 kain yang melebar hanya ikut badan, tidak tertarik tangan
+    w=ss((y0-np.asarray(m[0])[:,1])/l)[:,None]; B=B*(1-w); B[:,0]+=w[:,0]; return B
 def kaku(m,**w):      # bobot tetap untuk satu jala kaku, misalnya kaku(m,lengan_ki=.4): sisanya ikut badan
     B=np.zeros((len(m[0]),nb)); B[:,0]=1-sum(w.values())
     for n,x in w.items(): B[:,ix[n]]=x

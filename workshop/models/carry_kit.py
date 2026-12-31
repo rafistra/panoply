@@ -32,3 +32,7 @@ def perisai_bundar(k,R,TK,zf,muka,dalam,tepi,rt=.0065,HG=-.046,tali='tali_pegang
     k.lembar('perisai__'+muka,S,a,r,-.0008,.0010,lr,uv=lambda u,v:np.stack([.5+uvk*v*np.sin(u)/R,.5-uvk*v*np.cos(u)/R],-1),tepi=False); k.lembar('perisai__'+dalam,S,a,r,-TK,TK-.0010,lr)
     e=a[:-1]; k.pipa('perisai__'+tepi,np.stack([R*np.sin(e),R*np.cos(e),0*e+zf(R)-TK/2],1),rt,True,ns=8)
     e=np.linspace(0,1,27); b=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.082*np.cos(np.pi*e); k.pipa('perisai__'+tali,np.stack([0*e,y,(zf(np.abs(y))-TK-.001)*(1-b)+HG*b],1),.0098,ns=11)
+def bulu(k,nm,B0,d0,d1,le,lb,n=11,bagian=((0,1),),na=4):      # satu helai bulu: mulai searah d0 lalu melengkung ke d1. nm = satu nama, atau daftar nama untuk tiap ruas di bagian
+    d0,d1=u_(np.asarray(d0,float)),u_(np.asarray(d1,float)); v=np.linspace(0,1,n); d=u_(np.outer(1-v**.9,d0)+np.outer(v**.9,d1)); C=np.asarray(B0,float)+np.cumsum(np.r_[[np.zeros(3)],.5*(d[1:]+d[:-1])],0)*le/(n-1); s=np.cross(d,[.2,.1,1.]); sd=u_(s+1e-6); w=lb*np.interp(v,[0,.12,.45,.8,1],[.15,.8,1.,.75,.05]); nn=u_(np.cross(sd,d))[n//2]
+    f=lambda i,q:np.stack([np.interp(i,v,C[:,j]) for j in range(3)],-1)+(np.interp(i,v,w)*np.asarray(q,float))[...,None]*np.stack([np.interp(i,v,sd[:,j]) for j in range(3)],-1)
+    for m,(a,b) in zip([nm] if isinstance(nm,str) else nm,bagian): k.lembar(m,f,np.linspace(a,b,max(3,int(np.ceil((b-a)*(n-1)))+1)),np.linspace(-1,1,na),0.,.0006,lambda Q:0*Q+nn,tepi=False)
