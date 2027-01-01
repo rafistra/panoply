@@ -128,14 +128,15 @@ def tali_bahu(kk,nm,R,KZ,x0,sA,sB,setengah=.0105,o=.0034,teb=.0026,gesper=None):
     if gesper:
         i0=2.2; e=setengah/.0105*1.3; p=np.array([f(np.array(i0+a),np.array(b))+fn(np.array(i0+a),np.array(b))*(teb+.0014) for a,b in((-.9,-e),(-.9,e),(1.6,e),(1.6,-e))]); p=np.concatenate([np.linspace(p[i],p[(i+1)%4],4)[:-1] for i in range(4)]); kk.pipa(gesper,p,.0021,True,ns=6); kk.pipa(gesper,np.array([f(np.array(i0+a),np.array(0.))+fn(np.array(i0+a),np.array(0.))*(teb+.0026) for a in(-.9,.4,1.7)]),.0015,ns=5)
     return f,fn
-def tirai_bahu(M,A0,LT,KZ,jarak=.0095,masuk=.0040,pinggang=.016,mekar=.040,nt=73,nv=20,jl=.0060,gelung=0.):
+def tirai_bahu(M,A0,LT,KZ,jarak=.0095,masuk=.0040,pinggang=.016,mekar=.040,nt=73,nv=20,jl=.0060,gelung=0.,geser=.16):
     """tirai leher yang jatuh dari tepi mangkuk M sampai bahu, terbuka di wajah (sudut < A0), didorong keluar dari leher dan zirah. Hasil F(t,v), N(t,v); v 0 tepi atas .. 1 ujung bawah"""
     pi=np.pi; KT=Kulit(np.load(SINI+'medan.npz')['dT'],np.array([-.47,yF-.04,-.40]),.004)
-    t,v=np.meshgrid(np.linspace(A0,2*pi-A0,nt),np.linspace(0,1,nv),indexing='ij'); y=.006-LT*v+gelung*v*np.abs(np.sin(2.5*(t-pi)))**4; k=np.clip(-y/.20,0,1.15); az=np.where(np.cos(t)>0,M.AF,M.AB)-masuk; fl=-pinggang*np.sin(pi*np.clip(k/.72,0,1))*(.6+.4*np.abs(np.sin(t)))+mekar*np.clip((k-.55)/.45,0,1.3)**1.6; t2=t+np.where(t<pi,-1,1)*.16*k
+    t,v=np.meshgrid(np.linspace(A0,2*pi-A0,nt),np.linspace(0,1,nv),indexing='ij'); y=.006-LT*v+gelung*v*np.abs(np.sin(2.5*(t-pi)))**4; k=np.clip(-y/.20,0,1.15); az=np.where(np.cos(t)>0,M.AF,M.AB)-masuk; fl=-pinggang*np.sin(pi*np.clip(k/.72,0,1))*(.6+.4*np.abs(np.sin(t)))+mekar*np.clip((k-.55)/.45,0,1.3)**1.6; t2=t+np.where(t<pi,-1,1)*geser*k
     G=np.stack([(M.AX-masuk+fl)*np.sin(t2),M.YR+y,M.ZC+(az+fl)*np.cos(t2)],-1)
     for _ in range(30):
         for KK,j in((KZ,jarak),(KT,jl)): d=KK.at(G); G=G+KK.n(G)*np.maximum(j-d,0)[...,None]*.7
-        G[:,2:]=.6*G[:,2:]+.4*N.gaussian_filter(G,(1.5,1.,0),mode='nearest')[:,2:]
+        if A0==0: G[:-1,2:]=.6*G[:-1,2:]+.4*N.gaussian_filter(G[:-1],(1.5,1.,0),mode=('wrap','nearest','nearest'))[:,2:]; G[-1]=G[0]
+        else: G[:,2:]=.6*G[:,2:]+.4*N.gaussian_filter(G,(1.5,1.,0),mode='nearest')[:,2:]
     F=dari_tabel(t[:,0],v[0],G); return F,arah_luar(F,lambda Q:(Q-[0,0,M.ZC])*[1,0,1]+[0,.02,0],.01,.01)
 class Lengan(Bahu):
     """permukaan pelindung lengan kiri dari igir bahu sampai pergelangan, mengikuti siku: F(c,s), c -1..1, s = jarak turun (m)"""

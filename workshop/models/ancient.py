@@ -317,3 +317,48 @@ def tepi_medan(K,nm,r,f='luar_zirah.npz',k='jk',bawah=None,halus=3,naik=.0):
         if bawah is not None and c[:,1].mean()<bawah: continue
         K.pipa(nm,c,r,tt,ns=7); H.append(c)
     return H
+# ---------------- baju rantai, pelindung beruas, cadar ----------------
+def baju_rantai(nm='rantai',bahan='rantai',kelim=-.90,pendek=None,ujung=None,longgar=.0150,mekar=.014,gelombang=.0085,lengan=.0060,segitiga=16000,**k):
+    """baju rantai di luar tunik: memakai jubah() dengan jarak lebih besar dan tanpa lis. pendek/ujung: panjang lengan seperti di jubah()"""
+    jubah(nm,bahan,kelim=kelim,kerah=None,pita=0,rapat=longgar,mekar=mekar,gelombang=gelombang,tebal=.0062,pendek=pendek,ujung=ujung,lengan=lambda s,a,no:lengan+.0012*(1+np.sin(s*46+a*2+1.4*no)),segitiga=segitiga,**k)
+def ruas_kaki(K,nm,titik,y0,y1,n,tumpang=.30,off=.0035,mekar=.0045,teb=.0016,lis=None,r=.0016,nt=49,dalam=.004,atas_luar=True):
+    """gelang-gelang lempeng yang bertumpuk mengelilingi kaki kiri (x>0) dari y0 turun ke y1. titik: titik permukaan celana. Hasil S(t,y) permukaan yang diikuti"""
+    q=titik[titik[:,0]>dalam]; ys=np.arange(y0+.012,y1-.020,-.006); t=np.linspace(0,2*pi,97)[:-1]; d=np.stack([np.sin(t),np.cos(t)],1); CT=[]; RR=[]
+    for y in ys:
+        g=q[np.abs(q[:,1]-y)<.007][:,[0,2]]
+        if len(g)<12: CT.append(CT[-1]); RR.append(RR[-1]); continue
+        c=(g.min(0)+g.max(0))/2; h=g[ConvexHull(g).vertices]-c; e=np.roll(h,-1,0)-h; nn=np.stack([e[:,1],-e[:,0]],1); nn*=np.sign((nn*h).sum(1))[:,None]; CT.append(c); RR.append((((nn*h).sum(1)[None])/np.maximum(d@nn.T,1e-6)).min(1))
+    CT=N.gaussian_filter1d(np.array(CT),3,axis=0,mode='nearest'); RR=N.gaussian_filter(np.array(RR),(2,1.5),mode=('nearest','wrap')); iC=[lambda y,j=j:np.interp(-y,-ys,CT[:,j]) for j in(0,1)]; f=RG((-ys,np.r_[t,2*pi]),np.hstack([RR,RR[:,:1]]),bounds_error=False,fill_value=None)
+    def S(a,y): a,y=np.broadcast_arrays(np.asarray(a,float),np.asarray(y,float)); rr=f(np.stack([-np.clip(y,ys[-1],ys[0]),np.mod(a,2*pi)],-1)); return np.stack([iC[0](y)+rr*np.sin(a),y,iC[1](y)+rr*np.cos(a)],-1)
+    Nn=lambda a,y:np.stack(np.broadcast_arrays(np.sin(np.asarray(a,float)),0*np.asarray(y,float),np.cos(np.asarray(a,float))),-1); e=np.linspace(y0,y1,n+1); h=(y0-y1)/n; a=np.linspace(0,2*pi,nt)
+    for i in range(n):
+        ya,yb=(e[i]+(h*tumpang if i else 0),e[i+1]) if atas_luar else (e[i],e[i+1]-(h*tumpang if i<n-1 else 0)); o=(lambda A,B:off+mekar*np.clip((ya-B)/(ya-yb),0,1)) if atas_luar else (lambda A,B:off+mekar*np.clip((B-yb)/(ya-yb),0,1)); relief_(K,nm,S,Nn,a,np.linspace(ya,yb,4),o,teb,uv=False,tepi=(0,1,0,0) if atas_luar else (1,0,0,0))
+        if lis: yy=yb if atas_luar else ya; K.pipa(lis,S(a[:-1],0*a[:-1]+yy)+Nn(a[:-1],0*a[:-1]+yy)*(off+mekar+teb*.6),r,True,ns=5)
+    return S
+def ruas_lengan(K,B,nm,panjang,n,mulai=0.,tumpang=.30,off=.0035,mekar=.0045,teb=.0016,lis=None,r=.0016,nc=25,paku_=None,atas_luar=True):
+    """bilah-bilah melengkung yang bertumpuk dari bahu ke pergelangan pada permukaan Lengan B (terbuka di sisi dalam)"""
+    e=np.linspace(mulai,panjang,n+1); h=e[1]-e[0]; c=np.linspace(-1,1,nc)
+    for i in range(n):
+        sa,sb=(e[i]-(h*tumpang if i else 0),e[i+1]) if atas_luar else (e[i],e[i+1]+(h*tumpang if i<n-1 else 0)); sa=max(sa,.0); o=(lambda A,S:off+mekar*np.clip((S-sa)/(sb-sa),0,1)) if atas_luar else (lambda A,S:off+mekar*np.clip((sb-S)/(sb-sa),0,1)); relief_(K,nm,B.F,B.N,c,np.linspace(sa,sb,4),o,teb,uv=False,tepi=(0,1,1,1) if atas_luar else (1,0,1,1)); ss_=sb if atas_luar else sa
+        if lis: K.pipa(lis,B.F(c,0*c+ss_)+B.N(c,0*c+ss_)*(off+mekar+teb*.6),r,ns=5)
+        if paku_: x=np.array([-.86,-.30,.30,.86]); s_=0*x+sa+(sb-sa)*.72; paku(K,paku_,B.F(x,s_)+B.N(x,s_)*(off+mekar*.72+teb),B.N(x,s_),.0036,.0020)
+def cadar(K,nm,M,KZ,LT,mata=(W(50),.058),lis=None,r=.0022,jarak=.0080,teb=.0034,nt=121,nv=24,**k):
+    """tirai rantai yang menutup seluruh muka dan leher dengan celah mata. mata: (setengah sudut celah, kedalaman celah dari tepi mangkuk)"""
+    F,Nq=tirai_bahu(M,0.,LT,KZ,jarak=jarak,nt=nt,nv=nv+6,geser=0.,**k); vt=lambda t:mata[1]/LT*halus01((mata[0]+W(9)-np.abs(np.angle(np.exp(1j*np.asarray(t,float)))))/W(18)) if mata else 0*np.asarray(t,float); G=lambda t,w:F(t,vt(t)+(1-vt(t))*np.asarray(w)); H=lambda t,w:Nq(t,vt(t)+(1-vt(t))*np.asarray(w)); t=np.linspace(0,2*pi,nt); relief_(K,nm,G,H,t,np.linspace(0,1,nv),0.,teb,uv=False,tepi=(1,1,0,0))
+    if lis: u=t[np.abs(np.angle(np.exp(1j*t)))<mata[0]+W(14)]; u=np.sort(np.angle(np.exp(1j*u))); u=u[np.r_[True,np.diff(u)>1e-6]]; K.pipa(lis,G(np.mod(u,2*pi),0*u)+H(np.mod(u,2*pi),0*u)*teb*.5,r,ns=6)
+    return G,H
+def uv_kain(m,ubin=.20,keliling=6,lengan=2):
+    """koordinat gambar untuk kain bermotif: melingkari badan `keliling` kali dan lengan `lengan` kali; segitiga di garis sambungan punya titik sendiri supaya motif tidak tertarik"""
+    V,Nq,F=np.asarray(m[0],float),np.asarray(m[1]),np.asarray(m[2]); c=V[F].mean(1); ar=(np.abs(c[:,0])>.19)&(c[:,1]>-.80); f2=u_(P['hand']-P['elbow']); e2=u_(np.cross(f2,[0,0,1.])); e3=np.cross(f2,e2); uv=np.zeros((len(F),3,2)); T=V[F]
+    a=np.arctan2(T[...,0],T[...,2]+.01); uv[...,0]=a/(2*pi)*keliling; uv[...,1]=-T[...,1]/ubin; w=T*np.where(T[...,:1]<0,[-1.,1,1],[1.,1,1])-P['elbow']; b=np.arctan2(w@e3,w@e2); uv[ar,:,0]=b[ar]/(2*pi)*lengan; uv[ar,:,1]=-(w@f2)[ar]/ubin
+    k=np.where(ar,lengan,keliling)[:,None]; uv[...,0]+=k*((uv[:,:1,0]-uv[...,0])/k).round(); uv[...,0]-=k*np.floor(uv[...,0].min(1,keepdims=True)/k); K_=np.concatenate([F.reshape(-1,1).astype(float),uv.reshape(-1,2).round(5)],1); q,i=np.unique(K_,axis=0,return_inverse=True); j=q[:,0].astype(int); return V[j].astype(np.float32),Nq[j],i.reshape(-1,3),q[:,1:].astype(np.float32)
+def sarung_dua_p(KH,nm,LS,w,t,kulit,logam,y_p=(-.060,-.300),sisi=1):
+    """sarung lurus dengan dua dudukan berbentuk P di satu tepi. Mengembalikan titik gantung (koordinat benda)"""
+    B=lambda b,y,ww,tt,pang=3.,nn=20:balok(KH,f'{nm}__{b}',np.asarray(y,float),ww,tt,pang,nn=nn); W_=lambda y:np.interp(y,[-LS,-LS+.08,-.10,0],[w*.78,w*.86,w*.98,w]); y=np.array([-LS,-LS+.002,-LS+.08,-.10,-.004,0]); B(kulit,y,W_(y),t); y=np.array([-LS-.006,-LS-.004,-LS+.05,-LS+.085,-LS+.086]); B(logam,y,W_(y)*[.7,1.,1.03,1.04,1.]+[0,.0006,.001,.001,0],[t*.8,t+.0012,t+.0016,t+.0014,t]); B(logam,[-.040,-.0392,-.0008,0],w+.0018,t+.0016); G=[]
+    for y0 in y_p:
+        ww=float(W_(y0)); 
+        for d in(.030,-.030): B(logam,[y0+d-.0065,y0+d-.006,y0+d+.006,y0+d+.0065],ww+.0020,t+.0018)
+        a=np.linspace(-pi/2,pi/2,15); D=np.r_[[[0,-.036]],np.stack([.030*np.cos(a)**.8,.036*np.sin(a)],1)[1:-1],[[0,.036]]]; A=np.stack([sisi*(ww-.003+D[:,0]),y0+D[:,1],0*a],1); c=A.mean(0); H=[np.stack([c+(A-c)*s_+[0,0,z] for s_ in(.02,.5,1.)]) for z in(t*.55,-t*.55)]
+        for h,sg in zip(H,(1,-1)): m=kisi(h); KH.tambah(f'{nm}__{logam}',m[:3] if m[1][:,2].sum()*sg>0 else (m[0],-m[1],m[2][:,::-1]))
+        KH.pipa(f'{nm}__{logam}',A,t*.62,ns=8); G.append(np.array([sisi*(ww+.022),y0,0]))
+    return G
