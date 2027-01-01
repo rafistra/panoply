@@ -1,0 +1,6 @@
+_k=lambda w,ks=.93,u=.045,t='weave',ku=.5,**o:dict(jenis='anyam',tekstur=t,ubin=u,kuat=ku,warna=w,kasar=ks,dua=True)|o
+_b=lambda w,k,ku=.35,**o:dict(jenis='anyam',tekstur='steel',ubin=.16,kuat=ku,warna=w,logam=1,kasar=k,dua=True)|o
+B=dict(wol_tunik=_k('#d9cda9',.94,.026),wol_lis=_k('#6b2a4a',.94,.026),wol_celana=_k('#5a6b7c',.95,.028),wol_mantel=_k('#7c2434',.95,.030),wol_selempang=_k('#6b2a4a',.94,.022),wol_rumbai=_k('#c9a04e',.95,.022),
+ kulit_sepatu=_k('#7a4a2b',.72,.06,'cloth',.3),kulit_lis=_k('#4b2a1b',.74,.06,'cloth',.3),sol=_k('#3a2a1e',.9,.06,'cloth',.3),kulit_dalam=_k('#6b2f22',.80,.05,'cloth',.3),kulit_lidah=_k('#a8452f',.80,.05,'cloth',.25),kulit_bingkai=_k('#d2a557',.70,.05,'cloth',.25),tali_timbul=_k('#d2b27a',.86,.02,'weave',.4),
+ lempeng=_b('#c79a52',.43,.30),perunggu=_b('#c0924c',.44,.35),perunggu_pita=_b('#a97d3e',.50,.35),besi=_b('#9a9c9e',.42,.35),batu=dict(jenis='polos',warna='#7d1f2a',kasar=.22),gading=dict(jenis='polos',warna='#e2d3b0',kasar=.5),rambut=_k('#2b1c14',.80,.03,'weave',.3),
+ kulit_sabuk=_k('#5a3220',.74,.05,'cloth',.3),kulit_sarung=_k('#6e2b26',.66,.05,'cloth',.25),kulit_perisai=_k('#b98e5c',.80,.07,'cloth',.25),kayu=_k('#8a633c',.66,.05,'cloth',.25),kayu_papan=_k('#9c7547',.72,.07,'cloth',.3))
