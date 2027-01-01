@@ -235,3 +235,85 @@ def tabung_panah(K,nm,bahan,pita,L,r0,r1,pipih=.78,y_pita=(.05,.5,.94),panah=Non
     if panah:
         rg=np.random.default_rng(seed); n=panah['n']
         for i in range(n): th=i*2.39996; rr=r0*.70*np.sqrt((i+.5)/n); x,z=rr*np.cos(th),rr*pipih*np.sin(th); d=u_(np.array([x*.35,1.,z*.35])); p=np.array([x,-.034,z]); anak_panah(K,panah['batang'],p,d,panah.get('tinggi',.17)*(1+.06*rg.uniform(-1,1)),r=.0034,bulu=panah.get('bulu'),panjang_bulu=.085,lebar=.0085)
+# ---------------- mantel ----------------
+def mantel(nm,bahan,bawah=-1.33,tepi=None,mekar=.050,lipat=.010,kali=16,tebal=.0060,segitiga=15000,longgar=.016,kancing=-.185,atas=None,dada=None,lipat_dada=.0065,simpan_ke='mantel.npz'):
+    """mantel yang tersampir di kedua bahu dan jatuh di belakang lengan, bertemu di pangkal leher. Hasilnya dua medan (permukaan luar, batas) di mantel.npz. atas(X,Y,Z): jarak ke pakaian yang harus ditutup. dada(X,Y) -> (jarak bertanda ke kain yang melintang di dada, nomor lipatan)"""
+    with antre():
+        m=irisan(bawah-.08,-.06); g=m.g; X,Y,Z,dT,dA,no=m.X,m.Y,m.Z,m.dT,m.dA,m.no; del m
+        d=np.minimum(dT,dA+np.maximum(-.25-Y,0)*1.3); d=d if atas is None else np.minimum(d,atas(X,Y,Z)).astype(F4); f=g.S(g.tutup(d,.130,.010,2,True),.014); f=jatuh_kain(g,f.copy(),-.30)-longgar
+        bw=np.clip((-.34-Y)/(-.34-bawah),0,1); f=(f-mekar*bw-lipat*bw**.6*(.5+.5*np.sin(X*kali*2.6+1.2*no))).astype(F4); f=g.S(f,.004)
+        if dada is not None: dd,nl=dada(X,Y); dd=np.where(Z>-.03,dd,.2).astype(F4); w=np.clip(-dd/.012,0,1); f=(f-lipat_dada*w*(.5+.5*np.sin(2*pi*nl))**.8).astype(F4)
+        yk=np.array([-2,bawah,-.60,-.44,-.34,-.25,kancing-.012,-.12,.1]); zk=np.array([-.085,-.085,-.085,-.080,-.030,.030,.070,.30,.30]); bts=mx((Z-np.interp(Y,yk,zk)-np.clip(bw*1.5,0,1)*.02)*.75,Y-(-.118-.34*Z),bawah-Y,np.minimum((kancing-.014-.75*np.maximum(np.abs(X)-.012,0)-Y)*.8,Z+.02) if dada is None else np.full(X.shape,-.2,F4)).astype(F4); bts=bts if dada is None else np.minimum(bts,dd); bts=g.S(bts,.005)
+        kain_(g,f'{nm}__{bahan}',mx(f,-(f+tebal),bts),segitiga)
+        if tepi: kain_(g,f'{nm}__{tepi}',mx(f-.0020,-(f+tebal+.0006),bts-.0008,-(bts+.013)),5200)
+        np.savez(SINI+simpan_ke,f=f,b=bts,lo=g.lo,h=g.h)
+def lipatan_dada(p0,x1,y1,turun,lipat=5.5,puncak=.45):
+    """kain yang tergantung dari bros p0 ke bahu kiri. x1, y1, turun: fungsi s (0 = tepi leher, 1 = tepi bawah) untuk ujung kiri dan kedalaman lengkungnya. Hasil dada(X,Y) untuk mantel"""
+    from scipy.interpolate import LinearNDInterpolator as Li,NearestNDInterpolator as Ne
+    S,U=np.meshgrid(np.linspace(0,1,41),np.linspace(0,1,61),indexing='ij'); b=U**np.log(.5)*0+1; X=p0[0]+(x1(S)-p0[0])*U; Y=p0[1]+(y1(S)-p0[1])*U-turun(S)*np.sin(pi*U**(np.log(.5)/np.log(puncak)))**.85; q=np.stack([X.ravel(),Y.ravel()],1)
+    h=.0015; gx=np.arange(-.30,.30,h); gy=np.arange(-.50,.02,h); A=np.stack(np.meshgrid(gx,gy,indexing='ij'),-1); tr=Li(q,S.ravel())(A); i,j=[np.clip(((w-o)/h).round().astype(int),0,n-1) for w,o,n in((X,-.30,len(gx)),(Y,-.50,len(gy)))]; m=np.zeros(A.shape[:2],bool); m[i,j]=True; m=N.binary_closing(m,iterations=5)&np.isfinite(tr); D=(N.distance_transform_edt(~m)-N.distance_transform_edt(m))*h; L=np.where(np.isfinite(tr),tr,Ne(q,S.ravel())(A))*lipat
+    def dada(X,Y): k=[(np.asarray(X)+.30)/h,(np.asarray(Y)+.50)/h]; return N.map_coordinates(D,k,order=1,mode='nearest'),N.map_coordinates(L,k,order=1,mode='nearest')
+    return dada
+def titik_mantel(jarak,y0,y1,turun=None,tepi=.030,CZ=-.02):
+    """titik-titik berjarak sama di muka luar mantel: baris mendatar dari y0 turun ke y1. Hasil (titik, arah luar)"""
+    q=np.load(SINI+'mantel.npz'); lo,h=q['lo'],float(q['h']); KL=Kulit(q['f'],lo,h); a=np.linspace(-pi,pi,721); r=np.linspace(.03,.52,330); H=[]; baris=np.arange(y0,y1,-(turun or jarak*.866))
+    for i,y in enumerate(baris):
+        P_=np.stack([r[None]*np.sin(a)[:,None],0*r[None]+y+0*a[:,None],CZ-r[None]*np.cos(a)[:,None]],-1); v=sampel(q['f'],lo,h,P_); k=(v<0); i_=r.size-1-np.argmax(k[:,::-1],1); ada=k.any(1); p=P_[np.arange(len(a)),i_]; b=sampel(q['b'],lo,h,p); ok=ada&(b<-tepi); s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]; s-=np.interp(0,a,s)
+        n=int(s[-1]/jarak)+2; t=(np.arange(-n,n+1)+(.5*(i%2)))*jarak; t=t[(t>s[0])&(t<s[-1])]; j=np.searchsorted(s,t).clip(0,len(a)-1); j=j[ok[j]]; H.append(p[j])
+    p=np.concatenate(H); p=KL.tempel(p,.0006,4); return p,KL.n(p)
+# ---------------- kapak berlubang gagang ----------------
+def kapak_soket(K,nm,logam,kayu,lilit,bawah=-.36,atas=.060,panjang=.092,turun=.014,lebar=(.0155,.0085),r=.0112,pasak=(-.31,-.24)):
+    """gagang sepanjang y (y=0 di bawah mata), mata kapak ke +x"""
+    k=r/.0112; y=np.linspace(bawah,atas,9); K.pipa(f'{nm}__{kayu}',np.stack([0*y,y,0*y],1),k*np.interp(y,[bawah,bawah+.05,.02,atas],[.0120,.0105,.0105,.0098]),ns=10); K.bola(f'{nm}__{kayu}',[0,bawah-.002,0],.0125*k,(1,.7,1),2)
+    u=np.linspace(0,1,20); mid=np.stack([.008*k+panjang*u,.018-turun*u**1.5],1); hw=lebar[0]+lebar[1]*u**1.8; tb=np.interp(u,[0,.15,1.],[.0120*k,.0090*k,.0010]); pr=[(-1,0.),(-.9,.7),(0,1.),(.9,.7),(1,0.),(.9,-.7),(0,-1.),(-.9,-.7),(-1,0.)]; S=np.stack([np.stack([mid[:,0]+.006*u*(1-a_*a_),mid[:,1]+hw*a_,tb*b_],1) for a_,b_ in pr],1); m=kisi(S); ct=np.repeat(S[:,:-1].mean(1),9,0); K.tambah(f'{nm}__{logam}',m[:3] if (m[1]*(m[0]-ct)).sum()>0 else (m[0],-m[1],m[2][:,::-1]))
+    balok(K,f'{nm}__{logam}',np.array([-.002,-.001,.037,.038]),k*np.array([.0150,.0162,.0162,.0150]),k*np.array([.0140,.0152,.0152,.0140]),2.1,nn=20)
+    for y_ in np.arange(*pasak,.0056): w=np.linspace(0,2*pi,13)[:-1]; K.pipa(f'{nm}__{lilit}',np.stack([.0118*k*np.cos(w),y_+.001*np.cos(w),.0118*k*np.sin(w)],1),.0025,True,ns=5)
+# ---------------- selempang kain ----------------
+def selempang(nm,bahan,bahu,pinggul,lebar=.15,tebal=.0055,longgar=.006,lipat=.0030,kali=5,segitiga=9000,potong=None):
+    """kain selebar lebar dari satu bahu ke pinggul seberang, menempel di badan. bahu, pinggul: (x,y) garis tengahnya. Medan disimpan di selempang.npz"""
+    with antre():
+        m=irisan(pinggul[1]-.20,-.06); g=m.g; X,Y,Z,dT,dA=m.X,m.Y,m.Z,m.dT,m.dA; del m; a=np.array(bahu,float); b=np.array(pinggul,float); t=(b-a)/np.linalg.norm(b-a); n=np.array([t[1],-t[0]]); n=n*np.sign(-n[1]); w=(X-a[0])*n[0]+(Y-a[1])*n[1]
+        d=np.minimum(dT,dA+np.maximum(-.19-Y,0)*3); f=g.S(g.tutup(d,.060,.010,2,True),.006)-longgar-lipat*(.5+.5*np.sin(w/lebar*2*pi*kali)); f=g.S(f.astype(F4),.002); bts=np.abs(w)-lebar/2; bts=np.maximum(bts,np.sign(a[0])*X-.152-np.maximum(Y+.215,0)*1.6); bts=np.maximum(bts,potong-Y) if potong else bts
+        kain_(g,f'{nm}__{bahan}',mx(f,-(f+tebal),bts.astype(F4)),segitiga); np.savez(SINI+'selempang.npz',f=f,w=w.astype(F4),lo=g.lo,h=g.h)
+    return n
+def rumbai_selempang(K,nm,lebar,n2,panjang=.045,jarak=.0052,r=.0016,tepi=1,CZ=-.01,seed=5,bawah=-.575,luar=.150):
+    """rumbai di tepi bawah (tepi=1) selempang, mengikuti kulit"""
+    q=np.load(SINI+'selempang.npz'); lo,h=q['lo'],float(q['h']); KL=Kulit(q['f'],lo,h); g=np.random.default_rng(seed); n=np.array([n2[0],n2[1],0.]); t=np.cross(n,[0,0,1.]); a=np.linspace(0,2*pi,721); rr=np.linspace(.02,.45,400)
+    ty=np.array(q['w'].shape); W0=tepi*(lebar/2-.004); o=np.array([0,-.40,CZ]); w0=float(sampel(q['w'],lo,h,o[None])[0]); o=o+n*(W0-w0); P_=o+rr[None,:,None]*(np.sin(a)[:,None,None]*t+np.cos(a)[:,None,None]*np.array([0,0,1.])); v=sampel(q['f'],lo,h,P_); k=v<0; i=rr.size-1-np.argmax(k[:,::-1],1); p=P_[np.arange(len(a)),i][k.any(1)]; p=p[:-1]; s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(np.vstack([p,p[:1]]),axis=0),axis=1))]; m=int(s[-1]/jarak); u=np.linspace(0,s[-1],m+1)[:-1]; c=np.stack([np.interp(u,s,np.r_[p[:,j],p[0,j]]) for j in range(3)],1)
+    if not panjang:
+        i=int(np.argmin(c[:,1])); c=np.roll(c,-i,0); c=c[c[:,1]>bawah]; c=np.stack([N.gaussian_filter1d(c[:,j],2,mode='nearest') for j in range(3)],1); K.pipa(nm,c,r,ns=6); return c
+    for x in c[(c[:,1]>bawah)&(np.abs(c[:,0])<luar)]:
+        d=n*.75+np.array([0,-.35,0]); d/=np.linalg.norm(d); L=panjang*(1+g.uniform(-.1,.1)); z=np.linspace(0,1,5)[:,None]; l=x+d*L*z+t*g.normal(0,.0012)*z; l=KL.tempel(l,r+.0006,4); K.pipa(nm,l,np.array([r*.8,r,r,r*1.1,r*.9]),ns=4)
+    return c
+# ---------------- korslet ----------------
+def korslet(nm,bahan,bawah=-.605,rusuk=.030,tinggi=.0050,miring=.30,longgar=.009,tebal=.0050,segitiga=16000,lebar=.158,leher=.088,simpan_ke='luar_zirah.npz'):
+    """pelindung badan tanpa lengan dengan rusuk timbul yang turun dari tulang dada ke samping (miring>0)"""
+    with antre():
+        m=irisan(bawah-.06,-.05); g=m.g; X,Y,Z,dT=m.X,m.Y,m.Z,m.dT; del m; f=g.S(g.tutup(dT,.100,.010,2,True),.008)-longgar; u=(Y+miring*np.sqrt(X**2+.0004))/rusuk; rb=np.abs(np.sin(u*pi))**.7; f0=f.astype(F4); f=(f-tinggi*rb).astype(F4); f=g.S(f,.0016)
+        lh=leher-np.hypot(X,(Z+.012)*.95)-np.clip(-.135-Y,0,.2)*(.9+1.2*(Z>0)); ln=np.abs(X)-lebar-np.clip(-.235-Y,0,1)*1.1-np.clip(Y+.17,0,1)*.5; bts=mx(lh,ln,bawah-Y,Y-(-.136-.50*Z)).astype(F4); bts=g.S(bts,.003); kain_(g,f'{nm}__{bahan}',mx(f,-(f0+tebal),bts),segitiga)
+        np.savez(SINI+simpan_ke,jk=f.astype(F4),b=bts,lo=g.lo,h=g.h); return g.lo,g.h
+def tepi_medan(K,nm,r,f='luar_zirah.npz',k='jk',bawah=None,halus=3,naik=.0):
+    """pipa di sepanjang semua tepi sebuah kain: garis potong permukaan luar (k=0) dan batas (b=0)"""
+    from skimage import measure; q=np.load(SINI+f); F,B,lo,h=q[k],q['b'],q['lo'],float(q['h']); v,t,_,_=measure.marching_cubes(F,0.); v=v*h+lo; b=sampel(B,lo,h,v); s=b>0; E={}; S=[]
+    for a in t[(s[t].any(1))&(~s[t].all(1))]:
+        p=[]
+        for i,j in((0,1),(1,2),(2,0)):
+            if s[a[i]]!=s[a[j]]: e=(min(a[i],a[j]),max(a[i],a[j])); w=b[e[0]]/(b[e[0]]-b[e[1]]); E.setdefault(e,v[e[0]]+w*(v[e[1]]-v[e[0]])); p.append(e)
+        S.append(p)
+    T={}
+    for x,y in S: T.setdefault(x,[]).append(y); T.setdefault(y,[]).append(x)
+    H=[]; sisa=set(T)
+    while sisa:
+        x=sisa.pop(); L=[x]
+        for arah in(0,1):
+            while True:
+                n=[y for y in T[L[-1]] if y in sisa]
+                if not n: break
+                sisa.discard(n[0]); L.append(n[0])
+            L.reverse()
+        c=np.array([E[e] for e in L]); d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(c,axis=0),axis=1))]
+        if d[-1]<.05: continue
+        tt=np.linalg.norm(c[0]-c[-1])<.012; m=max(int(d[-1]/.007),8); u=np.linspace(0,d[-1],m+1)[:-1 if tt else None]; c=np.stack([np.interp(u,d,c[:,j]) for j in range(3)],1); c=N.gaussian_filter1d(c,halus,axis=0,mode='wrap' if tt else 'nearest')
+        if bawah is not None and c[:,1].mean()<bawah: continue
+        K.pipa(nm,c,r,tt,ns=7); H.append(c)
+    return H

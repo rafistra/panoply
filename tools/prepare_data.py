@@ -65,7 +65,7 @@ def pose():
 
 def ringkasan():
     """Isi armour.json yang dibutuhkan sebelum zirahnya dibuka, menurut urutan di web/src/data/armours.json"""
-    kunci='id nama tahun tempat peta lambang urut ikut tunda datang sembunyi dekat atas_dekat ruang lambat bahan sub'.split();L=[]
+    kunci='id nama tahun tempat peta lambang urut ikut tunda datang sembunyi dekat atas_dekat ruang lambat bahan sub rambut'.split();L=[]
     for id_ in baca('web/src/data/armours.json'):
         z=baca(f'assets/site/armours/{id_}/armour.json')
         if z['id']!=id_:raise SystemExit(f"assets/site/armours/{id_}/armour.json memuat id {z['id']}, seharusnya {id_}")
@@ -83,7 +83,7 @@ def berkas():
 
 def gambar():
     zirah='templar1170 templar1300 samurai majapahit mamluk mongol panah norman richard masamune milan kirasir hospitaller hospitaller1250 teutonik ksatria'.split()
-    tetap=['map_world']+['background_'+x for x in 'europe battle japan japan_battle majapahit majapahit_battle mamluk mamluk_battle mongol mongol_battle china india nias ottoman joseon mexica mesopotamia anatolia'.split()]
+    tetap=['map_world']+['background_'+x for x in 'europe battle japan japan_battle majapahit majapahit_battle mamluk mamluk_battle mongol mongol_battle china india nias ottoman joseon mexica mesopotamia anatolia egypt'.split()]
     nama={x+s for x in tetap for s in('','_mobile')}|set('paper map_mexico map_europe_wide map_europe_mobile templar_closed_helm templar_steel_cap pose_shoulder pose_head pose_chest pose_cut'.split())
     nama|={f.stem for f in Path('assets/images').glob('*.webp') if f.stem.startswith(('head_','figure_','helmet_')) or f.stem.startswith('pose_') and f.stem.split('_')[1] in zirah}
     for f in nama:salin(f'assets/images/{f}.webp',O/'pages'/f'{f}.webp')
