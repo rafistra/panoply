@@ -219,3 +219,19 @@ def kerah_tegak(K,nm,R,tinggi=.055,tebal=.0036,longgar=.010,tepi=None,depan=.050
     f=dari_tabel(t,v,np.transpose(G,(1,0,2))); K.lembar(nm,lambda U,V:f(U,V),t,v,0.,tebal,lambda Q:(Q-[0,0,c0[2]])*[1,0,1])
     if tepi: P_=f(t[:-1],0*t[:-1]+1)+d[:-1]*tebal*.5; K.pipa(tepi,P_,r_tepi,True,ns=7); K.pipa(tepi,f(t[:-1],0*t[:-1]+.5)+d[:-1]*tebal,r_tepi*.7,True,ns=6)
     return f
+def helm_sisik(K,nm,M,s0,s1,baris,lebar,dasar=.0010,tumpang=.45,bahan=None,t0=0.,**kw):
+    """sisik pada mangkuk helm M dari s0 (tepi) sampai s1; lebar: lebar sisik yang terlihat (meter). Hasil jumlah sisik"""
+    Nn=lambda t,v:u_(M(t,v,.001)-M(t,v,0.)); F=lambda t,v:M(t,np.clip(v,0,1)); atr=dict(bawah_luar=True,A=.0010,V=.0020,teb=.0011,cembung=.0008,ol=.12,nu=3,nv=4,rusuk=(0,1,0,1))|kw; n_=0
+    u=np.linspace(s0,s1,400); q=M(0*u+1.2,u); d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(q,axis=0),axis=1))]; S_=lambda x:np.interp(x,d,u); hb=d[-1]/baris
+    for i in range(baris):
+        a=S_(hb*i); b=S_(hb*(i+1+tumpang)); g=M(np.linspace(0,2*pi,121),a); L=np.linalg.norm(np.diff(g,axis=0),axis=1).sum(); n=max(6,int(round(L/lebar))); n-=n%2; lw=2*pi/n; C=t0+lw*(np.arange(n)+.5*(i%2)); n_+=n; lamela(K,nm+(bahan(i) if bahan else ''),F,Nn,C,lw,np.full(n,b),np.full(n,a),dasar,**atr)
+    return n_
+def tabung_panah(K,nm,bahan,pita,L,r0,r1,pipih=.78,y_pita=(.05,.5,.94),panah=None,seed=5,dalam=None):
+    """tabung panah terbuka di atas: mulut di y=0, alas di y=-L. r0 mulut, r1 alas. panah=dict(n,batang,bulu,tinggi) memasang pangkal anak panah"""
+    t=np.linspace(0,2*pi,41); v=np.linspace(0,1,16); R_=lambda v:r0+(r1-r0)*v; F=lambda t,v,o=0.:np.stack(np.broadcast_arrays((R_(v)+o)*np.cos(t),-L*v,(R_(v)+o)*pipih*np.sin(t)),-1); ar=lambda Q:Q*[1,0,1/pipih**2]
+    K.lembar(f'{nm}__{bahan}',lambda a,b:F(a,b),t,v,-.0012,.0026,ar); K.pipa(f'{nm}__{pita}',F(t[:-1],0*t[:-1],.0006),.0032,True,ns=7)
+    a=np.linspace(0,2*pi,41)[:-1]; e=np.linspace(.0,1,7); K.lembar(f'{nm}__{bahan}',lambda x,y:np.stack(np.broadcast_arrays(r1*y*np.cos(x),0*x-L-.010*(1-y**2),r1*pipih*y*np.sin(x)),-1),t,np.linspace(.001,1,7),0.,.0012,lambda Q:0*Q+[0,-1.,0]); K.lembar(f'{nm}__{dalam or bahan}',lambda x,y:np.stack(np.broadcast_arrays(r0*y*.97*np.cos(x),0*x-.030,r0*.97*pipih*y*np.sin(x)),-1),t,np.linspace(.001,1,5),0.,.0010,lambda Q:0*Q+[0,1.,0])
+    for y in y_pita: K.lembar(f'{nm}__{pita}',lambda x,w,y=y:F(x,y+w/L),t,np.linspace(-.009,.009,3),.0014,.0012,ar)
+    if panah:
+        rg=np.random.default_rng(seed); n=panah['n']
+        for i in range(n): th=i*2.39996; rr=r0*.70*np.sqrt((i+.5)/n); x,z=rr*np.cos(th),rr*pipih*np.sin(th); d=u_(np.array([x*.35,1.,z*.35])); p=np.array([x,-.034,z]); anak_panah(K,panah['batang'],p,d,panah.get('tinggi',.17)*(1+.06*rg.uniform(-1,1)),r=.0034,bulu=panah.get('bulu'),panjang_bulu=.085,lebar=.0085)
