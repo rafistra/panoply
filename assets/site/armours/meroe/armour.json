@@ -1,0 +1,760 @@
+{
+ "id": "meroe",
+ "nama": "Pangeran Meroe",
+ "tahun": 20,
+ "tempat": "Meroe, sekitar tahun 20",
+ "sub": "Meroe, Kerajaan Kush",
+ "peta": {
+  "w": "afrika",
+  "x": "Pangeran Arikankharer menurut relief batu: mahkota berhias kobra, kapak perang, tombak, dan pedang pendek di dada."
+ },
+ "lambang": "meroe meroë kush nubia arikankharer natakamani amanitore kandake naqa sudan kapak axe candace",
+ "pembuka": "Ia tidak memakai zirah. Di relief Meroe, baju bersisik hanya dipahat pada dewa, bukan pada pangeran atau raja.",
+ "bahan": {
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "linen_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ece5d3",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#d8cba9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "selempang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7a2428",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8d3230",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7b5330",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_sandal": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_emas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4a26",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#17120f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batu_merah": {
+   "jenis": "polos",
+   "warna": "#8c2f22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#5a3a22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#7b5836",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "tunik",
+  "sandal",
+  "selempang",
+  "pita_lutut",
+  "kalung",
+  "gelang",
+  "pedang_dada",
+  "helm",
+  "kapak",
+  "tombak"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kalung": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang_dada": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pita_lutut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.45,
+   0.19
+  ],
+  [
+   8,
+   0.45,
+   0.19
+  ],
+  [
+   8.6,
+   0.46,
+   0.19
+  ],
+  [
+   9,
+   0.46,
+   0.19
+  ],
+  [
+   9.6,
+   0.47,
+   0.46
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik linen",
+   "petak": 0,
+   "teks": "Tunik pas badan berlengan pendek dengan pinggir seperti tali pilin.",
+   "kenapa": "Bentuknya terlihat jelas di relief. Warna putih perkiraan kami, karena catnya sudah hilang.",
+   "tombol": "Pakai tunik linen",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sandal bertumit",
+   "petak": 1,
+   "teks": "Sol tebal dengan penahan tumit dan tali berumbai di pergelangan.",
+   "kenapa": "Di relief ini sang pangeran bersandal. Ukiran raja di Naqa memperlihatkan sandal yang serupa.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Selempang pinggang",
+   "petak": 2,
+   "teks": "Kain lebar yang dililit miring, dengan dua ujung berumbai di depan.",
+   "kenapa": "Itu perkiraan. Relief hanya memberi bentuk lilitan dan rumbainya, bukan warnanya.",
+   "tombol": "Pakai selempang pinggang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita bersayap di lutut",
+   "petak": 3,
+   "teks": "Hiasan seperti sepasang sayap yang memeluk betis di bawah lutut.",
+   "kenapa": "Pita ini hiasan. Bentuknya ada di relief, tetapi bahannya tidak diketahui.",
+   "tombol": "Pakai pita bersayap di lutut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalung manik besar",
+   "petak": 4,
+   "teks": "Satu untai manik bulat yang besar di leher.",
+   "kenapa": "Raja memakai untaian ganda sampai pinggang. Pangeran di dinding barat Naqa hanya satu untai pendek.",
+   "tombol": "Pakai kalung manik besar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang dan cincin pemanah",
+   "petak": 5,
+   "teks": "Gelang lebar bertiga jalur dan cincin batu di ibu jari kanan.",
+   "kenapa": "Cincin batu dipakai untuk menarik tali busur dengan ibu jari. Benda seperti ini ditemukan di makam Meroe.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang pendek di dada",
+   "petak": 6,
+   "teks": "Pedang 40 cm yang disandang miring, tinggi di dada.",
+   "kenapa": "Begitu cara memakainya di relief ini. Kepala gagangnya berbentuk kepala binatang.",
+   "tombol": "Ambil pedang pendek di dada",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi rapat dan mahkota",
+   "petak": 7,
+   "teks": "Pita dahi berhias kobra, dengan kepala binatang dan cakram matahari.",
+   "kenapa": "Domba atau singa; relief yang aus tidak cukup jelas. Keduanya lambang dewa penting di Meroe.",
+   "tombol": "Pasang mahkota",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kapak perang",
+   "petak": 8,
+   "teks": "Kapak bermata lebar seperti bulan sabit, sekitar 75 cm.",
+   "kenapa": "Strabo juga menyebut kapak di tangan pasukan Kush yang melawan Romawi.",
+   "tombol": "Ambil kapak perang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak berkerah",
+   "petak": 9,
+   "teks": "Tombak dua meter dengan kerah berusuk di bawah matanya.",
+   "kenapa": "Kerahnya mungkin dari bulu burung. Di relief terlihat rusuk yang melebar seperti kipas.",
+   "tombol": "Ambil tombak berkerah",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik linen",
+   "teks": "Tunik pas badan berlengan pendek dengan pinggir seperti tali pilin. Bentuknya terlihat jelas di relief. Warna putih perkiraan kami, karena catnya sudah hilang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal bertumit",
+   "teks": "Sol tebal dengan penahan tumit dan tali berumbai di pergelangan. Di relief ini sang pangeran bersandal. Ukiran raja di Naqa memperlihatkan sandal yang serupa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Selempang pinggang",
+   "teks": "Kain lebar yang dililit miring, dengan dua ujung berumbai di depan. Itu perkiraan. Relief hanya memberi bentuk lilitan dan rumbainya, bukan warnanya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "pita_lutut",
+   "nama": "Pita bersayap di lutut",
+   "teks": "Hiasan seperti sepasang sayap yang memeluk betis di bawah lutut. Pita ini hiasan. Bentuknya ada di relief, tetapi bahannya tidak diketahui.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pita_lutut__"
+    ]
+   ]
+  },
+  {
+   "id": "kalung",
+   "nama": "Kalung manik besar",
+   "teks": "Satu untai manik bulat yang besar di leher. Raja memakai untaian ganda sampai pinggang. Pangeran di dinding barat Naqa hanya satu untai pendek.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kalung__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang dan cincin pemanah",
+   "teks": "Gelang lebar bertiga jalur dan cincin batu di ibu jari kanan. Cincin batu dipakai untuk menarik tali busur dengan ibu jari. Benda seperti ini ditemukan di makam Meroe.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang_dada",
+   "nama": "Pedang pendek di dada",
+   "teks": "Pedang 40 cm yang disandang miring, tinggi di dada. Begitu cara memakainya di relief ini. Kepala gagangnya berbentuk kepala binatang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang_dada__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak perang",
+   "teks": "Kapak bermata lebar seperti bulan sabit, sekitar 75 cm. Strabo juga menyebut kapak di tangan pasukan Kush yang melawan Romawi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berkerah",
+   "teks": "Tombak dua meter dengan kerah berusuk di bawah matanya. Kerahnya mungkin dari bulu burung. Di relief terlihat rusuk yang melebar seperti kipas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_mahkota",
+   "nama": "Mahkota kobra",
+   "teks": "Pita selebar 3 cm dengan deretan kobra dan kepala binatang bercakram matahari.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_mahkota(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "meroe_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik linen",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Tunik pas badan berlengan pendek dengan pinggir seperti tali pilin.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal bertumit",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sol tebal dengan penahan tumit dan tali berumbai di pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_selempang",
+   "kat": "pakaian",
+   "nama": "Selempang pinggang",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 3,
+   "bahan": "Kain",
+   "teks": "Kain lebar yang dililit miring, dengan dua ujung berumbai di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_pita_lutut",
+   "kat": "pakaian",
+   "nama": "Pita bersayap di lutut",
+   "sebutan": "",
+   "jala": "^pita_lutut__",
+   "langkah": 4,
+   "bahan": "Emas, kulit",
+   "teks": "Hiasan seperti sepasang sayap yang memeluk betis di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_kalung",
+   "kat": "pakaian",
+   "nama": "Kalung manik besar",
+   "sebutan": "",
+   "jala": "^kalung__",
+   "langkah": 5,
+   "bahan": "Emas",
+   "teks": "Satu untai manik bulat yang besar di leher.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang dan cincin pemanah",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 6,
+   "bahan": "Emas, batu",
+   "teks": "Gelang lebar bertiga jalur dan cincin batu di ibu jari kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_pedang_dada",
+   "kat": "senjata",
+   "nama": "Pedang pendek di dada",
+   "sebutan": "",
+   "jala": "^pedang_dada__",
+   "langkah": 7,
+   "bahan": "Besi, kulit",
+   "teks": "Pedang 40 cm yang disandang miring, tinggi di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "meroe_helm",
+   "kat": "helm",
+   "nama": "Topi rapat dan mahkota",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Emas",
+   "teks": "Pita dahi berhias kobra, dengan kepala binatang dan cakram matahari.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "meroe_kapak",
+   "kat": "senjata",
+   "nama": "Kapak perang",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Kapak bermata lebar seperti bulan sabit, sekitar 75 cm.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "meroe_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berkerah",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak dua meter dengan kerah berusuk di bawah matanya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Rambut dan mahkota",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Mahkota kobra",
+   "teks": "Pita selebar 3 cm dengan deretan kobra dan kepala binatang bercakram matahari.",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Busana perang seorang pangeran, seperti di relief batu pasir.",
+   "kenapa": "Bentuk busana dan senjatanya terbukti. Tidak ada warna yang tersisa, jadi semua warna perkiraan.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Pita dahi berhias kobra, dengan kepala binatang dan cakram matahari.",
+   "kenapa": "Domba atau singa; relief yang aus tidak cukup jelas. Keduanya lambang dewa penting di Meroe.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Tunik pas badan berlengan pendek dengan pinggir seperti tali pilin.",
+   "kenapa": "Bentuknya terlihat jelas di relief. Warna putih perkiraan kami, karena catnya sudah hilang.",
+   "t": 1
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Di relief, kedua tangannya penuh: kapak di kanan, tombak di kiri.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sol tebal dengan penahan tumit dan tali berumbai di pergelangan.",
+   "kenapa": "Di relief ini sang pangeran bersandal. Ukiran raja di Naqa memperlihatkan sandal yang serupa.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang 40 cm yang disandang miring, tinggi di dada.",
+   "kenapa": "Begitu cara memakainya di relief ini. Kepala gagangnya berbentuk kepala binatang.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Nama pangeran, orang tuanya, dan adegannya.",
+   "judul": "Art in an Early Global World, College of the Holy Cross",
+   "url": "https://scalar.usc.edu/works/early-global-at-wam/prince-arikankharer-slaying-his-enemies"
+  },
+  {
+   "klaim": "Rincian busana dan senjata di relief.",
+   "judul": "Relief 1922.145, Worcester, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Relief_of_Arikankharer_slaying_his_enemies_(Worcester_Art_Mus_1922.145)_01.jpg"
+  },
+  {
+   "klaim": "Raja Natakamani di gerbang Naqa.",
+   "judul": "Lepsius, Denkmäler V, plate 56",
+   "url": "https://commons.wikimedia.org/wiki/File:Aethiopen._Naga_(Naqa)._Tempel_a._Vorderseite_des_Pylons_(NYPL_b14291191-44204).jpg"
+  },
+  {
+   "klaim": "Jubah, cincin, dan sandal raja.",
+   "judul": "Lepsius, Denkmäler V, plate 57, NYPL",
+   "url": "https://commons.wikimedia.org/wiki/File:Aethiopen._Naga_(Naqa)._Tempel_a._Aeussere_Nordwand,_%C3%B6stlicher_Theil_(NYPL_b14291191-44205).jpg"
+  },
+  {
+   "klaim": "Baju bersisik pada dewa di Naqa.",
+   "judul": "Lepsius, Denkmäler V, plate 61, NYPL",
+   "url": "https://commons.wikimedia.org/wiki/File:Aethiopen._Naga_(Naqa)._Tempel_a-_Aeussere_S%C3%BCdwand,_westlicher_Theil_(NYPL_b14291191-44209).jpg"
+  },
+  {
+   "klaim": "Dewa Amun berbaju sisik di Jebel Qeili.",
+   "judul": "Onderka, Annals of the Náprstek Museum 43, 2022",
+   "url": "https://publikace.nm.cz/file/57d0fa3d73554e1a9eedc62ad4be846a/37263/ANNALS_43-02-2022_Blok_onderka_5.pdf"
+  },
+  {
+   "klaim": "Pangeran dengan pita kepala dan manik.",
+   "judul": "Lepsius, Denkmäler V, plate 60, NYPL",
+   "url": "https://commons.wikimedia.org/wiki/File:Aethiopen._Naga_(Naqa)._Tempel_a-_a._Aeussere_Westwand,_s%C3%BCdlicher_Theil;_b.c._S%C3%BCdlicher_Pylonfl%C3%BCgel,_(b.)_Westwand_,_(c.)_S%C3%BCdwand_(NYPL_b14291191-44208).jpg"
+  },
+  {
+   "klaim": "Busur, panah, dan cincin ibu jari.",
+   "judul": "Zieliński, New insights into Nubian archery",
+   "url": "https://www.asor.org/wp-content/uploads/2022/04/Zielinkski_New_insights_into_Nubian_archery.pdf"
+  },
+  {
+   "klaim": "Senjata Kush dan perang dengan Petronius.",
+   "judul": "Strabo, Geography 17.1.54, Perseus",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0239%3Abook%3D17%3Achapter%3D1%3Asection%3D54"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm",
+    "Kepala binatang apa di dahinya?",
+    [
+     0.002,
+     0.064,
+     0.133
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Domba atau singa; relief yang aus tidak cukup jelas. Keduanya lambang dewa penting di Meroe."
+   ],
+   [
+    "tunik",
+    "Apakah warnanya putih?",
+    [
+     0.023,
+     -0.624,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bentuknya terlihat jelas di relief. Warna putih perkiraan kami, karena catnya sudah hilang."
+   ],
+   [
+    "tunik",
+    "Apakah warnanya putih?",
+    [
+     0.023,
+     -0.624,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bentuknya terlihat jelas di relief. Warna putih perkiraan kami, karena catnya sudah hilang."
+   ],
+   [
+    "selempang",
+    "Kenapa merah?",
+    [
+     0.037,
+     -0.654,
+     0.121
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Itu perkiraan. Relief hanya memberi bentuk lilitan dan rumbainya, bukan warnanya."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,885 @@
+{
+ "id": "azande",
+ "nama": "Pejuang Azande",
+ "tahun": 1878,
+ "tempat": "Daerah Azande, sekitar 1878",
+ "sub": "Sudan Selatan dan Kongo",
+ "peta": {
+  "w": "afrika",
+  "x": "Pejuang dari Afrika tengah dengan perisai anyaman besar, tombak berkait, dan pisau lempar kpinga di balik perisai."
+ },
+ "lambang": "azande zande sudan selatan south sudan kongo congo kpinga pisau lempar throwing knife kube perisai anyaman wicker shield tombak spear kutuku topi jerami straw hat buchta afrika tengah central africa 1878",
+ "pembuka": "Ia mengikuti foto Richard Buchta dari 1877 sampai 1880. Perisai dan tombaknya diukur dari benda yang dikumpulkan tahun 1858.",
+ "bahan": {
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_kayu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#7d4a30",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_coklat": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#6b4a30",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "cowrie": {
+   "jenis": "polos",
+   "warna": "#e6dcc4",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "genet": {
+   "jenis": "ubin",
+   "peta": "genet.jpg",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "colobus_hitam": {
+   "jenis": "polos",
+   "warna": "#16130f",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "colobus_putih": {
+   "jenis": "polos",
+   "warna": "#ded6c4",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#e2d6b8",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "manik_biru": {
+   "jenis": "polos",
+   "warna": "#2d5a93",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#1d1713",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "jerami": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#c9a75e",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "jerami_gelap": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#6a4a2c",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "rotan": {
+   "jenis": "polos",
+   "warna": "#8a6334",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "bulu_gelap": {
+   "jenis": "polos",
+   "warna": "#1a1817",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gelap": {
+   "jenis": "polos",
+   "warna": "#4a2f1c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#7b5836",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_serat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#8a6c42",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "polos",
+   "warna": "#3a2619",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#4a3422",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "polos",
+   "warna": "#5a3c24",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.85
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#1d1713",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "cawat",
+  "kulit",
+  "ikat_pinggang",
+  "kalung",
+  "gelang",
+  "belati",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm",
+  "kpinga": "perisai"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ikat_pinggang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kalung": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kpinga": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "kulit": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.5,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.45
+  ],
+  [
+   7,
+   0.45,
+   0.45
+  ],
+  [
+   7.6,
+   0.45,
+   0.58
+  ],
+  [
+   8,
+   0.45,
+   0.58
+  ],
+  [
+   8.6,
+   0.56,
+   0.58
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat kulit kayu",
+   "petak": 0,
+   "teks": "Kain lembut cokelat kemerahan di bawah pakaian kulit.",
+   "kenapa": "Sekitar tahun 1870 kain itu barang mewah. Di sini bagian ini perkiraan, hanya supaya badan tertutup.",
+   "tombol": "Pakai cawat kulit kayu",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pakaian kulit berbulu",
+   "petak": 1,
+   "teks": "Kulit berbintik dan kulit colobus hitam yang menggantung sampai atas lutut.",
+   "kenapa": "Ekor yang menggantung menjadi hiasan. Schweinfurth menulis bahwa kulit binatang adalah pakaian biasa mereka.",
+   "tombol": "Pakai pakaian kulit berbulu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Ikat pinggang cowrie",
+   "petak": 2,
+   "teks": "Tali kulit dengan deretan kerang kecil.",
+   "kenapa": "Kerang cowrie berasal dari laut hangat dan sampai ke sini lewat perdagangan jauh. Lebar sabuknya perkiraan.",
+   "tombol": "Pakai ikat pinggang cowrie",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalung gading dan manik",
+   "petak": 3,
+   "teks": "Potongan gading berbentuk taring yang tersusun memancar.",
+   "kenapa": "Schweinfurth menulis bahwa gadingnya dipotong supaya mirip taring singa. Ukurannya perkiraan.",
+   "tombol": "Pakai kalung gading dan manik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang besi",
+   "petak": 4,
+   "teks": "Cincin besi tipis di pergelangan tangan dan kaki.",
+   "kenapa": "Hanya perhiasan. Gelang tampak pada foto dan gambar lama. Jumlahnya kami tafsirkan.",
+   "tombol": "Pakai gelang besi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Belati bersarung",
+   "petak": 5,
+   "teks": "Belati lebar 49 cm dalam sarung kulit di ikat pinggang.",
+   "kenapa": "Ukurannya mengikuti belati di Museum Pitt Rivers yang dikumpulkan tahun 1858. Letaknya di pinggang kiri perkiraan.",
+   "tombol": "Ambil belati bersarung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi jerami dan kepangan",
+   "petak": 6,
+   "teks": "Topi yang bundar di bawah dan persegi di atas, di atas rambut berkepang.",
+   "kenapa": "Jarum panjang dari besi atau gading ditusukkan menembus topi dan rambut.",
+   "tombol": "Pasang topi jerami",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak berkait",
+   "petak": 7,
+   "teks": "Tombak 216 cm dengan dua kait ke bawah dan ukiran halus di matanya.",
+   "kenapa": "Kait membuat mata tombak sulit dicabut. Tombak yang kami ukur dikumpulkan tahun 1858.",
+   "tombol": "Ambil tombak berkait",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai kube dan kpinga",
+   "petak": 8,
+   "teks": "Anyaman lonjong setinggi 112 cm, dengan pisau lempar di bagian dalam.",
+   "kenapa": "Tidak dengan kekuatan. Tombak menancap di anyaman, lalu dibelokkan dengan gerakan perisai.",
+   "tombol": "Ambil perisai kube dan kpinga",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat kulit kayu",
+   "teks": "Kain lembut cokelat kemerahan di bawah pakaian kulit. Sekitar tahun 1870 kain itu barang mewah. Di sini bagian ini perkiraan, hanya supaya badan tertutup.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "kulit",
+   "nama": "Pakaian kulit berbulu",
+   "teks": "Kulit berbintik dan kulit colobus hitam yang menggantung sampai atas lutut. Ekor yang menggantung menjadi hiasan. Schweinfurth menulis bahwa kulit binatang adalah pakaian biasa mereka.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kulit__"
+    ]
+   ]
+  },
+  {
+   "id": "ikat_pinggang",
+   "nama": "Ikat pinggang cowrie",
+   "teks": "Tali kulit dengan deretan kerang kecil. Kerang cowrie berasal dari laut hangat dan sampai ke sini lewat perdagangan jauh. Lebar sabuknya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^ikat_pinggang__"
+    ]
+   ]
+  },
+  {
+   "id": "kalung",
+   "nama": "Kalung gading dan manik",
+   "teks": "Potongan gading berbentuk taring yang tersusun memancar. Schweinfurth menulis bahwa gadingnya dipotong supaya mirip taring singa. Ukurannya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kalung__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang besi",
+   "teks": "Cincin besi tipis di pergelangan tangan dan kaki. Hanya perhiasan. Gelang tampak pada foto dan gambar lama. Jumlahnya kami tafsirkan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati bersarung",
+   "teks": "Belati lebar 49 cm dalam sarung kulit di ikat pinggang. Ukurannya mengikuti belati di Museum Pitt Rivers yang dikumpulkan tahun 1858. Letaknya di pinggang kiri perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berkait",
+   "teks": "Tombak 216 cm dengan dua kait ke bawah dan ukiran halus di matanya. Kait membuat mata tombak sulit dicabut. Tombak yang kami ukur dikumpulkan tahun 1858.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai kube dan kpinga",
+   "teks": "Anyaman lonjong setinggi 112 cm, dengan pisau lempar di bagian dalam. Tidak dengan kekuatan. Tombak menancap di anyaman, lalu dibelokkan dengan gerakan perisai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ],
+    [
+     "^kpinga__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_sisi",
+   "nama": "Gulungan rambut samping",
+   "teks": "Gulungan berusuk di kedua sisi kepala, seperti alur pada melon.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rambut_sisi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kepang",
+   "nama": "Kepangan panjang",
+   "teks": "Beberapa kepangan jatuh ke dada, seperti pada gambar Schweinfurth.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kepang(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topi",
+   "nama": "Topi jerami kutuku",
+   "teks": "Anyaman jerami kuning, 10,5 cm tingginya, dengan puncak persegi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul bulu",
+   "teks": "Seikat bulu burung gelap di puncak topi. Panjang dan warnanya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jepit",
+   "nama": "Jarum rambut",
+   "teks": "Jarum besi dengan ujung bulan sabit yang menahan topi. Panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jepit(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_atas",
+   "nama": "Rambut atas",
+   "teks": "Rambut dengan belahan di tengah, di bawah topi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rambut_atas(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "azande_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat kulit kayu",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Kulit kayu",
+   "teks": "Kain lembut cokelat kemerahan di bawah pakaian kulit.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_kulit",
+   "kat": "pakaian",
+   "nama": "Pakaian kulit berbulu",
+   "sebutan": "",
+   "jala": "^kulit__",
+   "langkah": 2,
+   "bahan": "Kulit genet dan colobus",
+   "teks": "Kulit berbintik dan kulit colobus hitam yang menggantung sampai atas lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_ikat_pinggang",
+   "kat": "pakaian",
+   "nama": "Ikat pinggang cowrie",
+   "sebutan": "",
+   "jala": "^ikat_pinggang__",
+   "langkah": 3,
+   "bahan": "Kulit, kerang cowrie",
+   "teks": "Tali kulit dengan deretan kerang kecil.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_kalung",
+   "kat": "pakaian",
+   "nama": "Kalung gading dan manik",
+   "sebutan": "",
+   "jala": "^kalung__",
+   "langkah": 4,
+   "bahan": "Gading",
+   "teks": "Potongan gading berbentuk taring yang tersusun memancar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang besi",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Cincin besi tipis di pergelangan tangan dan kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_belati",
+   "kat": "senjata",
+   "nama": "Belati bersarung",
+   "sebutan": "",
+   "jala": "^belati__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Belati lebar 49 cm dalam sarung kulit di ikat pinggang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "azande_helm",
+   "kat": "helm",
+   "nama": "Topi jerami dan kepangan",
+   "sebutan": "kutuku",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Jerami, rambut, bulu",
+   "teks": "Topi yang bundar di bawah dan persegi di atas, di atas rambut berkepang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "azande_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berkait",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak 216 cm dengan dua kait ke bawah dan ukiran halus di matanya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "azande_perisai",
+   "kat": "senjata",
+   "nama": "Perisai kube dan kpinga",
+   "sebutan": "kube",
+   "jala": "^(perisai|kpinga)__",
+   "langkah": 9,
+   "bahan": "Rotan, kayu, besi",
+   "teks": "Anyaman lonjong setinggi 112 cm, dengan pisau lempar di bagian dalam.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Topi dan rambut utuh",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Gulungan rambut samping",
+   "teks": "Gulungan berusuk di kedua sisi kepala, seperti alur pada melon.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kepangan panjang",
+   "teks": "Beberapa kepangan jatuh ke dada, seperti pada gambar Schweinfurth.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi jerami kutuku",
+   "teks": "Anyaman jerami kuning, 10,5 cm tingginya, dengan puncak persegi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jambul bulu",
+   "teks": "Seikat bulu burung gelap di puncak topi. Panjang dan warnanya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jarum rambut",
+   "teks": "Jarum besi dengan ujung bulan sabit yang menahan topi. Panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Rambut atas",
+   "teks": "Rambut dengan belahan di tengah, di bawah topi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perisai ringan, tombak, dan pisau yang dilempar.",
+   "kenapa": "Perisai, tombak, pakaian kulit, dan topinya terbukti. Kpinga yang diukur baru dikumpulkan tahun 1933.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Topi yang bundar di bawah dan persegi di atas, di atas rambut berkepang.",
+   "kenapa": "Jarum panjang dari besi atau gading ditusukkan menembus topi dan rambut.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Kulit berbintik dan kulit colobus hitam yang menggantung sampai atas lutut.",
+   "kenapa": "Ekor yang menggantung menjadi hiasan. Schweinfurth menulis bahwa kulit binatang adalah pakaian biasa mereka.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Anyaman lonjong setinggi 112 cm, dengan pisau lempar di bagian dalam.",
+   "kenapa": "Tidak dengan kekuatan. Tombak menancap di anyaman, lalu dibelokkan dengan gerakan perisai.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Kakinya telanjang.",
+   "kenapa": "Lelaki di foto Buchta berdiri tanpa alas kaki.",
+   "t": 9
+  },
+  "senjata": {
+   "isi": "Belati lebar 49 cm dalam sarung kulit di ikat pinggang.",
+   "kenapa": "Ukurannya mengikuti belati di Museum Pitt Rivers yang dikumpulkan tahun 1858. Letaknya di pinggang kiri perkiraan.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pakaian kulit, perisai, dan kaki telanjang pada foto.",
+   "judul": "Buchta, Zande men with shields, 1877-1880",
+   "url": "https://commons.wikimedia.org/wiki/File:Richard_Buchta_-_Zande_men_with_shields,_harp.jpg"
+  },
+  {
+   "klaim": "Kulit binatang sebagai pakaian biasa.",
+   "judul": "Schweinfurth, The Heart of Africa 1, 1874",
+   "url": "https://www.gutenberg.org/cache/epub/71621/pg71621-images.html"
+  },
+  {
+   "klaim": "Rambut, topi, perhiasan, dan senjata.",
+   "judul": "Schweinfurth, The Heart of Africa 2, 1874",
+   "url": "https://www.gutenberg.org/cache/epub/71622/pg71622-images.html"
+  },
+  {
+   "klaim": "Ukuran, pola, dan genggaman perisai.",
+   "judul": "Shield 1884.30.33, Pitt Rivers Museum",
+   "url": "https://southernsudan.prm.ox.ac.uk/details/1884.30.33/index.html"
+  },
+  {
+   "klaim": "Ukuran dan bentuk kpinga.",
+   "judul": "Throwing-knife 1934.8.120, Pitt Rivers Museum",
+   "url": "https://southernsudan.prm.ox.ac.uk/details/1934.8.120/index.html"
+  },
+  {
+   "klaim": "Bentuk dan ukuran topi jerami.",
+   "judul": "Hat 1917.25.46, Pitt Rivers Museum",
+   "url": "https://southernsudan.prm.ox.ac.uk/details/1917.25.46/index.html"
+  },
+  {
+   "klaim": "Ukuran belati.",
+   "judul": "Knife 1884.34.1, Pitt Rivers Museum",
+   "url": "https://southernsudan.prm.ox.ac.uk/details/1884.34.1/index.html"
+  },
+  {
+   "klaim": "Ukuran tombak berkait.",
+   "judul": "Spear 1884.19.157, Pitt Rivers Museum",
+   "url": "https://southernsudan.prm.ox.ac.uk/details/1884.19.157/index.html"
+  },
+  {
+   "klaim": "Cara bertarung dengan perisai.",
+   "judul": "Zande Shields, Pitt Rivers Museum",
+   "url": "https://kent.prm.ox.ac.uk/shieweap/zande3.html"
+  },
+  {
+   "klaim": "Teriakan sebelum melempar dan logam istana.",
+   "judul": "Throwing-knife 1915.45.1, Pitt Rivers Museum",
+   "url": "https://web.prm.ox.ac.uk/weapons/index.php/tour-by-region/oceania/africa/arms-and-armour-africa-18/index.html"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm",
+    "Bagaimana topinya tidak jatuh?",
+    [
+     0.029,
+     0.107,
+     0.088
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Jarum panjang dari besi atau gading ditusukkan menembus topi dan rambut."
+   ],
+   [
+    "kulit",
+    "Kenapa ekornya dibiarkan?",
+    [
+     0.101,
+     -0.839,
+     0.143
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ekor yang menggantung menjadi hiasan. Schweinfurth menulis bahwa kulit binatang adalah pakaian biasa mereka."
+   ],
+   [
+    "cawat",
+    "Apakah kulit kayu pakaian sehari-hari?",
+    [
+     0.07,
+     -0.714,
+     0.076
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Sekitar tahun 1870 kain itu barang mewah. Di sini bagian ini perkiraan, hanya supaya badan tertutup."
+   ],
+   [
+    "kulit",
+    "Kenapa ekornya dibiarkan?",
+    [
+     0.101,
+     -0.839,
+     0.143
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ekor yang menggantung menjadi hiasan. Schweinfurth menulis bahwa kulit binatang adalah pakaian biasa mereka."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "nubia",
+ "bahan": {
+  "kulit_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#83331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e2d8c0",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2c201b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "linen_hijau": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#3d7a63",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "manik_hijau": {
+   "jenis": "polos",
+   "warna": "#3f9a8c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#1c1613",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kain_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ece5d2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_busur": {
+   "jenis": "polos",
+   "warna": "#7c3f22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "ujung_hitam": {
+   "jenis": "polos",
+   "warna": "#1d1815",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#cdbb94",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#b0894f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batu_api": {
+   "jenis": "polos",
+   "warna": "#6d6459",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "rok",
+  "juluran",
+  "kalung",
+  "gelang",
+  "helm",
+  "busur",
+  "panah"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "ikat": "rok"
+ },
+ "grup": [
+  "busur",
+  "gelang",
+  "helm",
+  "ikat",
+  "juluran",
+  "kalung",
+  "panah",
+  "rok"
+ ],
+ "tahap": [
+  "rambut_sisi",
+  "pita",
+  "rambut_atas",
+  "dalam"
+ ],
+ "jala": [
+  "busur__kayu_busur",
+  "busur__tali_busur",
+  "busur__ujung_hitam",
+  "gelang__kulit_putih",
+  "gelang__manik_hijau",
+  "ikat__kulit_gelap",
+  "ikat__kulit_merah",
+  "ikat__kulit_putih",
+  "ikat__linen_hijau",
+  "juluran__kulit_gelap",
+  "juluran__kulit_merah",
+  "juluran__kulit_putih",
+  "kabuto_dalam__rambut_kepala",
+  "kabuto_pita__kain_putih",
+  "kabuto_rambut_atas__rambut_kepala",
+  "kabuto_rambut_sisi__rambut_kepala",
+  "kalung__manik_hijau",
+  "panah__batu_api",
+  "panah__kayu_panah",
+  "panah__tali_busur",
+  "rok__kulit_merah",
+  "rok__kulit_putih"
+ ],
+ "siaga": 5.0
+}

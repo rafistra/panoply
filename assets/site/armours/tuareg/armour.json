@@ -1,0 +1,1058 @@
+{
+ "id": "tuareg",
+ "nama": "Bangsawan Tuareg",
+ "tahun": 1900,
+ "tempat": "Ahaggar, Aljazair, sekitar 1900",
+ "sub": "Ahaggar, Sahara Tengah",
+ "peta": {
+  "w": "afrika",
+  "x": "Bangsawan gurun dengan cadar nila, topi merah tinggi, pedang takoba, tombak besi, dan perisai kulit antelop."
+ },
+ "lambang": "tuareg touareg ahaggar hoggar taitoq imuhagh amazigh berber tagelmust cadar veil takoba telek allagh arhar perisai sahara aljazair algeria",
+ "pembuka": "Di antara orang Tuareg, laki-laki dewasalah yang bercadar. Hanya matanya yang terlihat, juga di depan keluarganya sendiri.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8d6a42",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_sandal": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2f22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#262b45",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "takammist": {
+   "jenis": "ubin",
+   "peta": "check.jpg",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sulam": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#ece7da",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#1b1d3a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sabuk_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#86301f",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kain_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e9e2d0",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "serpentin": {
+   "jenis": "polos",
+   "warna": "#41584a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "jimat": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c3422",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_jimat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#8c2e25",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "fez": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7e231d",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "jumbai": {
+   "jenis": "polos",
+   "warna": "#151319",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "cadar": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#1b1d33",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2a201b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#6a4526",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_cokelat": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e3d22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3f5a3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gelang_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a3222",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuning": {
+   "jenis": "polos",
+   "warna": "#b9933e",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.85
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b9986a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3526",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "gelang",
+  "celana",
+  "sandal",
+  "takammist",
+  "sabuk_merah",
+  "jubah",
+  "ikat",
+  "jimat",
+  "takoba",
+  "helm",
+  "telek",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "cadar": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "cadar": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ikat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "jimat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk_merah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "takammist": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "takoba": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "telek": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   3.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   5,
+   0.45,
+   0.16
+  ],
+  [
+   5.6,
+   0.47,
+   0.16
+  ],
+  [
+   9,
+   0.47,
+   0.16
+  ],
+  [
+   9.6,
+   0.47,
+   0.28
+  ],
+  [
+   11,
+   0.47,
+   0.28
+  ],
+  [
+   11.6,
+   0.47,
+   0.8
+  ],
+  [
+   12,
+   0.47,
+   0.8
+  ],
+  [
+   12.6,
+   0.67,
+   0.8
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Gelang batu, ahabedj",
+   "petak": 0,
+   "teks": "Gelang batu hijau di lengan kanan atas.",
+   "kenapa": "Orang percaya gelang itu menguatkan tebasan pedang. Sering juga menjadi tanda cinta dari tunangan.",
+   "tombol": "Pakai gelang batu, ahabedj",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Celana nila lebar",
+   "petak": 1,
+   "teks": "Celana yang sangat lebar dengan ban sempit di pergelangan.",
+   "kenapa": "Udara bergerak di dalam kain, jadi badan tetap sejuk. Warna putih juga tercatat.",
+   "tombol": "Pakai celana nila lebar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sandal gurun, iratimen",
+   "petak": 2,
+   "teks": "Sandal yang sangat lebar di depan, dari empat lapis kulit.",
+   "kenapa": "Telapak yang lebar tidak mudah terbenam di pasir. Ukurannya kami hitung dari gambar Duveyrier.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah dalam, takammist",
+   "petak": 3,
+   "teks": "Jubah lebar bergaris biru sampai bawah lutut.",
+   "kenapa": "Sebagian. Di foto tahun 1888 pinggir jubah dalam yang pucat menyembul di bawah jubah gelap.",
+   "tombol": "Pakai jubah dalam, takammist",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk wol merah",
+   "petak": 4,
+   "teks": "Sabuk merah di bawah lilitan kain putih.",
+   "kenapa": "Bissuel menyebutnya dalam daftar pakaian mereka. Lebarnya kami baca dari foto.",
+   "tombol": "Pakai sabuk wol merah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah nila tua, takarbast",
+   "petak": 5,
+   "teks": "Jubah tanpa lengan yang sisinya dilempar ke bahu.",
+   "kenapa": "Kain dicelup nila berkali-kali lalu dipukul sampai berkilau. Warnanya sering membekas di kulit pemakainya.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kain putih bersilang",
+   "petak": 6,
+   "teks": "Kain putih yang membentuk X di dada lalu melilit pinggang.",
+   "kenapa": "Menahan jubah yang lebar supaya tidak mengganggu saat bergerak.",
+   "tombol": "Pakai kain putih bersilang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kotak jimat",
+   "petak": 7,
+   "teks": "Tiga kotak kulit kecil di dada dengan tali tebal.",
+   "kenapa": "Ada yang memakai sekitar dua puluh. Bentuk tiga kotak ini perkiraan kami.",
+   "tombol": "Pakai kotak jimat",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Takoba, pedang lurus",
+   "petak": 8,
+   "teks": "Pedang lebar bermata dua, sekitar 90 cm, disandang di bahu.",
+   "kenapa": "Duveyrier menulis sebagian besar datang dari Solingen, Jerman. Gagang dan sarungnya dibuat setempat.",
+   "tombol": "Ambil takoba, pedang lurus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi tinggi dan cadar",
+   "petak": 9,
+   "teks": "Topi merah berjumbai hitam, dililit cadar nila yang mengilap.",
+   "kenapa": "Siang dan malam, juga saat makan; cadarnya hanya diangkat sedikit.",
+   "tombol": "Pasang topi dan cadar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Telek, belati lengan",
+   "petak": 10,
+   "teks": "Belati di sisi dalam lengan kiri, gagang dekat telapak.",
+   "kenapa": "Dengan tangan kanan, cepat sekali. Panjangnya kami buat satu hasta menurut Duveyrier.",
+   "tombol": "Ambil telek, belati lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Allagh, tombak besi",
+   "petak": 11,
+   "teks": "Tombak 2,4 meter yang seluruhnya dari besi, dengan kait di bawah mata.",
+   "kenapa": "Batangnya hanya setebal 1,3 cm. Ujung bawah yang pipih membuatnya seimbang saat dilempar.",
+   "tombol": "Ambil allagh, tombak besi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Arhar, perisai antelop",
+   "petak": 12,
+   "teks": "Perisai tinggi dari kulit antelop dengan torehan silang halus.",
+   "kenapa": "Tidak ada buktinya. Arti torehan itu tidak pasti, dan bentuk serupa dipakai banyak bangsa di Sahara.",
+   "tombol": "Ambil arhar, perisai antelop",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "gelang",
+   "nama": "Gelang batu, ahabedj",
+   "teks": "Gelang batu hijau di lengan kanan atas. Orang percaya gelang itu menguatkan tebasan pedang. Sering juga menjadi tanda cinta dari tunangan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana nila lebar",
+   "teks": "Celana yang sangat lebar dengan ban sempit di pergelangan. Udara bergerak di dalam kain, jadi badan tetap sejuk. Warna putih juga tercatat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal gurun, iratimen",
+   "teks": "Sandal yang sangat lebar di depan, dari empat lapis kulit. Telapak yang lebar tidak mudah terbenam di pasir. Ukurannya kami hitung dari gambar Duveyrier.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "takammist",
+   "nama": "Jubah dalam, takammist",
+   "teks": "Jubah lebar bergaris biru sampai bawah lutut. Sebagian. Di foto tahun 1888 pinggir jubah dalam yang pucat menyembul di bawah jubah gelap.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^takammist__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk_merah",
+   "nama": "Sabuk wol merah",
+   "teks": "Sabuk merah di bawah lilitan kain putih. Bissuel menyebutnya dalam daftar pakaian mereka. Lebarnya kami baca dari foto.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk_merah__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah nila tua, takarbast",
+   "teks": "Jubah tanpa lengan yang sisinya dilempar ke bahu. Kain dicelup nila berkali-kali lalu dipukul sampai berkilau. Warnanya sering membekas di kulit pemakainya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "ikat",
+   "nama": "Kain putih bersilang",
+   "teks": "Kain putih yang membentuk X di dada lalu melilit pinggang. Menahan jubah yang lebar supaya tidak mengganggu saat bergerak.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^ikat__"
+    ]
+   ]
+  },
+  {
+   "id": "jimat",
+   "nama": "Kotak jimat",
+   "teks": "Tiga kotak kulit kecil di dada dengan tali tebal. Ada yang memakai sekitar dua puluh. Bentuk tiga kotak ini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jimat__"
+    ]
+   ]
+  },
+  {
+   "id": "takoba",
+   "nama": "Takoba, pedang lurus",
+   "teks": "Pedang lebar bermata dua, sekitar 90 cm, disandang di bahu. Duveyrier menulis sebagian besar datang dari Solingen, Jerman. Gagang dan sarungnya dibuat setempat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^takoba__"
+    ]
+   ]
+  },
+  {
+   "id": "telek",
+   "nama": "Telek, belati lengan",
+   "teks": "Belati di sisi dalam lengan kiri, gagang dekat telapak. Dengan tangan kanan, cepat sekali. Panjangnya kami buat satu hasta menurut Duveyrier.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^telek__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Allagh, tombak besi",
+   "teks": "Tombak 2,4 meter yang seluruhnya dari besi, dengan kait di bawah mata. Batangnya hanya setebal 1,3 cm. Ujung bawah yang pipih membuatnya seimbang saat dilempar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Arhar, perisai antelop",
+   "teks": "Perisai tinggi dari kulit antelop dengan torehan silang halus. Tidak ada buktinya. Arti torehan itu tidak pasti, dan bentuk serupa dipakai banyak bangsa di Sahara.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jumbai",
+   "nama": "Jumbai hitam",
+   "teks": "Jumbai besar yang jatuh dari puncak topi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jumbai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_lilit",
+   "nama": "Cadar nila",
+   "teks": "Kain tipis dari pita-pita sempit. Satu lilitan menutup hidung dan mulut, satu lagi menutup dahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_lilit(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_ikat",
+   "nama": "Ikat dahi putih",
+   "teks": "Kain putih di atas cadar, ujungnya jatuh di sisi kepala.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_ikat(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topi",
+   "nama": "Topi merah tinggi",
+   "teks": "Fez tinggi dari wol merah. Pada 1905 seorang Taitoq masih memakainya dengan bangga di musim panas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "tuareg_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang batu, ahabedj",
+   "sebutan": "ahabedj",
+   "jala": "^gelang__",
+   "langkah": 1,
+   "bahan": "Serpentin",
+   "teks": "Gelang batu hijau di lengan kanan atas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_celana",
+   "kat": "pakaian",
+   "nama": "Celana nila lebar",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 2,
+   "bahan": "Katun",
+   "teks": "Celana yang sangat lebar dengan ban sempit di pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal gurun, iratimen",
+   "sebutan": "iratimen",
+   "jala": "^sandal__",
+   "langkah": 3,
+   "bahan": "Kulit unta dan kambing",
+   "teks": "Sandal yang sangat lebar di depan, dari empat lapis kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_takammist",
+   "kat": "pakaian",
+   "nama": "Jubah dalam, takammist",
+   "sebutan": "takammist",
+   "jala": "^takammist__",
+   "langkah": 4,
+   "bahan": "Katun",
+   "teks": "Jubah lebar bergaris biru sampai bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_sabuk_merah",
+   "kat": "pakaian",
+   "nama": "Sabuk wol merah",
+   "sebutan": "",
+   "jala": "^sabuk_merah__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Sabuk merah di bawah lilitan kain putih.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah nila tua, takarbast",
+   "sebutan": "takarbast",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Katun",
+   "teks": "Jubah tanpa lengan yang sisinya dilempar ke bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_ikat",
+   "kat": "pakaian",
+   "nama": "Kain putih bersilang",
+   "sebutan": "",
+   "jala": "^ikat__",
+   "langkah": 7,
+   "bahan": "Katun",
+   "teks": "Kain putih yang membentuk X di dada lalu melilit pinggang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_jimat",
+   "kat": "pakaian",
+   "nama": "Kotak jimat",
+   "sebutan": "",
+   "jala": "^jimat__",
+   "langkah": 8,
+   "bahan": "Kulit",
+   "teks": "Tiga kotak kulit kecil di dada dengan tali tebal.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_takoba",
+   "kat": "senjata",
+   "nama": "Takoba, pedang lurus",
+   "sebutan": "takoba",
+   "jala": "^takoba__",
+   "langkah": 9,
+   "bahan": "Besi, kulit, kuningan",
+   "teks": "Pedang lebar bermata dua, sekitar 90 cm, disandang di bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "tuareg_helm",
+   "kat": "helm",
+   "nama": "Topi tinggi dan cadar",
+   "sebutan": "tagelmust",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Wol, katun",
+   "teks": "Topi merah berjumbai hitam, dililit cadar nila yang mengilap.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tuareg_telek",
+   "kat": "senjata",
+   "nama": "Telek, belati lengan",
+   "sebutan": "telek",
+   "jala": "^telek__",
+   "langkah": 11,
+   "bahan": "Besi, tanduk, kulit",
+   "teks": "Belati di sisi dalam lengan kiri, gagang dekat telapak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "tuareg_tombak",
+   "kat": "senjata",
+   "nama": "Allagh, tombak besi",
+   "sebutan": "allagh",
+   "jala": "^tombak__",
+   "langkah": 12,
+   "bahan": "Besi",
+   "teks": "Tombak 2,4 meter yang seluruhnya dari besi, dengan kait di bawah mata.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "tuareg_perisai",
+   "kat": "senjata",
+   "nama": "Arhar, perisai antelop",
+   "sebutan": "arhar",
+   "jala": "^perisai__",
+   "langkah": 13,
+   "bahan": "Kulit antelop",
+   "teks": "Perisai tinggi dari kulit antelop dengan torehan silang halus.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Topi dan cadar utuh",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Jumbai hitam",
+   "teks": "Jumbai besar yang jatuh dari puncak topi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Cadar nila",
+   "teks": "Kain tipis dari pita-pita sempit. Satu lilitan menutup hidung dan mulut, satu lagi menutup dahi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Ikat dahi putih",
+   "teks": "Kain putih di atas cadar, ujungnya jatuh di sisi kepala.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi merah tinggi",
+   "teks": "Fez tinggi dari wol merah. Pada 1905 seorang Taitoq masih memakainya dengan bangga di musim panas.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Jubah gurun berlapis, cadar, dan senjata jarak dekat.",
+   "kenapa": "Pakaian dan senjatanya terbukti dari tiga buku dan satu foto. Corak perisai dan kotak jimatnya kami tafsirkan.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Topi merah berjumbai hitam, dililit cadar nila yang mengilap.",
+   "kenapa": "Siang dan malam, juga saat makan; cadarnya hanya diangkat sedikit.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Jubah tanpa lengan yang sisinya dilempar ke bahu.",
+   "kenapa": "Kain dicelup nila berkali-kali lalu dipukul sampai berkilau. Warnanya sering membekas di kulit pemakainya.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Perisai tinggi dari kulit antelop dengan torehan silang halus.",
+   "kenapa": "Tidak ada buktinya. Arti torehan itu tidak pasti, dan bentuk serupa dipakai banyak bangsa di Sahara.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Sandal yang sangat lebar di depan, dari empat lapis kulit.",
+   "kenapa": "Telapak yang lebar tidak mudah terbenam di pasir. Ukurannya kami hitung dari gambar Duveyrier.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang lebar bermata dua, sekitar 90 cm, disandang di bahu.",
+   "kenapa": "Duveyrier menulis sebagian besar datang dari Solingen, Jerman. Gagang dan sarungnya dibuat setempat.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pakaian, cadar, dan senjata, 1888.",
+   "judul": "Bissuel, Les Touareg de l'Ouest, 1888",
+   "url": "https://archive.org/details/lestouaregdelou00bissgoog"
+  },
+  {
+   "klaim": "Foto kelompok Taitoq di Aljir.",
+   "judul": "Prisonniers touaregs, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Les_prisonniers_touaregs_du_fort_Bab-Azzoun.jpg"
+  },
+  {
+   "klaim": "Pakaian dan perisai di Ahaggar, 1905.",
+   "judul": "Benhazera, Six mois chez les Touareg du Ahaggar, 1908",
+   "url": "https://archive.org/details/sixmoischezlest00benhgoog"
+  },
+  {
+   "klaim": "Gelang, sandal, takoba, tombak, dan perisai.",
+   "judul": "Duveyrier, Les Touareg du Nord, 1864",
+   "url": "https://archive.org/details/lestouaregdunor00duvegoog"
+  },
+  {
+   "klaim": "Gambar senjata dan sandal.",
+   "judul": "Duveyrier, plates XXIV and XXV",
+   "url": "https://archive.org/details/explorationdusa00cossgoog"
+  },
+  {
+   "klaim": "Garis luar perisai dan torehan silangnya.",
+   "judul": "Shield 1992.196.1, Brooklyn Museum, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_1992.196.1_Shield_(2).jpg"
+  },
+  {
+   "klaim": "Belati lengan dan bahannya.",
+   "judul": "Dagger AF3366A, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/319677"
+  },
+  {
+   "klaim": "Ukuran dan berat takoba.",
+   "judul": "Takoba 69.160.1, The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/27384"
+  },
+  {
+   "klaim": "Gagang, sarung, dan tali takoba.",
+   "judul": "Takoba, Museum Ulm",
+   "url": "https://bawue.museum-digital.de/object/80987?navlang=en"
+  },
+  {
+   "klaim": "Tombak yang seluruhnya dari besi.",
+   "judul": "Spear AF3347, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/279085"
+  },
+  {
+   "klaim": "Arti silang yang tidak pasti.",
+   "judul": "Arms and Armour Africa 15, Pitt Rivers Museum",
+   "url": "https://web.archive.org/web/2020id_/http://web.prm.ox.ac.uk/weapons/index.php/tour-by-region/oceania/africa/arms-and-armour-africa-15/index.html"
+  },
+  {
+   "klaim": "Perisai bersilang pada 1824.",
+   "judul": "Denham and Clapperton, Narrative of Travels",
+   "url": "https://archive.org/details/narrativetravel00browgoog"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm",
+    "Seberapa lama ia bercadar?",
+    [
+     0.042,
+     0.16,
+     0.105
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Siang dan malam, juga saat makan; cadarnya hanya diangkat sedikit."
+   ],
+   [
+    "jubah",
+    "Kenapa mengilap?",
+    [
+     0.044,
+     -0.715,
+     0.178
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain dicelup nila berkali-kali lalu dipukul sampai berkilau. Warnanya sering membekas di kulit pemakainya."
+   ],
+   [
+    "gelang",
+    "Untuk apa gelang batu?",
+    [
+     -0.191,
+     -0.368,
+     0.025
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Orang percaya gelang itu menguatkan tebasan pedang. Sering juga menjadi tanda cinta dari tunangan."
+   ],
+   [
+    "takammist",
+    "Apakah terlihat dari luar?",
+    [
+     0.045,
+     -0.938,
+     0.181
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sebagian. Di foto tahun 1888 pinggir jubah dalam yang pucat menyembul di bawah jubah gelap."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,885 @@
+{
+ "id": "mahdi",
+ "nama": "Prajurit Ansar",
+ "tahun": 1890,
+ "tempat": "Sudan, sekitar 1890",
+ "sub": "Sudan, negara Mahdi",
+ "peta": {
+  "w": "afrika",
+  "x": "Pengikut Mahdi dengan jibba bertambal, serban putih, pedang kaskara di bahu, tombak, dan perisai kulit bundar."
+ },
+ "lambang": "ansar mahdi mahdist sudan jibba jubbah kaskara omdurman khartoum gordon khalifa abdullahi serban turban 1885 1890 1898",
+ "pembuka": "Jibba bertambal mulanya tanda hidup sederhana. Lama-lama ia menjadi seragam rapi bagi tentara Mahdi.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4427",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_sandal": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#553420",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sirwal": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e8dfca",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "jibba": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#d8c9a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pinggir": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#1f2138",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "cokelat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a66c36",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#1a172c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "karat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#874a30",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "biru_abu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#4b5468",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "garis": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#241f22",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "ikat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ece5d4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "serban": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#ebe4d4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "takia": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#b89b62",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_manik": {
+   "jenis": "polos",
+   "warna": "#2b1b13",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#17110e",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b3320",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#43372d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#352a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3c30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lubang": {
+   "jenis": "polos",
+   "warna": "#17120f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#17110e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sirwal",
+  "sandal",
+  "jibba",
+  "ikat",
+  "pedang",
+  "tasbih",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ikat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jibba": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "sirwal": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tasbih": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.23
+  ],
+  [
+   7,
+   0.45,
+   0.23
+  ],
+  [
+   7.6,
+   0.45,
+   0.25
+  ],
+  [
+   8,
+   0.45,
+   0.25
+  ],
+  [
+   8.6,
+   0.63,
+   0.25
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sirwal putih",
+   "petak": 0,
+   "teks": "Celana lurus dan longgar dengan ujung terbuka.",
+   "kenapa": "Sirwal termasuk pakaian pengikut Mahdi menurut tiga saksi yang berbeda.",
+   "tombol": "Pakai sirwal putih",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sandal bertali jari",
+   "petak": 1,
+   "teks": "Sandal kulit polos dengan dua tali.",
+   "kenapa": "Keduanya ada. Bentuk tali sandalnya perkiraan kami.",
+   "tombol": "Pakai sandal bertali jari",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jibba bertambal",
+   "petak": 2,
+   "teks": "Baju katun krem dengan tambalan wol cokelat dan biru tua.",
+   "kenapa": "Pada jibba di London letaknya rapi dan hampir simetris di depan, belakang, dan lengan.",
+   "tombol": "Pasang jibba bertambal",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kain pinggang dan bahu",
+   "petak": 3,
+   "teks": "Kain putih lebar di pinggang, dan satu kain lagi di bahu kiri.",
+   "kenapa": "Cara memakainya mengikuti foto Said Bey Gumaa di buku tahun 1899. Aturan awal malah menyebut ikat pinggang jerami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kaskara bersarung",
+   "petak": 4,
+   "teks": "Pedang 105 cm yang disandang dari bahu dengan tali kulit.",
+   "kenapa": "Itu gaya khas sarung kaskara, seperti daun. Bilahnya sendiri tetap lurus.",
+   "tombol": "Ambil kaskara bersarung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tasbih kayu",
+   "petak": 5,
+   "teks": "Seuntai manik kayu gelap di leher.",
+   "kenapa": "Khalifa memasukkan tasbih dalam satu set pakaian pengikut. Ukuran maniknya perkiraan kami.",
+   "tombol": "Pakai tasbih kayu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi palem dan serban",
+   "petak": 6,
+   "teks": "Topi anyaman yang hampir tertutup serban putih.",
+   "kenapa": "Itu cara memakai serban di antara pengikut Mahdi, tulis Ohrwalder. Sisi gantungnya tafsiran kami.",
+   "tombol": "Pasang serban",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak lebar",
+   "petak": 7,
+   "teks": "Tombak sekitar 1,8 meter dengan mata 25 cm.",
+   "kenapa": "Banyak yang bersenapan. Tetapi tombak dan pedang tetap dipakai sampai akhir.",
+   "tombol": "Ambil tombak lebar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai kulit bundar",
+   "petak": 8,
+   "teks": "Perisai 55 cm dengan tonjolan hampir setengah bola.",
+   "kenapa": "Perisai ini dari Sudan, diambil pada Maret 1891 menurut labelnya. Dipakai bersama jibba ini adalah tafsiran.",
+   "tombol": "Ambil perisai kulit bundar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sirwal",
+   "nama": "Sirwal putih",
+   "teks": "Celana lurus dan longgar dengan ujung terbuka. Sirwal termasuk pakaian pengikut Mahdi menurut tiga saksi yang berbeda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sirwal__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal bertali jari",
+   "teks": "Sandal kulit polos dengan dua tali. Keduanya ada. Bentuk tali sandalnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "jibba",
+   "nama": "Jibba bertambal",
+   "teks": "Baju katun krem dengan tambalan wol cokelat dan biru tua. Pada jibba di London letaknya rapi dan hampir simetris di depan, belakang, dan lengan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jibba__"
+    ]
+   ]
+  },
+  {
+   "id": "ikat",
+   "nama": "Kain pinggang dan bahu",
+   "teks": "Kain putih lebar di pinggang, dan satu kain lagi di bahu kiri. Cara memakainya mengikuti foto Said Bey Gumaa di buku tahun 1899. Aturan awal malah menyebut ikat pinggang jerami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^ikat__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Kaskara bersarung",
+   "teks": "Pedang 105 cm yang disandang dari bahu dengan tali kulit. Itu gaya khas sarung kaskara, seperti daun. Bilahnya sendiri tetap lurus.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tasbih",
+   "nama": "Tasbih kayu",
+   "teks": "Seuntai manik kayu gelap di leher. Khalifa memasukkan tasbih dalam satu set pakaian pengikut. Ukuran maniknya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tasbih__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak lebar",
+   "teks": "Tombak sekitar 1,8 meter dengan mata 25 cm. Banyak yang bersenapan. Tetapi tombak dan pedang tetap dipakai sampai akhir.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai kulit bundar",
+   "teks": "Perisai 55 cm dengan tonjolan hampir setengah bola. Perisai ini dari Sudan, diambil pada Maret 1891 menurut labelnya. Dipakai bersama jibba ini adalah tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_ujung",
+   "nama": "Ujung serban",
+   "teks": "Satu ujung kain yang dibiarkan jatuh di belakang bahu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_ujung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_takia",
+   "nama": "Takia, topi palem",
+   "teks": "Topi bundar dari anyaman daun palem. Hanya puncaknya yang terlihat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_takia(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Lilitan serban",
+   "teks": "Kain katun putih yang dililit bersilang di dahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "mahdi_sirwal",
+   "kat": "pakaian",
+   "nama": "Sirwal putih",
+   "sebutan": "",
+   "jala": "^sirwal__",
+   "langkah": 1,
+   "bahan": "Katun",
+   "teks": "Celana lurus dan longgar dengan ujung terbuka.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal bertali jari",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit polos dengan dua tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_jibba",
+   "kat": "zirah",
+   "nama": "Jibba bertambal",
+   "sebutan": "jibba",
+   "jala": "^jibba__",
+   "langkah": 3,
+   "bahan": "Katun, wol",
+   "teks": "Baju katun krem dengan tambalan wol cokelat dan biru tua.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_ikat",
+   "kat": "pakaian",
+   "nama": "Kain pinggang dan bahu",
+   "sebutan": "",
+   "jala": "^ikat__",
+   "langkah": 4,
+   "bahan": "Katun",
+   "teks": "Kain putih lebar di pinggang, dan satu kain lagi di bahu kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_pedang",
+   "kat": "senjata",
+   "nama": "Kaskara bersarung",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 5,
+   "bahan": "Besi, kulit",
+   "teks": "Pedang 105 cm yang disandang dari bahu dengan tali kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "mahdi_tasbih",
+   "kat": "pakaian",
+   "nama": "Tasbih kayu",
+   "sebutan": "",
+   "jala": "^tasbih__",
+   "langkah": 6,
+   "bahan": "Kayu",
+   "teks": "Seuntai manik kayu gelap di leher.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_helm",
+   "kat": "helm",
+   "nama": "Topi palem dan serban",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Daun palem, katun",
+   "teks": "Topi anyaman yang hampir tertutup serban putih.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mahdi_tombak",
+   "kat": "senjata",
+   "nama": "Tombak lebar",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak sekitar 1,8 meter dengan mata 25 cm.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "mahdi_perisai",
+   "kat": "senjata",
+   "nama": "Perisai kulit bundar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kulit mentah tebal",
+   "teks": "Perisai 55 cm dengan tonjolan hampir setengah bola.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Topi dan serban",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Ujung serban",
+   "teks": "Satu ujung kain yang dibiarkan jatuh di belakang bahu.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Takia, topi palem",
+   "teks": "Topi bundar dari anyaman daun palem. Hanya puncaknya yang terlihat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lilitan serban",
+   "teks": "Kain katun putih yang dililit bersilang di dahi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pakaian seragam yang sederhana, tanpa zirah.",
+   "kenapa": "Jibba, serban, pedang, dan perisainya terbukti dari benda museum dan saksi mata, tetapi tidak dari satu orang.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Topi anyaman yang hampir tertutup serban putih.",
+   "kenapa": "Itu cara memakai serban di antara pengikut Mahdi, tulis Ohrwalder. Sisi gantungnya tafsiran kami.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baju katun krem dengan tambalan wol cokelat dan biru tua.",
+   "kenapa": "Pada jibba di London letaknya rapi dan hampir simetris di depan, belakang, dan lengan.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Perisai 55 cm dengan tonjolan hampir setengah bola.",
+   "kenapa": "Perisai ini dari Sudan, diambil pada Maret 1891 menurut labelnya. Dipakai bersama jibba ini adalah tafsiran.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sandal kulit polos dengan dua tali.",
+   "kenapa": "Keduanya ada. Bentuk tali sandalnya perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang 105 cm yang disandang dari bahu dengan tali kulit.",
+   "kenapa": "Itu gaya khas sarung kaskara, seperti daun. Bilahnya sendiri tetap lurus.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Jibba yang menjadi dasar model.",
+   "judul": "Jibba CIRC.563-1967, V&A",
+   "url": "https://collections.vam.ac.uk/item/O363081/"
+  },
+  {
+   "klaim": "Foto cara memakai jibba dan serban.",
+   "judul": "Neufeld, A Prisoner of the Khaleefa, 1899",
+   "url": "https://archive.org/details/prisonerofkhalee00neufuoft"
+  },
+  {
+   "klaim": "Aturan pakaian, topi palem, dan pedang di bahu.",
+   "judul": "Ohrwalder, Ten Years' Captivity in the Mahdi's Camp",
+   "url": "https://archive.org/details/tenyearscaptivi01winggoog"
+  },
+  {
+   "klaim": "Uraian jibba, sirwal, dan serban.",
+   "judul": "Slatin, Fire and Sword in the Sudan",
+   "url": "https://archive.org/details/fireswordinsudan00slat"
+  },
+  {
+   "klaim": "Surat Khalifa, perisai, dan senapan di pasukan.",
+   "judul": "Wingate, Mahdiism and the Egyptian Sudan",
+   "url": "https://archive.org/details/mahdiismandegyp00winggoog"
+  },
+  {
+   "klaim": "Ukuran kaskara.",
+   "judul": "Kaskara AF3365A, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/198124"
+  },
+  {
+   "klaim": "Sarung kulit dengan tali sandang.",
+   "judul": "Sword sheath AF3365B, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/409061"
+  },
+  {
+   "klaim": "Perisai kulit, Maret 1891.",
+   "judul": "Shield AF2868, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/39191"
+  },
+  {
+   "klaim": "Lima kaskara lain sebagai pembanding ukuran.",
+   "judul": "Kaskara 27266, The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/27266"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa satu ujungnya menggantung?",
+    [
+     0.029,
+     0.113,
+     0.128
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Itu cara memakai serban di antara pengikut Mahdi, tulis Ohrwalder. Sisi gantungnya tafsiran kami."
+   ],
+   [
+    "jibba",
+    "Apakah tambalannya asal tempel?",
+    [
+     0.037,
+     -0.626,
+     0.139
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Pada jibba di London letaknya rapi dan hampir simetris di depan, belakang, dan lengan."
+   ],
+   [
+    "sirwal",
+    "Apakah semua memakainya?",
+    [
+     0.175,
+     -1.022,
+     0.109
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sirwal termasuk pakaian pengikut Mahdi menurut tiga saksi yang berbeda."
+   ],
+   [
+    "ikat",
+    "Dari mana cara memakainya?",
+    [
+     0.068,
+     -0.61,
+     0.17
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Cara memakainya mengikuti foto Said Bey Gumaa di buku tahun 1899. Aturan awal malah menyebut ikat pinggang jerami."
+   ]
+  ]
+ }
+}

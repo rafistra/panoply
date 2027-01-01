@@ -1,0 +1,633 @@
+{
+ "id": "nubia",
+ "nama": "Pemanah Nubia",
+ "tahun": -2000,
+ "tempat": "Asyut, sekitar 2000 SM",
+ "sub": "Asyut, Mesir Hulu",
+ "peta": {
+  "w": "afrika",
+  "x": "Salah satu dari empat puluh pemanah kayu di makam Gubernur Mesehti: rok merah pendek, busur, dan empat anak panah."
+ },
+ "lambang": "nubia nubian kush mesir egypt asyut mesehti pemanah archer busur bow panah arrow kerajaan pertengahan middle kingdom model kayu kuno ancient africa",
+ "pembuka": "Sosok ini mengikuti satu barisan pemanah kayu kecil dari makam Mesehti. Warnanya masih hampir utuh setelah empat ribu tahun.",
+ "bahan": {
+  "kulit_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#83331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e2d8c0",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2c201b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "linen_hijau": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#3d7a63",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "manik_hijau": {
+   "jenis": "polos",
+   "warna": "#3f9a8c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#1c1613",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kain_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ece5d2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_busur": {
+   "jenis": "polos",
+   "warna": "#7c3f22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "ujung_hitam": {
+   "jenis": "polos",
+   "warna": "#1d1815",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#cdbb94",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#b0894f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batu_api": {
+   "jenis": "polos",
+   "warna": "#6d6459",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "rok",
+  "juluran",
+  "kalung",
+  "gelang",
+  "helm",
+  "busur",
+  "panah"
+ ],
+ "ikut": {
+  "ikat": "rok"
+ },
+ "tunda": [],
+ "datang": {
+  "busur": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ikat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "juluran": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kalung": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rok": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.21
+  ],
+  [
+   5,
+   0.45,
+   0.21
+  ],
+  [
+   5.6,
+   0.5,
+   0.24
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Rok merah pendek",
+   "petak": 0,
+   "teks": "Kain atau kulit merah yang sangat pendek, melengkung naik di depan, berkelim putih.",
+   "kenapa": "Paha yang bebas memudahkan langkah panjang. Bahannya kami tafsirkan sebagai kulit, seperti temuan di kuburan Nubia Hierakonpolis.",
+   "tombol": "Pakai rok merah pendek",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Juluran belah ketupat",
+   "petak": 1,
+   "teks": "Jalur merah panjang di depan, berhias lima belah ketupat putih.",
+   "kenapa": "Artinya tidak diketahui. Pola serupa dari kulit tempelan ditemukan di sebuah kuburan Nubia di Hierakonpolis.",
+   "tombol": "Pakai juluran belah ketupat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalung manik",
+   "petak": 2,
+   "teks": "Satu untai manik biru hijau yang pas di pangkal leher.",
+   "kenapa": "Di model hanya tampak garis hijau tipis. Kami menafsirkannya sebagai untaian manik fayans.",
+   "tombol": "Pakai kalung manik",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Gelang lengan dan kaki",
+   "petak": 3,
+   "teks": "Manik di pergelangan tangan dan kaki, serta satu pita putih di lengan kanan.",
+   "kenapa": "Pita lengan dan garis pergelangan tangan dicatat hanya pada satu orang. Garis di kaki ada pada beberapa orang.",
+   "tombol": "Pakai gelang lengan dan kaki",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rambut dan pita kepala",
+   "petak": 4,
+   "teks": "Rambut hitam tebal yang dipotong rata, diikat pita putih di atas dahi.",
+   "kenapa": "Kami membuatnya sebagai rambut asli. Gumpalan rambut berkepang ditemukan di kuburan Nubia di Hierakonpolis.",
+   "tombol": "Pasang rambut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Busur kayu",
+   "petak": 5,
+   "teks": "Satu batang kayu hampir lurus dengan dua ujung hitam, sekitar 1,2 meter.",
+   "kenapa": "Di model kira-kira 0,7 tinggi orang. Di nisan Gebelein busurnya hampir setinggi orang, jadi panjangnya tidak pasti.",
+   "tombol": "Ambil busur kayu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Empat anak panah",
+   "petak": 6,
+   "teks": "Empat panah gelagah yang digenggam langsung, tanpa tabung.",
+   "kenapa": "Model kayu itu tidak memperlihatkannya. Ujungnya berbentuk pahat kecil dari batu api.",
+   "tombol": "Ambil empat anak panah",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "rok",
+   "nama": "Rok merah pendek",
+   "teks": "Paha yang bebas memudahkan langkah panjang. Bahannya kami tafsirkan sebagai kulit, seperti temuan di kuburan Nubia Hierakonpolis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rok__"
+    ],
+    [
+     "^ikat__"
+    ]
+   ]
+  },
+  {
+   "id": "juluran",
+   "nama": "Juluran belah ketupat",
+   "teks": "Jalur merah panjang di depan, berhias lima belah ketupat putih. Artinya tidak diketahui. Pola serupa dari kulit tempelan ditemukan di sebuah kuburan Nubia di Hierakonpolis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^juluran__"
+    ]
+   ]
+  },
+  {
+   "id": "kalung",
+   "nama": "Kalung manik",
+   "teks": "Satu untai manik biru hijau yang pas di pangkal leher. Di model hanya tampak garis hijau tipis. Kami menafsirkannya sebagai untaian manik fayans.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kalung__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang lengan dan kaki",
+   "teks": "Manik di pergelangan tangan dan kaki, serta satu pita putih di lengan kanan. Pita lengan dan garis pergelangan tangan dicatat hanya pada satu orang. Garis di kaki ada pada beberapa orang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "busur",
+   "nama": "Busur kayu",
+   "teks": "Satu batang kayu hampir lurus dengan dua ujung hitam, sekitar 1,2 meter. Di model kira-kira 0,7 tinggi orang. Di nisan Gebelein busurnya hampir setinggi orang, jadi panjangnya tidak pasti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^busur__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Empat anak panah",
+   "teks": "Empat panah gelagah yang digenggam langsung, tanpa tabung. Model kayu itu tidak memperlihatkannya. Ujungnya berbentuk pahat kecil dari batu api.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_sisi",
+   "nama": "Rambut samping dan belakang",
+   "teks": "Rambut menutup telinga dan melebar ke bawah, lalu dipotong rata setinggi tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rambut_sisi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pita putih",
+   "teks": "Pita sekitar 2 cm yang disimpul di belakang dengan satu lingkaran dan dua ujung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_atas",
+   "nama": "Rambut atas",
+   "teks": "Bagian atas rambut. Alurnya mengikuti rambut berkepang dari kuburan Nubia, jadi ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rambut_atas(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "nubia_rok",
+   "kat": "pakaian",
+   "nama": "Rok merah pendek",
+   "sebutan": "",
+   "jala": "^(rok|ikat)__",
+   "langkah": 1,
+   "bahan": "Kulit atau linen",
+   "teks": "Kain atau kulit merah yang sangat pendek, melengkung naik di depan, berkelim putih.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "nubia_juluran",
+   "kat": "pakaian",
+   "nama": "Juluran belah ketupat",
+   "sebutan": "",
+   "jala": "^juluran__",
+   "langkah": 2,
+   "bahan": "Kulit atau linen",
+   "teks": "Jalur merah panjang di depan, berhias lima belah ketupat putih.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "nubia_kalung",
+   "kat": "pakaian",
+   "nama": "Kalung manik",
+   "sebutan": "",
+   "jala": "^kalung__",
+   "langkah": 3,
+   "bahan": "Fayans",
+   "teks": "Satu untai manik biru hijau yang pas di pangkal leher.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "nubia_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang lengan dan kaki",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 4,
+   "bahan": "Fayans, linen",
+   "teks": "Manik di pergelangan tangan dan kaki, serta satu pita putih di lengan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "nubia_helm",
+   "kat": "helm",
+   "nama": "Rambut dan pita kepala",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Rambut, linen",
+   "teks": "Rambut hitam tebal yang dipotong rata, diikat pita putih di atas dahi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "nubia_busur",
+   "kat": "senjata",
+   "nama": "Busur kayu",
+   "sebutan": "",
+   "jala": "^busur__",
+   "langkah": 6,
+   "bahan": "Kayu",
+   "teks": "Satu batang kayu hampir lurus dengan dua ujung hitam, sekitar 1,2 meter.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "nubia_panah",
+   "kat": "senjata",
+   "nama": "Empat anak panah",
+   "sebutan": "",
+   "jala": "^panah__",
+   "langkah": 7,
+   "bahan": "Gelagah, batu api",
+   "teks": "Empat panah gelagah yang digenggam langsung, tanpa tabung.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Rambut dan pita",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Rambut samping dan belakang",
+   "teks": "Rambut menutup telinga dan melebar ke bawah, lalu dipotong rata setinggi tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita putih",
+   "teks": "Pita sekitar 2 cm yang disimpul di belakang dengan satu lingkaran dan dua ujung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rambut atas",
+   "teks": "Bagian atas rambut. Alurnya mengikuti rambut berkepang dari kuburan Nubia, jadi ini tafsiran.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemanah ringan tanpa zirah, helm, atau perisai.",
+   "kenapa": "Rambut, rok, dan warnanya terbukti dari model kayu. Ukuran nyatanya kami hitung dari perbandingan badan.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Rambut hitam tebal yang dipotong rata, diikat pita putih di atas dahi.",
+   "kenapa": "Kami membuatnya sebagai rambut asli. Gumpalan rambut berkepang ditemukan di kuburan Nubia di Hierakonpolis.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Kain atau kulit merah yang sangat pendek, melengkung naik di depan, berkelim putih.",
+   "kenapa": "Paha yang bebas memudahkan langkah panjang. Bahannya kami tafsirkan sebagai kulit, seperti temuan di kuburan Nubia Hierakonpolis.",
+   "t": 1
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Di model kayu, tangan kirinya memegang busur dan tangan kanannya memegang panah. Tidak ada perisai.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Kakinya telanjang.",
+   "kenapa": "Empat puluh pemanah itu semuanya berbaris tanpa alas kaki.",
+   "t": 7
+  },
+  "senjata": {
+   "isi": "Satu batang kayu hampir lurus dengan dua ujung hitam, sekitar 1,2 meter.",
+   "kenapa": "Di model kira-kira 0,7 tinggi orang. Di nisan Gebelein busurnya hampir setinggi orang, jadi panjangnya tidak pasti.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Rambut, pakaian, warna, dan senjata empat puluh pemanah Mesehti.",
+   "judul": "Borchardt, Statuen und Statuetten 1, 1911",
+   "url": "https://www.gizapyramids.org/static/pdf%20library/borchardt_statuen_1.pdf"
+  },
+  {
+   "klaim": "Uraian Breasted dan cara memegang busur.",
+   "judul": "CG 257, Middle Kingdom Tomb Models",
+   "url": "https://mk-tomb-models.net/FILES/250.html"
+  },
+  {
+   "klaim": "Pakaian kulit, sabuk manik, dan rambut berkepang dari kuburan Nubia.",
+   "judul": "Friedman, HK27C, Sudan & Nubia 11, 2007",
+   "url": "https://www.sudarchrs.org.uk/wp-content/uploads/2019/03/SARS_SN11_Friedman-et-al_opt.pdf"
+  },
+  {
+   "klaim": "Nisan pemanah Nubia Tjenenu.",
+   "judul": "S. 1270, Museo Egizio, Turin",
+   "url": "https://collezioni.museoegizio.it/en-GB/material/S_1270"
+  },
+  {
+   "klaim": "Foto yang kami pakai untuk menghitung ukuran.",
+   "judul": "Mesehti bowmen, Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Models_Mesehti_bowmen_Borchardt.jpg"
+  },
+  {
+   "klaim": "Panel kulit berwarna dengan belah ketupat tempelan.",
+   "judul": "A Loincloth in Tomb 9, Hierakonpolis",
+   "url": "https://interactive.archaeology.org/hierakonpolis/field/loincloth.html"
+  },
+  {
+   "klaim": "Susunan barisan dan kaki telanjang.",
+   "judul": "Model of Nubian Archers, Global Egyptian Museum",
+   "url": "https://globalegyptianmuseum.org/record.aspx?id=15304"
+  },
+  {
+   "klaim": "Panjang busur pada model dan nisan.",
+   "judul": "Zieliński, Nubian archery, PAM 24/1, 2015",
+   "url": "https://www.asor.org/wp-content/uploads/2022/04/Zielinkski_New_insights_into_Nubian_archery.pdf"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm",
+    "Ini rambut atau rambut palsu?",
+    [
+     0.034,
+     0.068,
+     0.102
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kami membuatnya sebagai rambut asli. Gumpalan rambut berkepang ditemukan di kuburan Nubia di Hierakonpolis."
+   ],
+   [
+    "rok",
+    "Kenapa roknya sependek itu?",
+    [
+     0.046,
+     -0.752,
+     0.08
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Paha yang bebas memudahkan langkah panjang. Bahannya kami tafsirkan sebagai kulit, seperti temuan di kuburan Nubia Hierakonpolis."
+   ],
+   [
+    "rok",
+    "Kenapa roknya sependek itu?",
+    [
+     0.046,
+     -0.752,
+     0.08
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Paha yang bebas memudahkan langkah panjang. Bahannya kami tafsirkan sebagai kulit, seperti temuan di kuburan Nubia Hierakonpolis."
+   ],
+   [
+    "juluran",
+    "Apa arti belah ketupatnya?",
+    [
+     0.033,
+     -0.917,
+     0.093
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Artinya tidak diketahui. Pola serupa dari kulit tempelan ditemukan di sebuah kuburan Nubia di Hierakonpolis."
+   ]
+  ]
+ }
+}

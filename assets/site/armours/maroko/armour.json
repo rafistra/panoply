@@ -1,0 +1,917 @@
+{
+ "id": "maroko",
+ "nama": "Penembak arkebus Maroko",
+ "tahun": 1591,
+ "tempat": "Tondibi, Mali, 1591",
+ "sub": "Maroko, masa Saadi",
+ "peta": {
+  "w": "afrika",
+  "x": "Penembak dari pasukan Judar Pasha yang menyeberangi Sahara: serban, jaket wol, arkebus sumbu, dan pedang melengkung."
+ },
+ "lambang": "maroko morocco saadi tondibi judar pasha songhai timbuktu gao arkebus arquebus matchlock nimcha andalusia morisco arma 1591",
+ "pembuka": "Tidak ada gambar sezaman tentang prajurit ini. Seluruh sosoknya kami susun dari naskah, potret, dan senjata yang sejenis.",
+ "bahan": {
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kemeja": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dcc6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sirwal": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ded3ba",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6d3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b08a4a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7d3323",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kaftan_tepi": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b3915a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kancing": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#4c1d14",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "selempang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#2f4a5e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "selempang2": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#cdbb8f",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bonete": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8e2a22",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "serban": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#ebe4d4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#241a13",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_botol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#33221a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_popor": {
+   "jenis": "polos",
+   "warna": "#5a3a22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#2a201a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sumbu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#8a7a60",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bara": {
+   "jenis": "polos",
+   "warna": "#c2491f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#241a13",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "urut": [
+  "kemeja",
+  "sirwal",
+  "bot",
+  "sepatu",
+  "kaftan",
+  "selempang",
+  "nimcha",
+  "botol_mesiu",
+  "helm",
+  "arkebus"
+ ],
+ "ikut": {
+  "janggut": "helm",
+  "serban_leher": "helm",
+  "sumbu": "arkebus"
+ },
+ "tunda": [],
+ "datang": {
+  "arkebus": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "botol_mesiu": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "kemeja": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "nimcha": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "serban_leher": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sirwal": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sumbu": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   3.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.24
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kemeja linen",
+   "petak": 0,
+   "teks": "Kemeja putih longgar sampai tengah paha.",
+   "kenapa": "Diego de Torres, yang melihat orang Marrakesh memakai kemeja linen pada abad ke-16.",
+   "tombol": "Pakai kemeja linen",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sirwal lebar",
+   "petak": 1,
+   "teks": "Celana putih yang longgar di paha dan menyempit di bawah lutut.",
+   "kenapa": "Torres menyebut celana longgar, tetapi tidak menulis sampai mana panjangnya.",
+   "tombol": "Pakai sirwal lebar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bot lunak, borceguí",
+   "petak": 2,
+   "teks": "Bot kulit lunak setinggi betis.",
+   "kenapa": "Bot ini selembut kaus kaki, jadi sepatu dipakai di luarnya. Torres mencatat keduanya.",
+   "tombol": "Pakai bot lunak, borceguí",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu kulit kuning",
+   "petak": 3,
+   "teks": "Sepatu rendah di atas bot lunak.",
+   "kenapa": "Warnanya perkiraan kami. Torres hanya menulis bahwa sepatu orang kota berwarna-warni.",
+   "tombol": "Pakai sepatu kulit kuning",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket wol panjang",
+   "petak": 4,
+   "teks": "Jaket merah bata sampai lutut dengan kancing kain kecil.",
+   "kenapa": "Kami tidak menemukan uraian seragam penembak Judar. Ini pakaian umum lelaki Marrakesh.",
+   "tombol": "Pakai jaket wol panjang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Selempang pinggang bergaris",
+   "petak": 5,
+   "teks": "Kain bergaris yang dililit dua kali di pinggang.",
+   "kenapa": "Menahan jaket dan kantong peluru. Kain dan coraknya perkiraan kami.",
+   "tombol": "Pakai selempang pinggang bergaris",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Nimcha, pedang melengkung",
+   "petak": 6,
+   "teks": "Pedang 90 cm dengan gagang membengkok seperti paruh.",
+   "kenapa": "Bentuknya mengikuti potret duta besar Maroko tahun 1600. Nimcha yang masih ada di museum lebih muda.",
+   "tombol": "Ambil nimcha, pedang melengkung",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Botol mesiu dan kantong",
+   "petak": 7,
+   "teks": "Botol mesiu besar, botol kecil, dan kantong peluru.",
+   "kenapa": "Yang besar untuk isi laras, yang kecil untuk mesiu halus pemicu. Bentuknya dari gambar Belanda 1607.",
+   "tombol": "Ambil botol mesiu dan kantong",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Serban dan topi merah",
+   "petak": 8,
+   "teks": "Topi merah dengan kain putih yang juga melilit leher.",
+   "kenapa": "Duta besar di potret 1600 memakainya begitu. Di gurun lilitan itu juga menahan debu.",
+   "tombol": "Pasang serban",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Arkebus bersumbu",
+   "petak": 9,
+   "teks": "Senapan 130 cm yang dinyalakan dengan sumbu membara.",
+   "kenapa": "Sumbu yang membara dijepit besi berbentuk S. Saat tuas ditekan, sumbu turun ke mesiu.",
+   "tombol": "Ambil arkebus bersumbu",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "kemeja",
+   "nama": "Kemeja linen",
+   "teks": "Kemeja putih longgar sampai tengah paha. Diego de Torres, yang melihat orang Marrakesh memakai kemeja linen pada abad ke-16.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kemeja__"
+    ]
+   ]
+  },
+  {
+   "id": "sirwal",
+   "nama": "Sirwal lebar",
+   "teks": "Celana putih yang longgar di paha dan menyempit di bawah lutut. Torres menyebut celana longgar, tetapi tidak menulis sampai mana panjangnya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sirwal__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Bot lunak, borceguí",
+   "teks": "Bot kulit lunak setinggi betis. Bot ini selembut kaus kaki, jadi sepatu dipakai di luarnya. Torres mencatat keduanya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit kuning",
+   "teks": "Sepatu rendah di atas bot lunak. Warnanya perkiraan kami. Torres hanya menulis bahwa sepatu orang kota berwarna-warni.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Jaket wol panjang",
+   "teks": "Jaket merah bata sampai lutut dengan kancing kain kecil. Kami tidak menemukan uraian seragam penembak Judar. Ini pakaian umum lelaki Marrakesh.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Selempang pinggang bergaris",
+   "teks": "Kain bergaris yang dililit dua kali di pinggang. Menahan jaket dan kantong peluru. Kain dan coraknya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "nimcha",
+   "nama": "Nimcha, pedang melengkung",
+   "teks": "Pedang 90 cm dengan gagang membengkok seperti paruh. Bentuknya mengikuti potret duta besar Maroko tahun 1600. Nimcha yang masih ada di museum lebih muda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^nimcha__"
+    ]
+   ]
+  },
+  {
+   "id": "botol_mesiu",
+   "nama": "Botol mesiu dan kantong",
+   "teks": "Botol mesiu besar, botol kecil, dan kantong peluru. Yang besar untuk isi laras, yang kecil untuk mesiu halus pemicu. Bentuknya dari gambar Belanda 1607.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^botol_mesiu__"
+    ]
+   ]
+  },
+  {
+   "id": "arkebus",
+   "nama": "Arkebus bersumbu",
+   "teks": "Senapan 130 cm yang dinyalakan dengan sumbu membara. Sumbu yang membara dijepit besi berbentuk S. Saat tuas ditekan, sumbu turun ke mesiu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^arkebus__"
+    ],
+    [
+     "^sumbu__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_bonete",
+   "nama": "Bonete, topi merah",
+   "teks": "Topi wol merah yang rapat. Torres menulis topi seperti ini datang dari Toledo.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_bonete(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Lilitan serban",
+   "teks": "Kain putih tipis yang dililit miring bersilang, seperti di potret tahun 1600.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "maroko_kemeja",
+   "kat": "pakaian",
+   "nama": "Kemeja linen",
+   "sebutan": "",
+   "jala": "^kemeja__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kemeja putih longgar sampai tengah paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_sirwal",
+   "kat": "pakaian",
+   "nama": "Sirwal lebar",
+   "sebutan": "",
+   "jala": "^sirwal__",
+   "langkah": 2,
+   "bahan": "Linen atau katun",
+   "teks": "Celana putih yang longgar di paha dan menyempit di bawah lutut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_bot",
+   "kat": "pakaian",
+   "nama": "Bot lunak, borceguí",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Bot kulit lunak setinggi betis.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit kuning",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 4,
+   "bahan": "Kulit",
+   "teks": "Sepatu rendah di atas bot lunak.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_kaftan",
+   "kat": "pakaian",
+   "nama": "Jaket wol panjang",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Jaket merah bata sampai lutut dengan kancing kain kecil.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_selempang",
+   "kat": "pakaian",
+   "nama": "Selempang pinggang bergaris",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Kain bergaris yang dililit dua kali di pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_nimcha",
+   "kat": "senjata",
+   "nama": "Nimcha, pedang melengkung",
+   "sebutan": "nimcha",
+   "jala": "^nimcha__",
+   "langkah": 7,
+   "bahan": "Besi, tanduk, kulit",
+   "teks": "Pedang 90 cm dengan gagang membengkok seperti paruh.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "maroko_botol_mesiu",
+   "kat": "senjata",
+   "nama": "Botol mesiu dan kantong",
+   "sebutan": "",
+   "jala": "^botol_mesiu__",
+   "langkah": 8,
+   "bahan": "Kayu, kulit",
+   "teks": "Botol mesiu besar, botol kecil, dan kantong peluru.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "maroko_helm",
+   "kat": "helm",
+   "nama": "Serban dan topi merah",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Katun, wol",
+   "teks": "Topi merah dengan kain putih yang juga melilit leher.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maroko_arkebus",
+   "kat": "senjata",
+   "nama": "Arkebus bersumbu",
+   "sebutan": "",
+   "jala": "^(arkebus|sumbu)__",
+   "langkah": 10,
+   "bahan": "Besi, kayu, rami",
+   "teks": "Senapan 130 cm yang dinyalakan dengan sumbu membara.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Serban dan topi utuh",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Bonete, topi merah",
+   "teks": "Topi wol merah yang rapat. Torres menulis topi seperti ini datang dari Toledo.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lilitan serban",
+   "teks": "Kain putih tipis yang dililit miring bersilang, seperti di potret tahun 1600.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pakaian perjalanan gurun dengan senjata api, tanpa zirah.",
+   "kenapa": "Bahwa ia membawa senjata api terbukti. Hampir semua yang lain tafsiran, karena tidak ada gambar dari masanya.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Topi merah dengan kain putih yang juga melilit leher.",
+   "kenapa": "Duta besar di potret 1600 memakainya begitu. Di gurun lilitan itu juga menahan debu.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Jaket merah bata sampai lutut dengan kancing kain kecil.",
+   "kenapa": "Kami tidak menemukan uraian seragam penembak Judar. Ini pakaian umum lelaki Marrakesh.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Penembak memakai dua tangan untuk mengisi dan menembak. Sumber tidak menyebut perisai.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Bot kulit lunak setinggi betis.",
+   "kenapa": "Bot ini selembut kaus kaki, jadi sepatu dipakai di luarnya. Torres mencatat keduanya.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang 90 cm dengan gagang membengkok seperti paruh.",
+   "kenapa": "Bentuknya mengikuti potret duta besar Maroko tahun 1600. Nimcha yang masih ada di museum lebih muda.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Korps penembak Andalusia dan pertempuran.",
+   "judul": "Al-Ifrani, Nozhet-Elhadi, trans. Houdas, 1889",
+   "url": "https://archive.org/details/dli.ministry.17967"
+  },
+  {
+   "klaim": "Jumlah pasukan, Judar, dan akhir pertempuran.",
+   "judul": "Al-Sadi, Tarikh es-Soudan, trans. Houdas, 1900",
+   "url": "https://archive.org/details/tarikhessoudanpa00sadauoft"
+  },
+  {
+   "klaim": "Susunan pasukan dan senjata bersumbu.",
+   "judul": "Jonathan Michel, University of Pennsylvania, 1995",
+   "url": "https://www.africa.upenn.edu/Articles_Gen/morco_1591.html"
+  },
+  {
+   "klaim": "Asal Judar dan jumlah penembak.",
+   "judul": "Manuel Villar-Raso, El legado andalusí",
+   "url": "https://www.legadoandalusi.es/magazine/judar-pasha/?lang=en"
+  },
+  {
+   "klaim": "Pakaian lelaki Marrakesh.",
+   "judul": "Diego de Torres, Relación de los Xarifes, 1586",
+   "url": "https://archive.org/details/ARes71515"
+  },
+  {
+   "klaim": "Kantong kulit di sabuk orang Morisco.",
+   "judul": "Christoph Weiditz, Trachtenbuch, 1530s",
+   "url": "https://commons.wikimedia.org/wiki/File:Weiditz_Trachtenbuch_105-106.jpg"
+  },
+  {
+   "klaim": "Serban dan pedang duta besar Maroko, 1600.",
+   "judul": "Abd el-Ouahed ben Messaoud, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:MoorishAmbassador_to_Elizabeth_I.jpg"
+  },
+  {
+   "klaim": "Arkebus, sumbu, dan botol mesiu, 1607.",
+   "judul": "Jacob de Gheyn, Wapenhandelinghe, plate 37",
+   "url": "https://commons.wikimedia.org/wiki/File:A_soldier_on_guard_freeing_his_right_hand,_from_the_Marksmen_series,_plate_37,_in_Wapenhandelinghe_van_Roers_Musquetten_Ende_Spiessen_(The_Exercise_of_Arms)_MET_DP828797.jpg"
+  },
+  {
+   "klaim": "Nimcha sekitar 1650.",
+   "judul": "Nimcha NG-NM-10413, Rijksmuseum",
+   "url": "https://commons.wikimedia.org/wiki/File:Algerijnse_sabel_of_nimcha,_NG-NM-10413.jpg"
+  },
+  {
+   "klaim": "Gagang dan sarung nimcha.",
+   "judul": "Nimcha, The Metropolitan Museum of Art",
+   "url": "https://commons.wikimedia.org/wiki/File:Nimcha_(Saber)_with_Scabbard_MET_DP163744.jpg"
+  },
+  {
+   "klaim": "Nimcha Maroko, panjang 77 cm.",
+   "judul": "Nimcha 981-1884, V&A",
+   "url": "https://collections.vam.ac.uk/item/O71641/"
+  },
+  {
+   "klaim": "Asal kata Arma.",
+   "judul": "L. Kaba, Journal of African History",
+   "url": "https://cambridge.org/core/journals/journal-of-african-history/article/archers-musketeers-and-mosquitoes-the-moroccan-invasion-of-the-sudan-and-the-songhay-resistance-15911612/7BE695BFE53648CF3324ED70F40512D6"
+  },
+  {
+   "klaim": "Perebutan takhta di Songhai.",
+   "judul": "Battle of Tondibi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa kainnya melilit leher?",
+    [
+     0.029,
+     0.121,
+     0.128
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Duta besar di potret 1600 memakainya begitu. Di gurun lilitan itu juga menahan debu."
+   ],
+   [
+    "kaftan",
+    "Apakah ini seragam?",
+    [
+     0.032,
+     -0.632,
+     0.141
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kami tidak menemukan uraian seragam penembak Judar. Ini pakaian umum lelaki Marrakesh."
+   ],
+   [
+    "kemeja",
+    "Apa dasarnya?",
+    [
+     0.037,
+     -0.505,
+     0.088
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Diego de Torres, yang melihat orang Marrakesh memakai kemeja linen pada abad ke-16."
+   ],
+   [
+    "sirwal",
+    "Apakah panjangnya pasti?",
+    [
+     0.031,
+     -0.991,
+     0.165
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Torres menyebut celana longgar, tetapi tidak menulis sampai mana panjangnya."
+   ]
+  ]
+ }
+}

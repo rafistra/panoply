@@ -1,0 +1,866 @@
+{
+ "id": "kartago",
+ "nama": "Perwira Kartago",
+ "tahun": -300,
+ "tempat": "Ksour Essef, Tunisia, sekitar 300 SM",
+ "sub": "Byzacium, wilayah Kartago",
+ "peta": {
+  "w": "afrika",
+  "x": "Perwira dengan zirah dada berlapis emas dari Ksour Essef, perisai putih, helm Montefortino, dan pedang kopis."
+ },
+ "lambang": "kartago carthage punisia punic ksour essef bardo cuirass zirah kopis montefortino libya fenisia hannibal tunisia triple disc",
+ "pembuka": "Zirah dadanya sungguh ada dan kini disimpan di Museum Bardo, Tunis. Helm, pedang, dan perisainya kami pinjam dari temuan lain.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#e4dac4",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "garis_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#7a2a26",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "alas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b79a6c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4526",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_sandal": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5a351d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas_tembaga": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c89a4c",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas_pudar": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#8f7440",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#a8813f",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "polos",
+   "warna": "#e6e0d0",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "pelat_dada": {
+   "jenis": "ubin",
+   "peta": "chest_c.webp",
+   "normal": "chest_n.webp",
+   "orm": "chest_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "pelat_punggung": {
+   "jenis": "ubin",
+   "peta": "back_c.webp",
+   "normal": "back_n.webp",
+   "orm": "back_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#4a2f1c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "tunik",
+  "sandal",
+  "alas",
+  "zirah",
+  "sabuk",
+  "kopis",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "alas": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kopis": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.25
+  ],
+  [
+   7,
+   0.45,
+   0.25
+  ],
+  [
+   7.6,
+   0.45,
+   0.81
+  ],
+  [
+   8,
+   0.45,
+   0.81
+  ],
+  [
+   8.6,
+   0.62,
+   0.81
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik wol",
+   "petak": 0,
+   "teks": "Tunik gading sampai di atas lutut, dengan satu garis merah di kelim.",
+   "kenapa": "Plutarkhos menulis tunik pasukan Kartago menjadi berat karena hujan. Warna dan garisnya perkiraan.",
+   "tombol": "Pakai tunik wol",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sandal kulit",
+   "petak": 1,
+   "teks": "Sol kulit dengan tali sampai pergelangan kaki.",
+   "kenapa": "Tidak ada yang tercatat. Sandal ini perkiraan kami dari kebiasaan di sekitar Laut Tengah.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Rompi alas zirah",
+   "petak": 2,
+   "teks": "Rompi tebal tanpa lengan di bawah pelat perunggu.",
+   "kenapa": "Pelatnya tidak punya lubang jahit di tepi. Jadi para ahli menduga ada alas yang terpisah.",
+   "tombol": "Pasang rompi alas zirah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah Ksour Essef",
+   "petak": 3,
+   "teks": "Pelat dada dan punggung setinggi 30 cm, disambung pelat bahu dan samping.",
+   "kenapa": "Dua cakram besar, bunga teratai, dan kepala Athena atau Minerwa dengan helm berjambul tiga.",
+   "tombol": "Pasang zirah Ksour Essef",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk perunggu lebar",
+   "petak": 4,
+   "teks": "Lembar perunggu selebar 9 cm yang ditutup dua kait panjang.",
+   "kenapa": "Potongannya ada di sana. Bentuk lengkapnya kami ambil dari sabuk Italia selatan.",
+   "tombol": "Pasang sabuk perunggu lebar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kopis, pedang melengkung",
+   "petak": 5,
+   "teks": "Pedang bermata satu yang berat di ujung, sekitar 78 cm.",
+   "kenapa": "Kopis sering ditemukan bersama zirah jenis ini di Italia. Di makam Ksour Essef tidak ada pedang.",
+   "tombol": "Ambil kopis, pedang melengkung",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm Montefortino",
+   "petak": 6,
+   "teks": "Kubah perunggu dengan bonggol di puncak dan pelindung pipi berengsel.",
+   "kenapa": "Plutarkhos menyebut helm perunggu pada pasukan Kartago. Jenis Montefortino adalah tafsiran kami.",
+   "tombol": "Pasang helm Montefortino",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 7,
+   "teks": "Tombak 2,2 meter dengan mata daun dan ujung bawah runcing.",
+   "kenapa": "Ukurannya perkiraan kami, mengikuti tombak pasukan jalan kaki pada masa itu.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai bundar putih",
+   "petak": 8,
+   "teks": "Perisai bundar bergaris tengah 88 cm dengan gelang lengan di dalam.",
+   "kenapa": "Plutarkhos menulis tentang 10.000 prajurit Kartago berperisai putih di Sungai Krimisos. Bentuk bundarnya tafsiran kami.",
+   "tombol": "Ambil perisai bundar putih",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik wol",
+   "teks": "Tunik gading sampai di atas lutut, dengan satu garis merah di kelim. Plutarkhos menulis tunik pasukan Kartago menjadi berat karena hujan. Warna dan garisnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal kulit",
+   "teks": "Sol kulit dengan tali sampai pergelangan kaki. Tidak ada yang tercatat. Sandal ini perkiraan kami dari kebiasaan di sekitar Laut Tengah.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "alas",
+   "nama": "Rompi alas zirah",
+   "teks": "Rompi tebal tanpa lengan di bawah pelat perunggu. Pelatnya tidak punya lubang jahit di tepi. Jadi para ahli menduga ada alas yang terpisah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^alas__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah Ksour Essef",
+   "teks": "Pelat dada dan punggung setinggi 30 cm, disambung pelat bahu dan samping. Dua cakram besar, bunga teratai, dan kepala Athena atau Minerwa dengan helm berjambul tiga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk perunggu lebar",
+   "teks": "Lembar perunggu selebar 9 cm yang ditutup dua kait panjang. Potongannya ada di sana. Bentuk lengkapnya kami ambil dari sabuk Italia selatan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "kopis",
+   "nama": "Kopis, pedang melengkung",
+   "teks": "Pedang bermata satu yang berat di ujung, sekitar 78 cm. Kopis sering ditemukan bersama zirah jenis ini di Italia. Di makam Ksour Essef tidak ada pedang.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kopis__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Tombak 2,2 meter dengan mata daun dan ujung bawah runcing. Ukurannya perkiraan kami, mengikuti tombak pasukan jalan kaki pada masa itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar putih",
+   "teks": "Perisai bundar bergaris tengah 88 cm dengan gelang lengan di dalam. Plutarkhos menulis tentang 10.000 prajurit Kartago berperisai putih di Sungai Krimisos. Bentuk bundarnya tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Bonggol puncak",
+   "teks": "Bonggol kecil di puncak kubah. Pada sebagian helm Montefortino bonggol ini memegang bulu atau surai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel dengan hiasan tiga lingkaran. Bentuknya mengikuti helm di Los Angeles.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Tepi belakang yang pendek dan melandai, menyatu dengan kubah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah perunggu",
+   "teks": "Kubah agak runcing dengan bonggol kecil di puncak dan garis seperti tali di tepi. Contoh di New York beratnya 1.202 gram.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "kartago_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Tunik gading sampai di atas lutut, dengan satu garis merah di kelim.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sol kulit dengan tali sampai pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_alas",
+   "kat": "zirah",
+   "nama": "Rompi alas zirah",
+   "sebutan": "",
+   "jala": "^alas__",
+   "langkah": 3,
+   "bahan": "Linen, kulit",
+   "teks": "Rompi tebal tanpa lengan di bawah pelat perunggu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_zirah",
+   "kat": "zirah",
+   "nama": "Zirah Ksour Essef",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Perunggu berlapis emas",
+   "teks": "Pelat dada dan punggung setinggi 30 cm, disambung pelat bahu dan samping.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_sabuk",
+   "kat": "zirah",
+   "nama": "Sabuk perunggu lebar",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit",
+   "teks": "Lembar perunggu selebar 9 cm yang ditutup dua kait panjang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_kopis",
+   "kat": "senjata",
+   "nama": "Kopis, pedang melengkung",
+   "sebutan": "",
+   "jala": "^kopis__",
+   "langkah": 6,
+   "bahan": "Besi, kulit",
+   "teks": "Pedang bermata satu yang berat di ujung, sekitar 78 cm.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "kartago_helm",
+   "kat": "helm",
+   "nama": "Helm Montefortino",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu",
+   "teks": "Kubah perunggu dengan bonggol di puncak dan pelindung pipi berengsel.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kartago_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak 2,2 meter dengan mata daun dan ujung bawah runcing.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "kartago_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar putih",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, perunggu",
+   "teks": "Perisai bundar bergaris tengah 88 cm dengan gelang lengan di dalam.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Bonggol puncak",
+   "teks": "Bonggol kecil di puncak kubah. Pada sebagian helm Montefortino bonggol ini memegang bulu atau surai.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel dengan hiasan tiga lingkaran. Bentuknya mengikuti helm di Los Angeles.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Tepi belakang yang pendek dan melandai, menyatu dengan kubah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah perunggu",
+   "teks": "Kubah agak runcing dengan bonggol kecil di puncak dan garis seperti tali di tepi. Contoh di New York beratnya 1.202 gram.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Satu zirah asli, dilengkapi senjata dari masa yang sama.",
+   "kenapa": "Zirah dan sabuk perunggunya dari satu makam. Orang Kartago dengan perlengkapan lengkap belum pernah ditemukan.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Kubah perunggu dengan bonggol di puncak dan pelindung pipi berengsel.",
+   "kenapa": "Plutarkhos menyebut helm perunggu pada pasukan Kartago. Jenis Montefortino adalah tafsiran kami.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Pelat dada dan punggung setinggi 30 cm, disambung pelat bahu dan samping.",
+   "kenapa": "Dua cakram besar, bunga teratai, dan kepala Athena atau Minerwa dengan helm berjambul tiga.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai bundar bergaris tengah 88 cm dengan gelang lengan di dalam.",
+   "kenapa": "Plutarkhos menulis tentang 10.000 prajurit Kartago berperisai putih di Sungai Krimisos. Bentuk bundarnya tafsiran kami.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sol kulit dengan tali sampai pergelangan kaki.",
+   "kenapa": "Tidak ada yang tercatat. Sandal ini perkiraan kami dari kebiasaan di sekitar Laut Tengah.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang bermata satu yang berat di ujung, sekitar 78 cm.",
+   "kenapa": "Kopis sering ditemukan bersama zirah jenis ini di Italia. Di makam Ksour Essef tidak ada pedang.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Jenis zirah, sabuk, kopis, dan perisai Italia selatan.",
+   "judul": "Michael Burns, thesis, University College London",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1445381/2/Burns_1445381_thesis.pdf"
+  },
+  {
+   "klaim": "Penemuan makam, ukuran, dan cara memasang zirah.",
+   "judul": "Cuirasse de Ksour Essef, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Cuirasse_de_Ksour_Essef"
+  },
+  {
+   "klaim": "Foto pelat dada dan punggung.",
+   "judul": "Ksour Essef cuirass, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Ksour_Essef_cuirass"
+  },
+  {
+   "klaim": "Ukuran dan berat helm Montefortino.",
+   "judul": "Bronze helmet, The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/684492"
+  },
+  {
+   "klaim": "Perisai putih, tunik, dan helm perunggu di Krimisos.",
+   "judul": "Plutarch, Timoleon, Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt"
+  },
+  {
+   "klaim": "Helm dengan pelindung pipi yang masih utuh.",
+   "judul": "Helmet 15262, LACMA",
+   "url": "https://collections.lacma.org/object/15262"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah orang Kartago memakai helm ini?",
+    [
+     0.028,
+     0.109,
+     0.08
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Plutarkhos menyebut helm perunggu pada pasukan Kartago. Jenis Montefortino adalah tafsiran kami."
+   ],
+   [
+    "zirah",
+    "Gambar apa di dadanya?",
+    [
+     0.031,
+     -0.382,
+     0.113
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Dua cakram besar, bunga teratai, dan kepala Athena atau Minerwa dengan helm berjambul tiga."
+   ],
+   [
+    "alas",
+    "Kenapa perlu alas?",
+    [
+     0.067,
+     -0.352,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelatnya tidak punya lubang jahit di tepi. Jadi para ahli menduga ada alas yang terpisah."
+   ],
+   [
+    "sabuk",
+    "Apakah sabuknya dari makam yang sama?",
+    [
+     0.038,
+     -0.615,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, potongannya ada di sana. Bentuk lengkapnya kami ambil dari sabuk Italia selatan."
+   ]
+  ]
+ }
+}
