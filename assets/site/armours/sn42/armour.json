@@ -1,0 +1,649 @@
+{
+ "id": "sn42",
+ "nama": "Pelat baja Soviet SN-42",
+ "tahun": 1943,
+ "tempat": "Front Timur, sekitar 1943",
+ "sub": "Uni Soviet",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Zirah baja dari Perang Dunia Kedua, dipakai tentara zeni yang membuka jalan di bawah tembakan."
+ },
+ "lambang": "sn-42 sn42 soviet uni soviet ussr perang dunia kedua world war ii stalingrad zeni serbu assault engineer ppsh kyiv kiev lysva helm ssh-40 baja steel rusia ukraina",
+ "pembuka": "Pelatnya mengikuti benda di museum perang di Kyiv. Inilah zirah dada baja yang dibuat pabrik, berabad-abad sesudah masa ksatria.",
+ "bahan": {
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bot_hitam": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#201d1d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "baja_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.35,
+   "warna": "#56603f",
+   "logam": 0.25,
+   "kasar": 0.62,
+   "dua": true
+  },
+  "cat_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.35,
+   "warna": "#4a5336",
+   "logam": 0.25,
+   "kasar": 0.62,
+   "dua": true
+  },
+  "kanvas": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#8d8058",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "katun": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#7c7048",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_popor": {
+   "jenis": "polos",
+   "warna": "#7a4a26",
+   "kasar": 0.48
+  },
+  "baja_hitam": {
+   "jenis": "polos",
+   "warna": "#2b2c30",
+   "logam": 0.85,
+   "kasar": 0.42
+  },
+  "samaran": {
+   "jenis": "ubin",
+   "peta": "camo.jpg",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kantong": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#6c6442",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "samaran",
+  "sabuk",
+  "zirah",
+  "helm",
+  "ppsh"
+ ],
+ "ikut": {
+  "tudung": "samaran"
+ },
+ "tunda": [],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ppsh": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "samaran": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tudung": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana samaran",
+   "petak": 0,
+   "teks": "Celana samaran longgar di atas seragam.",
+   "kenapa": "Biasa disebut “amuba”: bercak besar tidak beraturan di atas hijau. Warna persisnya tafsiran.",
+   "tombol": "Pakai celana samaran",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Bot hitam setinggi betis.",
+   "kenapa": "Kulit untuk bagian kaki, sering kain berlapis untuk batangnya. Bentuk yang ini perkiraan.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju samaran bertudung",
+   "petak": 2,
+   "teks": "Baju longgar bercak cokelat dengan tudung terlipat di leher.",
+   "kenapa": "Foto masa perang menunjukkan pelat dipakai di atas baju samaran. Kelonggarannya memudahkan bergerak.",
+   "tombol": "Pakai baju samaran bertudung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk dan kantong magasin",
+   "petak": 3,
+   "teks": "Sabuk kulit dengan kantong magasin bundar.",
+   "kenapa": "Kantongnya berisi satu magasin bundar cadangan dengan 71 peluru. Susunan di sabuk ini perkiraan.",
+   "tombol": "Pakai sabuk dan kantong magasin",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelat dada SN-42",
+   "petak": 4,
+   "teks": "Dua pelat baja 2 mm yang menutup dada dan perut.",
+   "kenapa": "3,3 kg, lebih ringan daripada kebanyakan pelat dada ksatria. Dibuat dalam tiga ukuran.",
+   "tombol": "Pasang pelat dada SN-42",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm SSh-40",
+   "petak": 5,
+   "teks": "Helm baja hijau dengan enam paku rendah.",
+   "kenapa": "Paku itu menahan tiga bantalan di dalamnya. Beratnya sekitar 1,3 kg.",
+   "tombol": "Pasang helm SSh-40",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pistol mitraliur PPSh-41",
+   "petak": 6,
+   "teks": "Senjata 85 cm dengan popor kayu dan magasin bundar.",
+   "kenapa": "Di dalam rumah dan parit, tembakan cepat jarak dekat lebih berguna daripada ketepatan jauh.",
+   "tombol": "Ambil pistol mitraliur PPSh-41",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana samaran",
+   "teks": "Celana samaran longgar di atas seragam. Biasa disebut “amuba”: bercak besar tidak beraturan di atas hijau. Warna persisnya tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Bot hitam setinggi betis. Kulit untuk bagian kaki, sering kain berlapis untuk batangnya. Bentuk yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "samaran",
+   "nama": "Baju samaran bertudung",
+   "teks": "Baju longgar bercak cokelat dengan tudung terlipat di leher. Foto masa perang menunjukkan pelat dipakai di atas baju samaran. Kelonggarannya memudahkan bergerak.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^samaran__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk dan kantong magasin",
+   "teks": "Sabuk kulit dengan kantong magasin bundar. Kantongnya berisi satu magasin bundar cadangan dengan 71 peluru. Susunan di sabuk ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelat dada SN-42",
+   "teks": "Dua pelat baja 2 mm yang menutup dada dan perut. 3,3 kg, lebih ringan daripada kebanyakan pelat dada ksatria. Dibuat dalam tiga ukuran.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "ppsh",
+   "nama": "Pistol mitraliur PPSh-41",
+   "teks": "Senjata 85 cm dengan popor kayu dan magasin bundar. Di dalam rumah dan parit, tembakan cepat jarak dekat lebih berguna daripada ketepatan jauh.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^ppsh__"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung samaran",
+   "teks": "Tudung baju yang dilipat ke belakang leher di bawah helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tudung__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran helm",
+   "teks": "Tepi yang melebar dengan pelindung pendek di depan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah baja",
+   "teks": "Satu lembar baja yang dicetak tekan di pabrik. Ukurannya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "sn42_celana",
+   "kat": "pakaian",
+   "nama": "Celana samaran",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Katun",
+   "teks": "Celana samaran longgar di atas seragam.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Bot hitam setinggi betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_samaran",
+   "kat": "pakaian",
+   "nama": "Baju samaran bertudung",
+   "sebutan": "",
+   "jala": "^samaran__",
+   "langkah": 3,
+   "bahan": "Katun",
+   "teks": "Baju longgar bercak cokelat dengan tudung terlipat di leher.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk dan kantong magasin",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit, kanvas",
+   "teks": "Sabuk kulit dengan kantong magasin bundar.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_zirah",
+   "kat": "zirah",
+   "nama": "Pelat dada SN-42",
+   "sebutan": "SN-42",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Baja, katun, kain",
+   "teks": "Dua pelat baja 2 mm yang menutup dada dan perut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_helm",
+   "kat": "helm",
+   "nama": "Helm SSh-40",
+   "sebutan": "SSh-40",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Helm baja hijau dengan enam paku rendah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "sn42_ppsh",
+   "kat": "senjata",
+   "nama": "Pistol mitraliur PPSh-41",
+   "sebutan": "PPSh-41",
+   "jala": "^ppsh__",
+   "langkah": 7,
+   "bahan": "Baja, kayu",
+   "teks": "Senjata 85 cm dengan popor kayu dan magasin bundar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pinggiran helm",
+   "teks": "Tepi yang melebar dengan pelindung pendek di depan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah baja",
+   "teks": "Satu lembar baja yang dicetak tekan di pabrik. Ukurannya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Tentara zeni serbu dengan pelat dada, baju samaran, dan PPSh-41.",
+   "kenapa": "Dalam pertempuran kota, tembakan datang dari dekat. Pelat ini menahan peluru pistol dan pecahan granat.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Helm baja hijau dengan enam paku rendah.",
+   "kenapa": "Paku itu menahan tiga bantalan di dalamnya. Beratnya sekitar 1,3 kg.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Dua pelat baja 2 mm yang menutup dada dan perut.",
+   "kenapa": "3,3 kg, lebih ringan daripada kebanyakan pelat dada ksatria. Dibuat dalam tiga ukuran.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Tidak ada perisai, tetapi saat merangkak pelatnya sendiri bisa didorong di depan sebagai perisai.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Bot hitam setinggi betis.",
+   "kenapa": "Kulit untuk bagian kaki, sering kain berlapis untuk batangnya. Bentuk yang ini perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Senjata 85 cm dengan popor kayu dan magasin bundar.",
+   "kenapa": "Di dalam rumah dan parit, tembakan cepat jarak dekat lebih berguna daripada ketepatan jauh.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Bentuk pelat, paku, lapisan, dan tali.",
+   "judul": "SN-42 in Kyiv, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Стальной_нагрудник_СН-42._Вид_спереди.jpg"
+  },
+  {
+   "klaim": "Tebal, berat, jumlah, dan uji tembak.",
+   "judul": "Soviet Infantry Protection, Tank Archives",
+   "url": "https://www.tankarchives.com/2013/10/soviet-infantry-protection.html"
+  },
+  {
+   "klaim": "Pola samaran Soviet.",
+   "judul": "USSR, Camopedia",
+   "url": "https://camopedia.org/index.php/USSR"
+  },
+  {
+   "klaim": "Foto tentara dengan pelat, helm, dan PPSh.",
+   "judul": "Flak jacket 1942, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Flak_jacket_1942.jpg"
+  },
+  {
+   "klaim": "Paku, lapisan, dan berat helm.",
+   "judul": "SSh-39 and SSh-40, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SSh-39_and_SSh-40"
+  },
+  {
+   "klaim": "Ukuran dan magasin PPSh-41.",
+   "judul": "PPSh-41, Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-2568"
+  },
+  {
+   "klaim": "Museum yang menulis tebal 3 mm.",
+   "judul": "SN-42, Prokhorovka museum",
+   "url": "https://artsandculture.google.com/asset/an-sn-42-bulletproof-splinterproof-breastplate/dwGekxCKa-QYlw"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ada enam paku?",
+    [
+     0.033,
+     0.108,
+     0.093
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Paku itu menahan tiga bantalan di dalamnya. Beratnya sekitar 1,3 kg."
+   ],
+   [
+    "zirah",
+    "Seberapa berat pelat ini?",
+    [
+     0.029,
+     -0.468,
+     0.121
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "3,3 kg, lebih ringan daripada kebanyakan pelat dada ksatria. Dibuat dalam tiga ukuran."
+   ],
+   [
+    "samaran",
+    "Apakah pelat dipakai di atas baju samaran?",
+    [
+     0.044,
+     -0.525,
+     0.092
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, terlihat di foto masa perang. Kelonggarannya memudahkan bergerak."
+   ],
+   [
+    "sabuk",
+    "Apa isi kantongnya?",
+    [
+     0.05,
+     -0.65,
+     0.118
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Satu magasin bundar cadangan berisi 71 peluru. Susunan di sabuk ini perkiraan."
+   ]
+  ]
+ }
+}

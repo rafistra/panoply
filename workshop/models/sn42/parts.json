@@ -1,0 +1,187 @@
+{
+ "id": "sn42",
+ "bahan": {
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bot_hitam": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#201d1d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "baja_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.35,
+   "warna": "#56603f",
+   "logam": 0.25,
+   "kasar": 0.62,
+   "dua": true
+  },
+  "cat_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.35,
+   "warna": "#4a5336",
+   "logam": 0.25,
+   "kasar": 0.62,
+   "dua": true
+  },
+  "kanvas": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#8d8058",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "katun": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#7c7048",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_popor": {
+   "jenis": "polos",
+   "warna": "#7a4a26",
+   "kasar": 0.48
+  },
+  "baja_hitam": {
+   "jenis": "polos",
+   "warna": "#2b2c30",
+   "logam": 0.85,
+   "kasar": 0.42
+  },
+  "samaran": {
+   "jenis": "ubin",
+   "peta": "camo.jpg",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kantong": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#6c6442",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "samaran",
+  "sabuk",
+  "zirah",
+  "helm",
+  "ppsh"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "tudung": "samaran"
+ },
+ "grup": [
+  "bot",
+  "celana",
+  "helm",
+  "ppsh",
+  "sabuk",
+  "samaran",
+  "tudung",
+  "zirah"
+ ],
+ "tahap": [
+  "pinggiran",
+  "kubah",
+  "tali",
+  "dalam"
+ ],
+ "jala": [
+  "bot__bot_hitam",
+  "bot__sol",
+  "celana__samaran",
+  "kabuto_dalam__linen",
+  "kabuto_kubah__cat_helm",
+  "kabuto_pinggiran__cat_helm",
+  "kabuto_tali__kanvas",
+  "ppsh__baja_hitam",
+  "ppsh__besi_gelap",
+  "ppsh__kayu_popor",
+  "sabuk__besi_tempa",
+  "sabuk__kantong",
+  "sabuk__kanvas",
+  "sabuk__kulit_sabuk",
+  "samaran__samaran",
+  "tudung__samaran",
+  "zirah__baja_hijau",
+  "zirah__besi_tempa",
+  "zirah__kanvas",
+  "zirah__katun"
+ ],
+ "siaga": 6.0
+}
