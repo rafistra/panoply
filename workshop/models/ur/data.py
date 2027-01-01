@@ -14,7 +14,7 @@ dict(nama='Tali dagu',teks='Standar Ur memperlihatkan tali di bawah dagu.',keyak
 b=lambda id,nama,teks,y,*kena:dict(id=id,nama=nama,teks=teks,keyakinan=y,kena=[list(k) if isinstance(k,tuple) else [k] for k in kena])
 bagian=[
 b('helm','Helm tembaga','Tembaga murni lebih lunak daripada perunggu, tetapi masih bisa menahan pukulan.',T,'^kabuto_'),
-b('mantel','Mantel','Seorang peneliti menganggapnya pelindung punggung dan bahu bagi prajurit tanpa perisai.',D,'^mantel__kulit'),
+b('mantel','Mantel kulit','Seorang peneliti menganggapnya pelindung punggung dan bahu bagi prajurit tanpa perisai.',D,'^mantel__kulit'),
 b('bintik','Keping tembaga','Tidak ada laporan tentang keping mantel di makam para prajurit, jadi bagian ini tafsiran.',D,'^mantel__tembaga_bintik'),
 b('jepit','Jepit leher','Satu jepitan menahan kedua tepi mantel di pangkal leher.',T,'^mantel__tembaga$'),
 b('rok','Rok wol','Ujung kelimnya seperti deretan lidah. Warna aslinya tidak diketahui.',T,'^rok__wol_rok'),
