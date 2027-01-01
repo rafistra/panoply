@@ -1,0 +1,1031 @@
+{
+ "id": "orda",
+ "nama": "Prajurit Gerombolan Emas",
+ "tahun": 1330,
+ "tempat": "Wilayah Kuban, sekitar 1330",
+ "sub": "Kuban, Gerombolan Emas",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Bangsawan Kipchak di bawah kekuasaan khan, dengan tiga cakram emas di atas rantainya."
+ },
+ "lambang": "gerombolan emas golden horde orda kipchak kuban dmitrievskaya stepa steppe mongol tatar cakram disc rantai mail sabel sabre kalkan volga rusia russia",
+ "pembuka": "Hampir semua zirahnya berasal dari satu makam di Dmitrievskaya, wilayah Kuban. Peneliti yang menggambarnya menyebut pemiliknya seorang bek Kipchak.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_panah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.3,
+   "warna": "#d9d4c6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#a5824f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a2f20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#a5946e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sutra_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#2f4266",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8d2f2b",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#c9983f",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#231d1c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "pita_puncak": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#93302a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "anyam_a": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b58a4c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "anyam_b": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8e2c27",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "anyam_c": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#2f4f63",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "kaftan",
+  "kaki",
+  "rantai",
+  "cakram",
+  "lengan",
+  "sabuk",
+  "helm",
+  "sabel",
+  "panah",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "cakram": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabel": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana longgar yang masuk ke sepatu bot.",
+   "kenapa": "Celana dan potongan kaftannya perkiraan kami.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Sepatu bot kulit lunak setinggi lutut.",
+   "kenapa": "Sanggurdi stepa lebar dan rata, jadi tumit tidak perlu. Bentuk bot ini perkiraan.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kaftan silang",
+   "petak": 2,
+   "teks": "Kaftan yang menyilang di dada dengan rok lebar.",
+   "kenapa": "Begitulah busana di bawah kekuasaan Mongol. Potongan dan warna yang ini perkiraan.",
+   "tombol": "Pakai kaftan silang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung kaki berlutut",
+   "petak": 3,
+   "teks": "Satu pelat menutup tulang kering, satu pelat lagi menutup lutut.",
+   "kenapa": "Di makam, pelat dan lutut disambung dengan cincin rantai. Itu salah satu contoh awal sambungan seperti ini.",
+   "tombol": "Pasang pelindung kaki berlutut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah rantai",
+   "petak": 4,
+   "teks": "Baju rantai dengan lengan sampai siku, sampai tengah paha.",
+   "kenapa": "Rantainya pasti ada, tetapi potongannya tafsiran. Ukuran cincin diambil dari temuan sezaman di hulu Sungai Don.",
+   "tombol": "Pasang zirah rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tiga cakram emas",
+   "petak": 5,
+   "teks": "Dua cakram di dada dan satu di punggung, diikat tali kulit.",
+   "kenapa": "Menguatkan dada dan punggung, dan mungkin juga membawa keberuntungan. Penelitinya menganggapnya ciri Kipchak.",
+   "tombol": "Pasang tiga cakram emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan bawah",
+   "petak": 6,
+   "teks": "Pelat melengkung sampai siku dengan pelat kecil di pergelangan.",
+   "kenapa": "Pelat kecilnya berengsel, supaya lengan bisa masuk lalu ditutup tali. Talinya perkiraan.",
+   "tombol": "Pasang pelindung lengan bawah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk berkeping perak",
+   "petak": 7,
+   "teks": "Sabuk sempit dengan keping perak kecil.",
+   "kenapa": "Sabuk menunjukkan kedudukan sekaligus membawa senjata. Yang ini perkiraan, bukan dari makamnya.",
+   "tombol": "Pakai sabuk berkeping perak",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm Dmitrievskaya",
+   "petak": 8,
+   "teks": "Bawahnya tegak seperti tabung, atasnya kerucut lurus.",
+   "kenapa": "Di makam tidak ada bekasnya. Lehernya terbuka, kecuali jika dulu ada pelindung kain yang sudah hilang.",
+   "tombol": "Pasang helm Dmitrievskaya",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabel",
+   "petak": 9,
+   "teks": "Sabel sedikit melengkung dengan palang sederhana.",
+   "kenapa": "Gagang yang condong ke depan membuat tebasan dari kuda lebih kuat. Ukuran sabel ini perkiraan.",
+   "tombol": "Ambil sabel",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tabung panah",
+   "petak": 10,
+   "teks": "Tabung panjang yang melebar ke bawah.",
+   "kenapa": "Panah dibawa dengan mata ke atas, jadi bulunya butuh tempat di bawah. Hanya mata panahnya yang tersisa di makam ini.",
+   "tombol": "Ambil tabung panah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak penusuk",
+   "petak": 11,
+   "teks": "Mata besi panjang bersegi empat di batang kayu.",
+   "kenapa": "Matanya tipis untuk menembus zirah. Semua tenaga kuda berkumpul di satu titik kecil.",
+   "tombol": "Ambil tombak penusuk",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai anyaman (kalkan)",
+   "petak": 12,
+   "teks": "Anyaman melingkar dengan cakram dan palang besi di tengah.",
+   "kenapa": "Dari perisai ini hanya besinya yang tersisa: cakram dan dua pita bersilang. Anyaman berwarnanya kami tiru dari kalkan yang lebih muda.",
+   "tombol": "Ambil perisai anyaman (kalkan)",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana longgar yang masuk ke sepatu bot. Celana dan potongan kaftannya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Sepatu bot kulit lunak setinggi lutut. Sanggurdi stepa lebar dan rata, jadi tumit tidak perlu. Bentuk bot ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Kaftan silang",
+   "teks": "Kaftan yang menyilang di dada dengan rok lebar. Begitulah busana di bawah kekuasaan Mongol. Potongan dan warna yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Pelindung kaki berlutut",
+   "teks": "Satu pelat menutup tulang kering, satu pelat lagi menutup lutut. Di makam, pelat dan lutut disambung dengan cincin rantai. Itu salah satu contoh awal sambungan seperti ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Zirah rantai",
+   "teks": "Baju rantai dengan lengan sampai siku, sampai tengah paha. Rantainya pasti ada, tetapi potongannya tafsiran. Ukuran cincin diambil dari temuan sezaman di hulu Sungai Don.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "cakram",
+   "nama": "Tiga cakram emas",
+   "teks": "Dua cakram di dada dan satu di punggung, diikat tali kulit. Menguatkan dada dan punggung, dan mungkin juga membawa keberuntungan. Penelitinya menganggapnya ciri Kipchak.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cakram__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan bawah",
+   "teks": "Pelat melengkung sampai siku dengan pelat kecil di pergelangan. Pelat kecilnya berengsel, supaya lengan bisa masuk lalu ditutup tali. Talinya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berkeping perak",
+   "teks": "Sabuk sempit dengan keping perak kecil. Sabuk menunjukkan kedudukan sekaligus membawa senjata. Yang ini perkiraan, bukan dari makamnya.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "sabel",
+   "nama": "Sabel",
+   "teks": "Sabel sedikit melengkung dengan palang sederhana. Gagang yang condong ke depan membuat tebasan dari kuda lebih kuat. Ukuran sabel ini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabel__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Tabung panah",
+   "teks": "Tabung panjang yang melebar ke bawah. Panah dibawa dengan mata ke atas, jadi bulunya butuh tempat di bawah. Hanya mata panahnya yang tersisa di makam ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak penusuk",
+   "teks": "Mata besi panjang bersegi empat di batang kayu. Matanya tipis untuk menembus zirah. Semua tenaga kuda berkumpul di satu titik kecil.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai anyaman (kalkan)",
+   "teks": "Anyaman melingkar dengan cakram dan palang besi di tengah. Dari perisai ini hanya besinya yang tersisa: cakram dan dua pita bersilang. Anyaman berwarnanya kami tiru dari kalkan yang lebih muda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pitakain",
+   "nama": "Pita kulit",
+   "teks": "Separuh pita bertahan karena terserap karat besi. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pitakain(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Gelang puncak",
+   "teks": "Gelang besi tempat pita diikat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_patahan",
+   "nama": "Batas dinding",
+   "teks": "Garis tempat dinding tegak berubah menjadi kerucut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_patahan(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_sambungan",
+   "nama": "Empat sambungan",
+   "teks": "Gambar penelitinya menunjukkan garis silang dari puncak, mungkin empat bagian.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_sambungan(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Besi polos. Ukurannya kami ambil dari helm sejenis di Ozernovsky, 20 x 19 cm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "orda_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana longgar yang masuk ke sepatu bot.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot kulit lunak setinggi lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_kaftan",
+   "kat": "pakaian",
+   "nama": "Kaftan silang",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 3,
+   "bahan": "Sutra atau katun",
+   "teks": "Kaftan yang menyilang di dada dengan rok lebar.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_kaki",
+   "kat": "zirah",
+   "nama": "Pelindung kaki berlutut",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 4,
+   "bahan": "Besi, rantai",
+   "teks": "Satu pelat menutup tulang kering, satu pelat lagi menutup lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_rantai",
+   "kat": "zirah",
+   "nama": "Zirah rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Baju rantai dengan lengan sampai siku, sampai tengah paha.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_cakram",
+   "kat": "zirah",
+   "nama": "Tiga cakram emas",
+   "sebutan": "",
+   "jala": "^cakram__",
+   "langkah": 6,
+   "bahan": "Perunggu sepuhan",
+   "teks": "Dua cakram di dada dan satu di punggung, diikat tali kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan bawah",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Besi",
+   "teks": "Pelat melengkung sampai siku dengan pelat kecil di pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berkeping perak",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 8,
+   "bahan": "Kulit, perak",
+   "teks": "Sabuk sempit dengan keping perak kecil.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_helm",
+   "kat": "helm",
+   "nama": "Helm Dmitrievskaya",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Besi",
+   "teks": "Bawahnya tegak seperti tabung, atasnya kerucut lurus.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "orda_sabel",
+   "kat": "senjata",
+   "nama": "Sabel",
+   "sebutan": "",
+   "jala": "^sabel__",
+   "langkah": 10,
+   "bahan": "Besi, kulit",
+   "teks": "Sabel sedikit melengkung dengan palang sederhana.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "orda_panah",
+   "kat": "senjata",
+   "nama": "Tabung panah",
+   "sebutan": "",
+   "jala": "^panah__",
+   "langkah": 11,
+   "bahan": "Kulit, kulit kayu birch",
+   "teks": "Tabung panjang yang melebar ke bawah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "orda_tombak",
+   "kat": "senjata",
+   "nama": "Tombak penusuk",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 12,
+   "bahan": "Besi, kayu",
+   "teks": "Mata besi panjang bersegi empat di batang kayu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "orda_perisai",
+   "kat": "senjata",
+   "nama": "Perisai anyaman (kalkan)",
+   "sebutan": "kalkan",
+   "jala": "^perisai__",
+   "langkah": 13,
+   "bahan": "Rotan, benang, besi",
+   "teks": "Anyaman melingkar dengan cakram dan palang besi di tengah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pita kulit",
+   "teks": "Separuh pita bertahan karena terserap karat besi. Warnanya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang puncak",
+   "teks": "Gelang besi tempat pita diikat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Batas dinding",
+   "teks": "Garis tempat dinding tegak berubah menjadi kerucut.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Empat sambungan",
+   "teks": "Gambar penelitinya menunjukkan garis silang dari puncak, mungkin empat bagian.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Besi polos. Ukurannya kami ambil dari helm sejenis di Ozernovsky, 20 x 19 cm.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang stepa dengan rantai, cakram emas, dan pelindung kaki.",
+   "kenapa": "Zirah lengkap seperti ini langka. Di makam Volga dan Ural, hanya sekitar 4 dari 100 yang berisi zirah.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Bawahnya tegak seperti tabung, atasnya kerucut lurus.",
+   "kenapa": "Di makam tidak ada bekasnya. Lehernya terbuka, kecuali jika dulu ada pelindung kain yang sudah hilang.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Baju rantai dengan lengan sampai siku, sampai tengah paha.",
+   "kenapa": "Rantainya pasti ada, tetapi potongannya tafsiran. Ukuran cincin diambil dari temuan sezaman di hulu Sungai Don.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Anyaman melingkar dengan cakram dan palang besi di tengah.",
+   "kenapa": "Dari perisai ini hanya besinya yang tersisa: cakram dan dua pita bersilang. Anyaman berwarnanya kami tiru dari kalkan yang lebih muda.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Satu pelat menutup tulang kering, satu pelat lagi menutup lutut.",
+   "kenapa": "Di makam, pelat dan lutut disambung dengan cincin rantai. Itu salah satu contoh awal sambungan seperti ini.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Sabel sedikit melengkung dengan palang sederhana.",
+   "kenapa": "Gagang yang condong ke depan membuat tebasan dari kuda lebih kuat. Ukuran sabel ini perkiraan.",
+   "t": 10
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Uraian dan gambar semua benda dari makam itu.",
+   "judul": "M. Gorelik 2017, Arkheologiya Evraziyskikh Stepey 5",
+   "url": "https://evrazstep.ru/index.php/aes/article/download/242/267/286"
+  },
+  {
+   "klaim": "Jumlah makam dan senjata di dalamnya.",
+   "judul": "V. Ivanov 2017, Arkheologiya Evraziyskikh Stepey 5",
+   "url": "https://evrazstep.ru/index.php/aes/article/download/213/239/258"
+  },
+  {
+   "klaim": "Helm Gerombolan Emas yang berhias, sebagai pembanding.",
+   "judul": "A. Negin 2025, Drevnyaya Rus",
+   "url": "https://www.drevnyaya.ru/vyp/2025_2/part_6.pdf"
+  },
+  {
+   "klaim": "Tabung panah, sabel, helm Ozernovsky, dan ukuran cincin.",
+   "judul": "Voennaya Arkheologiya 3, Russian Academy of Sciences",
+   "url": "https://archaeolog.ru/media/periodicals/voen-arch/voen_arh_3.pdf"
+  },
+  {
+   "klaim": "Gelang puncak helm abad ke-13 sampai ke-15.",
+   "judul": "A. Negin 2025, Volgograd State University",
+   "url": "https://nav.jvolsu.com/index.php/en/component/attachments/download/630"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa tidak ada tirai rantai?",
+    [
+     0.03,
+     0.106,
+     0.085
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di makam tidak ada bekasnya. Lehernya terbuka, kecuali jika dulu ada pelindung kain yang sudah hilang."
+   ],
+   [
+    "rantai",
+    "Apakah potongannya diketahui?",
+    [
+     0.059,
+     -0.516,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Rantainya pasti ada, tetapi potongannya tafsiran. Ukuran cincin diambil dari temuan sezaman di hulu Sungai Don."
+   ],
+   [
+    "cakram",
+    "Apa gunanya cakram ini?",
+    [
+     0.048,
+     -0.336,
+     0.115
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Menguatkan dada dan punggung, dan mungkin juga membawa keberuntungan. Penelitinya menganggapnya ciri Kipchak."
+   ],
+   [
+    "lengan",
+    "Bagaimana pelat kecilnya dipasang?",
+    [
+     0.283,
+     -0.643,
+     0.079
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Dengan engsel, supaya lengan bisa masuk lalu ditutup tali. Talinya perkiraan."
+   ]
+  ]
+ }
+}
