@@ -152,3 +152,46 @@ def bobot_lengan(v,atas=.45):      # lengan zirah sampai pergelangan: bahu, leng
     B=bobot_bahu(v,atas); v=np.asarray(v); q=v*np.where(v[:,:1]>0,1.,-1.)*[1,0,0]+v*[0,1,1]-P['elbow']; f=u_(u_(P['elbow']-P['shoulder'])+u_(P['hand']-P['elbow'])); w=ss((q@f+.03)/.06)
     for sg,a,b in((1,'lengan_ki','siku_ki'),(-1,'lengan_ka','siku_ka')): k=v[:,0]*sg>0; B[k,ix[b]]+=B[k,ix[a]]*w[k]; B[k,ix[a]]*=1-w[k]
     return B
+def lembar_paku(kk,nm,F,N_,a0,a1,b0,b1,wa,wb,o,teb,bahan,lis,tepi=(1,1,1,1),lebar=.026,jarak=.050,na=25,nv=15,bahan_paku=None,r=.0046,tinggi=.0026,pipa=.0030,boleh=None):
+    """panel kain berisi kapas di permukaan F(a,b): kain bahan, pinggir kain lis di sisi yang dipilih (b0, b1, a0, a1), dan paku berselang-seling. wa, wb: meter tiap satuan a dan b"""
+    us,vs=np.linspace(a0,a1,na),np.linspace(b0,b1,nv); relief_(kk,f'{nm}__{bahan}',F,N_,us,vs,o,teb); la,lb=lebar/wa*np.sign(a1-a0),lebar/wb*np.sign(b1-b0); h=o+teb-.0006
+    for on,u,v in zip(tepi,(us,us,np.linspace(a0,a0+la,4),np.linspace(a1-la,a1,4)),(np.linspace(b0,b0+lb,4),np.linspace(b1-lb,b1,4),vs,vs)):
+        if on: relief_(kk,f'{nm}__{lis}',F,N_,u,v,h,.0022)
+    if pipa: g=np.concatenate([di_permukaan(F,N_,us,0*us+b0,o+teb*.5),di_permukaan(F,N_,0*vs+a1,vs,o+teb*.5)[1:],di_permukaan(F,N_,us[::-1],0*us+b1,o+teb*.5)[1:],di_permukaan(F,N_,0*vs+a0,vs[::-1],o+teb*.5)[1:-1]]); tepi_pipa(kk,f'{nm}__{lis}',g,pipa+teb*.35,halus=.6)
+    if bahan_paku:
+        A0,A1=(a0+(la if tepi[2] else 0))*wa,(a1-(la if tepi[3] else 0))*wa; B0,B1=(b0+(lb if tepi[0] else 0))*wb,(b1-(lb if tepi[1] else 0))*wb; n=max(1,int(round(abs(A1-A0)/jarak))); m=max(1,int(round(abs(B1-B0)/(jarak*.86)))); P_=[]
+        for j in range(m): k=j%2; x=A0+(A1-A0)*((np.arange(n-k)+.5+.5*k)/n); P_+=[(c/wa,(B0+(B1-B0)*(j+.5)/m)/wb) for c in x]
+        P_=np.array(P_); P_=P_ if boleh is None else P_[boleh(P_[:,0],P_[:,1])]; len(P_) and paku(kk,f'{nm}__{bahan_paku}',di_permukaan(F,N_,P_[:,0],P_[:,1],o+teb),N_(P_[:,0],P_[:,1]),r,tinggi); return len(P_)
+    return 0
+def lengan_siaga(sd,baju,lain=None):      # titik lengan pada pose siaga; lain: titik tambahan, misalnya lengan yang sedang menggenggam
+    sg=1 if sd=='ki' else -1; v=np.concatenate([MANEKIN['tangan'][0],baju]); v=v*[sg,1,1]; v=v[(v[:,0]>.16)&(v[:,1]<-.25)&((v[:,0]>.235)|(v[:,1]>-.6))]; f1=u_(P['hand']-P['elbow']); pr=(v-P['elbow'])@f1; Rs,Rk=sumbu([0,0,1],16),sumbu([0,0,1],-8); bw=np.clip(pr/.04+.5,0,1)[:,None]; u=v-P['elbow']; o=(((u@Rk.T)*bw+u*(1-bw)+P['elbow']-P['shoulder'])@Rs.T+P['shoulder'])*[sg,1,1]; return o if lain is None else np.concatenate([o,lain])
+def gantungkan(K,G,nm,sg,arah,gel,jy,ideal,zs,nol,sb,YS,kt,lg,tali='tali_kulit',CZ=-.015,xs=(.150,.380),rs=.0235,jarak=.0040,bobot=.0006):
+    """taruh benda G di pinggul sisi sg sedekat mungkin ke badan tanpa menyentuh kt dan lengan lg, lalu gantungkan dengan tali ke sabuk sb. arah: [((miring, hadap), R)], gel: titik gelang, nol: titik G yang ditaruh jy di bawah sabuk"""
+    pi=np.pi; az=np.arctan2(sb[:,0],sb[:,2]-CZ); ra=np.hypot(sb[:,0],sb[:,2]-CZ); kl=sb[:,1]>YS-.02
+    def Sb(t,y,o): r=np.percentile(ra[kl&(np.abs((az-t+pi)%(2*pi)-pi)<.08)],90)+o; return np.array([r*np.sin(t),y,CZ+r*np.cos(t)])
+    A=np.concatenate([titik_permukaan(m[0],m[2],.008) for m in G.values()]); ka=cKDTree(lg); best=None
+    for ket,R in arah:
+        for zz in zs:
+            for x in np.arange(xs[0],xs[1],.005):
+                T_=np.array([sg*x,YS-jy,zz])-R@nol; Q=A@R.T+T_; d,_=kt.query(Q,distance_upper_bound=.05)
+                if d.min()>jarak: break
+            else: continue
+            dl=np.minimum(ka.query(Q,distance_upper_bound=.2)[0],.2).min(); low=Q[:,1].min(); n_=x+max(0,.018-dl)*25+max(0,yF+.10-low)*5+abs(ket[0]-ideal)*bobot
+            if best is None or n_<best[0]: best=(n_,ket,zz,x,R,T_,dl,low)
+    _,ket,zz,x,R,T_,dl,low=best; print(nm,'miring,hadap',ket,'z',zz,'x',round(x,3),'ke lengan mm',round(dl*1000,1),'terendah',round(low,3))
+    for n,m in G.items(): K.tambah(n,putar(m,R,T_))
+    for g_ in gel:
+        p1=R@np.array(g_)+T_; t0=np.arctan2(p1[0],p1[2]-CZ); pa,pb=Sb(t0,YS+.018,.0030),Sb(t0,YS-.020,.0040); mid=(pb+p1)/2+np.array([np.sin(t0),0,np.cos(t0)])*.006; c=Cs(np.arange(4),np.array([pa,pb,mid,p1]))(np.linspace(0,3,22)); ar=u_((c-[0,0,CZ])*[1,0,1])
+        for _ in range(25): d=kt.query(c)[0]; c=c+ar*(N.gaussian_filter1d(np.maximum(.0040-d,0)*(np.arange(22)>7)*(np.arange(22)<21),1.2)*.9)[:,None]
+        K.pipa(f'{nm}__{tali}',c,.0028,ns=6); a=Sb(t0,YS,0.); n_=np.array([np.sin(t0),0,np.cos(t0)]); w=np.linspace(0,2*pi,17)[:-1]; K.pipa(f'{nm}__{tali}',a+np.outer(np.cos(w)*rs,[0,1.,0])+np.outer(np.sin(w)*.0065,n_)-n_*.0015,.0025,True,ns=6)
+    return R,T_
+def arah_pedang(yaws,pits):      # sumbu y benda berlawanan dengan arah ujung; yaw 0 = ujung ke belakang, 180 = ujung ke depan
+    o=[]
+    for yaw in yaws:
+        for pit in pits: dr=np.array([np.sin(W(yaw))*np.cos(W(pit)),-np.sin(W(pit)),-np.cos(W(yaw))*np.cos(W(pit))]); up=u_(np.array([0,1.,0])-dr*dr[1]); o.append(((pit,yaw),np.stack([up,-dr,np.cross(up,-dr)],1)))
+    return o
+def arah_tabung(pits,yaws):      # y benda ke atas dan condong ke belakang sebesar pit; muka (z) menghadap yaw di sisi kanan
+    o=[]
+    for pit in pits:
+        for yaw in yaws: up=np.array([0,np.cos(W(pit)),-np.sin(W(pit))]); nz=np.array([-np.sin(W(yaw)),0,np.cos(W(yaw))]); nz=u_(nz-up*(nz@up)); o.append(((pit,yaw),np.stack([np.cross(up,nz),up,nz],1)))
+    return o

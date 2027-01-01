@@ -1,0 +1,15 @@
+# kapak panjang 1,86 m: bilah sabit selebar 30 cm, punggung pendek, ujung runcing di puncak -> kapak.npy (ujung bawah di titik nol; bilah menghadap +z)
+from toolkit import *
+K=Kaku(); L=1.66; y=np.r_[.060,np.linspace(.066,L,22)]; balok(K,'kapak__kayu',y,.0148-.0012*y/L,.0172-.0014*y/L,2.1,nn=14); balok(K,'kapak__besi',np.array([0,.010,.050,.095,.100]),np.array([.0020,.0085,.0150,.0168,.0160]),np.array([.0020,.0095,.0172,.0190,.0182]),2.1,nn=14)
+yc=L-.055; balok(K,'kapak__besi',np.array([yc-.062,yc-.060,yc+.060,yc+.062]),np.array([.0148,.0168,.0168,.0150]),np.array([.0172,.0196,.0196,.0176]),2.3,nn=16)
+for d in(-.040,.040): balok(K,'kapak__besi',yc+np.array([d-.006,d-.005,d+.005,d+.006]),.0184,.0212,2.3,nn=16)
+# bilah: u sepanjang mata (-1 bawah .. 1 atas), v dari leher (0) ke mata (1)
+u=np.linspace(-1,1,41); v=np.r_[np.linspace(0,.82,10),.90,.96,1.]; U,V=np.meshgrid(u,v,indexing='ij'); hl=.036; ye=.168*np.sin(U*1.12)/np.sin(1.12); ze=.118+.030*np.cos(U*1.45)-.012*np.abs(U)**6; w=V**1.0; YY=hl*U*(1-w)+ye*w-.010*np.sin(np.pi*w)*np.sign(U)*np.abs(U)**2*1.6; ZZ=.014+(ze-.014)*w; tb=np.where(V<.82,.0052-.0022*V,.0034*np.clip((1-V)/.18,0,1)+.0003)
+for sg in(1,-1): S=np.stack([sg*tb,yc+YY,ZZ],-1); m=kisi(S); K.tambah('kapak__baja',m[:3] if (m[1][:,0]*sg).sum()>0 else (m[0],-m[1],m[2][:,::-1]))
+for i in(0,-1): S=np.stack([np.stack([s_*tb[i],yc+YY[i],ZZ[i]],-1) for s_ in(1,-1)],1); m=kisi(S); K.tambah('kapak__baja',m[:3] if (m[1][:,1]*(1 if i else -1)).sum()>0 else (m[0],-m[1],m[2][:,::-1]))
+# punggung (martil pendek) dan ujung atas
+balok(K,'kapak__baja',np.array([0,.002,.024,.040,.046]),np.array([.011,.011,.0100,.0135,.0125]),np.array([.022,.022,.0185,.0235,.0225]),3.6,nn=16,ke=lambda Q:np.stack([Q[...,0],yc+Q[...,2],-.014-Q[...,1]],-1))
+balok(K,'kapak__baja',L+np.array([-.004,.004,.030,.095,.118]),np.array([.0140,.0120,.0135,.0060,.0008]),np.array([.0150,.0125,.0075,.0036,.0008]),2.,nn=12)
+for d in np.linspace(.34,.56,14): w_=np.linspace(0,2*np.pi,15)[:-1]; r=.0152; K.pipa('kapak__tali_batang',np.stack([np.cos(w_)*(r+.0016),.62+d+.006*np.sin(w_/1.),np.sin(w_)*(r+.0042)],1),.0026,True,ns=5)
+t=np.linspace(0,1,9); K.pipa('kapak__tali_batang',np.stack([.016+.006*np.sin(t*3),.235-.16*t,.016+.010*t],1),.0024,ns=5); w_=np.linspace(0,2*np.pi,15)[:-1]; K.pipa('kapak__tali_batang',np.stack([np.cos(w_)*.0172,.236+0*w_,np.sin(w_)*.0196],1),.0030,True,ns=5)
+o={n:m[:3] for n,m in K.hasil().items()}; simpan('kapak.npy',o); jumlah(o); print('kapak m',round(max(m[0][:,1].max() for m in o.values()),3))
