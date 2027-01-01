@@ -126,3 +126,11 @@ Dua belas zirah Jepang (`tanko`, `keiko`, `menko`, `domaru`, `haramaki`, `haraat
 - `data_kit.py`: menyusun `armour.json`. Teks ditulis berpasangan `"Indonesia|English"`. Sisi Inggrisnya keluar di `translations.txt` folder zirah; pindahkan baris baru ke `translations/additions.txt`.
 
 Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus celana di bokong. Ganti nama jala sesudah `siap_kain`. Jangan memakai kata Indonesia yang sudah punya arti Inggris lain di `translations/`.
+
+## Zirah Eropa Timur dan Kaukasus
+39 zirah dari Iliria sampai SN-42 memakai alat bersama di `workshop/models/eastern/`.
+- `<id>/build.py` membuat bentuknya, `<id>/data.py` berisi semua teks dua bahasa dan sumbernya, `<id>/notes.md` berisi risetnya.
+- `eastern/run.sh <id> ringkas` membangun satu zirah lalu memotretnya. `eastern/many.sh` mengerjakan beberapa sekaligus.
+- `eastern/text.py` menyusun `armour.json`, `content.js`, `stories.json`, `exploded.json`, dan `translations/` dari `data.py`. Jangan menyunting hasilnya dengan tangan: ubah `data.py`, lalu jalankan lagi.
+- `eastern/standalone.py` berisi jawaban yang ditulis ulang supaya bisa dibaca tanpa pertanyaannya. `eastern/parts.py` berisi nama dan teks tiap bahan untuk halaman Urai bagian.
+- Gambar situs: `node workshop/models/eastern/pictures.mjs <folder> <id>`, lalu `python3 workshop/models/eastern/pictures.py <folder> <id>`. Keduanya memakai `dist/`, jadi bangun dulu.

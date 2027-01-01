@@ -1,0 +1,989 @@
+{
+ "id": "anjou",
+ "nama": "Ksatria Hungaria zaman Anjou",
+ "tahun": 1360,
+ "tempat": "Kerajaan Hungaria, sekitar 1360",
+ "sub": "Kerajaan Hungaria",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Ksatria yang berdiri di sebelah kiri takhta Raja Lajos dalam lukisan pembuka Kronik Bergambar."
+ },
+ "lambang": "anjou angevin hungaria hungary lajos louis chronicon pictum kronik bergambar illuminated chronicle basinet bascinet ksatria knight posada magyar",
+ "pembuka": "Ia mengikuti lukisan, bukan benda. Kronik Bergambar memperlihatkan ksatria raja dengan mantel bergerigi, cakram emas, dan baja kebiruan.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "baja_biru": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.11,
+   "kuat": 0.3,
+   "warna": "#3c4f74",
+   "logam": 1,
+   "kasar": 0.3,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2f211c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8c2b2a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "mantel": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.014,
+   "kuat": 0.35,
+   "warna": "#a5312c",
+   "kasar": 0.98,
+   "dua": true
+  },
+  "lapis_jingga": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#cf7a35",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#cf9f45",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2c1f1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#d9d0b8",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "rantai",
+  "kaki",
+  "paha",
+  "lutut",
+  "lengan",
+  "sarungtangan",
+  "mantel",
+  "sabuk",
+  "helm",
+  "sarung",
+  "pedang",
+  "perisai"
+ ],
+ "ikut": {
+  "tudung": "helm",
+  "cakram": "mantel"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "cakram": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "lutut": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "mantel": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "paha": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tudung": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   10.02,
+   11.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Hose wol",
+   "petak": 0,
+   "teks": "Celana ketat dari wol, disebut hose.",
+   "kenapa": "Hose diikat dengan tali ke baju di dalam. Warnanya berbeda-beda di lukisan.",
+   "tombol": "Pakai hose wol",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit berujung runcing.",
+   "kenapa": "Ujung runcing adalah mode istana di seluruh Eropa. Ujungnya tidak berguna, hanya menunjukkan selera.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 2,
+   "teks": "Rantai berlengan panjang yang tampak di lengan dan di bawah mantel.",
+   "kenapa": "Pelat belum menutup ketiak, siku, dan paha atas. Di situ hanya rantai yang melindungi.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat tulang kering",
+   "petak": 3,
+   "teks": "Pelat baja kebiruan di depan tulang kering.",
+   "kenapa": "Baja yang dipanaskan dengan hati-hati berubah biru. Selain indah, lapisan itu menghambat karat.",
+   "tombol": "Pasang pelat tulang kering",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat paha",
+   "petak": 4,
+   "teks": "Pelat di depan paha dengan tali di belakang.",
+   "kenapa": "Di atas kuda, belakang paha menempel pada pelana. Talinya tafsiran kami.",
+   "tombol": "Pasang pelat paha",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lutut emas",
+   "petak": 5,
+   "teks": "Pelindung lutut membulat berwarna emas.",
+   "kenapa": "Di halaman itu hanya satu ksatria memakainya. Yang lain cukup dengan hose atau rantai.",
+   "tombol": "Pasang lutut emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan bawah",
+   "petak": 6,
+   "teks": "Pelat lengan baja kebiruan di atas rantai.",
+   "kenapa": "Sepanjang abad ke-14. Lukisan ini menangkap masa peralihannya.",
+   "tombol": "Pasang pelindung lengan bawah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan besi",
+   "petak": 7,
+   "teks": "Sarung tangan pelat dengan manset melebar.",
+   "kenapa": "Sarung tangannya ya, manset lebarnya tafsiran dari zirah lain yang sezaman.",
+   "tombol": "Pasang sarung tangan besi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Mantel zirah bergerigi",
+   "petak": 8,
+   "teks": "Mantel kain pas badan berpaku emas dengan kelim bergerigi.",
+   "kenapa": "Dadanya yang membulat memberi petunjuk, tetapi lukisan tidak memperlihatkannya. Paku emasnya meniru patung Santo Georgius tahun 1373.",
+   "tombol": "Pasang mantel zirah bergerigi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk ksatria",
+   "petak": 9,
+   "teks": "Sabuk berat dari kotak logam, rendah di pinggul.",
+   "kenapa": "Sabuk yang rendah adalah mode ksatria masa itu. Di lukisan sabuknya kurang jelas, jadi ini tafsiran.",
+   "tombol": "Pakai sabuk ksatria",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Basinet dan tirai rantai",
+   "petak": 10,
+   "teks": "Helm tinggi meruncing dengan rantai di pipi, leher, dan bahu.",
+   "kenapa": "Pukulan dari atas meluncur ke samping. Ukurannya kami dasarkan pada basinet Italia di New York, yang sedikit lebih muda.",
+   "tombol": "Pasang basinet dan tirai rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung pedang",
+   "petak": 11,
+   "teks": "Sarung dengan gelang emas di pinggul kiri.",
+   "kenapa": "Sarungnya tidak terlihat jelas di foto yang kami pakai, jadi bentuknya perkiraan.",
+   "tombol": "Ambil sarung pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang ksatria",
+   "petak": 12,
+   "teks": "Pedang lurus dengan palang lurus dan pomel bundar.",
+   "kenapa": "Di lukisan, seorang ksatria memegang pedang terhunus di sisi raja. Panjang 105 cm perkiraan.",
+   "tombol": "Ambil pedang ksatria",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai kecil",
+   "petak": 13,
+   "teks": "Perisai segitiga kecil yang menutup bahu sampai pinggang.",
+   "kenapa": "Garis Árpád dan lili Anjou milik raja. Ksatria biasa kami beri bidang polos.",
+   "tombol": "Ambil perisai kecil",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Hose wol",
+   "teks": "Celana ketat dari wol, disebut hose. Hose diikat dengan tali ke baju di dalam. Warnanya berbeda-beda di lukisan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit berujung runcing. Ujung runcing adalah mode istana di seluruh Eropa. Ujungnya tidak berguna, hanya menunjukkan selera.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Rantai berlengan panjang yang tampak di lengan dan di bawah mantel. Pelat belum menutup ketiak, siku, dan paha atas. Di situ hanya rantai yang melindungi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Pelat tulang kering",
+   "teks": "Pelat baja kebiruan di depan tulang kering. Baja yang dipanaskan dengan hati-hati berubah biru. Selain indah, lapisan itu menghambat karat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "paha",
+   "nama": "Pelat paha",
+   "teks": "Pelat di depan paha dengan tali di belakang. Di atas kuda, belakang paha menempel pada pelana. Talinya tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^paha__"
+    ]
+   ]
+  },
+  {
+   "id": "lutut",
+   "nama": "Lutut emas",
+   "teks": "Pelindung lutut membulat berwarna emas. Di halaman itu hanya satu ksatria memakainya. Yang lain cukup dengan hose atau rantai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lutut__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan bawah",
+   "teks": "Pelat lengan baja kebiruan di atas rantai. Sepanjang abad ke-14. Lukisan ini menangkap masa peralihannya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan besi",
+   "teks": "Sarung tangan pelat dengan manset melebar. Sarung tangannya ya, manset lebarnya tafsiran dari zirah lain yang sezaman.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "mantel",
+   "nama": "Mantel zirah bergerigi",
+   "teks": "Mantel kain pas badan berpaku emas dengan kelim bergerigi. Dadanya yang membulat memberi petunjuk, tetapi lukisan tidak memperlihatkannya. Paku emasnya meniru patung Santo Georgius tahun 1373.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^mantel__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk ksatria",
+   "teks": "Sabuk berat dari kotak logam, rendah di pinggul. Sabuk yang rendah adalah mode ksatria masa itu. Di lukisan sabuknya kurang jelas, jadi ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung pedang",
+   "teks": "Sarung dengan gelang emas di pinggul kiri. Sarungnya tidak terlihat jelas di foto yang kami pakai, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang ksatria",
+   "teks": "Pedang lurus dengan palang lurus dan pomel bundar. Di lukisan, seorang ksatria memegang pedang terhunus di sisi raja. Panjang 105 cm perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai kecil",
+   "teks": "Perisai segitiga kecil yang menutup bahu sampai pinggang. Garis Árpád dan lili Anjou milik raja. Ksatria biasa kami beri bidang polos.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "cakram",
+   "nama": "Cakram ketiak",
+   "teks": "Cakram emas di depan kedua bahu, menutup celah ketiak. Terlihat di dua halaman.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cakram__"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tirai rantai basinet",
+   "teks": "Rantai yang menutup pipi, leher, dan bahu, tergantung di tepi helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tudung__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Sisi helm",
+   "teks": "Sisi yang turun menutup pipi dan tengkuk. Pasak kecil di tepinya menahan tirai rantai.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah runcing",
+   "teks": "Ditempa dari satu lembar baja. Puncaknya agak ke belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "anjou_celana",
+   "kat": "pakaian",
+   "nama": "Hose wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana ketat dari wol, disebut hose.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit berujung runcing.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 3,
+   "bahan": "Besi",
+   "teks": "Rantai berlengan panjang yang tampak di lengan dan di bawah mantel.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_kaki",
+   "kat": "zirah",
+   "nama": "Pelat tulang kering",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 4,
+   "bahan": "Baja",
+   "teks": "Pelat baja kebiruan di depan tulang kering.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_paha",
+   "kat": "zirah",
+   "nama": "Pelat paha",
+   "sebutan": "",
+   "jala": "^paha__",
+   "langkah": 5,
+   "bahan": "Baja",
+   "teks": "Pelat di depan paha dengan tali di belakang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_lutut",
+   "kat": "zirah",
+   "nama": "Lutut emas",
+   "sebutan": "",
+   "jala": "^lutut__",
+   "langkah": 6,
+   "bahan": "Baja sepuhan",
+   "teks": "Pelindung lutut membulat berwarna emas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan bawah",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Baja",
+   "teks": "Pelat lengan baja kebiruan di atas rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan besi",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 8,
+   "bahan": "Baja, kulit",
+   "teks": "Sarung tangan pelat dengan manset melebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_mantel",
+   "kat": "zirah",
+   "nama": "Mantel zirah bergerigi",
+   "sebutan": "",
+   "jala": "^(mantel|cakram)__",
+   "langkah": 9,
+   "bahan": "Kain, besi",
+   "teks": "Mantel kain pas badan berpaku emas dengan kelim bergerigi.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk ksatria",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 10,
+   "bahan": "Kulit, logam emas",
+   "teks": "Sabuk berat dari kotak logam, rendah di pinggul.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_helm",
+   "kat": "helm",
+   "nama": "Basinet dan tirai rantai",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 11,
+   "bahan": "Baja, rantai",
+   "teks": "Helm tinggi meruncing dengan rantai di pipi, leher, dan bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "anjou_sarung",
+   "kat": "senjata",
+   "nama": "Sarung pedang",
+   "sebutan": "",
+   "jala": "^sarung__",
+   "langkah": 12,
+   "bahan": "Kulit, kayu",
+   "teks": "Sarung dengan gelang emas di pinggul kiri.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "anjou_pedang",
+   "kat": "senjata",
+   "nama": "Pedang ksatria",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 13,
+   "bahan": "Baja",
+   "teks": "Pedang lurus dengan palang lurus dan pomel bundar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "anjou_perisai",
+   "kat": "senjata",
+   "nama": "Perisai kecil",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 14,
+   "bahan": "Kayu, kulit",
+   "teks": "Perisai segitiga kecil yang menutup bahu sampai pinggang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Sisi helm",
+   "teks": "Sisi yang turun menutup pipi dan tengkuk. Pasak kecil di tepinya menahan tirai rantai.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah runcing",
+   "teks": "Ditempa dari satu lembar baja. Puncaknya agak ke belakang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Ksatria berzirah campuran: rantai, pelat, dan mantel berlapis besi.",
+   "kenapa": "Sekitar 1360 pelat mulai menutup badan sedikit demi sedikit. Rantai masih mengisi celahnya.",
+   "t": 14
+  },
+  "helm": {
+   "isi": "Helm tinggi meruncing dengan rantai di pipi, leher, dan bahu.",
+   "kenapa": "Pukulan dari atas meluncur ke samping. Ukurannya kami dasarkan pada basinet Italia di New York, yang sedikit lebih muda.",
+   "t": 11
+  },
+  "badan": {
+   "isi": "Mantel kain pas badan berpaku emas dengan kelim bergerigi.",
+   "kenapa": "Dadanya yang membulat memberi petunjuk, tetapi lukisan tidak memperlihatkannya. Paku emasnya meniru patung Santo Georgius tahun 1373.",
+   "t": 9
+  },
+  "perisai": {
+   "isi": "Perisai segitiga kecil yang menutup bahu sampai pinggang.",
+   "kenapa": "Garis Árpád dan lili Anjou milik raja. Ksatria biasa kami beri bidang polos.",
+   "t": 14
+  },
+  "kaki": {
+   "isi": "Pelat baja kebiruan di depan tulang kering.",
+   "kenapa": "Baja yang dipanaskan dengan hati-hati berubah biru. Selain indah, lapisan itu menghambat karat.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Sarung dengan gelang emas di pinggul kiri.",
+   "kenapa": "Sarungnya tidak terlihat jelas di foto yang kami pakai, jadi bentuknya perkiraan.",
+   "t": 12
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ksatria di kiri takhta Raja Lajos.",
+   "judul": "Chronicon Pictum p. 1, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chronicon_Pictum_001.jpg?width=960"
+  },
+  {
+   "klaim": "Mantel, rantai, dan perisai tiga ksatria.",
+   "judul": "Chronicon Pictum p. 32, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chronicon_Pictum_032.jpg?width=960"
+  },
+  {
+   "klaim": "Posada dan cerita tentang Dezső.",
+   "judul": "Chronicon Pictum p. 146, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chronicon_Pictum_146.jpg?width=960"
+  },
+  {
+   "klaim": "Basinet dan perisai di Hungaria.",
+   "judul": "L. Veszprémy, Lovagvilág Magyarországon",
+   "url": "https://mek.oszk.hu/16400/16463/16463.pdf"
+  },
+  {
+   "klaim": "Umur dan penulis kronik.",
+   "judul": "Chronicon Pictum, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chronicon_Pictum"
+  },
+  {
+   "klaim": "Patung Santo Georgius tahun 1373.",
+   "judul": "Statue of Saint George, Prague Castle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_Saint_George,_Prague_Castle"
+  },
+  {
+   "klaim": "Ukuran basinet pembanding.",
+   "judul": "Bascinet 29.158.45, Metropolitan Museum of Art",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/22772"
+  }
+ ],
+ "tur": {
+  "t": 14,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa puncaknya runcing?",
+    [
+     0.029,
+     0.129,
+     0.079
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Pukulan dari atas meluncur ke samping. Ukurannya kami dasarkan pada basinet Italia di New York, yang sedikit lebih muda."
+   ],
+   [
+    "mantel",
+    "Benarkah ada besi di dalamnya?",
+    [
+     0.077,
+     -0.459,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Dadanya yang membulat memberi petunjuk, tetapi lukisan tidak memperlihatkannya. Paku emasnya meniru patung Santo Georgius tahun 1373."
+   ],
+   [
+    "rantai",
+    "Kenapa rantai masih diperlukan?",
+    [
+     0.056,
+     -0.53,
+     0.081
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelat belum menutup ketiak, siku, dan paha atas. Di situ hanya rantai yang melindungi."
+   ],
+   [
+    "lengan",
+    "Kapan pelat lengan mulai umum?",
+    [
+     0.272,
+     -0.635,
+     0.071
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sepanjang abad ke-14. Lukisan ini menangkap masa peralihannya."
+   ]
+  ]
+ }
+}

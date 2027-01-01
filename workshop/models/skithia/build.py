@@ -1,0 +1,25 @@
+# Bangsawan Skithia sekitar 380 SM menurut makam samping kurgan Solokha dan sisir emasnya
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('skithia'); K=Z.K
+Z.bahan('perunggu','besi','besi_gelap','besi_tempa','emas','perak','linen','kulit_sabuk','tali_kulit','kulit_sarung','tepi_sepatu','sol','kayu_tombak','papan','tepi_perisai','tali_pegangan','gagang','tanduk','tali_busur','bulu_panah','kayu_panah','kulit','rambut_kepala',kulit_bot='kulit #6b4327',wol_kaftan='wol #7d2b26',pita_kaftan='pita #d6bf86',wol_celana='wol #b49a66',kulit_alas='kulit #4f3020',muka='kulit #8a5a34')
+Z.celana('celana','wol_celana',bawah=-1.545,prof=((-.72,.012),(-.95,.026),(-1.15,.024),(-1.35,.020),(-1.49,.004),(-1.55,.0012)),gombrong=.008)
+Z.sepatu('bot','kulit_bot',tinggi=.060,tepi='tepi_sepatu')
+Z.pelindung_kaki('betis','perunggu',y0=-1.170,y1=-1.500,sudut=136,lebih=.006,relief=lambda a,x:.006*np.exp(-(a/.10)**2)+.004*np.exp(-((np.abs(a)-.55)/.12)**2)*np.clip(1-x/.22,0,1),tepi=.0016)
+Z.baju('kaftan','wol_kaftan',hem=-.95,lengan=ALL-.012,longgar=.003,lengan_prof=[(0,.004),(.25,.005),(.42,.003),(ALL,.0015)],kibar=.034,leher=-.118,lipat=.018,buka='tengah',tepi='pita_kaftan',tepi_w=.014,tepi_di=('hem','lengan','buka'),ikat=-.590,hem_prof=lambda a:-.06*np.exp(-(a/.5)**2))
+Z.baju('zirah','kulit_alas',hem=-.845,lengan=.185,tebal=.0050,longgar=.003,lengan_prof=[(0,.004),(.185,.006)],kibar=.016,lipat=.006,leher=-.124,kerut=0)
+Z.badan_lempeng('zirah','besi',-.840,-.170,w=.026,h=.040,step=.021,jenis='sisik',lengan_batas=.190); Z.lengan_lempeng('zirah','besi',s0=-.085,s1=.180,w=.023,h=.034,step=.0185,jenis='sisik'); Z.tambah_medan(('zirah__besi',))
+Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=.0460,tebal=.0040,ujung=0); Z.bilah_sabuk('sabuk','besi_tempa',n=36,tinggi=.84)
+Z.kalung('torque','emas',y=-.152,r=.0052,celah=24,ujung='emas',ujung_r=.0105,lilit=1)
+Z.rambut(janggut=True)
+H=Helm(Z,AX=.1000,AF=.1190,AB=.1220,Yb=.024,Yt=.160,pang=2.1,profil=[(0,1),(.18,.995),(.40,.93),(.62,.79),(.80,.57),(.92,.34),(1,.03)],rim=lambda t:.006*np.cos(2*t)+.008*np.exp(-((np.abs(t)-.45)/.25)**2)-.006*np.exp(-(t/.16)**2))
+H.kubah('perunggu',gulung=.0022); q_=lambda t:np.degrees(np.minimum(t,2*np.pi-t)); H.dinding('perunggu',lambda t:np.interp(q_(t),[112,126,150,180],[.006,.030,.052,.056]),lambda t,v:.020*v**2,t0=112.,nu=61,nv=11)
+KB=Kaku(); g=wadah_busur(KB,L=.48,w0=.100,t=.020,lengkung=.030,kulit_='kulit',lapis='perak') if 'lapis' in wadah_busur.__code__.co_varnames else wadah_busur(KB,L=.48,w0=.100,t=.020,lengkung=.030); Z.gantung(KB,g,sisi=1,pit=(44,52,60),yaw=(-6,0,6),zz=(-.04,-.01,.02),tali_w=.0060)
+LB=.40; lb=[(0,.0210),(.4,.0190),(.80,.0130),(1,.0006)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='emas',gelang=(.05,),nm='akinakes',gelang_h=.012,ujung=.040,lebih=.010,tt=.0070,cincin=False); keping(KP,'akinakes__emas',[(-.056,.045),(-.030,.020),(-.022,.100),(-.050,.085)],-.0060,.0060); gagang_pedang(KP,'akinakes__emas',GP=.044,w=.0110,lilit=0); [KP.bola('akinakes__emas',[sg*.014,.014,0],.0150,(1.25,.75,.6),2) for sg in(1,-1)]; palang_pedang(KP,'akinakes__emas',-.050,L=.030,h=.0070,t=.0080); Z.gantung(KP,[[-.056,.060,0]],sisi=-1,pit=(64,72,80),yaw=(-8,0,8),zz=(.02,.05,.08))
+T=Kaku(); tombak_lengkap(T,-1.10,1.02,.28,.0125,'tombak',bentuk=((0,.16,.26,.42,.80,1),(.0085,.0092,.0160,.0200,.0120,.0006)),besi='besi')
+def Sf(u,v):
+    u,v=np.broadcast_arrays(np.asarray(u,float),np.asarray(v,float)); w=.215*(1-.30*np.clip(-v,0,1)**2.6-.10*np.clip(v,0,1)**3); y=.335*v-.060*np.exp(-(u/.42)**2)*np.clip(v,0,1)**6*1.; return np.stack([w*u,y,-.055*u**2-.020*v**2+.010*np.exp(-(u/.10)**2)],-1)
+S=Kaku(); perisai_papan(S,Sf,TK=.008,paku_='perunggu'); [S.pipa('perisai__tepi_perisai',Sf(0*e_+x,e_)+[0,0,.001],.0032,ns=6) for x in(-.60,-.30,.30,.60) for e_ in[np.linspace(-.96,.93,24)]]; dl,bk=dalam_dari(Sf); bl=bk(.008)
+Z.ikut=dict(janggut='helm',rambut='helm')
+Z.selesai(['celana','bot','betis','kaftan','zirah','sabuk','torque','helm','wadah','akinakes','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0125,titik=(-.40,-.52,.215),lantai=-1.112),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=[0,0,-.050],r=.0098))

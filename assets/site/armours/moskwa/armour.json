@@ -1,0 +1,918 @@
+{
+ "id": "moskwa",
+ "nama": "Bangsawan berkuda Moskwa",
+ "tahun": 1550,
+ "tempat": "Moskwa, sekitar 1550",
+ "sub": "Negeri Moskwa",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Penunggang kaya dari masa Ivan IV, dengan bakhterets dari ratusan lempeng kecil dan helm runcing."
+ },
+ "lambang": "moskwa moscow muscovy rusia russia ivan grozny terrible bakhterets shishak herberstein fletcher pomestnaya kavaleri cavalry sabel sabre busur bow kremlin",
+ "pembuka": "Zirahnya gabungan: helm dari sekitar 1533, catatan Herberstein dan Fletcher, serta susunan lempeng dari bakhterets yang dibuat pada 1620.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "rantai_gelap": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#72757b",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#5b4226",
+   "logam": 0,
+   "kasar": 0.42
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#d8c8a4",
+   "logam": 0,
+   "kasar": 0.8
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c2a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#54402e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#2f5b46",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "pita_emas": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c79d48",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#cf9f45",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "lempeng": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#a3a5a8",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7e2c25",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2120",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "kaftan",
+  "rantai",
+  "zirah",
+  "sabuk",
+  "helm",
+  "sarung",
+  "wadah",
+  "sabel"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabel": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "wadah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.46,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol yang masuk ke bot.",
+   "kenapa": "Ia lebih banyak menulis tentang kaftan dan bot. Celana ini perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Bot merah setinggi lutut dengan tumit berpaku.",
+   "kenapa": "Herberstein menulis bahwa paku di tumit mereka berfungsi sebagai taji.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kaftan panjang",
+   "petak": 2,
+   "teks": "Kaftan berlengan sempit dengan kancing di sisi kanan.",
+   "kenapa": "Orang Moskwa membedakan diri dari Tatar, yang mengancing di kiri. Begitu catatan Herberstein. Warnanya perkiraan.",
+   "tombol": "Pakai kaftan panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Baju rantai dengan lengan sampai siku.",
+   "kenapa": "Masuk akal, karena bakhterets tidak berlengan. Ukuran cincinnya perkiraan.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bakhterets",
+   "petak": 4,
+   "teks": "Rompi dari lajur lempeng kecil yang disambung cincin rantai.",
+   "kenapa": "Bakhterets buatan Konon Mikhailov pada 1620 memakai 1.509 lempeng dan berbobot 12,3 kg. Untuk 1550, bentuknya tafsiran.",
+   "tombol": "Pasang bakhterets",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk berpelat",
+   "petak": 5,
+   "teks": "Sabuk kulit sempit dengan pelat logam kecil.",
+   "kenapa": "Ini perkiraan kami berdasarkan sabuk lain dari abad ke-16.",
+   "tombol": "Pakai sabuk berpelat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Shishak",
+   "petak": 6,
+   "teks": "Helm berbentuk tetes air dengan ujung yang panjang dan tipis.",
+   "kenapa": "Bentuknya ya, dari helm yang dibuat untuk Ivan kecil sekitar 1533. Namanya dan sebagian hiasannya kami tinggalkan.",
+   "tombol": "Pasang shishak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung sabel",
+   "petak": 7,
+   "teks": "Sarung sabel di pinggul kiri.",
+   "kenapa": "Fletcher menulis: busur di bawah lengan kanan, tabung panah dan pedang di kiri.",
+   "tombol": "Ambil sarung sabel",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Busur dan wadahnya",
+   "petak": 8,
+   "teks": "Busur lengkung balik dalam wadah kulit merah.",
+   "kenapa": "Tanduk, tulang, kayu, dan kulit yang direkatkan. Busur pembanding di Kremlin sepanjang 127,5 cm.",
+   "tombol": "Ambil busur dan wadahnya",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabel gaya Turki",
+   "petak": 9,
+   "teks": "Sabel melengkung bermata satu, sekitar 95 cm.",
+   "kenapa": "Fletcher sendiri menulis begitu pada 1591. Bentuk persis untuk 1550 adalah tafsiran kami.",
+   "tombol": "Ambil sabel gaya Turki",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol yang masuk ke bot. Ia lebih banyak menulis tentang kaftan dan bot. Celana ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Bot merah setinggi lutut dengan tumit berpaku. Herberstein menulis bahwa paku di tumit mereka berfungsi sebagai taji.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Kaftan panjang",
+   "teks": "Kaftan berlengan sempit dengan kancing di sisi kanan. Orang Moskwa membedakan diri dari Tatar, yang mengancing di kiri. Begitu catatan Herberstein. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Baju rantai dengan lengan sampai siku. Masuk akal, karena bakhterets tidak berlengan. Ukuran cincinnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Bakhterets",
+   "teks": "Rompi dari lajur lempeng kecil yang disambung cincin rantai. Bakhterets buatan Konon Mikhailov pada 1620 memakai 1.509 lempeng dan berbobot 12,3 kg. Untuk 1550, bentuknya tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berpelat",
+   "teks": "Sabuk kulit sempit dengan pelat logam kecil. Ini perkiraan kami berdasarkan sabuk lain dari abad ke-16.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung sabel",
+   "teks": "Sarung sabel di pinggul kiri. Fletcher menulis: busur di bawah lengan kanan, tabung panah dan pedang di kiri.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "wadah",
+   "nama": "Busur dan wadahnya",
+   "teks": "Busur lengkung balik dalam wadah kulit merah. Tanduk, tulang, kayu, dan kulit yang direkatkan. Busur pembanding di Kremlin sepanjang 127,5 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^wadah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabel",
+   "nama": "Sabel gaya Turki",
+   "teks": "Sabel melengkung bermata satu, sekitar 95 cm. Fletcher sendiri menulis begitu pada 1591. Bentuk persis untuk 1550 adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabel__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Ujung tipis",
+   "teks": "Kerucut panjang dengan bola bersegi. Pada helm asli tingginya 108 mm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_leher",
+   "nama": "Pita atas",
+   "teks": "Pita bersulur emas di bawah kerucut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_leher(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Rantai yang menutup leher dan membiarkan wajah terbuka.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tulisan",
+   "nama": "Pita tulisan",
+   "teks": "Helm asli memuat nama Ivan dan huruf yang mirip Arab. Kami hanya membuat polanya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tulisan(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita sulur",
+   "teks": "Pita selebar 35 mm dengan sulur daun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_lis",
+   "nama": "Lis kuningan",
+   "teks": "Tepi kuningan gulung dengan paku bulat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_lis(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah tetes air",
+   "teks": "Dinding hampir tegak yang melengkung menjadi kerucut. Ukurannya kami besarkan untuk orang dewasa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "moskwa_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol yang masuk ke bot.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Bot merah setinggi lutut dengan tumit berpaku.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_kaftan",
+   "kat": "pakaian",
+   "nama": "Kaftan panjang",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Kaftan berlengan sempit dengan kancing di sisi kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Baju rantai dengan lengan sampai siku.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_zirah",
+   "kat": "zirah",
+   "nama": "Bakhterets",
+   "sebutan": "bakhterets",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Besi, rantai",
+   "teks": "Rompi dari lajur lempeng kecil yang disambung cincin rantai.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berpelat",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, logam",
+   "teks": "Sabuk kulit sempit dengan pelat logam kecil.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_helm",
+   "kat": "helm",
+   "nama": "Shishak",
+   "sebutan": "shishak",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Baja, emas",
+   "teks": "Helm berbentuk tetes air dengan ujung yang panjang dan tipis.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "moskwa_sarung",
+   "kat": "senjata",
+   "nama": "Sarung sabel",
+   "sebutan": "",
+   "jala": "^sarung__",
+   "langkah": 8,
+   "bahan": "Kulit, kayu, logam",
+   "teks": "Sarung sabel di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "moskwa_wadah",
+   "kat": "senjata",
+   "nama": "Busur dan wadahnya",
+   "sebutan": "saadak",
+   "jala": "^wadah__",
+   "langkah": 9,
+   "bahan": "Kulit, tanduk, kayu",
+   "teks": "Busur lengkung balik dalam wadah kulit merah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "moskwa_sabel",
+   "kat": "senjata",
+   "nama": "Sabel gaya Turki",
+   "sebutan": "",
+   "jala": "^sabel__",
+   "langkah": 10,
+   "bahan": "Besi",
+   "teks": "Sabel melengkung bermata satu, sekitar 95 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Ujung tipis",
+   "teks": "Kerucut panjang dengan bola bersegi. Pada helm asli tingginya 108 mm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita atas",
+   "teks": "Pita bersulur emas di bawah kerucut.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Rantai yang menutup leher dan membiarkan wajah terbuka.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pita tulisan",
+   "teks": "Helm asli memuat nama Ivan dan huruf yang mirip Arab. Kami hanya membuat polanya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita sulur",
+   "teks": "Pita selebar 35 mm dengan sulur daun.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lis kuningan",
+   "teks": "Tepi kuningan gulung dengan paku bulat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah tetes air",
+   "teks": "Dinding hampir tegak yang melengkung menjadi kerucut. Ukurannya kami besarkan untuk orang dewasa.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang dengan kaftan, rantai, bakhterets, sabel, dan busur.",
+   "kenapa": "Hanya orang kaya yang berzirah begini. Penunggang biasa membawa busur, panah, dan pedang saja.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm berbentuk tetes air dengan ujung yang panjang dan tipis.",
+   "kenapa": "Bentuknya ya, dari helm yang dibuat untuk Ivan kecil sekitar 1533. Namanya dan sebagian hiasannya kami tinggalkan.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Rompi dari lajur lempeng kecil yang disambung cincin rantai.",
+   "kenapa": "Bakhterets buatan Konon Mikhailov pada 1620 memakai 1.509 lempeng dan berbobot 12,3 kg. Untuk 1550, bentuknya tafsiran.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Cukilan kayu dan catatan Fletcher yang kami baca tidak menyebut perisai, jadi kami tidak memasangnya.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Bot merah setinggi lutut dengan tumit berpaku.",
+   "kenapa": "Herberstein menulis bahwa paku di tumit mereka berfungsi sebagai taji.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Sarung sabel di pinggul kiri.",
+   "kenapa": "Fletcher menulis: busur di bawah lengan kanan, tabung panah dan pedang di kiri.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pakaian, bot, dan gambar penunggang Moskwa.",
+   "judul": "Herberstein 1556, University of Glasgow Library",
+   "url": "https://gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2007.html"
+  },
+  {
+   "klaim": "Ukuran pita helm Ivan dan riwayatnya.",
+   "judul": "Livrustkammaren LRK 20389, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hj%C3%A4lm_Tsar_Ivan,_Oruzejnaja_Palata,_Moskva_cirka_1533_-_Livrustkammaren_-_2020.tif"
+  },
+  {
+   "klaim": "Jumlah, ukuran, dan berat lempeng bakhterets.",
+   "judul": "Бахтерец, Russian Wikipedia",
+   "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%85%D1%82%D0%B5%D1%80%D0%B5%D1%86"
+  },
+  {
+   "klaim": "Bakhterets tahun 1620.",
+   "judul": "Bakhterets Or-34, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/32910"
+  },
+  {
+   "klaim": "Helm putra Ivan IV sebagai pembanding.",
+   "judul": "Shishak Or-9, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/32937"
+  },
+  {
+   "klaim": "Senjata tiap golongan penunggang.",
+   "judul": "G. Fletcher 1591, Of the Russe Common Wealth",
+   "url": "https://distantreader.org/stacks/earlyprint/txt/A00947.txt"
+  },
+  {
+   "klaim": "Ukuran dan bahan busur.",
+   "judul": "Bow Or-4787, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/1167"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ini helm Ivan yang Mengerikan?",
+    [
+     0.027,
+     0.134,
+     0.076
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Bentuknya ya, dari helm yang dibuat untuk Ivan kecil sekitar 1533. Namanya dan sebagian hiasannya kami tinggalkan."
+   ],
+   [
+    "zirah",
+    "Berapa lempeng di satu bakhterets?",
+    [
+     0.03,
+     -0.553,
+     0.101
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Yang dibuat Konon Mikhailov pada 1620 memakai 1.509 lempeng dan berbobot 12,3 kg. Untuk 1550, bentuknya tafsiran."
+   ],
+   [
+    "rantai",
+    "Apakah rantai dipakai di bawah bakhterets?",
+    [
+     0.046,
+     -0.52,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Masuk akal, karena bakhterets tidak berlengan. Ukuran cincinnya perkiraan."
+   ],
+   [
+    "kaftan",
+    "Kenapa kancingnya di kanan?",
+    [
+     0.046,
+     -0.767,
+     0.108
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Orang Moskwa membedakan diri dari Tatar, yang mengancing di kiri. Begitu catatan Herberstein. Warnanya perkiraan."
+   ]
+  ]
+ }
+}

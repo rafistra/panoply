@@ -43,3 +43,5 @@ Filipina|Philippines
 Filipina selatan|Southern Philippines
 Indocina|Indochina
 Daratan Asia Tenggara|Mainland Southeast Asia
+Eropa Timur|Eastern Europe
+Kaukasus|Caucasus
