@@ -1,0 +1,5 @@
+from pathlib import Path
+exec((Path(__file__).parents[1]/'japan/materials.py').read_text(encoding='utf-8'))
+B=UMUM|dict(pelat_gambar=dict(jenis='ubin',peta='plates.jpg',normal='plates_n.jpg',kuat=.8,logam=0,kasar=.92,warna='#ffffff',dua=True),kain_dalam=k_('#4f6a61',.95,.05),kain_tepi=k_('#b8382a',.9,.045),kain_baju=k_('#d9ceb2',.95,.045),kain_kerah=k_('#cdbf9c'),kain_hakama=k_('#cfc3a4',.95,.05),
+ kulit_sepatu=k_('#1f1b19',.62,.06,'cloth',.3),sol=k_('#15110f',.85,.05,'cloth',.3),kulit_sabuk=k_('#2a211b',.7,.05,'cloth',.3),besi=p_('#4d4846',.85,.44,dua=True),besi_pita=p_('#5b5552',.85,.42,dua=True),besi_gelap=p_('#36302e',.85,.5),kuningan=p_('#b08a48',1,.4,dua=True),lak=p_('#16120f',0,.3,dua=True),lak_merah=p_('#5e2118',0,.38,dua=True),
+ tali_merah=k_('#a8331f',.88,.012,ku=.9),tali_kulit=k_('#4a3424',.8,.03,'cloth',.4),tali_hitam=k_('#1d1a19',.85,.03,'cloth',.4),kayu_gagang=p_('#2b1d15',0,.45),tanduk=p_('#b08a48',1,.4),kayu_busur=p_('#4b1f16',0,.38),tali_busur=k_('#d9ccaa',.9,.01),bambu=p_('#a8854f',0,.5),bulu=k_('#6b5a48',.95,.02))

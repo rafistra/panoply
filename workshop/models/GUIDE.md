@@ -116,3 +116,13 @@ Id paket, contoh rujukan dan tahun, apa yang terbukti/ditafsirkan/perkiraan, has
 - Perintah lain: `daftar`, `baru <id> dari <id> jenis=bagian`, `ganti <bagian> dari <id>`, `bersih`. Nama bagian bersama: `bengkel/part_names.json`.
 - Zirah yang belum dipecah tetap jalan sebagai model utuh. Syarat ikut pustaka: rangka badan sama (dicek otomatis).
 - Pemeriksaan: `node bengkel/capture.mjs <folder>` sebelum dan sesudah, lalu `python3 bengkel/compare_capture.py lama baru`.
+
+## Zirah Jepang: alat bersama di `japan/`
+Dua belas zirah Jepang (`tanko`, `keiko`, `menko`, `domaru`, `haramaki`, `haraate`, `mogami`, `tatami`, `nanban`, `niodo`, `shinsengumi`, `ashigaru`) memakai alat yang sama. `toolkit.py` di tiap folder memuat berkas yang diperlukan dari sini.
+- `toolkit.py`: badan (`Badan`), rok (`rok`), pelindung bahu (`sode`), tali bahu (`TaliBahu`), dan `siap_kain` yang merapikan pakaian sebelum ekspor.
+- `domaru_kit.py`: pakaian dasar (`kain_dasar`) dan permukaan kaki. `kofun_kit.py`: sisik tegak (`lamel`), celana longgar, dan pedang lurus.
+- `clothing.py`: lengan baju, lipit, rambut, dan `rata_bawah` untuk zirah yang bajunya tampil sebelum celana dipakai. `helmet.py`, `mask.py`, `weapons.py`, `textures.py`, `materials.py`: sesuai namanya.
+- `export.py`: bagian ekspor yang dipakai bersama.
+- `data_kit.py`: menyusun `armour.json`. Teks ditulis berpasangan `"Indonesia|English"`. Sisi Inggrisnya keluar di `translations.txt` folder zirah; pindahkan baris baru ke `translations/additions.txt`.
+
+Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus celana di bokong. Ganti nama jala sesudah `siap_kain`. Jangan memakai kata Indonesia yang sudah punya arti Inggris lain di `translations/`.

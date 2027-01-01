@@ -1,0 +1,5 @@
+from pathlib import Path
+exec((Path(__file__).parents[1]/'japan/materials.py').read_text(encoding='utf-8'))
+B=UMUM|dict(besi=p_('#4d4846',.85,.44,dua=True),besi_pita=p_('#5b5552',.85,.42,dua=True),besi_gelap=p_('#36302e',.85,.5),besi_panah=p_('#8b8d92',1,.34,dua=True),kain_baju=k_('#d5c7a4',.95,.045),kain_kerah=k_('#c6b68f'),kain_hakama=k_('#c9baa0',.95,.05),kain_kyahan=k_('#b9a98a'),
+ kulit_sepatu=k_('#5c3f2c',.8,.06,'cloth',.3),sol=k_('#35261b',.85,.05,'cloth',.3),kulit_tepi=k_('#8f3022',.8,.04,'cloth',.3),kulit_merah=k_('#99341f',.8,.05,'cloth',.3),kulit_sabuk=k_('#3c2a1e',.75,.05,'cloth',.3),tali_merah=k_('#a8331f',.88,.012,ku=.9),tali_kulit=k_('#4a3424',.8,.03,'cloth',.4),tali_hitam=k_('#1d1a19',.85,.03,'cloth',.4),
+ kulit_dalam=k_('#4a3425',.85,.05,'cloth',.3), kayu_gagang=p_('#5b3b25',0,.5),tanduk=p_('#b89c64',.6,.45),lak_merah=p_('#8c2c1c',0,.42,dua=True),papan_kelabu=p_('#8b8a84',0,.6,dua=True),kayu_busur=p_('#4b2a1a',0,.42),tali_busur=k_('#d9ccaa',.9,.01),bambu=p_('#a8854f',0,.5))

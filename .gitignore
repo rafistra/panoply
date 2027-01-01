@@ -16,6 +16,7 @@ workshop/assembly/mentah/
 workshop/assembly/tenang/
 workshop/models/**/*.npz
 workshop/models/**/*.npy
+workshop/models/*/translations.txt
 *.so
 # acuan rupa dan hasil bandingannya
 .reference/

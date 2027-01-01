@@ -1,0 +1,4 @@
+from toolkit import *      # helm akoda 28 bidang: gembung di belakang dan samping, agak rata di puncak -> helm.npy
+H=Helm(ax=.114,azf=.118,azb=.140,yp=.182,pang=(2.9,2.1)); H.mangkuk(28,rusuk_bahan='emas',rusuk=.0028); H.lubang(); H.ikat(); H.visor('kulit_motif','emas'); H.leher(lambda k,nm,S,n,r:sisik(k,nm,S,n,r,['odoshi_teh','odoshi_merah','odoshi_putih'],nu=49,mimi='tali_belang',hishi=('tali_jingga',2)),3,lebar=.212,turun=.078,buka_=60,belakang=.012,depan=.160); H.sayap('kulit_motif',w=.046,p=.058); H.dalam(); H.dagu(titik({'m':MANEKIN['manekin']},.003),'tali_putih',.0042)
+for t in(-.16,0,.16): q=H.B(t,np.linspace(W(14),W(70),14),.0035); H.K.pipa('kabuto_batok__emas',q,np.linspace(.0042,.0014,14),ns=6)
+q=H.B(np.pi,np.linspace(W(14),W(70),14),.0035); H.K.pipa('kabuto_batok__emas',q,np.linspace(.0042,.0014,14),ns=6); D=H.hasil(); simpan('helm.npy',D); jumlah(D)

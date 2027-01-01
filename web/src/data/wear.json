@@ -44,7 +44,19 @@
   "templar1170": 1,
   "templar1300": 1,
   "templar1283": 0.55,
-  "turkopol": 1
+  "turkopol": 1,
+  "tanko": 0.55,
+  "keiko": 0.6,
+  "menko": 0.4,
+  "domaru": 0.6,
+  "haramaki": 0.6,
+  "haraate": 0.7,
+  "mogami": 0.7,
+  "tatami": 0.6,
+  "nanban": 0.7,
+  "niodo": 0.6,
+  "shinsengumi": 0.35,
+  "ashigaru": 0.8
  },
  "karat": {
   "kirasir": 0.3,
@@ -84,7 +96,19 @@
   "ksatria": 0.3,
   "hospitaller": 0.3,
   "hospitaller1250": 0.3,
-  "teutonik": 0.3
+  "teutonik": 0.3,
+  "tanko": 0.12,
+  "keiko": 0.12,
+  "menko": 0.05,
+  "domaru": 0.08,
+  "haramaki": 0.08,
+  "haraate": 0.12,
+  "mogami": 0.15,
+  "tatami": 0.1,
+  "nanban": 0.18,
+  "niodo": 0.1,
+  "shinsengumi": 0.08,
+  "ashigaru": 0.18
  },
  "kain": {
   "kirasir": 0.5,
@@ -124,6 +148,18 @@
   "ksatria": 0.45,
   "hospitaller": 0.42,
   "hospitaller1250": 0.26,
-  "teutonik": 0.45
+  "teutonik": 0.45,
+  "tanko": 0.3,
+  "keiko": 0.35,
+  "menko": 0.3,
+  "domaru": 0.3,
+  "haramaki": 0.3,
+  "haraate": 0.4,
+  "mogami": 0.4,
+  "tatami": 0.3,
+  "nanban": 0.35,
+  "niodo": 0.35,
+  "shinsengumi": 0.2,
+  "ashigaru": 0.45
  }
 }
