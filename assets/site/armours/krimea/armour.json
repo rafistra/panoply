@@ -1,0 +1,1079 @@
+{
+ "id": "krimea",
+ "nama": "Bangsawan Tatar Krimea",
+ "tahun": 1600,
+ "tempat": "Krimea, sekitar 1600",
+ "sub": "Kekhanan Krimea",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Seorang murza, bangsawan berkuda yang mampu membeli rantai. Kebanyakan penunggangnya berperang tanpa besi."
+ },
+ "lambang": "krimea crimea crimean tatar murza khan giray janibek kekhanan khanate ukraina ukraine busur bow kalkan rantai mail sabel sabre stepa steppe",
+ "pembuka": "Zirah Krimea lengkap dari masa ini tidak kami temukan. Ia disusun dari wadah busur di Kremlin, lukisan seorang khan, dan catatan pelancong.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "rantai_gelap": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#72757b",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#5b4226",
+   "logam": 0,
+   "kasar": 0.42
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#d8c8a4",
+   "logam": 0,
+   "kasar": 0.8
+  },
+  "bulu_panah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.3,
+   "warna": "#d9d4c6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#a5824f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.1,
+   "kuat": 1.2,
+   "warna": "#5a4230",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8c2b22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#38506e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "berlapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#b98c38",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#7a2a24",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "jubah_hijau": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#264a38",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#cf9f45",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7e2c25",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#211b1b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "anyam_a": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#cdbd94",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "anyam_b": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#93302a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "bulu_jambul": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.1,
+   "kuat": 1.2,
+   "warna": "#e2dccb",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "kaftan",
+  "rantai",
+  "lengan",
+  "sabuk",
+  "jubah",
+  "helm",
+  "sarung",
+  "wadah",
+  "panah",
+  "sabel",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabel": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "wadah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "atas_dekat": 0.35,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana laken biru yang masuk ke bot.",
+   "kenapa": "Insinyur Prancis Beauplan, yang bekerja di Ukraina pada abad ke-17. Warna birunya perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Bot kulit Turki merah tanpa taji.",
+   "kenapa": "Tanpa taji, ia mengendalikan kuda dengan cambuk kecil dan lutut. Beauplan mencatat mereka memang tidak bertaji.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kaftan berlapis kuning",
+   "petak": 2,
+   "teks": "Kaftan katun berjahit sampai lutut.",
+   "kenapa": "Herberstein mencatat bahwa orang Tatar mengancing di kiri dan orang Moskwa di kanan. Warnanya perkiraan.",
+   "tombol": "Pakai kaftan berlapis kuning",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah rantai",
+   "petak": 3,
+   "teks": "Baju rantai dengan lengan sampai siku dan belahan untuk berkuda.",
+   "kenapa": "Banyak yang datang dari Utsmani atau Kaukasus, atau rampasan dari Persia dan Moskwa. Potongannya tafsiran.",
+   "tombol": "Pasang zirah rantai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan",
+   "petak": 4,
+   "teks": "Pelat besi panjang dari siku ke pergelangan.",
+   "kenapa": "Pelindung lengan tercatat untuk bangsawan Krimea pada 1631. Bentuk yang ini tafsiran.",
+   "tombol": "Pasang pelindung lengan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk berkeping perak",
+   "petak": 5,
+   "teks": "Sabuk kulit dengan keping perak.",
+   "kenapa": "Sabel, pisau, wadah busur, dan tabung panah. Hiasan sabuknya perkiraan.",
+   "tombol": "Pakai sabuk berkeping perak",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jubah berbulu",
+   "petak": 6,
+   "teks": "Jubah hijau berlapis bulu, disampirkan terbuka.",
+   "kenapa": "Rubah atau musang untuk orang kaya, domba untuk yang lain, tulis Beauplan. Hijau perkiraan kami.",
+   "tombol": "Pakai jubah berbulu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm khan",
+   "petak": 7,
+   "teks": "Kubah bersegi dengan pita seperti mahkota dan tabung bulu.",
+   "kenapa": "Bentuknya dari lukisan kecil Utsmani tahun 1620-an yang menggambarkan Khan Janibek Giray. Ukurannya dari helm di Topkapı yang lebih muda.",
+   "tombol": "Pasang helm khan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sarung sabel",
+   "petak": 8,
+   "teks": "Sarung hitam bergelang perak di pinggul kiri.",
+   "kenapa": "Krimea terkenal dengan perajin kulit dan logamnya. Sarung yang ini perkiraan.",
+   "tombol": "Ambil sarung sabel",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Wadah busur berhias",
+   "petak": 9,
+   "teks": "Wadah busur 76 cm dengan sulaman dan perak.",
+   "kenapa": "Wadah aslinya hadiah Khan Janibek Giray kepada Tsar Mikhail pada 1632. Hiasannya kami sederhanakan.",
+   "tombol": "Ambil wadah busur berhias",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tabung berisi panah",
+   "petak": 10,
+   "teks": "Tabung panah di pinggul kanan.",
+   "kenapa": "18 sampai 20 batang, menurut Beauplan. Tempatnya di badan adalah tafsiran kami.",
+   "tombol": "Ambil tabung berisi panah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabel gaya Turki",
+   "petak": 11,
+   "teks": "Sabel melengkung dengan palang pendek.",
+   "kenapa": "Fletcher menulis begitu pada 1591. Krimea bersekutu dengan Utsmani dan berdagang dengan mereka. Panjangnya perkiraan.",
+   "tombol": "Ambil sabel gaya Turki",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalkan rotan",
+   "petak": 12,
+   "teks": "Perisai cembung dari rotan yang dililit benang merah dan krem.",
+   "kenapa": "Fletcher dan Beauplan tidak menyebut perisai, jadi tidak semua penunggang punya. Kami meniru kalkan Utsmani yang masih ada.",
+   "tombol": "Ambil kalkan rotan",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana laken biru yang masuk ke bot. Insinyur Prancis Beauplan, yang bekerja di Ukraina pada abad ke-17. Warna birunya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Bot kulit Turki merah tanpa taji. Tanpa taji, ia mengendalikan kuda dengan cambuk kecil dan lutut. Beauplan mencatat mereka memang tidak bertaji.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Kaftan berlapis kuning",
+   "teks": "Kaftan katun berjahit sampai lutut. Herberstein mencatat bahwa orang Tatar mengancing di kiri dan orang Moskwa di kanan. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Zirah rantai",
+   "teks": "Baju rantai dengan lengan sampai siku dan belahan untuk berkuda. Banyak yang datang dari Utsmani atau Kaukasus, atau rampasan dari Persia dan Moskwa. Potongannya tafsiran.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan",
+   "teks": "Pelat besi panjang dari siku ke pergelangan. Pelindung lengan tercatat untuk bangsawan Krimea pada 1631. Bentuk yang ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berkeping perak",
+   "teks": "Sabuk kulit dengan keping perak. Sabel, pisau, wadah busur, dan tabung panah. Hiasan sabuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah berbulu",
+   "teks": "Jubah hijau berlapis bulu, disampirkan terbuka. Rubah atau musang untuk orang kaya, domba untuk yang lain, tulis Beauplan. Hijau perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung sabel",
+   "teks": "Sarung hitam bergelang perak di pinggul kiri. Krimea terkenal dengan perajin kulit dan logamnya. Sarung yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "wadah",
+   "nama": "Wadah busur berhias",
+   "teks": "Wadah busur 76 cm dengan sulaman dan perak. Wadah aslinya hadiah Khan Janibek Giray kepada Tsar Mikhail pada 1632. Hiasannya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^wadah__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Tabung berisi panah",
+   "teks": "Tabung panah di pinggul kanan. 18 sampai 20 batang, menurut Beauplan. Tempatnya di badan adalah tafsiran kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabel",
+   "nama": "Sabel gaya Turki",
+   "teks": "Sabel melengkung dengan palang pendek. Fletcher menulis begitu pada 1591. Krimea bersekutu dengan Utsmani dan berdagang dengan mereka. Panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabel__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Kalkan rotan",
+   "teks": "Perisai cembung dari rotan yang dililit benang merah dan krem. Fletcher dan Beauplan tidak menyebut perisai, jadi tidak semua penunggang punya. Kami meniru kalkan Utsmani yang masih ada.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_bulu",
+   "nama": "Bulu hiasan",
+   "teks": "Bulu dalam tabung di sisi helm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_bulu(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Puncak corong",
+   "teks": "Hiasan emas berbentuk corong, seperti di lukisan sang khan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Rantai sampai bahu. Helm di Topkapı bertirai 39 cm dengan kait di bawah dagu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_mahkota",
+   "nama": "Pita mahkota",
+   "teks": "Pita emas bertepi gelombang di dasar kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_mahkota(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah bersegi",
+   "teks": "Kubah beralur tegak. Ukurannya 19 sampai 20 cm menurut helm yang lebih muda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "krimea_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana laken biru yang masuk ke bot.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Bot kulit Turki merah tanpa taji.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_kaftan",
+   "kat": "pakaian",
+   "nama": "Kaftan berlapis kuning",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 3,
+   "bahan": "Katun",
+   "teks": "Kaftan katun berjahit sampai lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_rantai",
+   "kat": "zirah",
+   "nama": "Zirah rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Baju rantai dengan lengan sampai siku dan belahan untuk berkuda.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 5,
+   "bahan": "Besi, kulit",
+   "teks": "Pelat besi panjang dari siku ke pergelangan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berkeping perak",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, perak",
+   "teks": "Sabuk kulit dengan keping perak.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah berbulu",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 7,
+   "bahan": "Laken, bulu",
+   "teks": "Jubah hijau berlapis bulu, disampirkan terbuka.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_helm",
+   "kat": "helm",
+   "nama": "Helm khan",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Besi, emas, rantai",
+   "teks": "Kubah bersegi dengan pita seperti mahkota dan tabung bulu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "krimea_sarung",
+   "kat": "senjata",
+   "nama": "Sarung sabel",
+   "sebutan": "",
+   "jala": "^sarung__",
+   "langkah": 9,
+   "bahan": "Kulit, kayu, perak",
+   "teks": "Sarung hitam bergelang perak di pinggul kiri.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "krimea_wadah",
+   "kat": "senjata",
+   "nama": "Wadah busur berhias",
+   "sebutan": "",
+   "jala": "^wadah__",
+   "langkah": 10,
+   "bahan": "Kulit, kain, perak",
+   "teks": "Wadah busur 76 cm dengan sulaman dan perak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "krimea_panah",
+   "kat": "senjata",
+   "nama": "Tabung berisi panah",
+   "sebutan": "",
+   "jala": "^panah__",
+   "langkah": 11,
+   "bahan": "Kulit, kayu",
+   "teks": "Tabung panah di pinggul kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "krimea_sabel",
+   "kat": "senjata",
+   "nama": "Sabel gaya Turki",
+   "sebutan": "",
+   "jala": "^sabel__",
+   "langkah": 12,
+   "bahan": "Besi, perak",
+   "teks": "Sabel melengkung dengan palang pendek.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "krimea_perisai",
+   "kat": "senjata",
+   "nama": "Kalkan rotan",
+   "sebutan": "kalkan",
+   "jala": "^perisai__",
+   "langkah": 13,
+   "bahan": "Rotan, benang, besi",
+   "teks": "Perisai cembung dari rotan yang dililit benang merah dan krem.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Bulu hiasan",
+   "teks": "Bulu dalam tabung di sisi helm.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Puncak corong",
+   "teks": "Hiasan emas berbentuk corong, seperti di lukisan sang khan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Rantai sampai bahu. Helm di Topkapı bertirai 39 cm dengan kait di bawah dagu.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pita mahkota",
+   "teks": "Pita emas bertepi gelombang di dasar kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah bersegi",
+   "teks": "Kubah beralur tegak. Ukurannya 19 sampai 20 cm menurut helm yang lebih muda.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Bangsawan stepa dengan rantai, kaftan berlapis, sabel, dan busur.",
+   "kenapa": "Busur tetap senjata utamanya. Rantai hanya menambah perlindungan bagi yang kaya.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Kubah bersegi dengan pita seperti mahkota dan tabung bulu.",
+   "kenapa": "Bentuknya dari lukisan kecil Utsmani tahun 1620-an yang menggambarkan Khan Janibek Giray. Ukurannya dari helm di Topkapı yang lebih muda.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Baju rantai dengan lengan sampai siku dan belahan untuk berkuda.",
+   "kenapa": "Banyak yang datang dari Utsmani atau Kaukasus, atau rampasan dari Persia dan Moskwa. Potongannya tafsiran.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai cembung dari rotan yang dililit benang merah dan krem.",
+   "kenapa": "Fletcher dan Beauplan tidak menyebut perisai, jadi tidak semua penunggang punya. Kami meniru kalkan Utsmani yang masih ada.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Bot kulit Turki merah tanpa taji.",
+   "kenapa": "Tanpa taji, ia mengendalikan kuda dengan cambuk kecil dan lutut. Beauplan mencatat mereka memang tidak bertaji.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Sarung hitam bergelang perak di pinggul kiri.",
+   "kenapa": "Krimea terkenal dengan perajin kulit dan logamnya. Sarung yang ini perkiraan.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Wadah busur, hadiah tahun 1632.",
+   "judul": "Bow case Or-4475, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/1044"
+  },
+  {
+   "klaim": "Helm bangsawan Krimea dan siapa yang berzirah.",
+   "judul": "L. Bobrov, A. Salnikov 2016, Bylye Gody 40",
+   "url": "https://ana-yurt.com/sites/default/files/library/%D0%91%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%20%D0%9B.%D0%90.%20%D0%A1%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%90.%D0%9F.%20-%20%D0%A8%D0%BB%D0%B5%D0%BC%D1%8B%20%D0%BA%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%BE%D1%82%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B0%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D0%B8.pdf"
+  },
+  {
+   "klaim": "Pakaian, panah, dan perbekalan.",
+   "judul": "Beauplan, A Description of Ukraine, 1704",
+   "url": "https://en.wikisource.org/wiki/Page:A_Description_of_Ukraine_Churchill_(London_1704).pdf/15"
+  },
+  {
+   "klaim": "Sabel dan cara memanah.",
+   "judul": "G. Fletcher 1591, Of the Russe Common Wealth",
+   "url": "https://distantreader.org/stacks/earlyprint/txt/A00947.txt"
+  },
+  {
+   "klaim": "Kalkan abad ke-16 di Wina.",
+   "judul": "Kalkan PA 548, Kunsthistorisches Museum",
+   "url": "https://www.khm.at/en/artworks/schild-rundschild-kalkan-390650"
+  },
+  {
+   "klaim": "Kalkan dari Istanbul.",
+   "judul": "Kalkan Or-171, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/399"
+  },
+  {
+   "klaim": "Helm Iran yang sering dikira milik Krimea.",
+   "judul": "Helmet Or-164, Moscow Kremlin Museums",
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/324"
+  },
+  {
+   "klaim": "Arah kancing kaftan Tatar dan Moskwa.",
+   "judul": "Herberstein 1556, University of Glasgow Library",
+   "url": "https://gla.ac.uk/myglasgow/library/files/special/exhibns/month/aug2007.html"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm_kubah",
+    "Dari mana bentuk helmnya?",
+    [
+     0.033,
+     0.11,
+     0.089
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Dari lukisan kecil Utsmani tahun 1620-an yang menggambarkan Khan Janibek Giray. Ukurannya dari helm di Topkapı yang lebih muda."
+   ],
+   [
+    "rantai",
+    "Dari mana rantainya didapat?",
+    [
+     0.044,
+     -0.502,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Banyak yang datang dari Utsmani atau Kaukasus, atau rampasan dari Persia dan Moskwa. Potongannya tafsiran."
+   ],
+   [
+    "lengan",
+    "Apakah benar orang Krimea memakainya?",
+    [
+     0.283,
+     -0.642,
+     0.08
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, tercatat untuk bangsawannya pada 1631. Bentuk yang ini tafsiran."
+   ],
+   [
+    "kaftan",
+    "Kenapa kancingnya di kiri?",
+    [
+     0.048,
+     -0.631,
+     0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Herberstein mencatat bahwa orang Tatar mengancing di kiri dan orang Moskwa di kanan. Warnanya perkiraan."
+   ]
+  ]
+ }
+}
