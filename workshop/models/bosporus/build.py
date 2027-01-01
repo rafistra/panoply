@@ -1,0 +1,21 @@
+# Penunggang berat Kerajaan Bosporus sekitar 160 menurut relief Tryphon dari Tanais dan lukisan makam Kerch
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('bosporus'); K=Z.K
+Z.bahan('besi','besi_gelap','besi_tempa','perunggu','linen','kulit_sabuk','tali_kulit','tepi_sepatu','sol','kayu_tombak','gagang','kulit','rambut_kepala','kulit_sarung',kulit_bot='kulit #6b452a',wol_kemeja='wol #7e2b27',pita_tenun='pita #cdb37a',wol_celana='wol #5d6b7a',kulit_alas='kulit #573722',wol_jubah='wol #3f5a4a')
+Z.celana('celana','wol_celana',bawah=-1.545,prof=((-.72,.014),(-.95,.032),(-1.15,.034),(-1.35,.026),(-1.49,.004),(-1.55,.0012)),gombrong=.010)
+Z.sepatu('sepatu','kulit_bot',tinggi=.070,tepi='tepi_sepatu')
+Z.baju('kemeja','wol_kemeja',hem=-.84,lengan=ALL-.012,longgar=.003,lengan_prof=[(0,.005),(.25,.008),(.42,.005),(ALL,.0015)],kibar=.022,lipat=.014,tepi='pita_tenun',tepi_w=.010,tepi_di=('lengan',),ikat=-.590)
+Z.baju('zirah','kulit_alas',hem=-.945,lengan=.190,tebal=.0050,longgar=.003,lengan_prof=[(0,.004),(.190,.007)],kibar=.026,lipat=.006,leher=-.118,kerut=0,belah=[('depan',-.76),('belakang',-.76)])
+cel=lambda q:(np.abs(q[:,0])<.012+.03*np.clip((-.74-q[:,1])/.2,0,1))&(q[:,1]<-.74)
+Z.badan_lempeng('zirah','besi',-.940,-.165,w=.0350,h=.068,step=.0510,jenis='sisik',lengan_batas=.190,celah=cel,nt=5,na=5,cembung=.0020); Z.lengan_lempeng('zirah','besi',s0=-.085,s1=.190,w=.0300,h=.056,step=.0420,jenis='sisik',nt=5,na=5,cembung=.0018); Z.tambah_medan(('zirah__besi',))
+Z.sabuk('sabuk','kulit_sabuk',y=-.594,w=.0290,logam='besi_tempa',ujung=0); a=np.linspace(0,2*np.pi,97); K.isi('sabuk__tali_kulit',[])
+Z.jubah('jubah','wol_jubah',y1=-1.02,bros='perunggu',kembang=.11,tepi='pita_tenun',tepi_w=.012)
+Z.rambut(janggut=True)
+H=Helm(Z,AX=.1010,AF=.1200,AB=.1220,Yb=.020,Yt=.246,profil=[(0,1),(.12,.985),(.30,.90),(.50,.73),(.70,.50),(.88,.25),(1,.06)])
+H.kubah('besi_gelap'); H.pita_tegak('besi',4,.0145,.0060,.04,.97,teb=.0014,fase=np.pi/4,paku_='besi_tempa',jarak=.028,nm='rusuk'); H.pita_datar('besi',0,.12); H.puncak('besi',((0,.011),(.004,.009),(.008,.006),(.012,.0085),(.019,.0075),(.025,.0006))); H.pipi('besi',panjang=.130,engsel='kulit')
+LB=.27; lb=[(0,.0180),(.5,.0165),(.84,.0120),(1,.0006)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='perunggu',gelang=(.04,.18),nm='belati',gelang_h=.007,ujung=.030); palang_pedang(KP,'belati__besi',.012,L=.024,h=.0050,t=.0080); gagang_pedang(KP,'belati__gagang',GP=.042,lilit=0); e=np.linspace(0,2*np.pi,23)[:-1]; KP.pipa('belati__besi',np.stack([.020*np.cos(e),-.062+.019*np.sin(e),0*e],1),.0036,True,ns=8); Z.gantung(KP,g[:1],sisi=-1,pit=(74,80,86),yaw=(-8,0,8),zz=(.0,.03,.06))
+T=Kaku(); tombak_lengkap(T,-1.10,2.14,.26,.0165,'tombak',bentuk=((0,.16,.28,.45,.80,1),(.0100,.0108,.0185,.0240,.0140,.0006)),besi='besi')
+Z.ikut=dict(janggut='helm')
+Z.selesai(['celana','sepatu','kemeja','zirah','sabuk','jubah','helm','belati','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0165,titik=(-.40,-.52,.215),lantai=-1.112))
