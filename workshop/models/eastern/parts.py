@@ -49,11 +49,18 @@ BILAH=('baja','besi','besi_tempa','perak'); SENJATA=dict(tombak='Mata tombak|Spe
 RINCI=set('sol tepi_sepatu tali_kulit tali_zirah tali_busur tali_pegangan tepi_perisai gagang kulit_sarung kulit_alas kulit_sisik lapis lapis_jubah lapis_jingga katun bulu_panah kayu_panah perunggu perunggu_terang kuningan emas emas_sepuh emas_helm perak mutiara garnet gading pita_tenun pita_kaftan pita_emas pita_ungu pita_perak pita_biru pita_dada sutra_tepi rambut rambut_kepala kain_panji wol_rumbai rumbai bulu besi besi_tempa besi_gelap jahitan salib sisik_hitam tali_merah kanvas kantong kuning merah putih sutra_kuning tali_hijau lengan_jingga kulit_merah kulit_coklat kulit_hijau kulit_hitam kulit_putih kulit_sabuk kulit baja'.split())
 HIAS=re.compile('pita|emas|perak|kuningan|perunggu|gading|tali_|sol$|tepi_|sutra_tepi|kayu|bulu|besi|kulit_sarung|rambut|mutiara|garnet')
 LEMPENG={'sisik','lempeng','bilah_merah','sisik_hitam'}
-def teksB(b):
-    t=N.get(b)
+# di Afrika: kayu, kulit, dan kantongnya lain
+AFRIKA=dict(
+ kayu_tombak='Batang kayu|Wooden shaft|Kayu keras yang lentur. Jenis pohonnya perkiraan.|Tough, springy wood. The kind of tree is an estimate.',
+ papan='Sisi dalam|Inner face|Sisi perisai yang menghadap pembawanya.|The side of the shield that faces its bearer.',
+ tepi_perisai='Tepi perisai|Shield rim|Pinggir yang diperkuat supaya perisai tidak berubah bentuk.|An edge strengthened so the shield keeps its shape.',
+ kantong='Kantong kulit|Leather pouch|Kulit yang dilipat dan dijahit.|Leather, folded and stitched.')
+for a in('kayu','kayu_gelap','kayu_aras'): AFRIKA[a]=AFRIKA['kayu_tombak']
+def teksB(b,daerah=None):
+    t=(AFRIKA.get(b) if daerah=='afrika' else None) or N.get(b)
     if t and '|' not in t: t=N[t]
     return None if t is None else t.split('|')
-def urai(l,grup,jala,ID,Y,sumber):
+def urai(l,grup,jala,ID,Y,sumber,daerah=None):
     """l: lapis; grup: grup benda ini; jala: {nama jala: jumlah titik}; sumber: kunci sumber untuk teks utamanya"""
     B={}
     for n,(v,luas) in jala.items():
@@ -61,12 +68,12 @@ def urai(l,grup,jala,ID,Y,sumber):
         if g in grup: B[b]=max(B.get(b,0),luas)
     if not B: return None
     g=l['grup']; badan=[b for b in B if b not in RINCI]
-    if g=='perisai': utama=next((b for b in('muka','cat_perisai','anyam_a','kulit_perisai','papan') if b in B),max(B,key=B.get)); nama=teksB(utama); nama='|'.join(nama[:2]) if nama else l['nama']
-    elif g in BERBILAH or g in SENJATA: utama=next((b for b in BILAH if b in B),max(B,key=B.get)); nama=SENJATA.get(g,'Bilah|Blade')
+    if g=='perisai': utama=next((b for b in('muka','cat_perisai','anyam_a','kulit_perisai','papan') if b in B),max(B,key=B.get)); nama=teksB(utama,daerah); nama='|'.join(nama[:2]) if nama else l['nama']
+    elif g in BERBILAH or g in SENJATA: utama=next((b for b in BILAH if b in B),max(B,key=B.get)); nama=SENJATA.get(g,'Bilah|Blade') if utama in BILAH or daerah!='afrika' else l['nama']
     else: utama=max(badan or [b for b in B if not HIAS.match(b)] or B,key=B.get); nama=l['nama']
     P=[]; kel={}
     for b in sorted((b for b in B if b!=utama),key=lambda b:B[b]):
-        t=teksB(b); kunci='|'.join(t) if t else None; kel.setdefault(kunci,[]).append(b)
+        t=teksB(b,daerah); kunci='|'.join(t) if t else None; kel.setdefault(kunci,[]).append(b)
     gabung=kel.pop(None,[]) # bahan tanpa nama sendiri ikut badan benda
     for k,bs in kel.items():
         a,c,d,e=k.split('|'); P.append(dict(n=ID(f'{a}|{c}'),t=ID(f'{d}|{e}'),r=['__('+'|'.join(bs)+')$'],k='perkiraan',s=[]))

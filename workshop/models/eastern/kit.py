@@ -63,9 +63,9 @@ class Zirah:
         m=tuple(np.asarray(a) for a in lapis.pop(sumber)[:3]); s.J[nm]=sambung([s.J[nm][:3],m]) if nm in s.J else m
     def kulit(s,nm,g,f,n): jala(g,'_k',f.astype(F4),n); s._ambil(nm)
     # ---------------- baju: tunik, kaftan, mantel, baju rantai ----------------
-    def baju(s,nm,bahan,hem=-1.02,lengan=.50,tebal=.0066,jarak=.0016,longgar=.0035,lengan_prof=None,kibar=.040,lipat=.019,nl=9,pinggang=-.56,leher=-.104,kerah=0.,dekolte=.10,buka=None,buka_y=None,ikat=None,cekik=.0075,belah=(),tepi=None,tepi_w=.010,tepi_di=('leher','hem','lengan','buka'),kerut=.0014,n=20000,leher_lebar=0.,miring=0.,hem_prof=None):
+    def baju(s,nm,bahan,hem=-1.02,lengan=.50,tebal=.0066,jarak=.0016,longgar=.0035,lengan_prof=None,kibar=.040,lipat=.019,nl=9,pinggang=-.56,leher=-.104,kerah=0.,dekolte=.10,buka=None,buka_y=None,ikat=None,cekik=.0075,belah=(),tepi=None,tepi_w=.010,tepi_di=('leher','hem','lengan','buka'),kerut=.0014,n=20000,leher_lebar=0.,miring=0.,hem_prof=None,potong=None,tepi2=None,tepi2_w=.004):
         """hem: y tepi bawah; lengan: panjang dari sendi bahu (m, 0 = tanpa lengan); buka: None | 'belahan' | 'tengah' | 'silang' | 'samping'; belah: [(arah, y mulai)] arah depan/belakang/samping;
-        lengan_prof: [(jarak, kelonggaran)]; kerah: tinggi kerah tegak; hem_prof(ang): tambahan tinggi tepi bawah menurut sudut"""
+        lengan_prof: [(jarak, kelonggaran)]; kerah: tinggi kerah tegak; hem_prof(ang): tambahan tinggi tepi bawah menurut sudut; potong(X,Y,Z) > 0 = bagian yang dibuang"""
         o=s.iris(min(hem-.07,-.50)); g,X,Y,Z,aX,ang,no,B,L=o.g,o.X,o.Y,o.Z,o.aX,o.ang,o.no,o.B,o.L; off=tebal+jarak; top=leher+kerah; d1=np.maximum(B,Y-(top-.002)).astype(F4)
         bas=g.S(g.tutup(d1,.060,.004,2,True),.010); bdn=np.minimum(bas,d1+.004)-off-longgar*ss((top-.02-Y)/.10)
         if kerut: bdn=bdn-kerut*.9*np.sin(ang*13+1.5*no)*bump(Y,-.56,-.30,.05,.08)
@@ -73,14 +73,17 @@ class Zirah:
             rk=g.S(g.tutup(d1,.150,.012,2,True),.012); w=ss((pinggang-Y)/.14); bw=np.clip((pinggang-.06-Y)/.42,0,1); lp=np.sin(ang*nl+.9*no+.7*np.sin(ang*3))*.5+.5; rk=jatuh_kain(g,rk.copy(),-.70)-off-longgar-kibar*bw-(lipat*lp-.2*lipat)*bw**.8; bdn=bdn*(1-w)+rk*w; del rk,w,lp,bw
         if ikat is not None: bdn=bdn+cekik*np.exp(-((Y-ikat)/.026)**2)-.35*cekik*np.exp(-((Y-ikat-.055)/.030)**2)
         bdn=np.minimum(bdn,B-off).astype(F4)
-        sa=sepanjang_lengan(aX,Y,Z); ada=lengan>.02
+        sa=sepanjang_lengan(aX,Y,Z); ada=lengan>.02; mulut=ada and getattr(s,'mulut',False)      # mulut: ujung lengan lebar terbuka, dan rok memberi jarak pada lengan
         if ada:
             pr=lengan_prof or [(0,longgar),(ALL,longgar*.6)]; lo_=np.interp(sa,[a for a,_ in pr],[b for _,b in pr]).astype(F4); lg=g.S(L,.005)-off-lo_-kerut*(1+np.sin(Y*74+1.4*no+ang*2)); lg=np.minimum(lg,L-off).astype(F4); ujung=(sa-lengan).astype(F4); lg=np.where(aX>.10,lg,.2).astype(F4); lb_=np.maximum(lg,ujung)
-            b2=np.where((Y<-.36)&(aX>.10),np.maximum(bdn,.006-g.S(np.minimum(L-.004,lb_),.003)),bdn); k=.020; kh=np.clip(.5+.5*(lb_-b2)/k,0,1); jk=lb_*(1-kh)+b2*kh-k*kh*(1-kh); jk=np.where(Y<-.42,np.minimum(b2,lb_),jk).astype(F4); jk=np.minimum(g.S(jk,.0035),jk+.002).astype(F4); del kh,lo_
+            b2=np.where((Y<-.36)&(aX>.10),np.maximum(bdn,(.014 if mulut else .006)-g.S(np.minimum(L-.004,lb_),.003)),bdn); k=.020
+            if mulut: b2=np.where((Y<-.36)&(aX>.10),np.minimum(b2,np.maximum(bdn,B-.0012)),b2).astype(F4); lb_=np.where((Y<-.36)&(aX>.10),np.minimum(np.maximum(lb_,.006-b2),np.maximum(lb_,L-.0012)),lb_).astype(F4)      # celah di bawah ketiak tidak pernah masuk ke kulit
+            kh=np.clip(.5+.5*(lb_-b2)/k,0,1); jk=lb_*(1-kh)+b2*kh-k*kh*(1-kh); jk=np.where(Y<(-.36 if mulut else -.42),np.minimum(b2,lb_),jk).astype(F4); jk=np.minimum(g.S(jk,.0035),jk+.002).astype(F4); del kh,lo_
         else: b2=bdn; lb_=None; jk=bdn
         ny=top-dekolte*np.clip(Z,-.08,.05)*(1 if kerah<.03 else .35)-miring*Z; blk=(Y-ny).astype(F4)
         if leher_lebar: blk=np.maximum(blk,np.where(Y>-.22,leher_lebar-np.hypot(X,(Z+.02)*.9),-9.)).astype(F4)
         if not ada: rl=.170; blk=np.maximum(blk,np.where(Y>-.36,(aX-rl+.030*ss((Y+.36)/.08)*np.cos(np.clip((Y+.26)/.10,-1,1)*1.57)),-.05)).astype(F4)
+        if potong: blk=np.maximum(blk,potong(X,Y,Z)).astype(F4)
         yb=hem if buka_y is None else buka_y; V=np.full(g.n,-.05,F4); xo=None
         if buka=='belahan': V=np.where((Z>0)&(Y>yb),.0075*np.clip((Y-yb)/.06,0,1)-aX,-.05); xo=0*Y
         elif buka in('tengah','silang','samping'):
@@ -88,23 +91,24 @@ class Zirah:
         for arah,y0 in belah:
             lb=.0015+.060*np.clip((y0-Y)/.5,0,1); q=(lb-aX if arah!='samping' else lb-np.abs(Z+.02)); q=np.where(Y<y0,q,-.05); q=np.where(Z>0,q,-.05) if arah=='depan' else np.where(Z<0,q,-.05) if arah=='belakang' else np.where(aX>.05,q,-.05); V=np.maximum(V,q)
         hm=(hem+(hem_prof(ang) if hem_prof else 0)-Y).astype(F4); buang=mx(blk,V,hm).astype(F4); tb=(tebal*np.clip(np.sqrt(sum(d*d for d in np.gradient(jk,g.h))),1,1.7)).astype(F4)
+        if mulut: buang=np.maximum(buang,np.where((aX>.14)&(lb_<.010),sa-lengan+tebal*1.5,-.05)).astype(F4)
         s.kulit(f'{nm}__{bahan}',g,mx(jk,-(jk+tb),buang),n)
-        if tepi:
+        for tepi_,tepi_w,tb_ in ([(tepi,tepi_w,0.)] if tepi else [])+([(tepi2,tepi2_w,.0008)] if tepi2 else []):      # tepi2: pinggir kedua yang lebih sempit, di luar tepi
             bd=[]
             if 'leher' in tepi_di: bd.append(np.abs(blk+tepi_w*.5)-tepi_w*.5)
             if 'hem' in tepi_di: bd.append(np.abs(hm+tepi_w*.5)-tepi_w*.5)
-            if 'lengan' in tepi_di and ada: bd.append(mx(np.abs(sa-lengan+tepi_w*.5)-tepi_w*.5,.14-aX,lb_-.016))
+            if 'lengan' in tepi_di and ada: bd.append(mx(np.abs(sa-lengan+tepi_w*.5)-tepi_w*.5,.14-aX,lb_-.016) if not mulut else mx(np.abs(sa-lengan+tebal*1.5+tepi_w*.5)-tepi_w*.5,.14-aX,lb_-.005))
             if 'buka' in tepi_di and xo is not None: bd.append(np.where((Z>-.02)&(Y>yb-.012),np.abs(X-xo)-tepi_w-(.006 if buka=='belahan' else 0),.05))
             if 'belah' in tepi_di:
                 for arah,y0 in belah:
                     if arah!='samping': lb=.0015+.060*np.clip((y0-Y)/.5,0,1); bd.append(np.where((Y<y0+.01)&((Z>0) if arah=='depan' else (Z<0)),aX-lb-tepi_w,.05))
-            s.kulit(f'{nm}__{tepi}',g,mx(jk-.0019,-(jk+tb*.72),mn(*bd) if len(bd)>1 else bd[0],buang-.0009),int(n*.42))
-        for n_ in [f'{nm}__{bahan}']+([f'{nm}__{tepi}'] if tepi else []):      # di bawah ketiak: bagian badan ikut badan, bagian lengan ikut lengan
+            s.kulit(f'{nm}__{tepi_}',g,mx(jk-.0019-tb_,-(jk+tb*.72),mn(*bd) if len(bd)>1 else bd[0],buang-.0009-tb_*.5),int(n*.42))
+        for n_ in [f'{nm}__{bahan}']+([f'{nm}__{tepi}'] if tepi else [])+([f'{nm}__{tepi2}'] if tepi2 else []):      # di bawah ketiak: bagian badan ikut badan, bagian lengan ikut lengan
             m=s.J[n_]; v=np.asarray(m[0]); W_=seperti_kulit(m)
-            if ada: da=np.abs(sampel(lb_,g.lo,g.h,v)+tebal/2); db=np.abs(sampel(np.where(Y<-.36,bdn,b2).astype(F4),g.lo,g.h,v)+tebal/2); q=ss((da-db)/.012+.5); q=np.where(np.abs(v[:,0])<.10,1,q)
+            if ada: da=np.abs(sampel(lb_,g.lo,g.h,v)+tebal/2); db=np.abs(sampel(np.where((Y<-.36)&(not mulut),bdn,b2).astype(F4),g.lo,g.h,v)+tebal/2); q=ss((da-db)/.012+.5); q=np.where(np.abs(v[:,0])<.10,1,q)
             else: q=np.ones(len(v))
             q=q*ss((-.380-v[:,1])/.030); W_=W_*(1-q)[:,None]; W_[:,0]+=q; s.W[n_]=W_
-        if '_badan' not in s.W: v=np.asarray(MANEKIN['manekin'][0]); q=sampel(np.maximum(jk,buang+.004).astype(F4),g.lo,g.h,v); s.W['_badan']=(nm,(q<-.0005)&(v[:,1]>g.lo[1]+.01))      # bagian manekin yang tertutup penuh oleh baju pertama
+        if '_badan' not in s.W: v=np.asarray(MANEKIN['manekin'][0]); q=sampel(np.maximum(jk,np.where((aX>.14)&(sa>lengan-.16),.01,buang+.004) if mulut else buang+.004).astype(F4),g.lo,g.h,v); s.W['_badan']=(nm,(q<-.0005)&(v[:,1]>g.lo[1]+.01))      # bagian manekin yang tertutup penuh oleh baju pertama
         dl=np.maximum(blk,hm); B[...]=np.minimum(B,np.maximum(b2,dl));
         if ada: L[...]=np.minimum(L,np.maximum(lb_,blk))
         s.atas=jk; return s
@@ -116,7 +120,8 @@ class Zirah:
         sis=np.arctan2(aX-J['knee'][0],Z-J['knee'][2]); y_=np.array([a for a,_ in prof][::-1]); q_=np.array([b for _,b in prof][::-1]); gm=np.interp(Y,y_,q_).astype(F4)
         if gombrong: gm=gm+gombrong*np.exp(-np.clip((Y-bawah-.05)/.10,0,9)**2)*ss((Y-bawah)/.04)
         f=kc-tebal-.0010-gm*(1+.10*no)-np.clip(gm/.008,0,2.2)*lipat*(.7*np.sin(sis*8+.8*no)+.3*np.sin(sis*17+no)); f=np.maximum(g.S(f.astype(F4),.004),.0035-aX-.10*ss((Y-(yC-.130))/.03)); f=np.where(Y>-.72,np.minimum(f,B0-.0024),f).astype(F4)
-        s.W['_celana']=(nm,None); s.kulit(f'{nm}__{bahan}',g,mx(f,-(f+tebal),Y-atas,bawah-Y),n); B[...]=np.minimum(B,mx(f,Y-atas,bawah-Y)); return s
+        tb=(tebal*np.clip(np.sqrt(sum(d*d for d in np.gradient(f,g.h))),1,2.4)).astype(F4) if lipat>=.008 else tebal      # lipatan dalam: kain tetap tebal walau medannya curam
+        s.W['_celana']=(nm,None); s.kulit(f'{nm}__{bahan}',g,mx(f,-(f+tb),Y-atas,bawah-Y),n); B[...]=np.minimum(B,mx(f,Y-atas,bawah-Y)); return s
     def selubung_kaki(s,nm,bahan,atas,bawah=yA-.004,tebal=.0062,naik=.0036,gel=0.,n=8000,tutup_=.020,pola=None):
         """lapisan ketat di tungkai: stoking rantai, kaus kaki, pembalut. gel = jarak lilitan (m), 0 = polos"""
         o=s.iris(bawah-.06,atas+.06); g,X,Y,Z,aX,no,B=o.g,o.X,o.Y,o.Z,o.aX,o.no,o.B; f=np.minimum(g.S(g.tutup(B,tutup_,.005,2,True),.005),B+.002)-naik; sis=np.arctan2(aX-J['knee'][0],Z-J['knee'][2])
@@ -168,11 +173,12 @@ class Zirah:
         if nm in s.J: s.J[nm]=sambung([s.J[nm],m]); s.W[nm]=np.concatenate([s.W[nm],W_])
         else: s.J[nm]=m; s.W[nm]=W_
     def _licin(s,F_,off=.0005): g=Grid(s.lo,s.lo+(np.array(F_.shape)-.5)*s.h,s.h); q=g.S(F_,.006); return Kulit(np.minimum(q,F_+.001)-off,s.lo,s.h)
-    def badan_lempeng(s,nm,bahan,y0,y1=-.200,min_=5,w=.030,h=.045,step=None,jenis='sisik',teb=.0011,nt=4,na=3,leher=lambda p:p[:,1]<-.150-.30*p[:,2],celah=None,tali=None,bulat=None,lengan_batas=.186,ragam=None,cembung=.0010,rng=None,t_dari=None):
+    def badan_lempeng(s,nm,bahan,y0,y1=-.200,min_=5,w=.030,h=.045,step=None,jenis='sisik',teb=.0011,nt=4,na=3,leher=lambda p:p[:,1]<-.150-.30*p[:,2],celah=None,tali=None,bulat=None,lengan_batas=.186,ragam=None,cembung=.0010,rng=None,t_dari=None,pilih=None,kali=None,miring=0.):
         """baris sisik (tepi bawah di luar) atau lamelar (tepi atas di luar) melingkari badan dari y0 sampai y1. step = jarak antarbaris di sepanjang permukaan. celah(p): titik yang dilewati, misalnya bukaan depan"""
         o_=s.iris(y0-.03,-.085); g_=o_.g; q_=g_.S(g_.tutup(o_.B,.060,.004,2,True),.012); KL=Kulit(np.minimum(q_,o_.B+.001)-.0005,g_.lo,g_.h); step=step or h*.62; CZ=s.CZ; a=np.linspace(-np.pi,np.pi,181); ys=np.arange(y0-.012,-.118,.005); d=np.stack([np.sin(a),0*a,np.cos(a)],-1); R=np.array([radius(KL.F,KL.lo,KL.h,np.broadcast_to([0,y,CZ],d.shape),d,.42) for y in ys]); R=N.gaussian_filter(R,(1.2,2.),mode=('nearest','wrap')); P_=np.stack([R*np.sin(a),np.repeat(ys[:,None],181,1),CZ+R*np.cos(a)],-1); S_=np.concatenate([np.zeros((1,181)),np.cumsum(np.linalg.norm(np.diff(P_,axis=0),axis=-1),0)]); S_=N.gaussian_filter1d(S_,6,axis=1,mode='wrap')
         rng=rng or np.random.default_rng(5); nr=int(np.ceil((np.interp(y1,ys,S_.min(1)))/step))+2; cara=(.0006,.0046) if jenis=='sisik' else (.0046,.0006); bulat=(.55 if jenis=='sisik' else 0.) if bulat is None else bulat; C=[];D_=[]; off=h if jenis=='sisik' else h
         for k in range(nr):
+            if pilih and not pilih(k): continue
             s0=off+k*step; y_=np.array([np.interp(s0,S_[:,j],ys) for j in range(181)]); q=np.stack([np.stack([np.interp(y_[j],ys,P_[:,j,i]) for i in range(3)]) for j in range(181)]); mek=np.array([np.interp(y_[j]-h*.85,ys,R[:,j])/np.interp(y_[j],ys,R[:,j]) for j in range(181)]); mek=np.clip(N.gaussian_filter1d(mek,3,mode='wrap'),1,1.3); ok=(y_<y1)&leher(q)&((q[:,1]<-.345)|(np.abs(q[:,0])<lengan_batas));
             if celah is not None: ok&=~celah(q)
             if t_dari is not None: ok&=t_dari(a)
@@ -185,7 +191,7 @@ class Zirah:
                 if m<min_ and not tt: continue
                 x=((np.arange(m)+(.5*(k%2) if jenis=='sisik' else 0)+(0 if tt else .5*(1-(k%2) if jenis=='sisik' else 1)))*lb/m); x=x[x<=lb] if not tt else x%lb; v=np.vstack([sg,sg[:1]]) if tt else sg; c=np.stack([np.interp(x,L,v[:,i]) for i in range(3)],1); C.append(c); D_.append(lb/m*np.interp(np.arctan2(c[:,0],c[:,2]-CZ),a,mek))
                 if tali: p=KL.tempel(v[:-1] if tt else v,.0052); s._pipa_badan(f'{nm}__{tali}',N.gaussian_filter1d(p,1.,axis=0,mode='wrap' if tt else 'nearest')[::2]-[0,h*.10,0],.0011,tt)
-        C=np.concatenate(C); wd=np.concatenate(D_); n0=KL.n(C); dn=u_(np.array([0,-1.,0])-n0*(n0@np.array([0,-1.,0]))[:,None]+np.stack([C[:,0],0*C[:,0],C[:,2]-CZ],1)*np.where(C[:,1:2]>-.24,3.,0)); print('  ',nm,'lempeng badan',len(C)); s._keping(f'{nm}__{bahan}',KL,C,dn,wd*(1.02 if jenis=='sisik' else 1.10),h,cara,nt,na,bulat=bulat,teb=teb,cembung=cembung,miring=0. if jenis=='sisik' else .0010,ragam=ragam,rng=rng,badan=True); return s
+        C=np.concatenate(C); wd=np.concatenate(D_); n0=KL.n(C); dn=u_(np.array([0,-1.,0])-n0*(n0@np.array([0,-1.,0]))[:,None]+np.stack([C[:,0],0*C[:,0],C[:,2]-CZ],1)*np.where(C[:,1:2]>-.24,3.,0)); print('  ',nm,'lempeng badan',len(C)); s._keping(f'{nm}__{bahan}',KL,C,dn,wd*(kali or (1.02 if jenis=='sisik' else 1.10)),h,cara,nt,na,bulat=bulat,teb=teb,cembung=cembung,miring=miring if jenis=='sisik' else .0010,ragam=ragam,rng=rng,badan=True); return s
     def tali_bahu(s,nm,bahan,x=.098,y0=-.300,lebar=.016,teb=.0030,logam=None,off=.0030,lebar_x=0.):
         """dua tali lebar dari dada melewati bahu ke punggung, mengikuti lapisan terluar"""
         U=s._licin(np.minimum(s.B,.2),0.).F; a=np.linspace(W(8),W(172),41); c0=np.array([x,y0,-.030])

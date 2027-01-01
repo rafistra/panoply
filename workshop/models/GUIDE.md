@@ -134,3 +134,14 @@ Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus ce
 - `eastern/text.py` menyusun `armour.json`, `content.js`, `stories.json`, `exploded.json`, dan `translations/` dari `data.py`. Jangan menyunting hasilnya dengan tangan: ubah `data.py`, lalu jalankan lagi.
 - `eastern/standalone.py` berisi jawaban yang ditulis ulang supaya bisa dibaca tanpa pertanyaannya. `eastern/parts.py` berisi nama dan teks tiap bahan untuk halaman Urai bagian.
 - Gambar situs: `node workshop/models/eastern/pictures.mjs <folder> <id>`, lalu `python3 workshop/models/eastern/pictures.py <folder> <id>`. Keduanya memakai `dist/`, jadi bangun dulu.
+
+## Zirah Afrika
+23 zirah dari Nubia sampai Maasai memakai alat Eropa Timur di atas, ditambah `workshop/models/africa/kit.py` (kain lilit, celemek, umbai, sorban, bulu, perisai kulit, senapan, jimat, dan pedang kaskara). Perintahnya sama: `eastern/run.sh <id> ringkas` dan `eastern/text.py <id>`.
+
+- Catatan sumber tiap zirah ada di `<id>/notes.md`. Gambar peta Afrika dan latarnya dibuat `maps/africa_map.py` dan `maps/africa_backgrounds.py`.
+- `africa/kit.py` menyalakan `Zirah.mulut`: ujung lengan baju yang lebar terbuka, dan rok memberi jarak pada lengan supaya keduanya tidak menempel.
+- Kain yang melewati bahu harus memakai titik `(x, y, z)`, bukan `(derajat, y)`, karena permukaan bahu hampir datar.
+- Ukiran yang lebih halus dari jala masuk ke peta normal, contohnya `pelat_timbul` di `kartago/build.py`.
+- Ujung tali badan tidak ikut menyusut saat dihaluskan, jadi potongan depan dan belakang bertemu di bahu. Rambut tebal memakai `rambut_gumpal`. Benda yang tergantung di atas rok memakai `luar=` pada `gantung`.
+- `ruang` dihitung sendiri oleh `eastern/text.py` dari tinggi topi dan senjata. Isi `ruang` di `data.py` hanya kalau perlu lain.
+- Id `kongo` adalah bangsawan pemanah dari pedalaman Angola, bukan Kerajaan Kongo.

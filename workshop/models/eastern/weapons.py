@@ -95,7 +95,7 @@ def panji(K,nm,y0,y1,P,bahan='kain_panji',ekor=2,r=.012,arah=-1,uv=False):
         a,b=np.broadcast_arrays(np.asarray(a,float),np.asarray(b,float)); x=np.clip((a+1)/2,0,1); q=np.abs(((b+1)/2*ekor)%1-.5)*2 if ekor else 0*b; L=P*(1-.42*q) if ekor else P+0*b; yy=(y0+y1)/2+(y1-y0)/2*b*(1-.10*x)-.05*P*x**1.5; return np.stack([arah*(r+x*L),yy,.016*np.sin(x*7+b*.9)*x+.010*np.sin(x*13+1)*x],-1)
     nb_=max(9,ekor*8+1); K.lembar(f'{nm}__{bahan}',F,np.linspace(-1,1,31),np.linspace(-1,1,nb_),-.0006,.0012,lambda Q:0*Q+[0,0,1.],uv=(lambda u,v:np.stack([(u+1)/2,(1-v)/2],-1)) if uv else None)
 # ---------------- perisai ----------------
-def perisai_papan(K,S,muka='muka',dalam='papan',tepi='tepi_perisai',TK=.008,nu=33,nv=49,rt=.0055,uv=None,pegang=('tengah',-.050),tali='tali_pegangan',bantal=None,bundar=False,paku_=None,umbo=None,umbo_r=.075,umbo_h=.055,nm='perisai'):
+def perisai_papan(K,S,muka='muka',dalam='papan',tepi='tepi_perisai',TK=.008,nu=33,nv=49,rt=.0055,uv=None,pegang=('tengah',-.050),tali='tali_pegangan',bantal=None,bundar=False,paku_=None,umbo=None,umbo_r=.075,umbo_h=.055,nm='perisai',paku_pegang=None):
     """perisai dari permukaan depan S(u,v), u dan v -1..1, z keluar. pegang: ('tengah', z) gagang tegak di tengah, atau ('tali', z, x tangan) dua tali lengan"""
     a=np.linspace(-1,1,nu); b=np.linspace(-1,1,nv); lr=lambda Q:0*Q+[0,0,1.]; uv=uv or (lambda u,v:np.stack([u*.5+.5,.5-v*.5],-1)); K.lembar(f'{nm}__{muka}',S,a,b,-.0008,.0010,lr,uv=uv,tepi=False); K.lembar(f'{nm}__{dalam}',S,a,b,-TK,TK-.0010,lr,uv=uv)
     e=np.linspace(-1,1,nv); f=np.linspace(-1,1,nu)[1:-1]; kl=np.concatenate([S(0*e-1,e),S(f,0*f+1),S(0*e+1,e)[::-1],S(-f,0*f-1)]); d=np.linalg.norm(np.diff(kl,axis=0),axis=1); kl=kl[np.r_[True,d>1e-4]]
@@ -105,7 +105,7 @@ def perisai_papan(K,S,muka='muka',dalam='papan',tepi='tepi_perisai',TK=.008,nu=3
     if umbo: q=np.array([[1.30,.0004],[1.29,.0026],[1.02,.0030],[1.,.0060],[.96,.30],[.82,.62],[.58,.86],[.30,.97],[.005,1.]]); r=q[:,0]*umbo_r; h=np.where(q[:,1]<.01,q[:,1],q[:,1]*umbo_h); bubut(K,f'{nm}__{umbo}',h[::-1],r[::-1],40,R=np.array([[1.,0,0],[0,0,-1.],[0,1.,0]])@np.diag([1,1,1.]),T=np.array([0,0,z0(0,0)])); th=np.arange(6)*np.pi/3+.3; paku(K,f'{nm}__{umbo}',np.stack([umbo_r*1.16*np.sin(th),umbo_r*1.16*np.cos(th),0*th+z0(umbo_r,0)+.003],1),[[0,0,1.]],.0042,.0028)
     if pegang[0]=='tengah':
         e=np.linspace(0,1,27); b_=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.085*np.cos(np.pi*e); K.pipa(f'{nm}__{tali}',np.stack([0*e,y,(np.array([z0(0,q) for q in y])-TK-.001)*(1-b_)+pegang[1]*b_],1),.0098,ns=11)
-        for q in(1,-1): paku(K,f'{nm}__{tepi or dalam}',np.array([[0,q*.084,z0(0,q*.084)+.001]]),[[0,0,1.]],.0060,.0026)
+        for q in(1,-1): paku_pegang is not False and paku(K,f'{nm}__{paku_pegang or tepi or dalam}',np.array([[0,q*.084,z0(0,q*.084)+.001]]),[[0,0,1.]],.0060,.0026)
     else:
         _,hz,xh=pegang; e=np.linspace(0,1,23); b_=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.075*np.cos(np.pi*e); K.pipa(f'{nm}__{tali}',np.stack([0*e+xh,y,(np.array([z0(xh,q) for q in y])-TK-.001)*(1-b_)+hz*b_],1),.0092,ns=10)
         if bantal: p=np.linspace(-1,1,9); S2=lambda u,v:np.stack([xh+.02+(.17)*(np.asarray(u)+1)/2,.055*np.asarray(v),np.vectorize(z0)(xh+.02+.17*(np.asarray(u)+1)/2,.055*np.asarray(v))-TK-.006*np.clip(1-np.maximum(np.abs(u),np.abs(v))**6,0,1)],-1); K.lembar(f'{nm}__{bantal}',S2,p,p,0.,.0010,lambda Q:0*Q-[0,0,1.])
@@ -117,7 +117,7 @@ def dalam_dari(S,lebih=.010):      # fungsi dalam(x,y) dan belakang(x,y) untuk p
     a=np.linspace(-1,1,91); U,V=np.meshgrid(a,a,indexing='ij'); Q=S(U,V).reshape(-1,3); t=cKDTree(Q[:,:2]); D=lambda x,y:t.query(np.stack([x,y],-1))[0]<lebih; B_=lambda TK:lambda x,y:Q[t.query(np.stack([x,y],-1))[1],2]-TK-.004; return D,B_
 def bundar(R,cembung=0.,tepi=0.,pang=2.): return lambda u,v:(lambda u,v:(lambda a,r:np.stack([R*r*np.sin(a),R*r*np.cos(a),-cembung*r**pang+tepi*r**8],-1))(np.arctan2(u,v)+0.,np.maximum(np.abs(u),np.abs(v))))(*np.broadcast_arrays(np.asarray(u,float),np.asarray(v,float)))
 # cetakan bujur sangkar -> lingkaran di atas punya sudut; gunakan perisai_lingkar untuk papan bundar
-def perisai_lingkar(K,R=.43,cembung=.0,TK=.008,muka='muka',dalam='papan',tepi='tepi_perisai',rt=.0055,pang=2.,umbo=None,umbo_r=.070,umbo_h=.060,pegang=('tengah',-.046),tali='tali_pegangan',paku_=None,bantal=None,hias=None,nm='perisai',uvk=.5,relief=None):
+def perisai_lingkar(K,R=.43,cembung=.0,TK=.008,muka='muka',dalam='papan',tepi='tepi_perisai',rt=.0055,pang=2.,umbo=None,umbo_r=.070,umbo_h=.060,pegang=('tengah',-.046),tali='tali_pegangan',paku_=None,bantal=None,hias=None,nm='perisai',paku_pegang=None,uvk=.5,relief=None):
     """papan bundar; titik nol di tengah muka depan. relief(a,r 0..1): tonjolan muka"""
     zf=lambda r:-cembung*(np.asarray(r)/R)**pang; a=np.linspace(0,2*np.pi,97); r=np.r_[.0005,np.linspace(0,1,26)[1:]]*R; rl=relief or (lambda u,v:0*u); S=lambda u,v,q=1:np.stack([v*np.sin(u),v*np.cos(u),zf(v)+q*rl(u,v/R)],-1); lr=lambda Q:0*Q+[0,0,1.]; uv=lambda u,v:np.stack([.5+uvk*v*np.sin(u)/R,.5-uvk*v*np.cos(u)/R],-1)
     K.lembar(f'{nm}__{muka}',S,a,r,-.0008,.0010,lr,uv=uv,tepi=False); K.lembar(f'{nm}__{dalam}',lambda u,v:S(u,v,0),a,r,-TK,TK-.0010,lr,uv=uv,tepi=False); e=a[:-1]
@@ -125,19 +125,19 @@ def perisai_lingkar(K,R=.43,cembung=.0,TK=.008,muka='muka',dalam='papan',tepi='t
     if paku_: m=int(2*np.pi*R/.045); t=np.arange(m)*2*np.pi/m; q=R-.014; paku(K,f'{nm}__{paku_}',np.stack([q*np.sin(t),q*np.cos(t),0*t+zf(q)],1),[[0,0,1.]],.0040,.0028)
     if umbo:
         q=np.array([[1.30,.0002],[1.29,.0026],[1.04,.0030],[1.,.0060],[.96,.30],[.82,.62],[.58,.86],[.30,.97],[.005,1.]]); rr=q[:,0]*umbo_r; h=np.where(q[:,1]<.01,q[:,1],q[:,1]*umbo_h)+zf(np.minimum(rr,umbo_r*.5)); A,Rr=np.meshgrid(np.linspace(0,2*np.pi,49),rr,indexing='ij'); S3=np.stack([Rr*np.sin(A),Rr*np.cos(A),np.broadcast_to(h,A.shape)],-1); m=kisi(S3); K.tambah(f'{nm}__{umbo}',m[:3] if m[1][:,2].sum()>0 else (m[0],-m[1],m[2][:,::-1])); t=np.arange(6)*np.pi/3+.3; paku(K,f'{nm}__{umbo}',np.stack([umbo_r*1.16*np.sin(t),umbo_r*1.16*np.cos(t),0*t+zf(umbo_r)+.003],1),[[0,0,1.]],.0042,.0028)
-    if pegang[0]=='tengah': e=np.linspace(0,1,27); b=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.085*np.cos(np.pi*e); K.pipa(f'{nm}__{tali}',np.stack([0*e,y,(zf(np.abs(y))-TK-.001)*(1-b)+pegang[1]*b],1),.0098,ns=11); [paku(K,f'{nm}__{tepi or dalam}',np.array([[0,q*.084,zf(.084)+.0006]]),[[0,0,1.]],.0060,.0026) for q in(1,-1)]
+    if pegang[0]=='tengah': e=np.linspace(0,1,27); b=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.085*np.cos(np.pi*e); K.pipa(f'{nm}__{tali}',np.stack([0*e,y,(zf(np.abs(y))-TK-.001)*(1-b)+pegang[1]*b],1),.0098,ns=11); [paku_pegang is not False and paku(K,f'{nm}__{paku_pegang or tepi or dalam}',np.array([[0,q*.084,zf(.084)+.0006]]),[[0,0,1.]],.0060,.0026) for q in(1,-1)]
     else:
         _,hz,xh=pegang; e=np.linspace(0,1,23); b=ss(np.clip(np.sin(np.pi*e)*2.2,0,1)); y=.075*np.cos(np.pi*e); K.pipa(f'{nm}__{tali}',np.stack([0*e+xh,y,(zf(np.hypot(xh,y))-TK-.001)*(1-b)+hz*b],1),.0092,ns=10)
         if bantal: p=np.linspace(-1,1,9); S2=lambda u,v:(lambda x,y:np.stack([x,y,zf(np.hypot(x,y))-TK-.006*np.clip(1-np.maximum(np.abs(u),np.abs(v))**6,0,1)],-1))(*np.broadcast_arrays(xh+.10+.075*np.asarray(u),.055*np.asarray(v))); K.lembar(f'{nm}__{bantal}',S2,p,p,0.,.0010,lambda Q:0*Q-[0,0,1.])
     return (lambda x,y:np.hypot(x,y)<R+.012),(lambda x,y:zf(np.minimum(np.hypot(x,y),R))-TK-.004)
 # ---------------- menggantung sarung, kapak, tempat busur di sabuk ----------------
-def _gantung(s,KP,titik_,sisi=1,pit=(50,58,66),yaw=(-12,-4,4),zz=(-.02,.01,.04),dy=-.012,jarak=.0038,tali='tali_kulit',logam=None,balik=False,x0=.13,tali_w=.0062,lengan_=True,lebar_tali=.0022,rel=None):
-    """cari letak benda KP di pinggul (sisi 1 = kiri, -1 = kanan) supaya tidak menembus baju dan jauh dari lengan; titik_ = titik gantungan di ruang benda, masing-masing diberi tali ke sabuk. pit = kemiringan dari mendatar (90 = tegak)"""
+def _gantung(s,KP,titik_,sisi=1,pit=(50,58,66),yaw=(-12,-4,4),zz=(-.02,.01,.04),dy=-.012,jarak=.0038,tali='tali_kulit',logam=None,balik=False,x0=.13,tali_w=.0062,lengan_=True,lebar_tali=.0022,rel=None,luar=0.):
+    """cari letak benda KP di pinggul (sisi 1 = kiri, -1 = kanan) supaya tidak menembus baju dan jauh dari lengan; titik_ = titik gantungan di ruang benda, masing-masing diberi tali ke sabuk. pit = kemiringan dari mendatar (90 = tegak); luar = ujung bawah menjauh dari badan (derajat), mengikuti rok yang melebar"""
     G=KP.hasil(); A=np.concatenate([titik_permukaan(m[0],m[2],.008) for m in G.values()]); T0=np.asarray(titik_[0],float); FB=np.minimum(s.B,.2); m_=np.array([sisi,1,1.]); best=None
     AR_=[m[0] for n,m in s.J.items() if isinstance(s.W.get(n),np.ndarray)]+[MANEKIN['tangan'][0],MANEKIN['manekin'][0]]; v=np.concatenate([np.asarray(a) for a in AR_]); v=v[(v[:,0]>.20)&(v[:,1]<-.30)&(v[:,1]>-1.)]; sa=(v-SH)@AF1; d=np.linalg.norm(v-(SH+np.clip(((v-SH)@AF1),0,AL1)[:,None]*AF1),axis=1); pr=(v-EL)@AF2; d2=np.linalg.norm(v-(EL+np.clip(pr,0,AL2+.15)[:,None]*AF2),axis=1); v=v[np.minimum(d,d2)<.11]; pr=(v-EL)@AF2; Ra,Rb=sumbu([0,0,1],16),sumbu([0,0,1],-8); bw=np.clip(pr/.04+.5,0,1)[:,None]; q=v-EL; q=(q@Rb.T*bw+q*(1-bw)+EL-SH)@Ra.T+SH; ka=cKDTree(q)
     for yw in yaw:
         for pt in pit:
-            dr=np.array([np.sin(W(yw))*np.cos(W(pt)),-np.sin(W(pt)),-np.cos(W(yw))*np.cos(W(pt))]); up=u_(np.array([0,1.,0])-dr*dr[1]) if pt<89 else np.array([0,0,1.]); up=-up if not balik else up; R=np.stack([up,dr,np.cross(up,dr)],1)
+            dr=np.array([np.sin(W(yw))*np.cos(W(pt)),-np.sin(W(pt)),-np.cos(W(yw))*np.cos(W(pt))]); up=u_(np.array([0,1.,0])-dr*dr[1]) if pt<89 else np.array([0,0,1.]); up=-up if not balik else up; R=np.stack([up,dr,np.cross(up,dr)],1); R=sumbu([0,0,1],luar)@R if luar else R
             for z in zz:
                 for x in np.arange(x0,.46,.005):
                     T_=np.array([x,s.ys+dy,z])-R@T0; Q=A@R.T+T_; d=sampel(FB,s.lo,s.h,Q*m_)

@@ -7,7 +7,7 @@ for(const id of L){await p.ke('zirah/'+id);const Z=JSON.parse(fs.readFileSync(`a
  const f=(az,e,y,h,x,o)=>p.evaluate(a=>self.__p.lihat(...a),[n,az,e,y,h,x,o]);
  s(id+'_badan',await f(AZ[id]??.22,.03,-.47,2.60,0,{N:1700,M:2210,fov:16,tanpaAlas:true}));
  const H=Math.max(.60,(Z.atas_dekat??.2)-.08+.385);s(id+'_dada',await f(.42,.04,H/2-.385,H,0,{N:900,M:900,fov:20,tanpaAlas:true}));
- s(id+'_kepala',await f(.42,.04,.09,.72,0,{N:1440,M:1440,fov:20,tanpaAlas:true,hanya:'^(manekin|tubuh|kabuto|rambut|janggut|tudung)'}));
+ s(id+'_kepala',await f(.42,.04,.09,.72,0,{N:1440,M:1440,fov:20,tanpaAlas:true,hanya:'^(manekin|tubuh|kabuto|rambut|janggut|tudung|cadar|kerudung)'}));
  for(const [i,a] of Z.inventaris.entries()){const [u]=await p.evaluate(a=>self.__p.kecil(a,600),{...a,zirah:id});s(`${id}_i${i}`,u)}
  console.log(id,n,p.salah.length?p.salah.slice(0,3):'');p.salah.length=0}
 await tutup();

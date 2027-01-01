@@ -17,11 +17,19 @@ def sepatu(teks,q,a,y='p',s=(),nama='Sepatu kulit rendah|Low leather shoes',baha
 def bot(teks,q,a,y='p',s=(),nama='Sepatu bot kulit|Leather boots',bahan='Kulit|Leather',**k): return L('bot','pakaian',nama,bahan,teks,q,a,y,s,**k)
 def lilit(teks,q,a,y='p',s=(),nama='Lilitan betis|Leg wraps',bahan='Wol|Wool',**k): return L('lilit','pakaian',nama,bahan,teks,q,a,y,s,**k)
 TAHAP=dict(dalam=('Lapisan dalam|Lining','Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.|Cloth or leather, so the metal does not rest on the head. Parts like this rarely survive, so its shape is an estimate.','p'),
+ rambut_dalam=('Lapisan dalam rambut|Inner layer of hair','Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.|The inside of the hair. We made it so the hair looks full from every side.','p'),
  tali=('Tali dagu|Chin strap','Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.|A leather strap that holds the helmet when the head moves. Its shape is an estimate.','p'))
 IKUT=dict(janggut=('Janggut|Beard','Rambut dan janggut pada manekin ini perkiraan kami.|The hair and beard on this mannequin are our estimate.','p'),rambut=('Rambut|Hair','Rambut pada manekin ini perkiraan kami.|The hair on this mannequin is our estimate.','p'))
 # ---- penyusun ----
 def titik(V,ka=.35):
     c=np.median(V,0); d=np.array([np.sin(ka),0,np.cos(ka)]); n=V[np.argmax(V@d-1.6*np.abs(V[:,1]-c[1])-.4*np.abs(V[:,0]-c[0]-.03))]; return [round(float(x),3) for x in n]
+def ruang_kamera(urut,G):
+    # [langkah, setengah lebar, tinggi]: bingkai melebar saat topi atau senjata yang tinggi dipasang, supaya tidak terpotong
+    x,y=.45,.16; R=[[0,x,y]]
+    for k,g in enumerate(urut):
+        v=np.concatenate(G(g)) if G(g) else np.zeros((1,3)); a,b=max(x,round(float(np.abs(v[:,0]).max())+.02,2)),max(y,round(float(v[:,1].max())+.05,2))
+        if (a,b)!=(x,y): R+=[[k,x,y],[round(k+.6,1),a,b]]; x,y=a,b
+    return [r for j,r in enumerate(R) if j==0 or r!=R[j-1] and not(j==1 and r[0]==0)]
 def susun(z,lapor):
     from modelkit import buka_glb,AKAR
     i=z['id']; P=json.load(open(M/i/'parts.json')); J,_,E,_=buka_glb(f'{AKAR}/page/armours/{i}/model.json'); V={n:np.asarray(m[0],float).reshape(-1,3) for n,m in J.items() if '__' in n}; K={}; P['ikut']={a:b for a,b in P['ikut'].items() if any(n.split('__')[0]==a for n in V)}; ID=lambda s,batas=None,apa='':catat(s,K,batas,apa,lapor,i)
@@ -29,12 +37,13 @@ def susun(z,lapor):
     if list(lap)!=P['urut']: lapor.append(f"{i}: lapis {list(lap)} tidak sama dengan urut {P['urut']}"); return None
     o=dict(id=i,nama=ID(z['n']),tahun=z['tahun'],tempat=ID(z['tempat']),sub=ID(z['p']),peta=dict(w=z['w'],x=ID(z['x'],170,'peta')),lambang=z['cari'],pembuka=ID(z['pembuka'],200,'pembuka'),bahan=P['bahan'],urut=P['urut'],ikut=P['ikut'],tunda=[g for g in P['urut'] if g=='perisai'])
     arah=dict(helm=[0,.30,0,1.02],pakaian=[0,.03,.20,1.10],zirah=[0,.05,.25,1.08],senjata=[-.25,.05,.15,1]); atas={'baju','tunik','kemeja','kaftan','berlapis','zupan','jaket','rantai','tudung','torque','grivna','leher','kerah'}
-    def dt(g): l=lap[P['ikut'].get(g,g)]; return [0,.45,0,1.10] if g in atas else [.15,0,.32,1] if g=='perisai' else [0,-.12,.10,1.10] if g in('bot','sepatu','lilit','celana','betis','kaki') else arah['helm' if g=='helm' else l['kat']]
+    def dt(g): l=lap[P['ikut'].get(g,g)]; return [0,.45,0,1.10] if g in atas else [.15,0,.32,1] if g=='perisai' else [0,-.12,.10,1.10] if g in('bot','sepatu','sandal','selop','lilit','celana','betis','kaki') else arah['helm' if g=='helm' else l['kat']]
     o['datang']={g:dt(g) for g in P['grup']}; o['sembunyi']=P['sembunyi']; h=P['urut'].index('helm') if 'helm' in lap else None
     if h is not None:
         o['dekat']=[[h+.02,h+1.02]]; top=max(float(v[:,1].max()) for v in G('helm'))
         if top>.24: o['atas_dekat']=round(top+.10,2)
-    o['ruang']=z.get('ruang') or [[0,.45,.16]]
+    o['ruang']=z.get('ruang') or ruang_kamera(P['urut'],G)
+    if h is not None and max(float(np.abs(v[:,0]).max()) for v in G('helm'))>.35: o['dekat']=[]      # topi yang sangat lebar: jangan didekati, sisinya terpotong
     o['langkah'],o['bagian'],o['inventaris']=[],[],[]; main={}
     for n,l in enumerate(z['lapis']):
         g=l['grup']; nm=dua(l['nama']); nama=ID(l['nama'],34,f'{g} nama'); tk,tk2=ID(l['teks'],110,f'{g} teks'),dua(l['teks']); ID(l['a'],150,f'{g} jawaban'); l['m']=mandiri(i,g,l['a']); a,a2=ID(l['m']),dua(l['m']); janggal(a) and l['m']==l['a'] and lapor.append(f'{i}.{g}: jawaban tidak berdiri sendiri: {a[:60]}')
@@ -48,24 +57,24 @@ def susun(z,lapor):
         pj=max((float(np.ptp(v[:,1])) for v in G(g)),default=0)
         if l['kat']=='senjata' and g!='perisai': iv['gulir']=.75 if g in('tombak','falx','pedang','spatha','sabel','gada','palu','cambuk','kapak','akinakes','belati','pisau') else .5
         o['inventaris'].append(iv); main[g]=n
-        if g!='helm': UR[iv['id']]=urai(l,[g]+ikt,{n:(len(v),float(np.prod(np.sort(np.ptp(v,0))[1:]))) for n,v in V.items()},ID,Y,[f'{i}_{s}' for s in l['s']])
+        if g!='helm': UR[iv['id']]=urai(l,[g]+ikt,{n:(len(v),float(np.prod(np.sort(np.ptp(v,0))[1:]))) for n,v in V.items()},ID,Y,[f'{i}_{s}' for s in l['s']],z['w'])
     for g,t in {**{x:IKUT[x] for x in P['ikut'] if x in IKUT},**z.get('tambahan',{})}.items(): o['bagian'].append(dict(id=g,nama=ID(t[0]),teks=ID(t[1],210,g),keyakinan=Y[t[2]],kena=[[f'^{g}__']]))
     sh=z.get('tahap',{}); th={n[7:].split('__')[0]:e['tahap'] for n,e in E.items() if e and n.startswith('kabuto')}; ps={}
     if h is not None:
         kurang=[s for s in th if s not in sh and s not in TAHAP]
         if kurang: lapor.append(f'{i}: tahap helm tanpa teks: {kurang}'); return None
-        o['bongkar']=[dict(nama=ID('Helm utuh|Whole helmet'),teks=ID('Geser untuk melihat susunan helm ini dari luar ke dalam.|Drag to see how this helmet is built, from the outside in.'))]
+        ut=z.get('utuh') or ('Helm utuh|Whole helmet','Geser untuk melihat susunan helm ini dari luar ke dalam.|Drag to see how this helmet is built, from the outside in.'); o['bongkar']=[dict(nama=ID(ut[0]),teks=ID(ut[1]))]
         for s in sorted(th,key=lambda s:th[s]):
-            t=sh.get(s) or TAHAP[s]; b=dict(nama=ID(t[0],34,s),teks=ID(t[1],210,s),keyakinan=Y[t[2]]); o['bagian'].append(dict(id='helm_'+s,**b,kena=[[f'^kabuto_{s}(__|$)']]))
+            t=sh.get(s) or TAHAP['rambut_dalam' if s=='dalam' and z.get('utuh') and 'dalam_kain' not in z else s]; b=dict(nama=ID(t[0],34,s),teks=ID(t[1],210,s),keyakinan=Y[t[2]]); o['bagian'].append(dict(id='helm_'+s,**b,kena=[[f'^kabuto_{s}(__|$)']]))
             if th[s] not in ps: ps[th[s]]=1; o['bongkar'].append(b)
     br=(lambda *a:next((x for x in a if x in lap),None)); pk=[l['grup'] for l in z['lapis'] if l['kat']=='zirah' and l['grup']!='perisai' and l['grup'] not in('betis','kaki','paha','lutut','sarungtangan','kerah','leher','tudung')]; sj=[l['grup'] for l in z['lapis'] if l['kat']=='senjata' and l['grup']!='perisai']
-    wakil=dict(helm=br('helm'),badan=z.get('badan') or (pk[-1] if pk else br('tunik','kaftan','kemeja')),perisai=br('perisai'),kaki=br('betis','kaki','bot','sepatu'),senjata=z.get('senjata') or (sj[0] if sj else None)); tiada=dict(helm=('Tanpa helm.|No helmet.'),perisai=('Ia tidak membawa perisai.|He carries no shield.')); o['banding']=dict(semua=dict(isi=ID(z['semua'][0],110,'semua'),kenapa=ID(z['semua'][1],150,'semua'),t=len(lap)))
+    wakil=dict(helm=br('helm'),badan=z.get('badan') or (pk[-1] if pk else br('tunik','kaftan','kemeja')),perisai=br('perisai'),kaki=br('betis','kaki','bot','sepatu','sandal','selop','umbai_kaki'),senjata=z.get('senjata') or (sj[0] if sj else None)); tiada=dict(helm=('Tanpa helm.|No helmet.'),perisai=('Ia tidak membawa perisai.|He carries no shield.'),kaki=('Kakinya telanjang.|He goes barefoot.'),senjata=('Tanpa senjata di tangan.|No weapon in hand.')); o['banding']=dict(semua=dict(isi=ID(z['semua'][0],110,'semua'),kenapa=ID(z['semua'][1],150,'semua'),t=len(lap)))
     for t,g in wakil.items():
         if g: l=lap[g]; o['banding'][t]=dict(isi=ID(l['teks']),kenapa=ID(l['m']),t=main[g]+1)
         else: o['banding'][t]=dict(isi=ID(tiada[t]),kenapa=ID(z['tanpa'][t],150,t),t=len(lap))
     for s in {s for l in z['lapis'] for s in l['s']}: k,j,u=z['sumber'][s]; US[f'{i}_{s}']=dict(klaim=ID(k),judul=ID(j),url=u)
     o['sumber']=[dict(klaim=ID(k),judul=ID(j),url=u) for k,j,u in z['sumber']]
-    hd=[g for g in ([ 'helm'] if h is not None else [])+[wakil['badan']]+[g for g in pk if g!=wakil['badan']]+[g for g in lap if lap[g]['kat']=='pakaian' and g not in('celana','sepatu','bot','lilit')] if g and G(g)][:4]; T=[]; hen=[]
+    hd=[g for g in ([ 'helm'] if h is not None else [])+[wakil['badan']]+[g for g in pk if g!=wakil['badan']]+[g for g in lap if lap[g]['kat']=='pakaian' and g not in('celana','sepatu','bot','lilit','sandal','selop')] if g and G(g)][:4]; T=[]; hen=[]
     for g in hd:
         n=main[g]; kb=V.get(next((m for m in V if m.startswith('kabuto_kubah')),''),None) if g=='helm' else None; p=titik(kb if kb is not None else np.concatenate(G(g))); T.append([n+1,*p,[.35,.1,1],dua(lap[g]['nama'])])
         hen.append(['helm_kubah' if g=='helm' and 'kubah' in th else g,ID(lap[g]['q']),p,.35,.08 if g!='helm' else .10,.62 if g=='helm' else .95,ID(lap[g]['a'])])
@@ -103,7 +112,7 @@ def utama(ids):
         for a,b in k.items():
             if K.get(a,b)!=b: lapor.append(f'{i}: terjemahan lain di zirah baru: {a[:60]}')
             K.setdefault(a,b)
-    B,t=sisip('web/src/data/content.js',C,r'(\w+):\{',None); n=max(j for j,b in enumerate(B) if re.match(r'\w+:\{"n"',b)); tutup='});' if t and B[n].endswith('});') else ''; B[n]=(B[n][:-3] if tutup else B[n]).rstrip(',')+','; B[n+1:n+1]=t; n+=len(t); B[n]=B[n].rstrip(',')+tutup if tutup else B[n]; (A/'web/src/data/content.js').write_text('\n'.join(B),encoding='utf-8')
+    B,t=sisip('web/src/data/content.js',C,r'(\w+):\{',None); n=max(j for j,b in enumerate(B) if re.match(r'\w+:\{"n"',b)); B[n]=B[n].removesuffix('});').rstrip(',')+','; B[n+1:n+1]=t; n+=len(t); B[n]=B[n].rstrip(',')+'});'; (A/'web/src/data/content.js').write_text('\n'.join(B),encoding='utf-8')
     B,t=sisip('web/src/data/stories.json',KS,r' "(\w+)": \{',None); n=max(j for j,b in enumerate(B) if re.match(r' "\w+": \{',b)); B[n]=B[n].rstrip(',')+(',' if t else ''); B[n+1:n+1]=t; n+=len(t); B[n]=B[n].rstrip(','); (A/'web/src/data/stories.json').write_text('\n'.join(B),encoding='utf-8'); json.loads('\n'.join(B))
     p=A/'assets/site/data/exploded.json'; u=json.loads(p.read_text(encoding='utf-8')); S=u.pop('_sumber'); milik=lambda k:any(k.startswith(i+'_') for i in ids)
     u={k:v for k,v in u.items() if not milik(k)}; u.update({k:v for k,v in UR.items() if v}); u['_sumber']={**{k:v for k,v in S.items() if not milik(k)},**US}; p.write_text(json.dumps(u,ensure_ascii=False,separators=(',',':')),encoding='utf-8')

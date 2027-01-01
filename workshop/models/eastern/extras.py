@@ -1,16 +1,16 @@
 # Bagian tambahan: jubah, kalung, lempeng yang mengikuti badan, hiasan sabuk, jambul, pita sebagian, dan batu hias. Dijalankan dari kit.py dengan exec.
 def _luar_badan(CZ): return lambda Q:np.stack([Q[...,0],.25*np.clip(Q[...,1]+.35,0,1),Q[...,2]-CZ],-1)
-def _jubah(s,nm,bahan,y1=-1.20,y0=-.142,lebar=74.,depan=172.,tebal=.0030,ruang=.014,lipat=.013,nl=8,kembang=.05,geser=0.,tepi=None,tepi_w=.018,bros=None,bros_jenis='bundar',rumbai=None,batas=.236,medan=True):
-    """jubah di punggung, dikancing di depan leher (geser=0) atau di bahu kanan (geser sekitar -70, derajat). lebar = setengah sudut yang tertutup di bawah ketiak"""
-    U=np.minimum(s.B,s.L); CZ=s.CZ; na,nb_=73,51; a=np.linspace(-1,1,na); b=np.linspace(0,1,nb_); y=y0+(y1-y0)*b**1.25; w=W(1)*np.interp(-y,[-y0,.165,.20,.25,.32,.45],[depan,depan-12,depan-44,100,lebar+6,lebar]); gs=W(geser)*np.interp(-y,[-y0,.20,.30,.60],[1,.75,.35,.15]); t=np.pi+gs[:,None]+w[:,None]*a[None]; Y=np.repeat(y[:,None],na,1); d=np.stack([np.sin(t),0*t,np.cos(t)],-1); c=np.stack([0*t,Y,0*t+CZ],-1)
+def _jubah(s,nm,bahan,y1=-1.20,y0=-.142,lebar=74.,depan=172.,tebal=.0030,ruang=.014,lipat=.013,nl=8,kembang=.05,geser=0.,tepi=None,tepi_w=.018,bros=None,bros_jenis='bundar',rumbai=None,batas=.236,medan=True,uv=None,naik=0.,tepi_teb=0.,profil=None):
+    """jubah di punggung, dikancing di depan leher (geser=0) atau di bahu kanan (geser sekitar -70, derajat). lebar = setengah sudut yang tertutup di bawah ketiak; profil = ([-y], [setengah sudut]) pengganti lebar dan depan"""
+    U=np.minimum(s.B,s.L); CZ=s.CZ; na,nb_=73,51; a=np.linspace(-1,1,na); b=np.linspace(0,1,nb_); y=y0+(y1-y0)*b**1.25; w=W(1)*(np.interp(-y,*profil) if profil else np.interp(-y,[-y0,.165,.20,.25,.32,.45],[depan,depan-12,depan-44,100,lebar+6,lebar])); gs=W(geser)*np.interp(-y,[-y0,.20,.30,.60],[1,.75,.35,.15]); t=np.pi+gs[:,None]+w[:,None]*a[None]; Y=np.repeat(y[:,None],na,1); d=np.stack([np.sin(t),0*t,np.cos(t)],-1); c=np.stack([0*t,Y,0*t+CZ],-1)
     r1=radius(U,s.lo,s.h,c,d,.40); r2=radius(s.B,s.lo,s.h,c,d,.40); k=ss((-.29-Y)/.05); r=np.minimum(r1*(1-k)+r2*k,batas+.030*ss((Y+.34)/.06)); m=r[0].copy()
     for i in range(1,nb_): m=np.maximum(m-.0016,r[i]); r[i]=m
     r=np.maximum(N.gaussian_filter(r,(1.6,2.2),mode='nearest'),r-.0010); rp=ss((-.19-Y)/.16); r=r+.0070+ruang*ss((-.15-Y)/.05)+kembang*ss((-.50-Y)/.6)+lipat*(.6+.6*ss((-.4-Y)/.5))*rp*(np.sin(a*nl*np.pi*.5+.6*np.sin(a*3))+.25*np.sin(a*nl*1.3*np.pi+1))*np.clip((1-np.abs(a))/.06,.3,1)
-    S=c+d*r[...,None]; from scipy.interpolate import RegularGridInterpolator as RG; I_=RG((b,a),S); F=lambda p,q:(lambda p,q:I_(np.stack([q,p],-1).reshape(-1,2)).reshape(p.shape+(3,)))(*np.broadcast_arrays(np.clip(np.asarray(p,float),-1,1),np.clip(np.asarray(q,float),0,1))); lu=_luar_badan(CZ)
-    s.K.lembar(f'{nm}__{bahan}',F,a,b,0.,tebal,lu)
+    S=c+d*r[...,None]+np.array([0,1.,0])*(naik*(1-ss((-.16-Y)/.16)))[...,None]; from scipy.interpolate import RegularGridInterpolator as RG; I_=RG((b,a),S); F=lambda p,q:(lambda p,q:I_(np.stack([q,p],-1).reshape(-1,2)).reshape(p.shape+(3,)))(*np.broadcast_arrays(np.clip(np.asarray(p,float),-1,1),np.clip(np.asarray(q,float),0,1))); lu=_luar_badan(CZ)
+    s.K.lembar(f'{nm}__{bahan}',F,a,b,0.,tebal,lu,uv=uv); s.FJ=F
     if tepi:
-        q=np.linspace(-1,1,73); H=y0-y1; v=tepi_w/H; s.K.lembar(f'{nm}__{tepi}',lambda p,z:F(p,1-v*(1-z)/2),q,np.linspace(-1,1,3),-.0010,tebal+.0020,lu)
-        for sg in(1,-1): s.K.lembar(f'{nm}__{tepi}',lambda z,e,sg=sg:F(sg*(1-.045*(1-z)/2*np.interp(e,[0,.15,1],[.45,1,1])),e),np.linspace(-1,1,3),np.linspace(.02,1,45),-.0010,tebal+.0020,lu)
+        q=np.linspace(-1,1,73); H=y0-y1; v=tepi_w/H; s.K.lembar(f'{nm}__{tepi}',lambda p,z:F(p,1-v*(1-z)/2),q,np.linspace(-1,1,3),-.0010-tepi_teb/2,tebal+.0020+tepi_teb,lu)
+        for sg in(1,-1): s.K.lembar(f'{nm}__{tepi}',lambda z,e,sg=sg:F(sg*(1-.045*(1-z)/2*np.interp(e,[0,.15,1],[.45,1,1])),e),np.linspace(-1,1,3),np.linspace(.02,1,45),-.0010-tepi_teb/2,tebal+.0020+tepi_teb,lu)
     if rumbai: [s.K.pipa(f'{nm}__{rumbai}',np.array([p,p+[0,-.016,0],p+[.002*np.sin(i*2.1),-.034,.002*np.cos(i)]]),.0017,ns=4) for i,p in enumerate(F(np.linspace(-.995,.995,120),1.))]
     if bros:
         p=(F(1.,.035)+F(-1.,.035))/2; n=u_(np.array([np.sin(W(geser)),.25,np.cos(W(geser))])); p=p+n*.004
@@ -26,10 +26,10 @@ def _kalung(s,nm,bahan,y=-.150,r=.0040,miring=.030,ruang=.002,celah=0.,ujung=Non
     else: s.K.pipa(f'{nm}__{bahan}',p[:-1],r,True,ns=10)
     if ujung: [s.K.bola(f'{nm}__{ujung}',q,ujung_r,(1,1,1),2) for q in(p[0],p[-1])]
     s.tambah_medan((nm,)); return s
-def _lempeng_badan(s,nm,bahan,lebar,y0,y1,t0=0.,ruang=.003,teb=.0014,tepi=.0016,jns_tepi=None,relief=None,nu=25,nv=25,bd=None,hias=None,halus=(3.,3.),cermin_=False):
+def _lempeng_badan(s,nm,bahan,lebar,y0,y1,t0=0.,ruang=.003,teb=.0014,tepi=.0016,jns_tepi=None,relief=None,nu=25,nv=25,bd=None,hias=None,halus=(3.,3.),cermin_=False,atas=None):
     """lempeng kaku yang mengikuti badan. lebar(v): setengah lebar (m) dari atas v=0 ke bawah v=1; t0 = sudut pusat (derajat)"""
     T=TabungBadan(np.minimum(s.B,.2) if bd is None else bd,s.lo,s.h,s.CZ,min(y0,y1)-.02,max(y0,y1)+.02,ruang,None,None,halus=halus); rel=relief or (lambda x,v:0*x)
-    def F(a,b): a,b=np.broadcast_arrays(np.asarray(a,float),np.asarray(b,float)); v=(1-b)/2; y=y0+(y1-y0)*v; R0=float(np.mean(T.r(np.array([W(t0)]),np.array([(y0+y1)/2])))); x=a*lebar(v); t=W(t0)+x/max(R0,.08); r=T.r(t,y)+rel(x,v); return np.stack([r*np.sin(t),y,T.CZ+r*np.cos(t)],-1)
+    def F(a,b): a,b=np.broadcast_arrays(np.asarray(a,float),np.asarray(b,float)); v=(1-b)/2; y=y0+(y1-y0)*v+(atas(a)*(1-v) if atas else 0); R0=float(np.mean(T.r(np.array([W(t0)]),np.array([(y0+y1)/2])))); x=a*lebar(v); t=W(t0)+x/max(R0,.08); r=T.r(t,y)+rel(x,v); return np.stack([r*np.sin(t),y,T.CZ+r*np.cos(t)],-1)
     K2=Kaku(); G=pelat_tepi(K2,nm,F,0.,T.luar,bahan,nu=nu,nv=nv,sudut=(.0,.0),teb=teb,gulung=tepi,jns_gulung=jns_tepi); hias and hias(K2,G,T)
     for n,m in K2.hasil().items(): s.K.tambah(n,m); cermin_ and s.K.tambah(n,cermin([m])[0])
     s.GP=G; return s
