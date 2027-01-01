@@ -116,3 +116,11 @@ Id paket, contoh rujukan dan tahun, apa yang terbukti/ditafsirkan/perkiraan, has
 - Perintah lain: `daftar`, `baru <id> dari <id> jenis=bagian`, `ganti <bagian> dari <id>`, `bersih`. Nama bagian bersama: `bengkel/part_names.json`.
 - Zirah yang belum dipecah tetap jalan sebagai model utuh. Syarat ikut pustaka: rangka badan sama (dicek otomatis).
 - Pemeriksaan: `node bengkel/capture.mjs <folder>` sebelum dan sesudah, lalu `python3 bengkel/compare_capture.py lama baru`.
+
+## Zirah Eropa Timur dan Kaukasus
+39 zirah dari Iliria sampai SN-42 memakai alat bersama di `workshop/models/eastern/`.
+- `<id>/build.py` membuat bentuknya, `<id>/data.py` berisi semua teks dua bahasa dan sumbernya, `<id>/notes.md` berisi risetnya.
+- `eastern/run.sh <id> ringkas` membangun satu zirah lalu memotretnya. `eastern/many.sh` mengerjakan beberapa sekaligus.
+- `eastern/text.py` menyusun `armour.json`, `content.js`, `stories.json`, `exploded.json`, dan `translations/` dari `data.py`. Jangan menyunting hasilnya dengan tangan: ubah `data.py`, lalu jalankan lagi.
+- `eastern/standalone.py` berisi jawaban yang ditulis ulang supaya bisa dibaca tanpa pertanyaannya. `eastern/parts.py` berisi nama dan teks tiap bahan untuk halaman Urai bagian.
+- Gambar situs: `node workshop/models/eastern/pictures.mjs <folder> <id>`, lalu `python3 workshop/models/eastern/pictures.py <folder> <id>`. Keduanya memakai `dist/`, jadi bangun dulu.
