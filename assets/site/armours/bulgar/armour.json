@@ -1,0 +1,784 @@
+{
+ "id": "bulgar",
+ "nama": "Penunggang Nagyszentmiklós",
+ "tahun": 750,
+ "tempat": "Donau tengah, sekitar 750",
+ "sub": "Donau tengah",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Penunggang dari kendi emas harta Nagyszentmiklós. Ia sering disebut Bulgar, tetapi jati dirinya masih diperdebatkan."
+ },
+ "lambang": "bulgar bulgaria nagyszentmiklos sannicolau mare avar khazar emas gold treasure kendi jug rantai mail stepa steppe panji pennant",
+ "pembuka": "Seluruh zirah ini mengikuti satu gambar kecil di kendi emas dari harta Nagyszentmiklós. Tidak ada benda aslinya yang tersisa.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "emas_sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#cf9f45",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c4a2c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "linen_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#cbbd9c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_helm": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#8e2a2a",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "kain_panji": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#9c2b25",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "kemeja",
+  "betis",
+  "rantai",
+  "lengan",
+  "sabuk",
+  "helm",
+  "tombak"
+ ],
+ "ikut": {
+  "janggut": "rantai"
+ },
+ "tunda": [],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "kemeja": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana linen",
+   "petak": 0,
+   "teks": "Celana linen di bawah pelindung betis.",
+   "kenapa": "Gambar tidak memperlihatkannya. Kain polos ini perkiraan kami.",
+   "tombol": "Pakai celana linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu runcing",
+   "petak": 1,
+   "teks": "Sepatu lunak berujung runcing, tanpa hak.",
+   "kenapa": "Di gambar ia tidak memakai sanggurdi, dan ujung sepatunya jelas runcing.",
+   "tombol": "Pakai sepatu runcing",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kemeja linen",
+   "petak": 2,
+   "teks": "Kemeja polos di bawah baju rantai.",
+   "kenapa": "Cincin besi menggesek kulit dan meneruskan benturan. Kain mengurangi keduanya.",
+   "tombol": "Pakai kemeja linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung betis berbilah",
+   "petak": 3,
+   "teks": "Bilah tegak dari bawah lutut sampai mata kaki, dijepit dua pita.",
+   "kenapa": "Di kendi terlihat garis tegak sejajar di antara dua pita. Kami menafsirkannya sebagai bilah logam di atas kulit.",
+   "tombol": "Pasang pelindung betis berbilah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai bertitik",
+   "petak": 4,
+   "teks": "Baju rantai sampai atas lutut dengan lengan yang melebar di siku.",
+   "kenapa": "Pandai emas menggambar cincin besi sebagai titik rapat. Tawanannya juga memakai titik yang sama.",
+   "tombol": "Pasang baju rantai bertitik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan berbilah",
+   "petak": 5,
+   "teks": "Bilah tegak dari siku sampai pergelangan, melebar di atas.",
+   "kenapa": "Begitu gambarnya. Jari telanjang lebih mudah memegang tali kekang dan tombak.",
+   "tombol": "Pasang pelindung lengan berbilah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk sempit",
+   "petak": 6,
+   "teks": "Satu garis sempit di pinggang, di atas rantai.",
+   "kenapa": "Di gambar hanya tampak sebagai satu garis. Gesper emasnya tambahan kami.",
+   "tombol": "Pakai sabuk sempit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm berpita",
+   "petak": 7,
+   "teks": "Kerucut rendah dengan dua pita yang berkibar di belakang.",
+   "kenapa": "Di seni Persia, pita yang berkibar adalah tanda raja. Gambar ini mungkin meniru pola itu.",
+   "tombol": "Pasang helm berpita",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak berpanji",
+   "petak": 8,
+   "teks": "Tombak dengan bendera persegi berekor tiga di bawah matanya.",
+   "kenapa": "Benderanya menunjukkan kepada pasukan di mana pemimpin mereka. Warna merah dan panjang 2,8 meter perkiraan.",
+   "tombol": "Ambil tombak berpanji",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana linen",
+   "teks": "Celana linen di bawah pelindung betis. Gambar tidak memperlihatkannya. Kain polos ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu runcing",
+   "teks": "Sepatu lunak berujung runcing, tanpa hak. Di gambar ia tidak memakai sanggurdi, dan ujung sepatunya jelas runcing.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kemeja",
+   "nama": "Kemeja linen",
+   "teks": "Kemeja polos di bawah baju rantai. Cincin besi menggesek kulit dan meneruskan benturan. Kain mengurangi keduanya.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kemeja__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung betis berbilah",
+   "teks": "Bilah tegak dari bawah lutut sampai mata kaki, dijepit dua pita. Di kendi terlihat garis tegak sejajar di antara dua pita. Kami menafsirkannya sebagai bilah logam di atas kulit.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai bertitik",
+   "teks": "Baju rantai sampai atas lutut dengan lengan yang melebar di siku. Pandai emas menggambar cincin besi sebagai titik rapat. Tawanannya juga memakai titik yang sama.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan berbilah",
+   "teks": "Bilah tegak dari siku sampai pergelangan, melebar di atas. Begitu gambarnya. Jari telanjang lebih mudah memegang tali kekang dan tombak.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk sempit",
+   "teks": "Satu garis sempit di pinggang, di atas rantai. Di gambar hanya tampak sebagai satu garis. Gesper emasnya tambahan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berpanji",
+   "teks": "Tombak dengan bendera persegi berekor tiga di bawah matanya. Benderanya menunjukkan kepada pasukan di mana pemimpin mereka. Warna merah dan panjang 2,8 meter perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Tombol puncak",
+   "teks": "Tombol kecil di ujung kerucut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pitakain",
+   "nama": "Pita berkibar",
+   "teks": "Dua pita panjang dari belakang pita dahi. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pitakain(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Turun di kedua pipi, menyatu di bawah dagu, dan menutup leher. Wajahnya terbuka.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita sempit yang digambar dengan dua garis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_garis",
+   "nama": "Garis lengkung",
+   "teks": "Dua garis turun dari puncak. Kami menafsirkannya sebagai sambungan pelat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_garis(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kerucut rendah bersisi sedikit cekung. Besi dan tinggi 20 cm perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "bulgar_celana",
+   "kat": "pakaian",
+   "nama": "Celana linen",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Celana linen di bawah pelindung betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu runcing",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu lunak berujung runcing, tanpa hak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_kemeja",
+   "kat": "pakaian",
+   "nama": "Kemeja linen",
+   "sebutan": "",
+   "jala": "^kemeja__",
+   "langkah": 3,
+   "bahan": "Linen",
+   "teks": "Kemeja polos di bawah baju rantai.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_betis",
+   "kat": "zirah",
+   "nama": "Pelindung betis berbilah",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Bilah tegak dari bawah lutut sampai mata kaki, dijepit dua pita.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai bertitik",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Baju rantai sampai atas lutut dengan lengan yang melebar di siku.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan berbilah",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 6,
+   "bahan": "Besi, kulit",
+   "teks": "Bilah tegak dari siku sampai pergelangan, melebar di atas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk sempit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 7,
+   "bahan": "Kulit, emas",
+   "teks": "Satu garis sempit di pinggang, di atas rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_helm",
+   "kat": "helm",
+   "nama": "Helm berpita",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Besi, rantai, kain",
+   "teks": "Kerucut rendah dengan dua pita yang berkibar di belakang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "bulgar_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berpanji",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu, kain",
+   "teks": "Tombak dengan bendera persegi berekor tiga di bawah matanya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Tombol puncak",
+   "teks": "Tombol kecil di ujung kerucut.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita berkibar",
+   "teks": "Dua pita panjang dari belakang pita dahi. Warnanya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Turun di kedua pipi, menyatu di bawah dagu, dan menutup leher. Wajahnya terbuka.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita sempit yang digambar dengan dua garis.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Garis lengkung",
+   "teks": "Dua garis turun dari puncak. Kami menafsirkannya sebagai sambungan pelat.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kerucut rendah bersisi sedikit cekung. Besi dan tinggi 20 cm perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang yang tertutup rantai, dengan bilah di lengan dan betis.",
+   "kenapa": "Gambar itu memperlihatkan pemenang yang menyeret tawanan. Zirahnya menunjukkan kekuasaan.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Kerucut rendah dengan dua pita yang berkibar di belakang.",
+   "kenapa": "Di seni Persia, pita yang berkibar adalah tanda raja. Gambar ini mungkin meniru pola itu.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Baju rantai sampai atas lutut dengan lengan yang melebar di siku.",
+   "kenapa": "Pandai emas menggambar cincin besi sebagai titik rapat. Tawanannya juga memakai titik yang sama.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Di gambar tidak ada perisai. Satu tangannya memegang tombak, yang lain mencengkeram tawanan.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Bilah tegak dari bawah lutut sampai mata kaki, dijepit dua pita.",
+   "kenapa": "Di kendi terlihat garis tegak sejajar di antara dua pita. Kami menafsirkannya sebagai bilah logam di atas kulit.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Tombak dengan bendera persegi berekor tiga di bawah matanya.",
+   "kenapa": "Benderanya menunjukkan kepada pasukan di mana pemimpin mereka. Warna merah dan panjang 2,8 meter perkiraan.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Tanggal, ukuran, dan uraian adegan di kendi.",
+   "judul": "Medaillonkrug, VIIb 33, Kunsthistorisches Museum Wien",
+   "url": "https://www.khm.at/kunstwerke/medaillonkrug-71220"
+  },
+  {
+   "klaim": "Rincian zirah, helm, dan panji dari dekat.",
+   "judul": "A jug with golden medallions, Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/A_jug_with_golden_medallions.jpg"
+  },
+  {
+   "klaim": "Gambar garis adegan yang sama.",
+   "judul": "Hampel 1894, Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Nagyszentmiklos_2_korso_-_Hampel_1894.jpg"
+  },
+  {
+   "klaim": "Baju rantai dari Mihailovo, Bulgaria, sebagai pembanding.",
+   "judul": "The mail from Mihailovo, Projekt Forlǫg",
+   "url": "https://sagy.vikingove.cz/en/the-mail-from-mihailovo-bulgaria/"
+  },
+  {
+   "klaim": "Cerita penemuan dan perdebatan tentang tokohnya.",
+   "judul": "N. Markov 2014, About the Characters on Jugs No. 2 and 7",
+   "url": "https://btk.ppke.hu/storage/tinymce/uploads/saap/vol01.pdf?u=1cDQPW"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ada pita di helmnya?",
+    [
+     0.027,
+     0.094,
+     0.077
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di seni Persia, pita yang berkibar adalah tanda raja. Gambar ini mungkin meniru pola itu."
+   ],
+   [
+    "rantai",
+    "Kenapa badannya penuh titik?",
+    [
+     0.073,
+     -0.538,
+     0.096
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pandai emas menggambar cincin besi sebagai titik rapat. Tawanannya juga memakai titik yang sama."
+   ],
+   [
+    "lengan",
+    "Kenapa tangannya telanjang?",
+    [
+     0.279,
+     -0.632,
+     0.073
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Begitu gambarnya. Jari telanjang lebih mudah memegang tali kekang dan tombak."
+   ],
+   [
+    "kemeja",
+    "Kenapa perlu kain di bawah rantai?",
+    [
+     0.073,
+     -0.574,
+     0.078
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Cincin besi menggesek kulit dan meneruskan benturan. Kain mengurangi keduanya."
+   ]
+  ]
+ }
+}

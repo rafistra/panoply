@@ -1,0 +1,927 @@
+{
+ "id": "avar",
+ "nama": "Penunggang berzirah Avar",
+ "tahun": 620,
+ "tempat": "Hungaria, sekitar 620",
+ "sub": "Cekungan Karpatia",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Penunggang dari stepa dengan zirah ratusan bilah besi, seperti di makam Ebes dan Kunszentmárton di Hungaria."
+ },
+ "lambang": "avar hungaria hungary karpatia carpathian lamelar lamellar bilah ebes kunszentmarton stepa steppe busur bow kavaleri cavalry niederstotzingen",
+ "pembuka": "Zirahnya mengikuti bilah besi dari makam Avar di Hungaria. Helm bilahnya berasal dari temuan di Jerman, karena dari makam Avar belum ada yang kami temukan.",
+ "bahan": {
+  "rantai_gelap": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#72757b",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#5b4226",
+   "logam": 0,
+   "kasar": 0.42
+  },
+  "urat": {
+   "jenis": "polos",
+   "warna": "#b99b6a",
+   "logam": 0,
+   "kasar": 0.7
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#d8c8a4",
+   "logam": 0,
+   "kasar": 0.8
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_panah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.3,
+   "warna": "#d9d4c6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#a5824f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b452a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#2c3f5e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b5433a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6e5a40",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4a2c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_alas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5a3622",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "kaftan",
+  "zirah",
+  "sabuk",
+  "helm",
+  "pedang",
+  "panah",
+  "tombak",
+  "busur"
+ ],
+ "ikut": {
+  "janggut": "sabuk",
+  "lengan": "zirah"
+ },
+ "tunda": [],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "busur": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana longgar yang masuk ke sepatu bot.",
+   "kenapa": "Kain hampir tidak selamat di makam ini. Bentuknya perkiraan dari pakaian penunggang stepa.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Sepatu bot kulit lunak setinggi betis.",
+   "kenapa": "Sanggurdi besi muncul di Eropa lewat makam Avar. Sol lunak cocok untuk pijakan melengkung.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kaftan",
+   "petak": 2,
+   "teks": "Kaftan selutut yang terbuka di depan, dengan tepi berwarna lain.",
+   "kenapa": "Buku perang Strategikon menyuruh penunggang memakai tunik longgar “potongan Avar” yang menutup lutut di atas kuda.",
+   "tombol": "Pakai kaftan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah bilah",
+   "petak": 3,
+   "teks": "Rompi bilah dengan penutup bahu dan tirai paha.",
+   "kenapa": "Bilah 11,5 cm untuk badan, 8 cm untuk bahu, dan yang pendek lebar untuk paha. Pembagian letaknya tafsiran kami.",
+   "tombol": "Pasang zirah bilah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk berjurai",
+   "petak": 4,
+   "teks": "Sabuk sempit dengan gesper dan ujung tali yang menggantung.",
+   "kenapa": "Di dunia stepa, jumlah dan bahan ujung sabuk menunjukkan kedudukan. Susunan ini perkiraan.",
+   "tombol": "Pakai sabuk berjurai",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm bilah",
+   "petak": 5,
+   "teks": "Bilah panjang melengkung ke mangkuk kecil di puncak.",
+   "kenapa": "Bentuknya dari makam 12 di Niederstotzingen, Jerman, sekitar tahun 600. Apakah orang Avar memakainya, itu tafsiran.",
+   "tombol": "Pasang helm bilah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang bergagang cincin",
+   "petak": 6,
+   "teks": "Pedang lurus bermata satu dengan cincin di ujung gagang.",
+   "kenapa": "Sabel baru muncul kemudian. Di pemakaman Szegvár tidak ada satu pun.",
+   "tombol": "Ambil pedang bergagang cincin",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tabung panah",
+   "petak": 7,
+   "teks": "Tabung kayu panjang di pinggul kanan.",
+   "kenapa": "Bulu panah tetap kering dan tidak rusak saat kuda berlari. Di Ebes, tabung kayu berisi panah diletakkan di atas zirah.",
+   "tombol": "Ambil tabung panah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 8,
+   "teks": "Mata tombak ramping seperti daun buluh pada gagang panjang.",
+   "kenapa": "Ujung ramping bisa menembus celah zirah. Matanya sekitar 24 cm, panjang gagangnya perkiraan.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Busur lengkung balik",
+   "petak": 9,
+   "teks": "Busur pendek dengan lempeng tulang di gagang dan ujung.",
+   "kenapa": "Ujung kaku bekerja seperti tuas, jadi busur pendek tetap kuat. Panjang 130 cm perkiraan kami.",
+   "tombol": "Ambil busur lengkung balik",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana longgar yang masuk ke sepatu bot. Kain hampir tidak selamat di makam ini. Bentuknya perkiraan dari pakaian penunggang stepa.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Sepatu bot kulit lunak setinggi betis. Sanggurdi besi muncul di Eropa lewat makam Avar. Sol lunak cocok untuk pijakan melengkung.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Kaftan",
+   "teks": "Kaftan selutut yang terbuka di depan, dengan tepi berwarna lain. Buku perang Strategikon menyuruh penunggang memakai tunik longgar “potongan Avar” yang menutup lutut di atas kuda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah bilah",
+   "teks": "Rompi bilah dengan penutup bahu dan tirai paha. Bilah 11,5 cm untuk badan, 8 cm untuk bahu, dan yang pendek lebar untuk paha. Pembagian letaknya tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ],
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berjurai",
+   "teks": "Sabuk sempit dengan gesper dan ujung tali yang menggantung. Di dunia stepa, jumlah dan bahan ujung sabuk menunjukkan kedudukan. Susunan ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bergagang cincin",
+   "teks": "Pedang lurus bermata satu dengan cincin di ujung gagang. Sabel baru muncul kemudian. Di pemakaman Szegvár tidak ada satu pun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Tabung panah",
+   "teks": "Tabung kayu panjang di pinggul kanan. Bulu panah tetap kering dan tidak rusak saat kuda berlari. Di Ebes, tabung kayu berisi panah diletakkan di atas zirah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Mata tombak ramping seperti daun buluh pada gagang panjang. Ujung ramping bisa menembus celah zirah. Matanya sekitar 24 cm, panjang gagangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "busur",
+   "nama": "Busur lengkung balik",
+   "teks": "Busur pendek dengan lempeng tulang di gagang dan ujung. Ujung kaku bekerja seperti tuas, jadi busur pendek tetap kuat. Panjang 130 cm perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^busur__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_mangkuk",
+   "nama": "Mangkuk puncak",
+   "teks": "Mangkuk kecil tempat ujung semua bilah diikat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_mangkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Rantai yang menutup leher, seperti pada helm Niederstotzingen.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita yang menahan ujung bawah bilah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali pengikat",
+   "teks": "Tali kulit yang menyatukan bilah. Tidak ada satu paku pun.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat yang menggantung di sisi wajah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_bilah",
+   "nama": "Bilah helm",
+   "teks": "Bilah besi panjang yang saling menindih dan mengikuti lengkung kepala.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_bilah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Alas kubah",
+   "teks": "Lapisan kulit tipis di belakang bilah. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "avar_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana longgar yang masuk ke sepatu bot.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot kulit lunak setinggi betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_kaftan",
+   "kat": "pakaian",
+   "nama": "Kaftan",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Kaftan selutut yang terbuka di depan, dengan tepi berwarna lain.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_zirah",
+   "kat": "zirah",
+   "nama": "Zirah bilah",
+   "sebutan": "",
+   "jala": "^(zirah|lengan)__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Rompi bilah dengan penutup bahu dan tirai paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berjurai",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perak",
+   "teks": "Sabuk sempit dengan gesper dan ujung tali yang menggantung.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_helm",
+   "kat": "helm",
+   "nama": "Helm bilah",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Besi, kulit, rantai",
+   "teks": "Bilah panjang melengkung ke mangkuk kecil di puncak.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "avar_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bergagang cincin",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, perak",
+   "teks": "Pedang lurus bermata satu dengan cincin di ujung gagang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "avar_panah",
+   "kat": "senjata",
+   "nama": "Tabung panah",
+   "sebutan": "",
+   "jala": "^panah__",
+   "langkah": 8,
+   "bahan": "Kayu, kulit",
+   "teks": "Tabung kayu panjang di pinggul kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "avar_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Mata tombak ramping seperti daun buluh pada gagang panjang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "avar_busur",
+   "kat": "senjata",
+   "nama": "Busur lengkung balik",
+   "sebutan": "",
+   "jala": "^busur__",
+   "langkah": 10,
+   "bahan": "Kayu, tanduk, urat",
+   "teks": "Busur pendek dengan lempeng tulang di gagang dan ujung.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Mangkuk puncak",
+   "teks": "Mangkuk kecil tempat ujung semua bilah diikat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Rantai yang menutup leher, seperti pada helm Niederstotzingen.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita yang menahan ujung bawah bilah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tali pengikat",
+   "teks": "Tali kulit yang menyatukan bilah. Tidak ada satu paku pun.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat yang menggantung di sisi wajah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bilah helm",
+   "teks": "Bilah besi panjang yang saling menindih dan mengikuti lengkung kepala.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Alas kubah",
+   "teks": "Lapisan kulit tipis di belakang bilah. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang dengan zirah bilah, busur, pedang, dan tombak.",
+   "kenapa": "Ia menyerang dari jauh dengan panah dan dari dekat dengan tombak. Hanya sebagian kecil orang Avar berzirah selengkap ini.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Bilah panjang melengkung ke mangkuk kecil di puncak.",
+   "kenapa": "Bentuknya dari makam 12 di Niederstotzingen, Jerman, sekitar tahun 600. Apakah orang Avar memakainya, itu tafsiran.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Rompi bilah dengan penutup bahu dan tirai paha.",
+   "kenapa": "Bilah 11,5 cm untuk badan, 8 cm untuk bahu, dan yang pendek lebar untuk paha. Pembagian letaknya tafsiran kami.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Ia memerlukan dua tangan untuk busurnya. Perisai tidak kami temukan di makam-makam ini.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu bot kulit lunak setinggi betis.",
+   "kenapa": "Sanggurdi besi muncul di Eropa lewat makam Avar. Sol lunak cocok untuk pijakan melengkung.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lurus bermata satu dengan cincin di ujung gagang.",
+   "kenapa": "Sabel baru muncul kemudian. Di pemakaman Szegvár tidak ada satu pun.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran bilah, pedang, dan tombak dari Szegvár-Oromdűlő.",
+   "judul": "G. Csiky, Szegvár-Oromdűlő",
+   "url": "https://arpad.abtk.hu/images/repository/szegvar-2/07_csikyg_szegvar2.pdf"
+  },
+  {
+   "klaim": "Uji tiruan zirah Kunszentmárton.",
+   "judul": "Hortsin, Magyar, Kunszentmárton",
+   "url": "https://arpad.abtk.hu/en/repository/hadak-utjan-2014-1/21-hortsin-magyar"
+  },
+  {
+   "klaim": "Makam Ebes dengan zirah, pedang, dan tabung panah.",
+   "judul": "Full Avar armor found in grave in Hungary, The History Blog",
+   "url": "https://www.thehistoryblog.com/?p=69408"
+  },
+  {
+   "klaim": "Helm dan zirah bilah dari Niederstotzingen.",
+   "judul": "T. Schneider 2011, Schwäbische Heimat",
+   "url": "https://journals.wlb-stuttgart.de/index.php/sh/article/download/2936/2971/5767"
+  },
+  {
+   "klaim": "Kutipan Strategikon tentang tunik Avar dan sanggurdi.",
+   "judul": "Byzantium Adopts the Stirrup, KPU Pressbooks",
+   "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/byzantium-adopts-the-stirrup/"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Dari mana bentuk helm ini?",
+    [
+     0.032,
+     0.1,
+     0.092
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Dari makam 12 di Niederstotzingen, Jerman, sekitar tahun 600. Apakah orang Avar memakainya, itu tafsiran."
+   ],
+   [
+    "zirah",
+    "Kenapa bilahnya tidak sama besar?",
+    [
+     0.045,
+     -0.624,
+     0.115
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bilah 11,5 cm untuk badan, 8 cm untuk bahu, dan yang pendek lebar untuk paha. Pembagian letaknya tafsiran kami."
+   ],
+   [
+    "kaftan",
+    "Kenapa orang Bizantium menirunya?",
+    [
+     0.048,
+     -0.693,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Buku perang Strategikon menyuruh penunggang memakai tunik longgar “potongan Avar” yang menutup lutut di atas kuda."
+   ],
+   [
+    "sabuk",
+    "Kenapa tali-tali itu menggantung?",
+    [
+     0.037,
+     -0.597,
+     0.116
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di dunia stepa, jumlah dan bahan ujung sabuk menunjukkan kedudukan. Susunan ini perkiraan."
+   ]
+  ]
+ }
+}
