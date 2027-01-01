@@ -1,16 +1,20 @@
 # Bagian tambahan: jubah, kalung, lempeng yang mengikuti badan, hiasan sabuk, jambul, pita sebagian, dan batu hias. Dijalankan dari kit.py dengan exec.
 def _luar_badan(CZ): return lambda Q:np.stack([Q[...,0],.25*np.clip(Q[...,1]+.35,0,1),Q[...,2]-CZ],-1)
-def _jubah(s,nm,bahan,y1=-1.20,y0=-.142,lebar=74.,depan=172.,tebal=.0030,ruang=.014,lipat=.013,nl=8,kembang=.05,geser=0.,tepi=None,tepi_w=.018,bros=None,bros_jenis='bundar',rumbai=None,batas=.236,medan=True):
+def _jubah(s,nm,bahan,y1=-1.20,y0=-.142,lebar=74.,depan=172.,tebal=.0030,ruang=.014,lipat=.013,nl=8,kembang=.05,geser=0.,tepi=None,tepi_w=.018,bros=None,bros_jenis='bundar',rumbai=None,batas=.236,medan=True,tepi_rapat=False,halangan=(),tepi_j=None):
     """jubah di punggung, dikancing di depan leher (geser=0) atau di bahu kanan (geser sekitar -70, derajat). lebar = setengah sudut yang tertutup di bawah ketiak"""
     U=np.minimum(s.B,s.L); CZ=s.CZ; na,nb_=73,51; a=np.linspace(-1,1,na); b=np.linspace(0,1,nb_); y=y0+(y1-y0)*b**1.25; w=W(1)*np.interp(-y,[-y0,.165,.20,.25,.32,.45],[depan,depan-12,depan-44,100,lebar+6,lebar]); gs=W(geser)*np.interp(-y,[-y0,.20,.30,.60],[1,.75,.35,.15]); t=np.pi+gs[:,None]+w[:,None]*a[None]; Y=np.repeat(y[:,None],na,1); d=np.stack([np.sin(t),0*t,np.cos(t)],-1); c=np.stack([0*t,Y,0*t+CZ],-1)
     r1=radius(U,s.lo,s.h,c,d,.40); r2=radius(s.B,s.lo,s.h,c,d,.40); k=ss((-.29-Y)/.05); r=np.minimum(r1*(1-k)+r2*k,batas+.030*ss((Y+.34)/.06)); m=r[0].copy()
+    if halangan:      # benda kaku yang sudah terpasang (misalnya sarung pedang) mendorong kain ke luar, lalu kainnya jatuh dari sana
+        P=np.concatenate([np.asarray(v[0]).reshape(-1,3) for n,v in s.K.hasil().items() if n.startswith(tuple(halangan))]); P=P[P[:,1]>y1-.05]; ap=np.arctan2(P[:,0],P[:,2]-CZ)%(2*np.pi); rp_=np.hypot(P[:,0],P[:,2]-CZ); q=np.round(np.stack([ap/W(1.5),P[:,1]/.012]),0); _,iv=np.unique(q,axis=1,return_inverse=True); iv=iv.ravel(); R_=np.zeros(iv.max()+1); np.maximum.at(R_,iv,rp_); I=np.zeros(len(R_),int); I[iv]=np.arange(len(iv)); ap,yp_=ap[I],P[I,1]
+        da=np.abs((t[...,None]-ap+np.pi)%(2*np.pi)-np.pi)*.25; dy=np.abs(Y[...,None]-yp_); D=np.hypot(da,dy); r=np.maximum(r,(R_+.006-np.maximum(D-.022,0)*.75).max(-1)); m=r[0].copy()
     for i in range(1,nb_): m=np.maximum(m-.0016,r[i]); r[i]=m
     r=np.maximum(N.gaussian_filter(r,(1.6,2.2),mode='nearest'),r-.0010); rp=ss((-.19-Y)/.16); r=r+.0070+ruang*ss((-.15-Y)/.05)+kembang*ss((-.50-Y)/.6)+lipat*(.6+.6*ss((-.4-Y)/.5))*rp*(np.sin(a*nl*np.pi*.5+.6*np.sin(a*3))+.25*np.sin(a*nl*1.3*np.pi+1))*np.clip((1-np.abs(a))/.06,.3,1)
     S=c+d*r[...,None]; from scipy.interpolate import RegularGridInterpolator as RG; I_=RG((b,a),S); F=lambda p,q:(lambda p,q:I_(np.stack([q,p],-1).reshape(-1,2)).reshape(p.shape+(3,)))(*np.broadcast_arrays(np.clip(np.asarray(p,float),-1,1),np.clip(np.asarray(q,float),0,1))); lu=_luar_badan(CZ)
     s.K.lembar(f'{nm}__{bahan}',F,a,b,0.,tebal,lu)
     if tepi:
         q=np.linspace(-1,1,73); H=y0-y1; v=tepi_w/H; s.K.lembar(f'{nm}__{tepi}',lambda p,z:F(p,1-v*(1-z)/2),q,np.linspace(-1,1,3),-.0010,tebal+.0020,lu)
-        for sg in(1,-1): s.K.lembar(f'{nm}__{tepi}',lambda z,e,sg=sg:F(sg*(1-.045*(1-z)/2*np.interp(e,[0,.15,1],[.45,1,1])),e),np.linspace(-1,1,3),np.linspace(.02,1,45),-.0010,tebal+.0020,lu)
+        if tepi_rapat: j=tepi_j or max(1,int(round(tepi_w/.011))); [s.K.lembar(f'{nm}__{tepi}',lambda z,e:F(z,e),a[:j+1] if sg<0 else a[-j-1:],b,-.0008,tebal+.0016,lu) for sg in(1,-1)]      # di titik jala kain yang sama, supaya tidak saling tembus
+        for sg in(() if tepi_rapat else (1,-1)): s.K.lembar(f'{nm}__{tepi}',lambda z,e,sg=sg:F(sg*(1-.045*(1-z)/2*np.interp(e,[0,.15,1],[.45,1,1])),e),np.linspace(-1,1,3),np.linspace(.02,1,45),-.0010,tebal+.0020,lu)
     if rumbai: [s.K.pipa(f'{nm}__{rumbai}',np.array([p,p+[0,-.016,0],p+[.002*np.sin(i*2.1),-.034,.002*np.cos(i)]]),.0017,ns=4) for i,p in enumerate(F(np.linspace(-.995,.995,120),1.))]
     if bros:
         p=(F(1.,.035)+F(-1.,.035))/2; n=u_(np.array([np.sin(W(geser)),.25,np.cos(W(geser))])); p=p+n*.004

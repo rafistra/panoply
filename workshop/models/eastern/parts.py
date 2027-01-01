@@ -44,9 +44,24 @@ N=dict(
  lengan_jingga='Kain jingga|Orange cloth|Kain di bawah bilah. Warnanya dari fresko.|Cloth below the lames. Its colour is from the fresco.', kuning='Hiasan kuning|Yellow trim|Jahitan kain berwarna.|Coloured cloth appliqué.', merah='Hiasan merah|Red trim|Jahitan kain berwarna.|Coloured cloth appliqué.', putih='Hiasan putih|White trim|Jahitan kain berwarna.|Coloured cloth appliqué.', sutra_kuning='Sutra kuning|Yellow silk|Kain halus di bagian tangan.|Fine cloth on the hands.', tali_hijau='Tali hijau|Green cords|Tali berwarna yang mengikat bagian ini.|Coloured cords that tie this piece on.',
  kain_kirys='Kain pelapis|Cloth cover|Kain yang menutup pelat di dalamnya.|Cloth that covers the plates inside.', kain_rompi='kain_kirys')
 for a in('anyam_a','anyam_b','anyam_c'): N[a]='anyam'
+# bahan zirah Yunani
+N.update(gading_babi='Lempeng taring babi hutan|Boar tusk plates|Taring yang dibelah, dilubangi, lalu dijahit berbaris.|Tusks that were split, pierced and sewn on in rows.',
+ bulu_kuda='Rambut kuda|Horsehair|Rambut kuda untuk jambul. Warnanya perkiraan.|Horsehair for the crest. Its colour is an estimate.',
+ emas_lembar='Lembar emas|Gold foil|Emas tipis yang ditekan pada cetakan sampai bergambar.|Thin gold pressed over a mould until the pattern shows.',
+ niello='Hiasan hitam|Black inlay|Campuran logam berwarna gelap yang mengisi bagian cekung.|A dark metal mixture that fills the hollows.',
+ tulisan='Huruf yang diukir|Engraved letters|Tulisan Yunani kuno di tepi bawah.|Ancient Greek writing on the lower edge.',
+ kayu_busur='Lengan busur|Bow limbs|Kayu, tanduk, dan urat yang direkatkan.|Wood, horn and sinew glued together.',
+ kulit_perisai='Sisi dalam|Inner side|Kulit tipis yang menutup papan dari dalam.|Thin leather that covers the board on the inside.',
+ rusuk_kayu='Rusuk kayu|Wooden spine|Rusuk tegak yang memperkuat papan.|An upright rib that stiffens the board.',
+ meander_='Pita bermotif kunci|Key-pattern band|Motif garis berkelok khas Yunani.|The angular winding pattern typical of Greece.',
+ tirai_='Tirai helm|Helmet curtain|Lembar yang menggantung untuk menutup leher.|A hanging sheet that covers the neck.',
+ timah='Peluru timah|Lead shot|Peluru cor berbentuk biji almon.|Cast bullets shaped like almonds.',
+ tepi_kain='Tepi kain|Cloth edging|Pita atau garis berwarna di tepi kain. Warnanya perkiraan.|A coloured band or line along the hem. Its colour is an estimate.')
+for a,b in dict(bulu_merah='bulu_kuda',bulu_putih='bulu_kuda',bulu_putih2='bulu_kuda',bulu_hitam='bulu_kuda',bulu_ungu='bulu_kuda',bulu_biru='bulu_kuda',bulu_='bulu_kuda',bulu_jambul='bulu_kuda',jambul_biru='bulu_kuda',jambul_isi='bulu_kuda',ekor_='bulu_kuda',meander_merah='meander_',perak_kusam='perak',emas_tua='emas',emas_ukir='emas',helm_emas='emas',**{k:'tepi_kain' for k in 'tepi_bata tepi_cokelat tepi_emas tepi_gelap tepi_hitam tepi_krem tepi_kuning tepi_merah tepi_tali tepi_ungu hem_bata garis_bata garis_biru garis_hitam garis_jubah garis_abu pita_krem pita_gelap pita_kotak kotak_kain'.split()}).items(): N.setdefault(a,b)
 # bahan yang menjadi badan bendanya, menurut golongan grup
 BILAH=('baja','besi','besi_tempa','perak'); SENJATA=dict(tombak='Mata tombak|Spearhead',falx='Bilah|Blade',kapak='Mata kapak|Axe head',gada='Kepala gada|Mace head',palu='Kepala palu|Hammer head',cambuk='Kepala besi|Iron head'); BERBILAH=('pedang','spatha','sabel','belati','pisau','akinakes','palash','shashka','khmali')
 RINCI=set('sol tepi_sepatu tali_kulit tali_zirah tali_busur tali_pegangan tepi_perisai gagang kulit_sarung kulit_alas kulit_sisik lapis lapis_jubah lapis_jingga katun bulu_panah kayu_panah perunggu perunggu_terang kuningan emas emas_sepuh emas_helm perak mutiara garnet gading pita_tenun pita_kaftan pita_emas pita_ungu pita_perak pita_biru pita_dada sutra_tepi rambut rambut_kepala kain_panji wol_rumbai rumbai bulu besi besi_tempa besi_gelap jahitan salib sisik_hitam tali_merah kanvas kantong kuning merah putih sutra_kuning tali_hijau lengan_jingga kulit_merah kulit_coklat kulit_hijau kulit_hitam kulit_putih kulit_sabuk kulit baja'.split())
+RINCI|={k for k,v in N.items() if v in('bulu_kuda','tepi_kain','meander_')}|set('bulu_kuda tepi_kain meander_ niello tulisan emas_lembar emas_tua emas_ukir perak_kusam tirai_ rusuk_kayu kulit_perisai'.split())
 HIAS=re.compile('pita|emas|perak|kuningan|perunggu|gading|tali_|sol$|tepi_|sutra_tepi|kayu|bulu|besi|kulit_sarung|rambut|mutiara|garnet')
 LEMPENG={'sisik','lempeng','bilah_merah','sisik_hitam'}
 def teksB(b):
@@ -61,7 +76,8 @@ def urai(l,grup,jala,ID,Y,sumber):
         if g in grup: B[b]=max(B.get(b,0),luas)
     if not B: return None
     g=l['grup']; badan=[b for b in B if b not in RINCI]
-    if g=='perisai': utama=next((b for b in('muka','cat_perisai','anyam_a','kulit_perisai','papan') if b in B),max(B,key=B.get)); nama=teksB(utama); nama='|'.join(nama[:2]) if nama else l['nama']
+    if g=='perisai' and 'muka' not in B and B.get('perunggu_terang',0)>.4*B.get('kulit_perisai',9e9): utama='perunggu_terang'; nama='Muka perunggu|Bronze face'
+    elif g=='perisai': utama=next((b for b in('muka','cat_perisai','anyam_a','kulit_perisai','papan') if b in B),max(B,key=B.get)); nama=teksB(utama); nama='|'.join(nama[:2]) if nama else l['nama']
     elif g in BERBILAH or g in SENJATA: utama=next((b for b in BILAH if b in B),max(B,key=B.get)); nama=SENJATA.get(g,'Bilah|Blade')
     else: utama=max(badan or [b for b in B if not HIAS.match(b)] or B,key=B.get); nama=l['nama']
     P=[]; kel={}

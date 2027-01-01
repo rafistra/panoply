@@ -134,3 +134,16 @@ Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus ce
 - `eastern/text.py` menyusun `armour.json`, `content.js`, `stories.json`, `exploded.json`, dan `translations/` dari `data.py`. Jangan menyunting hasilnya dengan tangan: ubah `data.py`, lalu jalankan lagi.
 - `eastern/standalone.py` berisi jawaban yang ditulis ulang supaya bisa dibaca tanpa pertanyaannya. `eastern/parts.py` berisi nama dan teks tiap bahan untuk halaman Urai bagian.
 - Gambar situs: `node workshop/models/eastern/pictures.mjs <folder> <id>`, lalu `python3 workshop/models/eastern/pictures.py <folder> <id>`. Keduanya memakai `dist/`, jadi bangun dulu.
+
+## Zirah Yunani: alat tambahan di `greek/`
+
+40 zirah dari Akrotiri sampai Kolokotronis memakai alat `eastern/` ditambah `workshop/models/greek/kit.py`. Cara membangun, memotret, dan menyusun teksnya sama dengan bagian Eropa Timur. Dendra termasuk wilayah Yunani, tetapi modelnya lebih lama dan tidak memakai alat ini.
+
+- Tiap folder berisi `notes.md` (hasil riset: sumber, ukuran, dan label tiap bagian), `data.py` (teks situs), `build.py` (model), dan `parts.json` (hasil bangun yang dibaca `eastern/text.py`).
+- Helm: `helm_korintus`, `garis_khalkidia`, `helm_pilos`, `helm_babi` (taring babi), `jambul_sikat`, `jambul_tinggi`, `ekor_puncak`. Pakai `H.pusat(o)` untuk puncak helm, bukan koordinat hitungan sendiri, supaya jambul tidak mengambang.
+- Zirah dada: `otot_perunggu`, `lonceng`, `linotoraks`, `pteruges`, `epomis`. Tali pedang: `telamon`, yang memakai satu tali utuh lewat bahu (`tali_penuh`).
+- Perisai: `aspis`, `perisai_makedonia`, dan bentuk `delapan`, `menara`, `dipylon_`, `lonjong`, `pelte_` untuk `perisai_bentuk`.
+- Gambar timbul: `peta_tinggi` mengubah gambar abu-abu menjadi tinggi, lalu `timbul`, `cakram_timbul`, atau `relief_di` memasangnya.
+- Fungsi yang mengubah bentuk bagian lentur harus mengubah `Z.kunci` juga. Kalau tidak, bobot lama dari simpanan terpakai lagi dan jumlah titiknya tidak cocok.
+- Nama tahap helm di `data.py` (`tahap=dict(...)`) harus sama dengan nama di `H.tahap(...)`. `eastern/text.py` melaporkan tahap yang belum punya teks.
+- Latar `greece` dan `aegean` dibuat dengan `workshop/models/maps/greek_backgrounds.py`.
