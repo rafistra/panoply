@@ -1,0 +1,784 @@
+{
+ "id": "thermopylae",
+ "nama": "Hoplites Sparta",
+ "tahun": -480,
+ "tempat": "Thermopylae, 480 SM",
+ "sub": "Sparta, Yunani",
+ "peta": {
+  "w": "yunani",
+  "x": "Prajurit Sparta di masa Perang Persia: helm Korintus, perisai perunggu, rambut panjang, dan kain merah."
+ },
+ "lambang": "sparta spartan thermopylae leonidas 300 hoplites hoplite aspis helm korintus corinthian helmet jubah merah red cloak lakonia laconia yunani greece perang persia persian wars tombak spear perisai shield",
+ "pembuka": "Helmnya mengikuti patung marmer dari Sparta yang dijuluki “Leonidas”. Perlengkapan lain digabung dari patung kecil, perisai rampasan, dan tulisan kuno.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7e2a24",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "merah_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#862b25",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "polos",
+   "warna": "#7a2620",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "betis",
+  "zirah",
+  "pedang",
+  "jubah",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "tunik"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.37,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sandal kulit",
+   "petak": 0,
+   "teks": "Sandal kulit dengan sol datar dan tali di punggung kaki.",
+   "kenapa": "Alas kaki prajurit Thermopylae tidak diketahui. Sandal sederhana ini perkiraan kami.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik merah",
+   "petak": 1,
+   "teks": "Tunik pendek berwarna merah tua yang tampak di bawah zirah.",
+   "kenapa": "Xenophon menulis bahwa pakaian perang Sparta berwarna merah karena dianggap paling cocok untuk perang. Ia menulis sekitar satu abad kemudian.",
+   "tombol": "Pakai tunik merah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung betis",
+   "petak": 2,
+   "teks": "Lembar perunggu berbentuk otot betis, dari lutut sampai pergelangan kaki.",
+   "kenapa": "Lembar perunggunya lentur dan menjepit betis dari belakang. Satu contoh Yunani abad ke-5 SM panjangnya 41,6 cm.",
+   "tombol": "Pasang pelindung betis",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah dada lonceng",
+   "petak": 3,
+   "teks": "Dua cangkang perunggu, depan dan belakang, dengan tepi bawah yang melebar.",
+   "kenapa": "Tepi itu memberi ruang bagi pinggul. Patung hoplites sekitar 525 SM memakai bentuk ini. Pada 480 SM model ini sudah kuno.",
+   "tombol": "Pasang zirah dada lonceng",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang pendek",
+   "petak": 4,
+   "teks": "Pedang besi bermata dua di sisi kiri, digantung dengan tali bahu.",
+   "kenapa": "Herodotos menulis bahwa tombak mereka akhirnya patah, lalu mereka bertempur dengan pedang. Panjang 50 cm adalah perkiraan.",
+   "tombol": "Ambil pedang pendek",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jubah merah",
+   "petak": 5,
+   "teks": "Selembar kain wol merah tua yang disemat di bahu.",
+   "kenapa": "Para ahli tidak sepakat. Kata phoinikis berarti kain merah, dan bisa jadi yang dimaksud adalah tuniknya. Jubah ini bisa dilepas.",
+   "tombol": "Pakai jubah merah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm Korintus",
+   "petak": 6,
+   "teks": "Helm perunggu yang menutup hampir seluruh wajah, dengan kepala domba di pipinya.",
+   "kenapa": "Kepala domba jantan itu ada di pipi helm patung marmer dari Sparta. Artinya tidak kami ketahui.",
+   "tombol": "Pasang helm Korintus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak hoplites",
+   "petak": 7,
+   "teks": "Tombak sekitar 2,4 m dengan mata besi dan kaki perunggu yang runcing.",
+   "kenapa": "Di celah sempit itu, tombak orang Persia lebih pendek daripada tombak orang Yunani, kata Herodotos.",
+   "tombol": "Ambil tombak hoplites",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai bundar besar",
+   "petak": 8,
+   "teks": "Perisai cekung bermuka perunggu, dengan ban untuk lengan dan pegangan di tepi.",
+   "kenapa": "Satu perisai Sparta dari 425 SM lebarnya 97 cm, tetapi sudah penyok. Kami membuatnya bundar selebar 92 cm.",
+   "tombol": "Ambil perisai bundar besar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit dengan sol datar dan tali di punggung kaki. Alas kaki prajurit Thermopylae tidak diketahui. Sandal sederhana ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah",
+   "teks": "Tunik pendek berwarna merah tua yang tampak di bawah zirah. Xenophon menulis bahwa pakaian perang Sparta berwarna merah karena dianggap paling cocok untuk perang. Ia menulis sekitar satu abad kemudian.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung betis",
+   "teks": "Lembar perunggu berbentuk otot betis, dari lutut sampai pergelangan kaki. Lembar perunggunya lentur dan menjepit betis dari belakang. Satu contoh Yunani abad ke-5 SM panjangnya 41,6 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah dada lonceng",
+   "teks": "Dua cangkang perunggu, depan dan belakang, dengan tepi bawah yang melebar. Tepi itu memberi ruang bagi pinggul. Patung hoplites sekitar 525 SM memakai bentuk ini. Pada 480 SM model ini sudah kuno.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang pendek",
+   "teks": "Pedang besi bermata dua di sisi kiri, digantung dengan tali bahu. Herodotos menulis bahwa tombak mereka akhirnya patah, lalu mereka bertempur dengan pedang. Panjang 50 cm adalah perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah merah",
+   "teks": "Selembar kain wol merah tua yang disemat di bahu. Para ahli tidak sepakat. Kata phoinikis berarti kain merah, dan bisa jadi yang dimaksud adalah tuniknya. Jubah ini bisa dilepas.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak hoplites",
+   "teks": "Tombak sekitar 2,4 m dengan mata besi dan kaki perunggu yang runcing. Di celah sempit itu, tombak orang Persia lebih pendek daripada tombak orang Yunani, kata Herodotos.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar besar",
+   "teks": "Perisai cekung bermuka perunggu, dengan ban untuk lengan dan pegangan di tepi. Satu perisai Sparta dari 425 SM lebarnya 97 cm, tetapi sudah penyok. Kami membuatnya bundar selebar 92 cm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul",
+   "teks": "Rambut kuda dari dahi sampai tengkuk. Di patung marmer hanya bagian belakangnya yang asli. Tinggi dan warnanya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Kepala domba",
+   "teks": "Kepala domba jantan bertanduk melingkar di tiap pipi, ditiru dari patung marmer.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Pelindung hidung",
+   "teks": "Bilah perunggu di antara dua lubang mata. Ia menyatu dengan helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi hampir bertemu di depan mulut. Bagian tengkuk melebar keluar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Satu lembar perunggu. Helm Korintus dari akhir abad ke-6 SM di New York tingginya 23 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "thermopylae_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit dengan sol datar dan tali di punggung kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah",
+   "sebutan": "chitoniskos",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik pendek berwarna merah tua yang tampak di bawah zirah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_betis",
+   "kat": "zirah",
+   "nama": "Pelindung betis",
+   "sebutan": "knemides",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Perunggu",
+   "teks": "Lembar perunggu berbentuk otot betis, dari lutut sampai pergelangan kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_zirah",
+   "kat": "zirah",
+   "nama": "Zirah dada lonceng",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Perunggu",
+   "teks": "Dua cangkang perunggu, depan dan belakang, dengan tepi bawah yang melebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_pedang",
+   "kat": "senjata",
+   "nama": "Pedang pendek",
+   "sebutan": "xiphos",
+   "jala": "^pedang__",
+   "langkah": 5,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang besi bermata dua di sisi kiri, digantung dengan tali bahu.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "thermopylae_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah merah",
+   "sebutan": "phoinikis",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Selembar kain wol merah tua yang disemat di bahu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_helm",
+   "kat": "helm",
+   "nama": "Helm Korintus",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu, rambut kuda",
+   "teks": "Helm perunggu yang menutup hampir seluruh wajah, dengan kepala domba di pipinya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thermopylae_tombak",
+   "kat": "senjata",
+   "nama": "Tombak hoplites",
+   "sebutan": "dory",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Kayu, besi, perunggu",
+   "teks": "Tombak sekitar 2,4 m dengan mata besi dan kaki perunggu yang runcing.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "thermopylae_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar besar",
+   "sebutan": "aspis",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, perunggu",
+   "teks": "Perisai cekung bermuka perunggu, dengan ban untuk lengan dan pegangan di tepi.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul",
+   "teks": "Rambut kuda dari dahi sampai tengkuk. Di patung marmer hanya bagian belakangnya yang asli. Tinggi dan warnanya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kepala domba",
+   "teks": "Kepala domba jantan bertanduk melingkar di tiap pipi, ditiru dari patung marmer.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung hidung",
+   "teks": "Bilah perunggu di antara dua lubang mata. Ia menyatu dengan helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi hampir bertemu di depan mulut. Bagian tengkuk melebar keluar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Satu lembar perunggu. Helm Korintus dari akhir abad ke-6 SM di New York tingginya 23 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit berperisai besar dengan zirah perunggu lengkap.",
+   "kenapa": "Hoplites bertempur rapat bahu-membahu. Perisai, helm, dan tombaknya dibuat untuk barisan itu.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm perunggu yang menutup hampir seluruh wajah, dengan kepala domba di pipinya.",
+   "kenapa": "Kepala domba jantan itu ada di pipi helm patung marmer dari Sparta. Artinya tidak kami ketahui.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Dua cangkang perunggu, depan dan belakang, dengan tepi bawah yang melebar.",
+   "kenapa": "Tepi itu memberi ruang bagi pinggul. Patung hoplites sekitar 525 SM memakai bentuk ini. Pada 480 SM model ini sudah kuno.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai cekung bermuka perunggu, dengan ban untuk lengan dan pegangan di tepi.",
+   "kenapa": "Satu perisai Sparta dari 425 SM lebarnya 97 cm, tetapi sudah penyok. Kami membuatnya bundar selebar 92 cm.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Lembar perunggu berbentuk otot betis, dari lutut sampai pergelangan kaki.",
+   "kenapa": "Lembar perunggunya lentur dan menjepit betis dari belakang. Satu contoh Yunani abad ke-5 SM panjangnya 41,6 cm.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang besi bermata dua di sisi kiri, digantung dengan tali bahu.",
+   "kenapa": "Herodotos menulis bahwa tombak mereka akhirnya patah, lalu mereka bertempur dengan pedang. Panjang 50 cm adalah perkiraan.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Helm dengan kepala domba, ukuran, tanggal, dan perdebatan tentang namanya.",
+   "judul": "Leonidas (sculpture), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leonidas_(sculpture)"
+  },
+  {
+   "klaim": "Pakaian merah, perisai perunggu, dan rambut panjang orang Sparta.",
+   "judul": "Xenophon, Constitution of the Lacedaemonians 11",
+   "url": "https://www.gutenberg.org/files/1178/1178-0.txt"
+  },
+  {
+   "klaim": "Patung kecil hoplites dengan zirah lonceng, pelindung betis, dan tunik.",
+   "judul": "George Ortiz Collection no. 115",
+   "url": "https://georgeortiz.com/objects/greek-world-cont/115-warrior-archaic"
+  },
+  {
+   "klaim": "Jalannya pertempuran, rambut panjang, tombak, dan singa batu.",
+   "judul": "Herodotus, Histories 7",
+   "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt"
+  },
+  {
+   "klaim": "Ukuran dan tepi perisai Sparta yang direbut di Pylos.",
+   "judul": "Agora Excavations, B 262",
+   "url": "https://agathe.gr/id/agora/object/b%20262"
+  },
+  {
+   "klaim": "Hiasan perisai pada patung timah dari Lakonia.",
+   "judul": "Harvard Art Museums 2012.1.133",
+   "url": "https://hvrd.art/o/173677"
+  },
+  {
+   "klaim": "Ukuran pelindung betis Yunani dari abad ke-5 SM.",
+   "judul": "Metropolitan Museum of Art 06.1076",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247494"
+  },
+  {
+   "klaim": "Bukti tertua huruf lambda di perisai Sparta.",
+   "judul": "S. D. Olson, Eupolis fr. 394",
+   "url": "https://digi.hadw-bw.de/view/frc8_3/0156"
+  },
+  {
+   "klaim": "Cerita tentang lalat di perisai.",
+   "judul": "Plutarch, Sayings of Spartans",
+   "url": "https://fgh.perseids.org/read/greekLit/tlg0007/tlg082/perseus-eng3/69.37-69.48"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ada kepala domba?",
+    [
+     0.031,
+     0.118,
+     0.087
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kepala domba jantan itu ada di pipi helm patung marmer dari Sparta. Artinya tidak kami ketahui."
+   ],
+   [
+    "zirah",
+    "Kenapa tepi bawahnya melebar?",
+    [
+     0.031,
+     -0.452,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tepi itu memberi ruang bagi pinggul. Patung hoplites sekitar 525 SM memakai bentuk ini. Pada 480 SM model ini sudah kuno."
+   ],
+   [
+    "tunik",
+    "Kenapa merah?",
+    [
+     0.044,
+     -0.537,
+     0.089
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Xenophon menulis bahwa pakaian perang Sparta berwarna merah karena dianggap paling cocok untuk perang. Ia menulis sekitar satu abad kemudian."
+   ],
+   [
+    "jubah",
+    "Apakah jubah ini dipakai bertempur?",
+    [
+     0.23,
+     -0.629,
+     -0.132
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Para ahli tidak sepakat. Kata phoinikis berarti kain merah, dan bisa jadi yang dimaksud adalah tuniknya. Jubah ini bisa dilepas."
+   ]
+  ]
+ }
+}

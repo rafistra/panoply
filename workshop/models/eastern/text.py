@@ -34,6 +34,7 @@ def susun(z,lapor):
     from modelkit import buka_glb,AKAR
     i=z['id']; P=json.load(open(M/i/'parts.json')); J,_,E,_=buka_glb(f'{AKAR}/page/armours/{i}/model.json'); V={n:np.asarray(m[0],float).reshape(-1,3) for n,m in J.items() if '__' in n}; K={}; P['ikut']={a:b for a,b in P['ikut'].items() if any(n.split('__')[0]==a for n in V)}; ID=lambda s,batas=None,apa='':catat(s,K,batas,apa,lapor,i)
     G=lambda g:[v for n,v in V.items() if (n.startswith('kabuto') if g=='helm' else n.split('__')[0]==g)]; lap={l['grup']:l for l in z['lapis']}
+    if set(lap)==set(P['urut']): lap={g:lap[g] for g in P['urut']}; z['lapis']=list(lap.values())      # urutan pakai mengikuti modelnya
     if list(lap)!=P['urut']: lapor.append(f"{i}: lapis {list(lap)} tidak sama dengan urut {P['urut']}"); return None
     o=dict(id=i,nama=ID(z['n']),tahun=z['tahun'],tempat=ID(z['tempat']),sub=ID(z['p']),peta=dict(w=z['w'],x=ID(z['x'],170,'peta')),lambang=z['cari'],pembuka=ID(z['pembuka'],200,'pembuka'),bahan=P['bahan'],urut=P['urut'],ikut=P['ikut'],tunda=[g for g in P['urut'] if g=='perisai'])
     arah=dict(helm=[0,.30,0,1.02],pakaian=[0,.03,.20,1.10],zirah=[0,.05,.25,1.08],senjata=[-.25,.05,.15,1]); atas={'baju','tunik','kemeja','kaftan','berlapis','zupan','jaket','rantai','tudung','torque','grivna','leher','kerah'}
@@ -68,7 +69,7 @@ def susun(z,lapor):
             t=sh.get(s) or TAHAP['rambut_dalam' if s=='dalam' and z.get('utuh') and 'dalam_kain' not in z else s]; b=dict(nama=ID(t[0],34,s),teks=ID(t[1],210,s),keyakinan=Y[t[2]]); o['bagian'].append(dict(id='helm_'+s,**b,kena=[[f'^kabuto_{s}(__|$)']]))
             if th[s] not in ps: ps[th[s]]=1; o['bongkar'].append(b)
     br=(lambda *a:next((x for x in a if x in lap),None)); pk=[l['grup'] for l in z['lapis'] if l['kat']=='zirah' and l['grup']!='perisai' and l['grup'] not in('betis','kaki','paha','lutut','sarungtangan','kerah','leher','tudung')]; sj=[l['grup'] for l in z['lapis'] if l['kat']=='senjata' and l['grup']!='perisai']
-    wakil=dict(helm=br('helm'),badan=z.get('badan') or (pk[-1] if pk else br('tunik','kaftan','kemeja')),perisai=br('perisai'),kaki=br('betis','kaki','bot','sepatu','sandal','selop','umbai_kaki'),senjata=z.get('senjata') or (sj[0] if sj else None)); tiada=dict(helm=('Tanpa helm.|No helmet.'),perisai=('Ia tidak membawa perisai.|He carries no shield.'),kaki=('Kakinya telanjang.|He goes barefoot.'),senjata=('Tanpa senjata di tangan.|No weapon in hand.')); o['banding']=dict(semua=dict(isi=ID(z['semua'][0],110,'semua'),kenapa=ID(z['semua'][1],150,'semua'),t=len(lap)))
+    wakil=dict(helm=br('helm'),badan=z.get('badan') or (pk[-1] if pk else br('tunik','kaftan','kemeja','jaket')),perisai=br('perisai'),kaki=br('betis','kaki','bot','sepatu','sandal','selop','umbai_kaki'),senjata=z.get('senjata') or (sj[0] if sj else None)); tiada=dict(helm=('Tanpa helm.|No helmet.'),perisai=('Ia tidak membawa perisai.|He carries no shield.'),kaki=('Kakinya telanjang.|He goes barefoot.'),senjata=('Tanpa senjata di tangan.|No weapon in hand.')); o['banding']=dict(semua=dict(isi=ID(z['semua'][0],110,'semua'),kenapa=ID(z['semua'][1],150,'semua'),t=len(lap)))
     for t,g in wakil.items():
         if g: l=lap[g]; o['banding'][t]=dict(isi=ID(l['teks']),kenapa=ID(l['m']),t=main[g]+1)
         else: o['banding'][t]=dict(isi=ID(tiada[t]),kenapa=ID(z['tanpa'][t],150,t),t=len(lap))

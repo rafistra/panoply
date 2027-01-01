@@ -1,0 +1,15 @@
+# Prajurit falang Makedonia di Pydna 168 SM: daftar denda Amphipolis, perisai dari pilar Aemilius Paullus di Delphi
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('pydna'); K=Z.K
+Z.bahan('besi','besi_tempa','perunggu','perunggu_terang','linen','linen_putih','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kulit','gagang','tepi_sepatu','kulit_perisai','tali_pegangan',wol_tunik='wol_halus #94302a',merah='pita #8f2b26',krem='linen #e0d4b6')
+Z.sandal(naik=.040,silang=3)
+Z.baju('tunik','wol_tunik',hem=-.985,leher=-.135,lengan=.18,longgar=.004,lengan_prof=[(0,.005),(.18,.016)],kibar=.046,lipat=.026,ikat=-.60)
+Z.pelindung_kaki('betis','perunggu_terang',y0=-1.065,y1=-1.515,sudut=148,lebih=.0035,lutut=.022,relief=lambda a,x:.0045*g_(a,.10)+.003*np.exp(-((x-.02)/.03)**2),tepi=.0016)
+Z.pteruges('zirah','krem',y0=-.625,panjang=.200,n=20,lapis=1,tepi='merah'); Z.zirah_dada('zirah','krem',y0=-.630,y_leher=-.235,y_ketiak=-.390,ruang=.006,teb=.0045,tepi=.0026,jns_tepi='merah',kembang=.004); Z.tambah_medan(('zirah__',)); Z.pteruges('zirah','krem',y0=-.615,panjang=.085,n=20,lapis=1,tepi='merah',ruang=.001); Z.epomis('zirah','krem',tepi='merah',ikat='tali_kulit'); Z.sabuk('zirah','merah',y=-.597,w=.0230,ujung=0)
+H=Helm(Z,AX=.1000,AF=.1180,AB=.1200,Yb=.042,Yt=.232,pang=2.1,profil=[(0,1),(.10,.985),(.30,.875),(.52,.69),(.72,.47),(.88,.27),(.96,.15),(1,.03)])
+H.kubah('perunggu_terang',gulung=0); H.pinggiran('perunggu_terang',lebar=lambda t:np.interp(q_(t),[0,90,180],[.014,.010,.018]),turun=lambda t,v:np.interp(q_(t),[0,90,180],[.15,.3,.7])*v); H.pipi('perunggu_terang',engsel='perunggu',panjang=.112)
+lb=[(0,.0200),(.4,.0190),(.75,.0230),(.92,.0150),(1,.0010)]; KP=Kaku(); g=sarung_pedang(KP,.45,lb,RC=1.1,logam='perunggu',gelang=(.05,.18),nm='pedang',gelang_h=.008,ujung=.035); gagang_pedang(KP,'pedang__gagang',GP=.046,lilit=0); palang_pedang(KP,'pedang__besi',.008,L=.028,h=.0055,t=.0090); bonggol(KP,'pedang__gagang',-.046,'paruh' if 'paruh' in bonggol.__code__.co_consts else 'bola',r=.015); Z.telamon(KP,g)
+T=Kaku(); b=dory(T,L_atas=5.10,bawah=-1.10,mata=.13,r=.0165,tumit='besi',bentuk=((0,.30,.40,.62,.85,1),(.0110,.0110,.0135,.0125,.0070,.0006)))
+S=Kaku(); dl,bl,HZ=perisai_makedonia(S,R=.325,D=.080)
+Z.selesai(['sepatu','tunik','betis','zirah','helm','pedang','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0165,titik=(-.40,-.50,.225),lantai=b),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=HZ,r=.0070,hadap=60))

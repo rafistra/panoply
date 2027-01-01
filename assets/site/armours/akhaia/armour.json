@@ -1,0 +1,733 @@
+{
+ "id": "akhaia",
+ "nama": "Prajurit Akhaia",
+ "tahun": -1150,
+ "tempat": "Akhaia, Peloponnesos, sekitar 1150 SM",
+ "sub": "Akhaia, Peloponnesos",
+ "peta": {
+  "w": "yunani",
+  "x": "Prajurit dari makam di Portes, sesudah istana Mykenai runtuh, dengan pedang jenis baru dan penutup kepala berpita perunggu."
+ },
+ "lambang": "akhaia achaea achaia portes kallithea patras peloponnesos peloponnese mykenai mycenaean pedang naue ii sword tiara penutup kepala headpiece pelindung kaki greaves bangsa laut sea peoples zaman perunggu bronze age kuno ancient",
+ "pembuka": "Ia mengikuti isi Makam 3 di Portes. Zirah dan senjatanya ditemukan di kerangka pemiliknya, jadi kita tahu benda itu milik satu orang.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_krem": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d8cbad",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bata": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#96432c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "topi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3c281d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a5c38",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lapis": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#cbbd9c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kawat": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#b9853f",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "betis",
+  "helm",
+  "pedang",
+  "belati",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sandal kulit",
+   "petak": 0,
+   "teks": "Sandal kulit sederhana dengan tali.",
+   "kenapa": "Alas kaki tidak termasuk temuan makam ini. Sandal ini perkiraan kami.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol",
+   "petak": 1,
+   "teks": "Tunik krem berlengan pendek dengan tepi merah bata.",
+   "kenapa": "Warna dan potongan tunik ini perkiraan kami. Kami hanya punya data tentang benda logamnya.",
+   "tombol": "Pakai tunik wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 2,
+   "teks": "Sabuk kulit lebar untuk menahan tunik dan belati.",
+   "kenapa": "Sabuk ini tambahan kami. Kulit jarang selamat di dalam makam.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung tulang kering",
+   "petak": 3,
+   "teks": "Pelat perunggu lentur dengan rusuk, lingkaran timbul, dan kawat untuk tali.",
+   "kenapa": "Kawat berombak itu tempat tali pengikat. Hiasannya mengikuti temuan Portes, tingginya mengikuti temuan Kallithea.",
+   "tombol": "Pasang pelindung tulang kering",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Penutup kepala perunggu",
+   "petak": 4,
+   "teks": "Topi tinggi berbentuk tabung dengan pita perunggu dan deret paku bundar.",
+   "kenapa": "Gambar di Mesir menunjukkan hiasan tegak seperti bulu. Di makam Yunani hanya logamnya yang tersisa, jadi kami tidak memasang bulu.",
+   "tombol": "Pasang penutup kepala perunggu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang Naue II",
+   "petak": 5,
+   "teks": "Pedang perunggu lurus bermata dua dalam sarung berpita perunggu.",
+   "kenapa": "Nama itu diberikan peneliti modern. Panjang pedang ini perkiraan, dan sarungnya meniru temuan dari Krini.",
+   "tombol": "Ambil pedang Naue II",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Belati",
+   "petak": 6,
+   "teks": "Bilah perunggu pendek bergagang kayu di sabuk.",
+   "kenapa": "Para peneliti menyebutnya berbeda: ada yang menulis belati, ada yang menulis pisau. Bentuknya perkiraan kami.",
+   "tombol": "Ambil belati",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 7,
+   "teks": "Tombak kayu dengan mata perunggu berbentuk daun.",
+   "kenapa": "Sisa kayu gagang masih menempel pada mata tombaknya. Panjang seluruhnya perkiraan kami.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai bundar",
+   "petak": 8,
+   "teks": "Perisai bundar dengan tonjolan logam dan satu pegangan di tengah.",
+   "kenapa": "Makam ini tidak berisi perisai. Kami meniru jenis perisai dari Spaliareika, juga di Akhaia. Ukurannya perkiraan.",
+   "tombol": "Ambil perisai bundar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit sederhana dengan tali. Alas kaki tidak termasuk temuan makam ini. Sandal ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol",
+   "teks": "Tunik krem berlengan pendek dengan tepi merah bata. Warna dan potongan tunik ini perkiraan kami. Kami hanya punya data tentang benda logamnya.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk kulit lebar untuk menahan tunik dan belati. Sabuk ini tambahan kami. Kulit jarang selamat di dalam makam.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung tulang kering",
+   "teks": "Pelat perunggu lentur dengan rusuk, lingkaran timbul, dan kawat untuk tali. Kawat berombak itu tempat tali pengikat. Hiasannya mengikuti temuan Portes, tingginya mengikuti temuan Kallithea.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang Naue II",
+   "teks": "Pedang perunggu lurus bermata dua dalam sarung berpita perunggu. Nama itu diberikan peneliti modern. Panjang pedang ini perkiraan, dan sarungnya meniru temuan dari Krini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati",
+   "teks": "Bilah perunggu pendek bergagang kayu di sabuk. Para peneliti menyebutnya berbeda: ada yang menulis belati, ada yang menulis pisau. Bentuknya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Tombak kayu dengan mata perunggu berbentuk daun. Sisa kayu gagang masih menempel pada mata tombaknya. Panjang seluruhnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar",
+   "teks": "Perisai bundar dengan tonjolan logam dan satu pegangan di tengah. Makam ini tidak berisi perisai. Kami meniru jenis perisai dari Spaliareika, juga di Akhaia. Ukurannya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita perunggu",
+   "teks": "Pita perunggu dengan dua garis timbul di tepinya. Pita dari Kallithea lebarnya 2,2 sampai 3 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi kulit",
+   "teks": "Topi berbentuk tabung setinggi 16 cm yang menahan logamnya. Bahan aslinya sudah hilang; kulit adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "akhaia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit sederhana dengan tali.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "akhaia_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik krem berlengan pendek dengan tepi merah bata.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "akhaia_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sabuk kulit lebar untuk menahan tunik dan belati.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "akhaia_betis",
+   "kat": "zirah",
+   "nama": "Pelindung tulang kering",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 4,
+   "bahan": "Perunggu, kulit",
+   "teks": "Pelat perunggu lentur dengan rusuk, lingkaran timbul, dan kawat untuk tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "akhaia_helm",
+   "kat": "helm",
+   "nama": "Penutup kepala perunggu",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit",
+   "teks": "Topi tinggi berbentuk tabung dengan pita perunggu dan deret paku bundar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "akhaia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang Naue II",
+   "sebutan": "Naue II",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Perunggu, kayu, kulit",
+   "teks": "Pedang perunggu lurus bermata dua dalam sarung berpita perunggu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "akhaia_belati",
+   "kat": "senjata",
+   "nama": "Belati",
+   "sebutan": "",
+   "jala": "^belati__",
+   "langkah": 7,
+   "bahan": "Perunggu, kayu",
+   "teks": "Bilah perunggu pendek bergagang kayu di sabuk.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "akhaia_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Perunggu, kayu",
+   "teks": "Tombak kayu dengan mata perunggu berbentuk daun.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "akhaia_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, perunggu",
+   "teks": "Perisai bundar dengan tonjolan logam dan satu pegangan di tengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pita perunggu",
+   "teks": "Pita perunggu dengan dua garis timbul di tepinya. Pita dari Kallithea lebarnya 2,2 sampai 3 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Topi kulit",
+   "teks": "Topi berbentuk tabung setinggi 16 cm yang menahan logamnya. Bahan aslinya sudah hilang; kulit adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit dari masa sesudah istana-istana Mykenai runtuh.",
+   "kenapa": "Ia memakai pelindung kaki perunggu, tetapi tidak ada bukti zirah dada di makam ini.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Topi tinggi berbentuk tabung dengan pita perunggu dan deret paku bundar.",
+   "kenapa": "Gambar di Mesir menunjukkan hiasan tegak seperti bulu. Di makam Yunani hanya logamnya yang tersisa, jadi kami tidak memasang bulu.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tunik krem berlengan pendek dengan tepi merah bata.",
+   "kenapa": "Warna dan potongan tunik ini perkiraan kami. Kami hanya punya data tentang benda logamnya.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Perisai bundar dengan tonjolan logam dan satu pegangan di tengah.",
+   "kenapa": "Makam ini tidak berisi perisai. Kami meniru jenis perisai dari Spaliareika, juga di Akhaia. Ukurannya perkiraan.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Pelat perunggu lentur dengan rusuk, lingkaran timbul, dan kawat untuk tali.",
+   "kenapa": "Kawat berombak itu tempat tali pengikat. Hiasannya mengikuti temuan Portes, tingginya mengikuti temuan Kallithea.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang perunggu lurus bermata dua dalam sarung berpita perunggu.",
+   "kenapa": "Nama itu diberikan peneliti modern. Panjang pedang ini perkiraan, dan sarungnya meniru temuan dari Krini.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pelindung kaki, pita perunggu, dan isi makam Portes serta Kallithea.",
+   "judul": "M. Mödlinger 2017, Protecting the Body in War and Combat",
+   "url": "https://e-book.fwf.ac.at/api/object/o:1148/download"
+  },
+  {
+   "klaim": "Daftar isi makam, letaknya pada kerangka, dan tanggalnya.",
+   "judul": "M. T. Lloyd 2014, DPhil thesis, University of Oxford, volume 2",
+   "url": "https://ora.ox.ac.uk/objects/uuid:5514ca01-db7a-4c3d-b85c-05248c2a88c8/files/mb9be781e2b595cb8919b70816051eaaa"
+  },
+  {
+   "klaim": "Makam prajurit, pedang baru, penutup kepala, dan perisai Spaliareika.",
+   "judul": "T. Giannopoulos, Military technology at the end of the Aegean Bronze Age",
+   "url": "https://edabyt.gr/wp-content/uploads/2025/01/Giannopoulos-T.-MILITARY-TECHNOLOGY-AT-THE-END-OF-THE-AEGEAN-BA-FALL-OF-PALACES.pdf"
+  },
+  {
+   "klaim": "Bentuk pedang Naue II dari Kallithea.",
+   "judul": "Naue II swords from Kallithea, photograph",
+   "url": "https://commons.wikimedia.org/wiki/File:Type_Naue_II_mycenaean_bronze_swords_from_Kallithea,_Greece.jpg"
+  },
+  {
+   "klaim": "Sarung pedang kayu dan kulit dengan perunggu dari Krini.",
+   "judul": "L. Papazoglou-Manioudaki 1994, A Mycenaean warrior tomb at Krini",
+   "url": "https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/mycenaean-warriors-tomb-at-krini-near-patras/04EECCDB23487D739AE33D94377A35E6"
+  },
+  {
+   "klaim": "Cara memakai pedang Naue II.",
+   "judul": "J. Brouwers 2021, A survey of Mycenaean warfare",
+   "url": "https://www.ancientworldmagazine.com/articles/mycenaean-warfare/"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah dulu ada bulu di atasnya?",
+    [
+     0.032,
+     0.158,
+     0.114
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Gambar di Mesir menunjukkan hiasan tegak seperti bulu. Di makam Yunani hanya logamnya yang tersisa, jadi kami tidak memasang bulu."
+   ],
+   [
+    "tunik",
+    "Apakah warnanya diketahui?",
+    [
+     0.077,
+     -0.565,
+     0.08
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna dan potongan tunik ini perkiraan kami. Kami hanya punya data tentang benda logamnya."
+   ],
+   [
+    "tunik",
+    "Apakah warnanya diketahui?",
+    [
+     0.077,
+     -0.565,
+     0.08
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna dan potongan tunik ini perkiraan kami. Kami hanya punya data tentang benda logamnya."
+   ],
+   [
+    "sabuk",
+    "Apakah sabuknya ditemukan?",
+    [
+     0.034,
+     -0.6,
+     0.093
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk ini tambahan kami. Kulit jarang selamat di dalam makam."
+   ]
+  ]
+ }
+}

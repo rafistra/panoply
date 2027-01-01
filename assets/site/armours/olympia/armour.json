@@ -1,0 +1,822 @@
+{
+ "id": "olympia",
+ "nama": "Hoplites berzirah lengkap",
+ "tahun": -530,
+ "tempat": "Olympia, sekitar 530 SM",
+ "sub": "Olympia, Yunani",
+ "peta": {
+  "w": "yunani",
+  "x": "Hampir semua jenis pelindung perunggu dari Olympia dalam satu sosok, dari punggung kaki sampai bahu kanan."
+ },
+ "lambang": "olympia olimpia hoplites hoplite yunani greek zirah lengkap full armour perunggu bronze gorgon lengan arm guard paha thigh guard betis greaves korintus corinthian helm perisai shield kuno ancient",
+ "pembuka": "Di Olympia orang Yunani mempersembahkan zirah kepada dewa Zeus. Set ini menyatukan temuan dari beberapa generasi, bukan milik satu orang.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8c2f28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "polos",
+   "warna": "#7a2620",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batu": {
+   "jenis": "polos",
+   "warna": "#b98a3a",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "kaki",
+  "betis",
+  "paha",
+  "zirah",
+  "lengan",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "paha": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sandal kulit bersol tebal di bawah pelindung kaki.",
+   "kenapa": "Pelindung kaki logam tidak punya sol, dan lubangnya dipakai untuk mengikatnya ke alas kaki. Bentuk sandalnya perkiraan.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik merah",
+   "petak": 1,
+   "teks": "Tunik berlengan pendek sampai tengah paha.",
+   "kenapa": "Kain dipakai supaya logam tidak langsung mengenai kulit. Bentuk dan warna tunik ini perkiraan kami.",
+   "tombol": "Pakai tunik merah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung kaki",
+   "petak": 2,
+   "teks": "Satu lembar menutup punggung kaki, satu lagi membungkus tumit dan mata kaki.",
+   "kenapa": "Pelindung pergelangan yang dikenal hanya sekitar lima puluh, dan pelindung punggung kaki lebih sedikit lagi.",
+   "tombol": "Pasang pelindung kaki",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung betis",
+   "petak": 3,
+   "teks": "Perunggu lentur dari atas lutut sampai pergelangan, dengan otot betis bergaris lengkung.",
+   "kenapa": "Tepinya sekitar 1 mm dan bagian tengahnya kurang dari setengah milimeter. Sepasang beratnya sekitar 1 kg.",
+   "tombol": "Pasang pelindung betis",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung paha",
+   "petak": 4,
+   "teks": "Lembar perunggu melengkung di depan paha, diikat tali kulit di belakang.",
+   "kenapa": "Satu pelindung paha asli dari Olympia masih ada, dan umurnya lebih tua dari set ini. Yang satunya kami cerminkan.",
+   "tombol": "Pasang pelindung paha",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah dada lonceng",
+   "petak": 5,
+   "teks": "Dua lembar perunggu dengan tepi melebar di pinggang. Punggungnya digurat gambar hewan.",
+   "kenapa": "Di tulang belikat ada singa dan banteng yang digurat halus, mengikuti lembar punggung di Museum Olympia.",
+   "tombol": "Pasang zirah dada lonceng",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan kanan",
+   "petak": 6,
+   "teks": "Wajah Gorgon di bahu, tabung di lengan atas, dan pelindung polos di lengan bawah.",
+   "kenapa": "Lengan kiri sudah terlindung perisai. Lengan kanan memegang tombak, jadi lebih mudah kena senjata.",
+   "tombol": "Pasang pelindung lengan kanan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm Korintus",
+   "petak": 7,
+   "teks": "Satu lembar perunggu yang menutup hampir seluruh wajah, dengan celah sempit di depan.",
+   "kenapa": "Kebanyakan beratnya 1,2 sampai 1,5 kg dengan tebal 1 sampai 2 mm. Wajah terlindung, tetapi suara sulit terdengar.",
+   "tombol": "Pasang helm Korintus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang lurus",
+   "petak": 8,
+   "teks": "Pedang besi dengan bilah 50 sampai 60 cm dan pelindung tangan lebar.",
+   "kenapa": "Tombak adalah senjata utama hoplites, dan pedang menjadi cadangannya. Bentuk pedang ini tafsiran kami.",
+   "tombol": "Ambil pedang lurus",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 9,
+   "teks": "Mata besi berbentuk daun dan kaki runcing dari perunggu, pada gagang sekitar 2,2 meter.",
+   "kenapa": "Kaki tombak bisa ditancapkan ke tanah dan mengimbangi berat mata tombak. Sekitar 200 buah ditemukan di Olympia.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai tiga sayap",
+   "petak": 10,
+   "teks": "Perisai bundar dengan wajah Gorgon dan tiga sayap berputar dari lembaran perunggu.",
+   "kenapa": "Ada gelang lengan, pegangan di tepi, dan pita perunggu bergambar cerita yang hanya dilihat pemiliknya.",
+   "tombol": "Ambil perisai tiga sayap",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sandal kulit bersol tebal di bawah pelindung kaki. Pelindung kaki logam tidak punya sol, dan lubangnya dipakai untuk mengikatnya ke alas kaki. Bentuk sandalnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah",
+   "teks": "Tunik berlengan pendek sampai tengah paha. Kain dipakai supaya logam tidak langsung mengenai kulit. Bentuk dan warna tunik ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Pelindung kaki",
+   "teks": "Satu lembar menutup punggung kaki, satu lagi membungkus tumit dan mata kaki. Pelindung pergelangan yang dikenal hanya sekitar lima puluh, dan pelindung punggung kaki lebih sedikit lagi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung betis",
+   "teks": "Perunggu lentur dari atas lutut sampai pergelangan, dengan otot betis bergaris lengkung. Tepinya sekitar 1 mm dan bagian tengahnya kurang dari setengah milimeter. Sepasang beratnya sekitar 1 kg.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "paha",
+   "nama": "Pelindung paha",
+   "teks": "Lembar perunggu melengkung di depan paha, diikat tali kulit di belakang. Satu pelindung paha asli dari Olympia masih ada, dan umurnya lebih tua dari set ini. Yang satunya kami cerminkan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^paha__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah dada lonceng",
+   "teks": "Dua lembar perunggu dengan tepi melebar di pinggang. Punggungnya digurat gambar hewan. Di tulang belikat ada singa dan banteng yang digurat halus, mengikuti lembar punggung di Museum Olympia.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan kanan",
+   "teks": "Wajah Gorgon di bahu, tabung di lengan atas, dan pelindung polos di lengan bawah. Lengan kiri sudah terlindung perisai. Lengan kanan memegang tombak, jadi lebih mudah kena senjata.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang lurus",
+   "teks": "Pedang besi dengan bilah 50 sampai 60 cm dan pelindung tangan lebar. Tombak adalah senjata utama hoplites, dan pedang menjadi cadangannya. Bentuk pedang ini tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Mata besi berbentuk daun dan kaki runcing dari perunggu, pada gagang sekitar 2,2 meter. Kaki tombak bisa ditancapkan ke tanah dan mengimbangi berat mata tombak. Sekitar 200 buah ditemukan di Olympia.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai tiga sayap",
+   "teks": "Perisai bundar dengan wajah Gorgon dan tiga sayap berputar dari lembaran perunggu. Ada gelang lengan, pegangan di tepi, dan pita perunggu bergambar cerita yang hanya dilihat pemiliknya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul",
+   "teks": "Rambut kuda hitam dan merah dari dahi sampai bahu. Tidak ada rambut yang selamat, jadi bentuk dan warnanya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Pelindung hidung",
+   "teks": "Batang panjang yang turun di antara kedua mata dan melebar sedikit di ujung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi hampir bertemu di depan mulut dan runcing ke bawah. Bagian tengkuk melebar keluar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah, pipi, dan tengkuk ditempa dari satu lembar perunggu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "olympia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit bersol tebal di bawah pelindung kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek sampai tengah paha.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_kaki",
+   "kat": "zirah",
+   "nama": "Pelindung kaki",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 3,
+   "bahan": "Perunggu, kulit",
+   "teks": "Satu lembar menutup punggung kaki, satu lagi membungkus tumit dan mata kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_betis",
+   "kat": "zirah",
+   "nama": "Pelindung betis",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 4,
+   "bahan": "Perunggu",
+   "teks": "Perunggu lentur dari atas lutut sampai pergelangan, dengan otot betis bergaris lengkung.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_paha",
+   "kat": "zirah",
+   "nama": "Pelindung paha",
+   "sebutan": "",
+   "jala": "^paha__",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit",
+   "teks": "Lembar perunggu melengkung di depan paha, diikat tali kulit di belakang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_zirah",
+   "kat": "zirah",
+   "nama": "Zirah dada lonceng",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 6,
+   "bahan": "Perunggu",
+   "teks": "Dua lembar perunggu dengan tepi melebar di pinggang. Punggungnya digurat gambar hewan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan kanan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Perunggu, kulit",
+   "teks": "Wajah Gorgon di bahu, tabung di lengan atas, dan pelindung polos di lengan bawah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_helm",
+   "kat": "helm",
+   "nama": "Helm Korintus",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Perunggu",
+   "teks": "Satu lembar perunggu yang menutup hampir seluruh wajah, dengan celah sempit di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "olympia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang lurus",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 9,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang besi dengan bilah 50 sampai 60 cm dan pelindung tangan lebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "olympia_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 10,
+   "bahan": "Besi, perunggu, kayu",
+   "teks": "Mata besi berbentuk daun dan kaki runcing dari perunggu, pada gagang sekitar 2,2 meter.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "olympia_perisai",
+   "kat": "senjata",
+   "nama": "Perisai tiga sayap",
+   "sebutan": "aspis",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu, perunggu, kulit",
+   "teks": "Perisai bundar dengan wajah Gorgon dan tiga sayap berputar dari lembaran perunggu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul",
+   "teks": "Rambut kuda hitam dan merah dari dahi sampai bahu. Tidak ada rambut yang selamat, jadi bentuk dan warnanya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung hidung",
+   "teks": "Batang panjang yang turun di antara kedua mata dan melebar sedikit di ujung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi hampir bertemu di depan mulut dan runcing ke bawah. Bagian tengkuk melebar keluar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah, pipi, dan tengkuk ditempa dari satu lembar perunggu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Hoplites dengan pelindung di hampir seluruh tubuh.",
+   "kenapa": "Tiap jenis pelindung ini ditemukan di Olympia. Kami tidak tahu apakah ada orang yang memakai semuanya sekaligus.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Satu lembar perunggu yang menutup hampir seluruh wajah, dengan celah sempit di depan.",
+   "kenapa": "Kebanyakan beratnya 1,2 sampai 1,5 kg dengan tebal 1 sampai 2 mm. Wajah terlindung, tetapi suara sulit terdengar.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Wajah Gorgon di bahu, tabung di lengan atas, dan pelindung polos di lengan bawah.",
+   "kenapa": "Lengan kiri sudah terlindung perisai. Lengan kanan memegang tombak, jadi lebih mudah kena senjata.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Perisai bundar dengan wajah Gorgon dan tiga sayap berputar dari lembaran perunggu.",
+   "kenapa": "Ada gelang lengan, pegangan di tepi, dan pita perunggu bergambar cerita yang hanya dilihat pemiliknya.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Perunggu lentur dari atas lutut sampai pergelangan, dengan otot betis bergaris lengkung.",
+   "kenapa": "Tepinya sekitar 1 mm dan bagian tengahnya kurang dari setengah milimeter. Sepasang beratnya sekitar 1 kg.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang besi dengan bilah 50 sampai 60 cm dan pelindung tangan lebar.",
+   "kenapa": "Tombak adalah senjata utama hoplites, dan pedang menjadi cadangannya. Bentuk pedang ini tafsiran kami.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto pelindung lengan dengan wajah Gorgon.",
+   "judul": "Brass armor, Olympia, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Brass_armor.jpg"
+  },
+  {
+   "klaim": "Foto pelindung betis dan umurnya.",
+   "judul": "Brass leg armor, Olympia, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Brass_leg_armor.jpg"
+  },
+  {
+   "klaim": "Jumlah temuan, ukuran, berat, dan satu-satunya pelindung paha.",
+   "judul": "E. Jarva, Arming Greeks for Battle",
+   "url": "https://pdfcoffee.com/hoplite-and-greek-panoply-pdf-free.html"
+  },
+  {
+   "klaim": "Pelindung pergelangan dan punggung kaki.",
+   "judul": "D. von Bothmer 1989, Armorial Adjuncts",
+   "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Armorial_Adjuncts_The_Metropolitan_Museum_Journal_v_24_1989.pdf"
+  },
+  {
+   "klaim": "Foto lembar punggung bergambar hewan.",
+   "judul": "Brass chestplate with engraving, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Brass_chestplate_with_engraving.jpg"
+  },
+  {
+   "klaim": "Tepi dan pengunci zirah dada.",
+   "judul": "The Bronze Hoplite Panoply, Greece & Rome 2025",
+   "url": "https://www.cambridge.org/core/product/D9FF97DD10E5D55E7B6DFB9E648AE774/core-reader"
+  },
+  {
+   "klaim": "Foto helm Korintus di Olympia.",
+   "judul": "Olimpia, museo 11, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Olimpia,_museo_11.jpg"
+  },
+  {
+   "klaim": "Lambang dan bangunan perisai Yunani.",
+   "judul": "Ancient World Magazine, Ancient Greek shield blazons",
+   "url": "https://ancientworldmagazine.com/articles/ancient-greek-shield-blazons/"
+  },
+  {
+   "klaim": "Foto lambang Gorgon dengan tiga sayap.",
+   "judul": "Olympia Gorgo, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:OlympiaGorgo_retouched.jpg"
+  },
+  {
+   "klaim": "Pita perisai bergambar dan perisai di tanggul stadion.",
+   "judul": "C. Kucewicz 2025, Decorated Peloponnesian shield bands",
+   "url": "https://dad.ug.edu.pl/wp-content/uploads/2025/11/DECORATED-PELOPONNESIAN-SHIELD-BANDS-Hoplite-stories.pdf"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah helm ini berat?",
+    [
+     0.031,
+     0.118,
+     0.087
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kebanyakan beratnya 1,2 sampai 1,5 kg dengan tebal 1 sampai 2 mm. Wajah terlindung, tetapi suara sulit terdengar."
+   ],
+   [
+    "lengan",
+    "Kenapa hanya lengan kanan?",
+    [
+     -0.206,
+     -0.448,
+     0.02
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Lengan kiri sudah terlindung perisai. Lengan kanan memegang tombak, jadi lebih mudah kena senjata."
+   ],
+   [
+    "zirah",
+    "Apa gambar di punggungnya?",
+    [
+     0.058,
+     -0.428,
+     0.108
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di tulang belikat ada singa dan banteng yang digurat halus, mengikuti lembar punggung di Museum Olympia."
+   ],
+   [
+    "tunik",
+    "Apa yang ada di bawah zirahnya?",
+    [
+     0.068,
+     -0.452,
+     0.093
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain dipakai supaya logam tidak langsung mengenai kulit. Bentuk dan warna tunik ini perkiraan kami."
+   ]
+  ]
+ }
+}

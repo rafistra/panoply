@@ -1,0 +1,16 @@
+# Penunggang kuda Hetairoi sekitar 330 SM: helm Boiotia dari Sungai Tigris, jubah kuning bertepi ungu
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('hetairoi'); K=Z.K
+Z.bahan('besi','besi_tempa','perunggu','perunggu_terang','linen','kulit_sabuk','tali_kulit','kulit_sarung','kulit_hitam','sol','kayu_tombak','gading','tepi_sepatu',kulit_bot='kulit #6b4327',putih='wol_halus #e6e0d0',kulit_kuning='kulit #b08a4c',kuning='wol_halus #d9a12e',tepi_ungu='pita #6e2440')
+Z.sepatu('bot','kulit_bot',tinggi=.190,tepi='tepi_sepatu')
+Z.baju('tunik','putih',hem=-.985,leher=-.135,lengan=.18,longgar=.004,lengan_prof=[(0,.005),(.18,.018)],kibar=.048,lipat=.027,ikat=-.60)
+otot_perunggu(Z,ptera='kulit_kuning',panjang=.165,n=22,ptera_bahu=False,turun=.045)
+H=Helm(Z,AX=.0990,AF=.1180,AB=.1220,Yb=.055,Yt=.178,pang=2.1,profil=[(0,1),(.20,.985),(.42,.905),(.62,.77),(.80,.56),(.92,.34),(1,.03)],relief=lambda t,f:.0016*np.exp(-(np.sin(t)*.1*np.clip(1-f,.05,1)/.0035)**2)-.0016*np.exp(-((f-.07)/.022)**2))
+H.kubah('perunggu_terang',gulung=0)
+lb=halus_sudut([0,35,62,78,95,112,140,180],[.046,.050,.058,.070,.052,.072,.066,.062]); tr=halus_sudut([0,35,62,78,95,112,140,180],[.22,.28,.62,1.15,.72,1.30,.92,.80]); H.pinggiran('perunggu_terang',lebar=lb,turun=lambda t,v:tr(t)*v*(1-.15*v),nu=181,nv=15)
+for sg in(1,-1): a=np.linspace(0,1,24); p=Cs(range(4),np.array([H(W(88),-.02,.002),[.088,-.060,.030],[.050,-.108,.058],[0,-.122,.066]]))(a*3)*[sg,1,1]; K.pipa(H.tahap('tali',4,[0,.0,.0])+'__tali_kulit',p,.0020,ns=5)
+LB=.50; lb=[(0,.0195),(.5,.0180),(.88,.0140),(1,.0010)]; KP=Kaku(); g=sarung_pedang(KP,LB,lb,kulit='kulit_hitam',logam='gading',gelang=(.04,),nm='pedang',gelang_h=.010,ujung=.032); gagang_pedang(KP,'pedang__gading',GP=.048,lilit=0); palang_pedang(KP,'pedang__besi',.008,L=.036,h=.0060,t=.0090); bonggol(KP,'pedang__perunggu',-.048,'bola',r=.0155); Z.telamon(KP,g); Z.lapis_dari('pedang__tali')
+Z.jubah_mulus('jubah','kuning',y1=-1.36,geser=-56,lebar=70.,bros='perunggu_terang',lipat=.018,tepi='tepi_ungu',tepi_w=.075,halangan=('pedang__',))
+T=Kaku(); b=dory(T,L_atas=1.90,bawah=-1.10,mata=.30,r=.0140,tumit='besi')
+Z.selesai(['bot','tunik','zirah','helm','pedang','jubah','tombak'],'jubah',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0140,titik=(-.42,-.52,.235),lantai=b))

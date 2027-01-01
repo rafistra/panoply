@@ -21,6 +21,7 @@ def _badan(s,urut):      # memisah manekin: 'tubuh' di bawah baju pertama, 'tela
             if q.any(): a,u=potong_(mm,q); M_[n]=a[:3]; B_[n]=bm[u]; sisa&=~q; SB[n]=[no(g),99]
     if '_celana' in s.W: SB['braies']=[no(s.W['_celana'][0]),99]
     elif '_badan' in s.W: SB['braies']=[no(s.W['_badan'][0]),99]
+    for a_,b_ in getattr(s,'tertutup',{}).items(): SB[a_]=[no(b_),99]
     a,u=potong_(mm,sisa); M_['manekin']=a[:3]; B_['manekin']=bm[u]; return M_,B_,SB
 def _searah(m):      # putar segitiga yang membelakangi arah normalnya, misalnya benda putar yang dicerminkan
     V,N,F=m[:3]; F=np.asarray(F).reshape(-1,3); f=np.cross(V[F[:,1]]-V[F[:,0]],V[F[:,2]]-V[F[:,0]]); b=(f*N[F].sum(1)).sum(1)<0; return m if not b.any() else (V,N,np.where(b[:,None],F[:,::-1],F))+tuple(m[3:])

@@ -1,0 +1,849 @@
+{
+ "id": "seleukia",
+ "nama": "Penunggang besi Seleukia",
+ "tahun": -190,
+ "tempat": "Kerajaan Seleukia, sekitar 190 SM",
+ "sub": "Kerajaan Seleukia",
+ "peta": {
+  "w": "yunani",
+  "x": "Penunggang kuda Raja Antiokhos III yang tertutup besi dari kaki sampai wajah, dengan jubah ungu."
+ },
+ "lambang": "seleukia seleucid katafraktos kataphraktos cataphract antiokhos antiochus magnesia pergamon ai khanoum topeng mask helm besi iron sisik scale kavaleri cavalry yunani greek helenistik hellenistic",
+ "pembuka": "Tidak ada satu perangkat lengkap yang selamat. Kami menggabungkan relief senjata dari Pergamon dengan zirah besi asli dari Ai Khanoum di Afghanistan.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "wol_jaket": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7d2a26",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7d2a26",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lamel": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#8b8d91",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "sisik_besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#84868b",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "ungu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#57305f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tepi_emas": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b9913f",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "jaket",
+  "sepatu",
+  "kaki",
+  "zirah",
+  "bahu",
+  "lengan",
+  "helm",
+  "jubah",
+  "pedang",
+  "tombak"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jaket": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol tebal di bawah pelindung kaki.",
+   "kenapa": "Pakaian menahan gesekan logam. Sisa kulit, linen, dan kain kempa ditemukan di bawah zirah asli. Bentuknya perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jaket dalam",
+   "petak": 1,
+   "teks": "Jaket tebal berlengan panjang sebagai alas zirah.",
+   "kenapa": "Yang ditemukan baru sisa kulit, linen, dan kain kempa. Potongan dan warna jaket ini perkiraan kami.",
+   "tombol": "Pakai jaket dalam",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 2,
+   "teks": "Sepatu kulit tertutup, di bawah pelat besi.",
+   "kenapa": "Sepatunya tidak ditemukan. Pelat besi di atas punggung kaki itulah yang nyata, dari zirah Ai Khanoum.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung kaki besi",
+   "petak": 3,
+   "teks": "Gelang-gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "kenapa": "Pukulan ke penunggang kuda datang dari bawah. Hanya kaki kiri yang ditemukan, yang kanan kami cerminkan.",
+   "tombol": "Pasang pelindung kaki besi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah sisik besi",
+   "petak": 4,
+   "teks": "Sisik besi 5,3 x 4,5 cm yang saling diikat, dari ketiak sampai pinggul.",
+   "kenapa": "Sisiknya bertumpuk dari bawah ke atas, kebalikan dari genting. Ini cocok untuk orang di atas kuda.",
+   "tombol": "Pasang zirah sisik besi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung bahu",
+   "petak": 5,
+   "teks": "Sepasang pelindung: sisik di belikat, bilah di atas bahu, pelat panjang di dada.",
+   "kenapa": "Bilah di atas bahu bersendi, dan pelat depannya dikancing ke dada dengan gesper.",
+   "tombol": "Pasang pelindung bahu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan bergelang",
+   "petak": 6,
+   "teks": "Tabung dari gelang bertumpuk, dari pergelangan sampai atas siku.",
+   "kenapa": "Bentuknya hanya ada di relief Pergamon. Bahan besi adalah tafsiran kami.",
+   "tombol": "Pasang pelindung lengan bergelang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm bertopeng",
+   "petak": 7,
+   "teks": "Helm runcing dengan topeng wajah berjanggut.",
+   "kenapa": "Wajahnya umum, dengan janggut pendek keriting, hidung lurus, dan mulut terbuka. Ini bukan potret orang tertentu yang dikenal.",
+   "tombol": "Pasang helm bertopeng",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jubah ungu",
+   "petak": 8,
+   "teks": "Jubah ungu yang terbuka di depan, sampai lutut.",
+   "kenapa": "Polybios menulis bahwa pasukan ini memakai jubah ungu dalam pawai di Daphne. Potongan dan panjangnya perkiraan.",
+   "tombol": "Pakai jubah ungu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang lurus",
+   "petak": 9,
+   "teks": "Pedang dalam sarung berpangkal persegi, di pinggul kiri.",
+   "kenapa": "Pedang seperti ini ada di relief yang sama sebagai rampasan perang. Panjangnya perkiraan.",
+   "tombol": "Ambil pedang lurus",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak berkuda",
+   "petak": 10,
+   "teks": "Tombak panjang, di sini sekitar 3,5 meter.",
+   "kenapa": "Gudang Ai Khanoum menyimpan mata tombak besi, tetapi kayunya hilang. Panjang 3,5 meter perkiraan kami.",
+   "tombol": "Ambil tombak berkuda",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol tebal di bawah pelindung kaki. Pakaian menahan gesekan logam. Sisa kulit, linen, dan kain kempa ditemukan di bawah zirah asli. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "jaket",
+   "nama": "Jaket dalam",
+   "teks": "Jaket tebal berlengan panjang sebagai alas zirah. Yang ditemukan baru sisa kulit, linen, dan kain kempa. Potongan dan warna jaket ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^jaket__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit tertutup, di bawah pelat besi. Sepatunya tidak ditemukan. Pelat besi di atas punggung kaki itulah yang nyata, dari zirah Ai Khanoum.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Pelindung kaki besi",
+   "teks": "Gelang-gelang besi bertumpuk dari pergelangan kaki sampai paha. Pukulan ke penunggang kuda datang dari bawah. Hanya kaki kiri yang ditemukan, yang kanan kami cerminkan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah sisik besi",
+   "teks": "Sisik besi 5,3 x 4,5 cm yang saling diikat, dari ketiak sampai pinggul. Sisiknya bertumpuk dari bawah ke atas, kebalikan dari genting. Ini cocok untuk orang di atas kuda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Pelindung bahu",
+   "teks": "Sepasang pelindung: sisik di belikat, bilah di atas bahu, pelat panjang di dada. Bilah di atas bahu bersendi, dan pelat depannya dikancing ke dada dengan gesper.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan bergelang",
+   "teks": "Tabung dari gelang bertumpuk, dari pergelangan sampai atas siku. Bentuknya hanya ada di relief Pergamon. Bahan besi adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah ungu",
+   "teks": "Jubah ungu yang terbuka di depan, sampai lutut. Polybios menulis bahwa pasukan ini memakai jubah ungu dalam pawai di Daphne. Potongan dan panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang lurus",
+   "teks": "Pedang dalam sarung berpangkal persegi, di pinggul kiri. Pedang seperti ini ada di relief yang sama sebagai rampasan perang. Panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berkuda",
+   "teks": "Tombak panjang, di sini sekitar 3,5 meter. Gudang Ai Khanoum menyimpan mata tombak besi, tetapi kayunya hilang. Panjang 3,5 meter perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Hiasan puncak",
+   "teks": "Hiasan kecil di puncak helm, seperti di relief.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng wajah",
+   "teks": "Wajah laki-laki berjanggut keriting, dengan lubang mata dan mulut terbuka. Bentuknya dari relief, bahannya tidak diketahui.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Sisi dan tengkuk",
+   "teks": "Bagian samping dan belakang helm. Relief hanya memperlihatkan depan, jadi bagian ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah agak runcing dengan busur timbul di dahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "seleukia_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol tebal di bawah pelindung kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_jaket",
+   "kat": "pakaian",
+   "nama": "Jaket dalam",
+   "sebutan": "",
+   "jala": "^jaket__",
+   "langkah": 2,
+   "bahan": "Wol atau linen",
+   "teks": "Jaket tebal berlengan panjang sebagai alas zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit tertutup, di bawah pelat besi.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_kaki",
+   "kat": "zirah",
+   "nama": "Pelindung kaki besi",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Gelang-gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_zirah",
+   "kat": "zirah",
+   "nama": "Zirah sisik besi",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Besi, kulit",
+   "teks": "Sisik besi 5,3 x 4,5 cm yang saling diikat, dari ketiak sampai pinggul.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_bahu",
+   "kat": "zirah",
+   "nama": "Pelindung bahu",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 6,
+   "bahan": "Besi",
+   "teks": "Sepasang pelindung: sisik di belikat, bilah di atas bahu, pelat panjang di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan bergelang",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Besi",
+   "teks": "Tabung dari gelang bertumpuk, dari pergelangan sampai atas siku.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_helm",
+   "kat": "helm",
+   "nama": "Helm bertopeng",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Perunggu",
+   "teks": "Helm runcing dengan topeng wajah berjanggut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah ungu",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 9,
+   "bahan": "Wol, sulaman emas",
+   "teks": "Jubah ungu yang terbuka di depan, sampai lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "seleukia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang lurus",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 10,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang dalam sarung berpangkal persegi, di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "seleukia_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berkuda",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 11,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak panjang, di sini sekitar 3,5 meter.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Hiasan puncak",
+   "teks": "Hiasan kecil di puncak helm, seperti di relief.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topeng wajah",
+   "teks": "Wajah laki-laki berjanggut keriting, dengan lubang mata dan mulut terbuka. Bentuknya dari relief, bahannya tidak diketahui.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sisi dan tengkuk",
+   "teks": "Bagian samping dan belakang helm. Relief hanya memperlihatkan depan, jadi bagian ini tafsiran.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah agak runcing dengan busur timbul di dahi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang kuda berlapis besi dari kaki sampai wajah.",
+   "kenapa": "Ia bertugas menembus barisan musuh. Di sini ia berdiri tanpa kuda supaya zirahnya terlihat.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm runcing dengan topeng wajah berjanggut.",
+   "kenapa": "Wajahnya umum, dengan janggut pendek keriting, hidung lurus, dan mulut terbuka. Ini bukan potret orang tertentu yang dikenal.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Tabung dari gelang bertumpuk, dari pergelangan sampai atas siku.",
+   "kenapa": "Bentuknya hanya ada di relief Pergamon. Bahan besi adalah tafsiran kami.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Kedua lengannya sudah tertutup pelindung, dan tombaknya dipegang dua tangan. Ia tidak membawa perisai.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Gelang-gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "kenapa": "Pukulan ke penunggang kuda datang dari bawah. Hanya kaki kiri yang ditemukan, yang kanan kami cerminkan.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang dalam sarung berpangkal persegi, di pinggul kiri.",
+   "kenapa": "Pedang seperti ini ada di relief yang sama sebagai rampasan perang. Panjangnya perkiraan.",
+   "t": 10
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto, ukuran, dan umur relief senjata dari Pergamon.",
+   "judul": "Pergamon and the Hellenistic Kingdoms, Metropolitan Museum 2016, no. 109",
+   "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Pergamon_and_the_Hellenistic_Kingdoms_of_the_Ancient_World.pdf"
+  },
+  {
+   "klaim": "Zirah besi dari gudang senjata Ai Khanoum.",
+   "judul": "F. Grenet, J.-C. Liger, R. de Valence 1980, BEFEO 68",
+   "url": "https://www.persee.fr/doc/befeo_0336-1519_1980_num_68_1_3327"
+  },
+  {
+   "klaim": "Uraian helm bertopeng dan pelindung lengan.",
+   "judul": "H. Droysen 1885, Altertümer von Pergamon II",
+   "url": "https://archive.org/details/dasheiligtumder00droygoog"
+  },
+  {
+   "klaim": "Susunan tentara dan pertempuran Magnesia.",
+   "judul": "Livy 37.40-42",
+   "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_37"
+  },
+  {
+   "klaim": "Pawai di Daphne dan jubah ungu.",
+   "judul": "Polybius 30.25",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/30*.html"
+  },
+  {
+   "klaim": "Nama cataphracti dalam pidato utusan Antiokhos.",
+   "judul": "Livy 35.48",
+   "url": "https://www.gutenberg.org/files/12582/12582-h/12582-h.htm"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Wajah siapa di topeng itu?",
+    [
+     0.027,
+     0.112,
+     0.098
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Wajahnya umum, dengan janggut pendek keriting, hidung lurus, dan mulut terbuka. Ini bukan potret orang tertentu yang dikenal."
+   ],
+   [
+    "lengan",
+    "Apakah pelindung lengan ini ditemukan?",
+    [
+     0.266,
+     -0.566,
+     0.051
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bentuknya hanya ada di relief Pergamon. Bahan besi adalah tafsiran kami."
+   ],
+   [
+    "zirah",
+    "Apa yang aneh dari sisiknya?",
+    [
+     0.043,
+     -0.511,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sisiknya bertumpuk dari bawah ke atas, kebalikan dari genting. Ini cocok untuk orang di atas kuda."
+   ],
+   [
+    "bahu",
+    "Bagaimana bahunya tetap bisa bergerak?",
+    [
+     0.054,
+     -0.211,
+     0.058
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bilah di atas bahu bersendi, dan pelat depannya dikancing ke dada dengan gesper."
+   ]
+  ]
+ }
+}

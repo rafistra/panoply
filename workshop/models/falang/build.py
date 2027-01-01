@@ -1,0 +1,16 @@
+# Prajurit falang Makedonia sekitar 330 SM: helm Frigia dari Vitsa, sarissa 5 meter, perisai perunggu 64 cm
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('falang'); K=Z.K
+Z.bahan('besi','besi_tempa','perunggu','perunggu_terang','linen','linen_putih','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kulit','gagang','tepi_sepatu','kulit_perisai','tali_pegangan',wol_tunik='wol_halus #9c4a30',pita_krem='pita #dccba0',biru_pucat='polos #9bb3bb',tepi_kain='pita #6d5a41')
+Z.sandal(naik=.044,silang=3,lilit_=1)
+Z.baju('tunik','wol_tunik',hem=-.985,leher=-.135,lengan=.18,longgar=.004,lengan_prof=[(0,.005),(.18,.016)],kibar=.046,lipat=.026,ikat=-.60,tepi='pita_krem',tepi_w=.008,tepi_di=('hem','lengan'))
+Z.pelindung_kaki('betis','perunggu_terang',y0=-1.060,y1=-1.500,sudut=148,lebih=.0045,lutut=.030,relief=lambda a,x:.0045*g_(a,.10)+.004*np.exp(-((x-.02)/.03)**2),tepi=.0016)
+linotoraks(Z,tepi='tepi_kain',panjang=.120,y0=-.615)
+H=HelmFrigia(Z,yp=.150,kap=8.5,AX=.1000,AF=.1200,AB=.1230,Yb=.042,Yt=.300,pang=2.1,profil=[(0,1),(.14,.985),(.30,.92),(.46,.79),(.62,.61),(.78,.45),(.90,.32),(.97,.18),(1,.03)])
+H.kubah('biru_pucat',gulung=0); H.pinggiran('biru_pucat',lebar=lambda t:np.interp(q_(t),[0,55,95,112,180],[.020,.012,.002,.028,.044]),turun=lambda t,v:np.interp(q_(t),[0,90,120,180],[.15,.4,1.1,1.0])*v); H.pita_datar('perunggu_terang',0.,.050,teb=.0012); H.pipi('biru_pucat',engsel='perunggu',tepi='perunggu_terang')
+pal=[(0,-.022),(.006,-.010),(.020,-.012),(.022,.002),(.014,.010),(.012,.022),(.005,.022),(0,.034),(-.005,.022),(-.012,.022),(-.014,.010),(-.022,.002),(-.020,-.012),(-.006,-.010)]; H.tempel('perunggu_terang',pal,t0=0.,f0=.66,teb=.0014)
+KP=Kaku(); g=sarung_xiphos(KP,LB=.50,gagang='gagang'); Z.telamon(KP,g)
+T=Kaku(); b=dory(T,L_atas=3.90,bawah=-1.10,mata=.135,r=.0155,tumit='besi',bentuk=((0,.30,.40,.62,.85,1),(.0100,.0100,.0125,.0115,.0065,.0006)))
+S=Kaku(); dl,bl,HZ=perisai_makedonia(S,R=.320,D=.065,kelompok=5,garis_=3,bintang=8,pusat=.34,bintik=False)
+Z.selesai(['sepatu','tunik','betis','zirah','helm','pedang','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0155,titik=(-.40,-.50,.225),lantai=b),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=HZ,r=.0070,hadap=60))

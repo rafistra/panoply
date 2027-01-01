@@ -1,0 +1,798 @@
+{
+ "id": "afrati",
+ "nama": "Prajurit Kreta dari Afrati",
+ "tahun": -620,
+ "tempat": "Afrati, Kreta, sekitar 620 SM",
+ "sub": "Afrati, Kreta",
+ "peta": {
+  "w": "yunani",
+  "x": "Prajurit Kreta dengan helm bergambar pemuda bersayap, zirah dada pendek, dan pelat perut dari perunggu."
+ },
+ "lambang": "afrati arkades kreta crete cretan yunani greek mitra pelat perut belly plate helm bersayap winged youths ular serpents perunggu bronze zirah cuirass neopolis kuno ancient",
+ "pembuka": "Helm, zirah dada, dan pelat perutnya mengikuti benda dari satu timbunan zirah di Afrati. Benda-benda itu bukan milik satu orang.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7d2a24",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kotak_kain": {
+   "jenis": "ubin",
+   "peta": "checks.jpg"
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a04a32",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "polos",
+   "warna": "#7a2620",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "mitra",
+  "zirah",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "mitra": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sandal kulit dengan tali di pergelangan kaki.",
+   "kenapa": "Di seluruh Kreta baru ditemukan empat pelindung betis, jadi kami memasang sandal saja. Bentuk sandalnya perkiraan.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik merah",
+   "petak": 1,
+   "teks": "Tunik berlengan pendek di atas lutut, dengan tepi bermotif kotak.",
+   "kenapa": "Rok pendek para pemuda di helm punya motif kotak. Tunik dan warna merahnya perkiraan kami.",
+   "tombol": "Pakai tunik merah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 2,
+   "teks": "Sabuk selebar 5 cm di bawah tepi zirah. Pelat perut menggantung di sini.",
+   "kenapa": "Pelat aslinya punya cincin di tepi atas. Menggantungnya di sabuk adalah tafsiran kami, karena tali aslinya tidak ada.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelat perut",
+   "petak": 3,
+   "teks": "Pelat setengah lingkaran selebar 23,8 cm dengan tiga cincin di tepi atas.",
+   "kenapa": "Gambar Kreta dari masa itu tidak menunjukkannya. Patung kecil dari Albania memperlihatkan pelat serupa di bawah zirah.",
+   "tombol": "Pasang pelat perut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah dada Kreta",
+   "petak": 4,
+   "teks": "Dua lembar perunggu sampai pinggang, dengan dua hewan tegak tergurat di dada.",
+   "kenapa": "Zirah Kreta sekitar 5 sampai 10 cm lebih pendek daripada zirah daratan Yunani, dan tepi bawahnya hanya sedikit melebar.",
+   "tombol": "Pasang zirah dada Kreta",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm pemuda bersayap",
+   "petak": 5,
+   "teks": "Dua belahan perunggu bergambar sama, dipaku jadi satu di tengah. Tingginya 23 cm.",
+   "kenapa": "Di atas dahi tertulis Neopolis, sebuah nama. Kami tidak tahu siapa yang menulisnya atau kenapa.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang pendek",
+   "petak": 6,
+   "teks": "Pedang besi sepanjang 55 cm di pinggul kiri, dengan tali bahu.",
+   "kenapa": "Bilah Yunani pada abad ke-7 SM memendek menjadi 50 sampai 60 cm. Pedang ini perkiraan, bukan temuan Afrati.",
+   "tombol": "Ambil pedang pendek",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 7,
+   "teks": "Mata besi pada gagang kayu sepanjang 2,1 meter.",
+   "kenapa": "Batu nisan abad ke-7 SM dari Prinias di Kreta menunjukkan prajurit bertombak. Ukuran tombak ini perkiraan.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai bundar besar",
+   "petak": 8,
+   "teks": "Perisai bundar 85 cm berwarna merah bata, dengan satu bunga berkelopak dua belas.",
+   "kenapa": "Bunga itu meniru hiasan di pelipis helm. Nisan Prinias menunjukkan perisai besar seperti ini, tetapi bukan gambarnya.",
+   "tombol": "Ambil perisai bundar besar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sandal kulit dengan tali di pergelangan kaki. Di seluruh Kreta baru ditemukan empat pelindung betis, jadi kami memasang sandal saja. Bentuk sandalnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah",
+   "teks": "Tunik berlengan pendek di atas lutut, dengan tepi bermotif kotak. Rok pendek para pemuda di helm punya motif kotak. Tunik dan warna merahnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk selebar 5 cm di bawah tepi zirah. Pelat perut menggantung di sini. Pelat aslinya punya cincin di tepi atas. Menggantungnya di sabuk adalah tafsiran kami, karena tali aslinya tidak ada.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "mitra",
+   "nama": "Pelat perut",
+   "teks": "Pelat setengah lingkaran selebar 23,8 cm dengan tiga cincin di tepi atas. Gambar Kreta dari masa itu tidak menunjukkannya. Patung kecil dari Albania memperlihatkan pelat serupa di bawah zirah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^mitra__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah dada Kreta",
+   "teks": "Dua lembar perunggu sampai pinggang, dengan dua hewan tegak tergurat di dada. Zirah Kreta sekitar 5 sampai 10 cm lebih pendek daripada zirah daratan Yunani, dan tepi bawahnya hanya sedikit melebar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang pendek",
+   "teks": "Pedang besi sepanjang 55 cm di pinggul kiri, dengan tali bahu. Bilah Yunani pada abad ke-7 SM memendek menjadi 50 sampai 60 cm. Pedang ini perkiraan, bukan temuan Afrati.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Mata besi pada gagang kayu sepanjang 2,1 meter. Batu nisan abad ke-7 SM dari Prinias di Kreta menunjukkan prajurit bertombak. Ukuran tombak ini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar besar",
+   "teks": "Perisai bundar 85 cm berwarna merah bata, dengan satu bunga berkelopak dua belas. Bunga itu meniru hiasan di pelipis helm. Nisan Prinias menunjukkan perisai besar seperti ini, tetapi bukan gambarnya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul",
+   "teks": "Rambut kuda rendah dari dahi sampai tengkuk. Helmnya punya cincin pengikat, dan sisa jambul rambut kuda ditemukan di tempat lain di Kreta.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_gambar",
+   "nama": "Pemuda, ular, dan macan",
+   "teks": "Dua pemuda bersayap memegang ular yang melilit seperti angka delapan. Di bawahnya ada macan kembar dengan satu kepala.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_gambar(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pelat dahi",
+   "teks": "Pelat bergambar segitiga yang melintang di dahi. Ujungnya berupa bunga berkelopak dua belas di pelipis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Bunga dan segitiga",
+   "teks": "Bunga kecil di pipi dan deret segitiga di tengkuk, ditekan dari perunggunya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Garis tepi",
+   "teks": "Garis timbul tipis di sekeliling bukaan wajah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Pipi dan leher",
+   "teks": "Pipi menyatu dengan kubah dan menutup sebagian besar wajah. Pita lehernya dihias deret segitiga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah bundar dari belahan kiri dan kanan. Helm aslinya 23 cm tinggi dan 18,5 cm lebar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "afrati_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit dengan tali di pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek di atas lutut, dengan tepi bermotif kotak.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sabuk selebar 5 cm di bawah tepi zirah. Pelat perut menggantung di sini.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_mitra",
+   "kat": "zirah",
+   "nama": "Pelat perut",
+   "sebutan": "mitra",
+   "jala": "^mitra__",
+   "langkah": 4,
+   "bahan": "Perunggu",
+   "teks": "Pelat setengah lingkaran selebar 23,8 cm dengan tiga cincin di tepi atas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_zirah",
+   "kat": "zirah",
+   "nama": "Zirah dada Kreta",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Perunggu",
+   "teks": "Dua lembar perunggu sampai pinggang, dengan dua hewan tegak tergurat di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_helm",
+   "kat": "helm",
+   "nama": "Helm pemuda bersayap",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Perunggu",
+   "teks": "Dua belahan perunggu bergambar sama, dipaku jadi satu di tengah. Tingginya 23 cm.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "afrati_pedang",
+   "kat": "senjata",
+   "nama": "Pedang pendek",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang besi sepanjang 55 cm di pinggul kiri, dengan tali bahu.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "afrati_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Mata besi pada gagang kayu sepanjang 2,1 meter.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "afrati_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar besar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, perunggu",
+   "teks": "Perisai bundar 85 cm berwarna merah bata, dengan satu bunga berkelopak dua belas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul",
+   "teks": "Rambut kuda rendah dari dahi sampai tengkuk. Helmnya punya cincin pengikat, dan sisa jambul rambut kuda ditemukan di tempat lain di Kreta.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pemuda, ular, dan macan",
+   "teks": "Dua pemuda bersayap memegang ular yang melilit seperti angka delapan. Di bawahnya ada macan kembar dengan satu kepala.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat dahi",
+   "teks": "Pelat bergambar segitiga yang melintang di dahi. Ujungnya berupa bunga berkelopak dua belas di pelipis.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bunga dan segitiga",
+   "teks": "Bunga kecil di pipi dan deret segitiga di tengkuk, ditekan dari perunggunya.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Garis tepi",
+   "teks": "Garis timbul tipis di sekeliling bukaan wajah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pipi dan leher",
+   "teks": "Pipi menyatu dengan kubah dan menutup sebagian besar wajah. Pita lehernya dihias deret segitiga.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah bundar dari belahan kiri dan kanan. Helm aslinya 23 cm tinggi dan 18,5 cm lebar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit dengan zirah perunggu bergaya khas Kreta.",
+   "kenapa": "Zirah dada Kreta lebih pendek daripada zirah Yunani daratan. Pelat setengah lingkaran menutup perut bawah.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Dua belahan perunggu bergambar sama, dipaku jadi satu di tengah. Tingginya 23 cm.",
+   "kenapa": "Di atas dahi tertulis Neopolis, sebuah nama. Kami tidak tahu siapa yang menulisnya atau kenapa.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Dua lembar perunggu sampai pinggang, dengan dua hewan tegak tergurat di dada.",
+   "kenapa": "Zirah Kreta sekitar 5 sampai 10 cm lebih pendek daripada zirah daratan Yunani, dan tepi bawahnya hanya sedikit melebar.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai bundar 85 cm berwarna merah bata, dengan satu bunga berkelopak dua belas.",
+   "kenapa": "Bunga itu meniru hiasan di pelipis helm. Nisan Prinias menunjukkan perisai besar seperti ini, tetapi bukan gambarnya.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sandal kulit dengan tali di pergelangan kaki.",
+   "kenapa": "Di seluruh Kreta baru ditemukan empat pelindung betis, jadi kami memasang sandal saja. Bentuk sandalnya perkiraan.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang besi sepanjang 55 cm di pinggul kiri, dengan tali bahu.",
+   "kenapa": "Bilah Yunani pada abad ke-7 SM memendek menjadi 50 sampai 60 cm. Pedang ini perkiraan, bukan temuan Afrati.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran dan waktu helm pemuda bersayap.",
+   "judul": "Metropolitan Museum, 1989.281.50",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/255927"
+  },
+  {
+   "klaim": "Gambar, tulisan, dan cara pembuatan dua helm Afrati.",
+   "judul": "Media Center for Art History, Columbia, Two Helmets",
+   "url": "https://mcid.mcah.columbia.edu/photographic-print/2023_photocoll_0059_0068"
+  },
+  {
+   "klaim": "Zirah dada, tipe helm, pelat perut, dan nisan prajurit Kreta.",
+   "judul": "J. Obert 2023, Violence and Polis Formation on Crete",
+   "url": "https://escholarship.org/content/qt7b07r4rd/qt7b07r4rd.pdf?v=lg"
+  },
+  {
+   "klaim": "Ukuran dan cincin pelat perut.",
+   "judul": "Harvard Art Museums, 1991.46",
+   "url": "https://www.harvardartmuseums.org/collections/object/303775"
+  },
+  {
+   "klaim": "Pelat perut dengan nama Fisokrates.",
+   "judul": "Harvard Art Museums, 1991.38",
+   "url": "https://harvardartmuseums.org/collections/object/311834"
+  },
+  {
+   "klaim": "Panjang pedang Yunani abad ke-7 SM.",
+   "judul": "E. Jarva, Arming Greeks for Battle",
+   "url": "https://pdfcoffee.com/hoplite-and-greek-panoply-pdf-free.html"
+  },
+  {
+   "klaim": "Perdebatan tentang rampasan perang atau tarian perang.",
+   "judul": "Harvard Art Museums, 1991.42",
+   "url": "https://harvardartmuseums.org/collections/object/311835"
+  },
+  {
+   "klaim": "Penggalian gelap dan pengembalian ke Yunani.",
+   "judul": "Archaeology Magazine, 2026",
+   "url": "https://archaeology.org/?p=61406"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apa arti tulisan di dahinya?",
+    [
+     0.031,
+     0.117,
+     0.089
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di atas dahi tertulis Neopolis, sebuah nama. Kami tidak tahu siapa yang menulisnya atau kenapa."
+   ],
+   [
+    "zirah",
+    "Apa bedanya dengan zirah lain?",
+    [
+     0.047,
+     -0.42,
+     0.111
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah Kreta sekitar 5 sampai 10 cm lebih pendek daripada zirah daratan Yunani, dan tepi bawahnya hanya sedikit melebar."
+   ],
+   [
+    "mitra",
+    "Apakah cara memakainya pasti?",
+    [
+     0.03,
+     -0.731,
+     0.128
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Gambar Kreta dari masa itu tidak menunjukkannya. Patung kecil dari Albania memperlihatkan pelat serupa di bawah zirah."
+   ],
+   [
+    "tunik",
+    "Dari mana motif kotaknya?",
+    [
+     0.08,
+     -0.527,
+     0.083
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Rok pendek para pemuda di helm punya motif kotak. Tunik dan warna merahnya perkiraan kami."
+   ]
+  ]
+ }
+}

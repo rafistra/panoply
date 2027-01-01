@@ -1,0 +1,650 @@
+{
+ "id": "pemanahathena",
+ "nama": "Pemanah berpakaian Skythia",
+ "tahun": -510,
+ "tempat": "Athena, sekitar 510 SM",
+ "sub": "Athena, Yunani",
+ "peta": {
+  "w": "yunani",
+  "x": "Pemanah dari lukisan vas Athena: baju dan celana bermotif, tudung tinggi, busur lengkung, dan tabung panah di pinggul."
+ },
+ "lambang": "pemanah archer athena athens skythia scythian epiktetos gorytos busur komposit composite bow vas vase attika attic tudung runcing pointed cap celana motif patterned trousers yunani greece",
+ "pembuka": "Ia mengikuti sebuah piring yang ditandatangani pelukis Epiktetos, sekitar 520 sampai 510 SM. Piring itu kini ada di British Museum.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#d8c8a4",
+   "logam": 0,
+   "kasar": 0.8
+  },
+  "bulu_panah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.3,
+   "warna": "#d9d4c6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#a5824f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#5b4226",
+   "logam": 0,
+   "kasar": 0.42
+  },
+  "urat": {
+   "jenis": "polos",
+   "warna": "#b99b6a",
+   "logam": 0,
+   "kasar": 0.7
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "jalur": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#2f4370",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "tepi_cokelat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#5a3320",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "lipit": {
+   "jenis": "ubin",
+   "peta": "pattern.jpg"
+  },
+  "kempa": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#a07a50",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_wadah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6d4426",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#94683a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#7a2a22",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "jaket",
+  "sabuk",
+  "helm",
+  "panah",
+  "anak",
+  "busur"
+ ],
+ "ikut": {
+  "rambut": "jaket"
+ },
+ "tunda": [],
+ "datang": {
+  "anak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "busur": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jaket": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   3.02,
+   4.02
+  ]
+ ],
+ "atas_dekat": 0.38,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana bermotif",
+   "petak": 0,
+   "teks": "Celana ketat bermotif lonjong dan titik, dengan jalur pola di sisi luar.",
+   "kenapa": "Di lukisan vas, celana menandai orang asing atau pakaian asing. Motif di sini disalin dari piring Epiktetos.",
+   "tombol": "Pakai celana bermotif",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jaket bermotif",
+   "petak": 1,
+   "teks": "Jaket ketat berlengan panjang yang bertumpang di dada, dengan tepi bermeander.",
+   "kenapa": "Pelukisnya senang membuat pola yang rumit. British Museum menyebut pakaian ini lebih rumit daripada karya pelukis Psiax.",
+   "tombol": "Pakai jaket bermotif",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk sempit",
+   "petak": 2,
+   "teks": "Ikat pinggang polos. Di bawahnya ujung jaket jatuh berlipit halus.",
+   "kenapa": "Sabuk menahan jaket tetap rapat saat pemanah berlari. Letaknya jelas di piring, bahannya perkiraan.",
+   "tombol": "Pakai sabuk sempit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tudung tinggi",
+   "petak": 3,
+   "teks": "Tudung tinggi dengan dua lidah panjang yang jatuh sampai dada.",
+   "kenapa": "British Museum menilai tudung ini lebih dekat ke mode Persia daripada mode Skythia.",
+   "tombol": "Pakai tudung tinggi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tabung panah",
+   "petak": 4,
+   "teks": "Tabung berhias sisik di pinggul kiri, dengan penutup kulit bertepi gerigi.",
+   "kenapa": "Panah di pinggul cepat diambil sambil berlari. Di piring, tangan kanannya baru saja mencabut satu panah.",
+   "tombol": "Ambil tabung panah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Anak panah",
+   "petak": 5,
+   "teks": "Satu anak panah di tangan kanan, siap dipasang ke tali busur.",
+   "kenapa": "Di piring, tangan kanannya baru saja mencabut panah dari tabung. Panjang panahnya perkiraan kami.",
+   "tombol": "Ambil anak panah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Busur lengkung ganda",
+   "petak": 6,
+   "teks": "Busur pendek dengan pegangan yang masuk dan ujung yang melengkung keluar.",
+   "kenapa": "Lapisan kayu dan tanduk menyimpan lebih banyak tenaga daripada kayu saja. Panjang 80 cm kami hitung dari gambar.",
+   "tombol": "Ambil busur lengkung ganda",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana bermotif",
+   "teks": "Celana ketat bermotif lonjong dan titik, dengan jalur pola di sisi luar. Di lukisan vas, celana menandai orang asing atau pakaian asing. Motif di sini disalin dari piring Epiktetos.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "jaket",
+   "nama": "Jaket bermotif",
+   "teks": "Jaket ketat berlengan panjang yang bertumpang di dada, dengan tepi bermeander. Pelukisnya senang membuat pola yang rumit. British Museum menyebut pakaian ini lebih rumit daripada karya pelukis Psiax.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jaket__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk sempit",
+   "teks": "Ikat pinggang polos. Di bawahnya ujung jaket jatuh berlipit halus. Sabuk menahan jaket tetap rapat saat pemanah berlari. Letaknya jelas di piring, bahannya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Tabung panah",
+   "teks": "Tabung berhias sisik di pinggul kiri, dengan penutup kulit bertepi gerigi. Panah di pinggul cepat diambil sambil berlari. Di piring, tangan kanannya baru saja mencabut satu panah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "anak",
+   "nama": "Anak panah",
+   "teks": "Satu anak panah di tangan kanan, siap dipasang ke tali busur. Di piring, tangan kanannya baru saja mencabut panah dari tabung. Panjang panahnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^anak__"
+    ]
+   ]
+  },
+  {
+   "id": "busur",
+   "nama": "Busur lengkung ganda",
+   "teks": "Busur pendek dengan pegangan yang masuk dan ujung yang melengkung keluar. Lapisan kayu dan tanduk menyimpan lebih banyak tenaga daripada kayu saja. Panjang 80 cm kami hitung dari gambar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^busur__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Hiasan pilin",
+   "teks": "Satu pilin di sisi kepala, seperti pada piring.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Penutup tengkuk",
+   "teks": "Lembar lebar yang menutup tengkuk dan jatuh di punggung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Puncak tudung",
+   "teks": "Puncaknya tinggi dan tumpul, condong sedikit ke depan. Tinggi 30 cm kami hitung dari gambar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "pemanahathena_celana",
+   "kat": "pakaian",
+   "nama": "Celana bermotif",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana ketat bermotif lonjong dan titik, dengan jalur pola di sisi luar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pemanahathena_jaket",
+   "kat": "pakaian",
+   "nama": "Jaket bermotif",
+   "sebutan": "",
+   "jala": "^jaket__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Jaket ketat berlengan panjang yang bertumpang di dada, dengan tepi bermeander.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pemanahathena_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk sempit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Ikat pinggang polos. Di bawahnya ujung jaket jatuh berlipit halus.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pemanahathena_helm",
+   "kat": "pakaian",
+   "nama": "Tudung tinggi",
+   "sebutan": "kidaris",
+   "jala": "helm",
+   "langkah": 4,
+   "bahan": "Kulit atau kain kempa",
+   "teks": "Tudung tinggi dengan dua lidah panjang yang jatuh sampai dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pemanahathena_panah",
+   "kat": "senjata",
+   "nama": "Tabung panah",
+   "sebutan": "gorytos",
+   "jala": "^panah__",
+   "langkah": 5,
+   "bahan": "Kulit",
+   "teks": "Tabung berhias sisik di pinggul kiri, dengan penutup kulit bertepi gerigi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "pemanahathena_anak",
+   "kat": "senjata",
+   "nama": "Anak panah",
+   "sebutan": "",
+   "jala": "^anak__",
+   "langkah": 6,
+   "bahan": "Kayu, perunggu, bulu",
+   "teks": "Satu anak panah di tangan kanan, siap dipasang ke tali busur.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "pemanahathena_busur",
+   "kat": "senjata",
+   "nama": "Busur lengkung ganda",
+   "sebutan": "",
+   "jala": "^busur__",
+   "langkah": 7,
+   "bahan": "Kayu, tanduk",
+   "teks": "Busur pendek dengan pegangan yang masuk dan ujung yang melengkung keluar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Hiasan pilin",
+   "teks": "Satu pilin di sisi kepala, seperti pada piring.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Penutup tengkuk",
+   "teks": "Lembar lebar yang menutup tengkuk dan jatuh di punggung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Puncak tudung",
+   "teks": "Puncaknya tinggi dan tumpul, condong sedikit ke depan. Tinggi 30 cm kami hitung dari gambar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemanah ringan dengan pakaian bermotif dari kepala sampai mata kaki.",
+   "kenapa": "Ia tidak memakai zirah. Kecepatan dan jarak adalah perlindungannya.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Tudung tinggi dengan dua lidah panjang yang jatuh sampai dada.",
+   "kenapa": "British Museum menilai tudung ini lebih dekat ke mode Persia daripada mode Skythia.",
+   "t": 4
+  },
+  "badan": {
+   "isi": "Jaket ketat berlengan panjang yang bertumpang di dada, dengan tepi bermeander.",
+   "kenapa": "Pelukisnya senang membuat pola yang rumit. British Museum menyebut pakaian ini lebih rumit daripada karya pelukis Psiax.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Ia memerlukan dua tangan untuk memanah. Di piring itu ia tidak membawa perisai.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Ia tidak memakai alas kaki.",
+   "kenapa": "Di piring lukis yang kami ikuti, pemanah ini tidak memakai alas kaki.",
+   "t": 7
+  },
+  "senjata": {
+   "isi": "Tabung berhias sisik di pinggul kiri, dengan penutup kulit bertepi gerigi.",
+   "kenapa": "Panah di pinggul cepat diambil sambil berlari. Di piring, tangan kanannya baru saja mencabut satu panah.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Gambar pemanah, tanggal, ukuran piring, dan catatan tentang tudungnya.",
+   "judul": "British Museum 1837,0609.59, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/red-figured-plate-signed-by-epiktetos-as-painter/QQFE2-tKrUzbFA?hl=en"
+  },
+  {
+   "klaim": "Bentuk dan bahan busur Skythia pada lukisan vas.",
+   "judul": "Berkeley Undergraduate Journal of Classics",
+   "url": "https://journalpub.escholarship.org/ucbclassics_bujc/article/54975/galley/41452/download"
+  },
+  {
+   "klaim": "Lukisan pemanah lain dan para pemanah budak di Athena.",
+   "judul": "P. A. Harland, Scythian archers on Attic pottery",
+   "url": "https://www.philipharland.com/Blog/2022/08/scythians-attic-greek-depictions-of-scythian-archers-sixth-century-bce/"
+  },
+  {
+   "klaim": "Perdebatan tentang arti gambar pemanah ini.",
+   "judul": "L. M. Iancu 2016, Scythian Archers",
+   "url": "https://ceeol.com/search/article-detail?id=770422"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Dari mana bentuk tudung ini?",
+    [
+     0.028,
+     0.167,
+     0.08
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "British Museum menilai tudung ini lebih dekat ke mode Persia daripada mode Skythia."
+   ],
+   [
+    "jaket",
+    "Kenapa motifnya begitu ramai?",
+    [
+     0.094,
+     -0.518,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelukisnya senang membuat pola yang rumit. British Museum menyebut pakaian ini lebih rumit daripada karya pelukis Psiax."
+   ],
+   [
+    "jaket",
+    "Kenapa motifnya begitu ramai?",
+    [
+     0.094,
+     -0.518,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelukisnya senang membuat pola yang rumit. British Museum menyebut pakaian ini lebih rumit daripada karya pelukis Psiax."
+   ],
+   [
+    "sabuk",
+    "Apa gunanya sabuk ini?",
+    [
+     0.018,
+     -0.604,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk menahan jaket tetap rapat saat pemanah berlari. Letaknya jelas di piring, bahannya perkiraan."
+   ]
+  ]
+ }
+}
