@@ -6,8 +6,8 @@ def _nm(nm):
     while a in lapis: i+=1; a=f'{nm}#{i}'
     return a
 def kain_(g,nm,f,n): jala(g,_nm(nm),f.astype(F4),n)
-def jubah(nm='jubah',bahan='kain_jubah',kelim=-1.075,kerah='silang',bahan_kerah='kain_kerah',mekar=.030,lipit=0,gelombang=.0165,lengan=None,ujung=None,pita=.030,tebal=.0080,segitiga=10000,pinggang=.0065,leher=0.,kelim_pita=0.,longgar=0.,belah=0.,rapat=.0085,simpan_ke='luar_atas.npz',tanpa=False):
-    """jubah dengan rok yang jatuh dari pinggul. kelim: y tepi bawah. kerah: 'silang' (kiri menutup kanan), 'bulat', atau None. lipit: jumlah lipit rok (0 = bergelombang). lengan(s2,ang,no): jarak tambahan kain lengan, s2 = m dari siku ke arah tangan. ujung: s2 ujung lengan (None = pergelangan). belah: lebar belahan sisi di kelim"""
+def jubah(nm='jubah',bahan='kain_jubah',kelim=-1.075,kerah='silang',bahan_kerah='kain_kerah',mekar=.030,lipit=0,gelombang=.0165,lengan=None,ujung=None,pita=.030,tebal=.0080,segitiga=10000,pinggang=.0065,leher=0.,kelim_pita=0.,longgar=0.,belah=0.,rapat=.0085,simpan_ke='luar_atas.npz',tanpa=False,pendek=None):
+    """jubah dengan rok yang jatuh dari pinggul. pendek: lengan pendek, berakhir sekian meter di atas siku (s2 pada lengan(...) lalu diukur di sepanjang lengan atas). kelim: y tepi bawah. kerah: 'silang' (kiri menutup kanan), 'bulat', atau None. lipit: jumlah lipit rok (0 = bergelombang). lengan(s2,ang,no): jarak tambahan kain lengan, s2 = m dari siku ke arah tangan. ujung: s2 ujung lengan (None = pergelangan). belah: lebar belahan sisi di kelim"""
     with antre():
         m=irisan(kelim-.06,.16); g=m.g; X,Y,Z,dT,dA,no=m.X,m.Y,m.Z,m.dT,m.dA,m.no; del m; aX=np.abs(X); ang=np.arctan2(X,Z+.01); d1=np.maximum(dT,Y+.106)
         bdn=g.S(g.tutup(d1,.060,.004,2,True),.010)-rapat-longgar*bump(Y,-.52,-.20,.06,.08)-.0013*np.sin(ang*13+1.5*no)*bump(Y,-.56,-.30,.05,.08)
@@ -16,8 +16,9 @@ def jubah(nm='jubah',bahan='kain_jubah',kelim=-1.075,kerah='silang',bahan_kerah=
         else: lp=np.sin(ang*11+.9*no+.6*np.sin(ang*3))*.5+.5; rk=jatuh_kain(g,rk.copy(),-.70)-rapat-mekar*bw-(gelombang*lp-.004)*bw**.8
         bdn=(bdn*(1-w)+rk*w-pinggang*ss((-.50-Y)/.08)).astype(F4); del rk,lp,d1
         f2=u_(P['hand']-P['elbow']); s2=(aX-P['elbow'][0])*f2[0]+(Y-P['elbow'][1])*f2[1]+(Z-P['elbow'][2])*f2[2]; hj=mx(*[((sg*X-J['hand'][0])*fdir[0]+(Y-J['hand'][1])*fdir[1]+(Z-J['hand'][2])*fdir[2]+.022) for sg in(1,-1)]); uj=hj if ujung is None else (s2-ujung).astype(F4)
+        if pendek is not None: f1=u_(P['elbow']-P['shoulder']); s2=(aX-P['elbow'][0])*f1[0]+(Y-P['elbow'][1])*f1[1]+(Z-P['elbow'][2])*f1[2]; ujung=-pendek; uj=(s2+pendek).astype(F4)
         lg=g.S(dA,.005)-.0088-(lengan(s2,ang,no) if lengan else .0050*ss((s2+.10)/.18)+.0016*(1+np.sin(Y*74+1.4*no+ang*2))); lg=np.where(aX>.12,lg if ujung is not None else np.maximum(lg,hj),.2).astype(F4)
-        bd2=np.where((Y<-.36)&(aX>.10),np.maximum(bdn,.006-lg),bdn); ba=np.minimum(bd2,lg); jk=np.minimum(g.S(ba,.004),ba+.002).astype(F4); del ba,bd2; sel=np.where((lg<bdn-.001)&(aX>.12)&(s2>.0),uj,-.2)
+        bd2=np.where((Y<-.36)&(aX>.10),np.maximum(bdn,.006-lg),bdn); ba=np.minimum(bd2,lg); jk=np.minimum(g.S(ba,.004),ba+.002).astype(F4); del ba,bd2; sel=np.where((lg<bdn-.001)&(aX>.12)&((s2>.0)|(pendek is not None)),uj,-.2)
         dp=Z>-.03
         if kerah=='silang':
             g1_=(X-(.062-.60*(-.135-Y)))*.857; g2_=((-.062+.60*(-.135-Y))-X)*.857; blk=Y-(-.100+leher-.10*np.clip(Z,-.08,.05)); buang=np.maximum(np.where(dp&(Y>-.30),-np.maximum(np.minimum(g1_,.05),np.minimum(g2_,.05)),-.05),blk)
@@ -28,6 +29,7 @@ def jubah(nm='jubah',bahan='kain_jubah',kelim=-1.075,kerah='silang',bahan_kerah=
         if not tanpa:
             kain_(g,f'{nm}__{bahan}',mx(jk,-(jk+tebal),bts),segitiga)
             if kerah: kain_(g,f'{nm}__{bahan_kerah}',mx(jk-.0034,-(jk+.0070),ker,bts-.0016),4000)
+            if pita and pendek is not None: kain_(g,f'{nm}__{bahan_kerah}',mx(lg-.0020,-(lg+tebal),-(uj+.016),uj-.0010,.12-aX),1500)
             if pita and ujung is None: kain_(g,f'{nm}__{bahan_kerah}',mx(lg-.0022,-(lg+.0075),-(uj+.030),uj-.0010,.10-aX),1500)
             if kelim_pita: kain_(g,f'{nm}__{bahan_kerah}',mx(jk-.0022,-(jk+.0078),Y-(kelim+kelim_pita),(kelim-.0012)-Y,bts-.001),1900)
         np.savez(SINI+simpan_ke,jk=jk,bdn=bdn,lg=lg,lo=g.lo,h=g.h); SIMP['jubah']=(jk,g.lo.copy(),kelim)
