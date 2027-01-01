@@ -143,7 +143,7 @@ Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus ce
 - Kain yang melewati bahu harus memakai titik `(x, y, z)`, bukan `(derajat, y)`, karena permukaan bahu hampir datar.
 - Ukiran yang lebih halus dari jala masuk ke peta normal, contohnya `pelat_timbul` di `kartago/build.py`.
 - Ujung tali badan tidak ikut menyusut saat dihaluskan, jadi potongan depan dan belakang bertemu di bahu. Rambut tebal memakai `rambut_gumpal`. Benda yang tergantung di atas rok memakai `luar=` pada `gantung`.
-- `ruang` dihitung sendiri oleh `eastern/text.py` dari tinggi topi dan senjata. Isi `ruang` di `data.py` hanya kalau perlu lain.
+- `ruang` dihitung sendiri oleh `eastern/text.py` dari tinggi topi dan senjata. Tombak yang puncaknya di atas 2 m tampak utuh di langkahnya sendiri, lalu kamera mendekat lagi. Isi `ruang` di `data.py` hanya kalau perlu lain.
 - Id `kongo` adalah bangsawan pemanah dari pedalaman Angola, bukan Kerajaan Kongo.
 
 ## Zirah Yunani: alat tambahan di `greek/`

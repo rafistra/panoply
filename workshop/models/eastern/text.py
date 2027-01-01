@@ -25,9 +25,10 @@ def titik(V,ka=.35):
     c=np.median(V,0); d=np.array([np.sin(ka),0,np.cos(ka)]); n=V[np.argmax(V@d-1.6*np.abs(V[:,1]-c[1])-.4*np.abs(V[:,0]-c[0]-.03))]; return [round(float(x),3) for x in n]
 def ruang_kamera(urut,G):
     # [langkah, setengah lebar, tinggi]: bingkai melebar saat topi atau senjata yang tinggi dipasang, supaya tidak terpotong
+    # tombak yang sangat panjang (puncak di atas 2 m) tampak utuh di langkahnya sendiri; di langkah berikutnya kamera mendekat lagi, supaya orangnya tidak jadi kecil
     x,y=.45,.16; R=[[0,x,y]]
     for k,g in enumerate(urut):
-        v=np.concatenate(G(g)) if G(g) else np.zeros((1,3)); a,b=max(x,round(float(np.abs(v[:,0]).max())+.02,2)),max(y,round(float(v[:,1].max())+.05,2))
+        v=np.concatenate(G(g)) if G(g) else np.zeros((1,3)); a,b=max(x,round(float(np.abs(v[:,0]).max())+.02,2)),max(1. if y>2 else y,round(float(v[:,1].max())+.05,2))
         if (a,b)!=(x,y): R+=[[k,x,y],[round(k+.6,1),a,b]]; x,y=a,b
     return [r for j,r in enumerate(R) if j==0 or r!=R[j-1] and not(j==1 and r[0]==0)]
 def susun(z,lapor):
@@ -72,7 +73,7 @@ def susun(z,lapor):
     wakil=dict(helm=br('helm'),badan=z.get('badan') or (pk[-1] if pk else br('tunik','kaftan','kemeja','jaket')),perisai=br('perisai'),kaki=br('betis','kaki','bot','sepatu','sandal','selop','umbai_kaki'),senjata=z.get('senjata') or (sj[0] if sj else None)); tiada=dict(helm=('Tanpa helm.|No helmet.'),perisai=('Ia tidak membawa perisai.|He carries no shield.'),kaki=('Kakinya telanjang.|He goes barefoot.'),senjata=('Tanpa senjata di tangan.|No weapon in hand.')); o['banding']=dict(semua=dict(isi=ID(z['semua'][0],110,'semua'),kenapa=ID(z['semua'][1],150,'semua'),t=len(lap)))
     for t,g in wakil.items():
         if g: l=lap[g]; o['banding'][t]=dict(isi=ID(l['teks']),kenapa=ID(l['m']),t=main[g]+1)
-        else: o['banding'][t]=dict(isi=ID(tiada[t]),kenapa=ID(z['tanpa'][t],150,t),t=len(lap))
+        else: o['banding'][t]=dict(isi=ID(z.get('tiada',{}).get(t) or tiada[t]),kenapa=ID(z['tanpa'][t],150,t),t=len(lap))
     for s in {s for l in z['lapis'] for s in l['s']}: k,j,u=z['sumber'][s]; US[f'{i}_{s}']=dict(klaim=ID(k),judul=ID(j),url=u)
     o['sumber']=[dict(klaim=ID(k),judul=ID(j),url=u) for k,j,u in z['sumber']]
     hd=[g for g in ([ 'helm'] if h is not None else [])+[wakil['badan']]+[g for g in pk if g!=wakil['badan']]+[g for g in lap if lap[g]['kat']=='pakaian' and g not in('celana','sepatu','bot','lilit','sandal','selop')] if g and G(g)][:4]; T=[]; hen=[]
