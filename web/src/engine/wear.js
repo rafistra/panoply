@@ -169,11 +169,22 @@ const lambangK={};function capLambang(id){return lambangK[id]??=(()=>{const q=PU
   for(const b of q.bentuk){g.beginPath();b.poli.forEach(([x,y],i)=>g[i?'lineTo':'moveTo']((x-x0)/(x1-x0)*W,(y-y0)/(y1-y0)*H));g.closePath();g.fillStyle=b.warna;g.fill();g.save();g.clip();g.strokeStyle='rgba(0,0,0,.28)';g.lineWidth=.0026/(y1-y0)*H;g.stroke();g.restore()}
   const d=g.getImageData(0,0,W,H).data,k=new THREE.Color(q.bentuk[0].warna).convertLinearToSRGB();for(let i=0;i<d.length;i+=4)if(!d[i+3]){d[i]=k.r*255;d[i+1]=k.g*255;d[i+2]=k.b*255}
   const t=new THREE.DataTexture(new Uint8Array(d.buffer),W,H);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.anisotropy=HPr?2:8;t.needsUpdate=true;return{peta:t,kotak:[x0,x1,q.y+y0,q.y+y1],sisi:1,muka:1}})()}
+// muka perisai dari pustaka, dalam meter: lebar w dan tinggi h. bentuk: pita [dari, sampai] dan t dihitung dari atas (0..1), tegak dan datar = tebal palang, poli = meter dari titik (tengah, t). 'polos' = warna dasar saja
+const mukaK={};function gambarMuka(id,w,h,flipY=false){const kc=[id,w.toFixed(3),h.toFixed(3),flipY].join('|');return mukaK[kc]??=(()=>{const q=id==='polos'?{dasar:PUSTAKA.lambang.templar.perisai.dasar,bentuk:[]}:PUSTAKA.lambang[id]?.perisai;if(!q)throw new Error('lambang perisai tidak ada di materials.json: '+id);
+  const W=720,H=Math.round(W*h/w),s=W/w,bulat=h/w<1.1,c=document.createElement('canvas'),g=c.getContext('2d',{willReadFrequently:true});c.width=W;c.height=H;g.fillStyle=q.dasar;g.fillRect(0,0,W,H);
+  for(const b of q.bentuk){const t=(bulat&&b.datar?.5:b.t)*H;g.fillStyle=b.warna;g.strokeStyle='rgba(0,0,0,.35)';g.lineWidth=1.5;g.beginPath();if(b.pita)g.rect(0,b.pita[0]*H,W,(b.pita[1]-b.pita[0])*H);else if(b.tegak)g.rect(W/2-b.tegak*s/2,-9,b.tegak*s,H+18);else if(b.datar)g.rect(-9,t-b.datar*s/2,W+18,b.datar*s);else{b.poli.forEach(([x,y],i)=>g[i?'lineTo':'moveTo'](W/2+x*s,t-y*s));g.closePath()}g.fill()}
+  // cat lama: belang, terkelupas, dan goresan. acaknya tetap, jadi gambarnya selalu sama
+  let n=7;const a=()=>{n=n+0x6D2B79F5|0;let t=Math.imul(n^n>>>15,1|n);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  for(let i=0;i<150;i++){const x=a()*W,y=a()*H,r=30+a()*120,d=g.createRadialGradient(x,y,0,x,y,r),k=a()<.6?'60,44,28':'255,246,226';d.addColorStop(0,`rgba(${k},${.05+a()*.05})`);d.addColorStop(1,`rgba(${k},0)`);g.fillStyle=d;g.fillRect(x-r,y-r,2*r,2*r)}
+  for(let i=0;i<150;i++){const x=a()*W,y=a()*H,tepi=Math.min(x,W-x)/W<.16||y/H<.1,r=(1.5+a()*a()*9)*(tepi?1.5:1),m=5+(a()*5|0);g.beginPath();for(let j=0;j<m;j++){const z=j/m*6.283,R=r*(.5+a()*.8);g[j?'lineTo':'moveTo'](x+Math.cos(z)*R*1.5,y+Math.sin(z)*R)}g.closePath();g.fillStyle=`rgba(${a()<.5?'150,124,92':'118,92,64'},${.55+a()*.35})`;g.fill()}
+  for(let i=0;i<36;i++){const x=a()*W,y=a()*H*.9,z=.4+a()*1.4,l=12+a()*80;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(z)*l,y+Math.sin(z)*l);g.strokeStyle=`rgba(70,52,34,${.25+a()*.4})`;g.lineWidth=.8+a()*1.2;g.stroke()}
+  const I=g.getImageData(0,0,W,H),d=I.data;for(let i=0;i<d.length;i+=4){const k=1+(a()-.5)*.07;d[i]*=k;d[i+1]*=k;d[i+2]*=k}g.putImageData(I,0,0);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.flipY=flipY;t.anisotropy=HPr?2:8;return t})()}
 // bahan paket: {jenis:'anyam'|'polos'|'ubin', warna, kasar, logam, dua, ...}; nama yang tidak ada di paket memakai bahan bawaan
 function bahanP(z,b,m){/*perisai_dua*/if(z?.paket==='richard'&&b==='perisai'&&m==='kulit')m='kulit',z={...z,bahan:{...z.bahan,kulit:{...z.bahan.kulit,dua:true}}};const x=bahanP_(z,b,m),s=resepB(z?.bahan?.[b+'__'+m]??z?.bahan?.[m]);if(s?.usang)x.userData.jenisU=s.usang;return x}
 function bahanP_(z,b,m){const s=resepB(z?.bahan?.[b+'__'+m]??z?.bahan?.[m]);if(!s)return S_[m](b);const u=f=>f.includes('/')?f:`../armours/${z.paket}/`+f,o={color:s.warna??'#ffffff',roughness:s.kasar??.8,metalness:s.logam??0,side:s.dua?THREE.DoubleSide:THREE.FrontSide,vertexColors:!!s.warnaTitik};
   if(s.jenis==='anyam'){const x=bahan(s.tekstur??'weave',s.ubin??.06,s.kuat??.5,o);if(s.tanda)capKain(x,s.tanda.map(q=>q.lambang?{...capLambang(q.lambang),...q}:{...q,peta:ubinDatar(u(q.gambar))}));return x}
-  if(s.jenis==='ubin'){if(s.peta)o.map=ubin(u(s.peta),true);if(s.normal){o.normalMap=ubin(u(s.normal));o.normalScale=new THREE.Vector2(s.kuat??1,s.kuat??1)}if(s.orm){o.roughnessMap=o.metalnessMap=ubin(u(s.orm))}}
+  if(s.jenis==='ubin'){if(s.muka)o.map=gambarMuka(s.muka,...s.ukuran);else if(s.peta)o.map=ubin(u(s.peta),true);if(s.normal){o.normalMap=ubin(u(s.normal));o.normalScale=new THREE.Vector2(s.kuat??1,s.kuat??1)}if(s.orm){o.roughnessMap=o.metalnessMap=ubin(u(s.orm))}}
   return new THREE.MeshStandardMaterial(o)}
 const ubinDatar=f=>{const t=tex(f,true);t.wrapS=t.wrapT=THREE.ClampToEdgeWrapping;return t};
 // lambang di kain: gambar beralfa diproyeksikan dari depan (sisi 1) atau belakang (sisi -1) pada kotak [x0,x1,y0,y1]
@@ -230,4 +241,4 @@ function gerakSamurai(o,t){const K=o.j.pose,a=halus((t-4)*1.4),b=halus((t-10)/.7
   for(const n in o.tulang){qa.fromArray([0,0,0,1]);qb.fromArray(K.siaga[n]??[0,0,0,1]);qa.slerp(qb,a);qb.fromArray(K.akhir[n]??[0,0,0,1]);o.tulang[n].quaternion.copy(qa).slerp(qb,b)}
   if(t>10){o.tulang.badan.updateMatrixWorld(true);for(const [n,P] of Object.entries(o.j.pegang)){const d=o.kel[n];o.tulang[P.tulang].matrixWorld.decompose(va,q0,vs_);d.position.fromArray(P.p).applyQuaternion(q0).add(va);d.quaternion.copy(q0).multiply(qa.fromArray(P.q))}}}
 
-export {usU,US_,jenisP,jenisUsang,usang,usangBenda,usangKuda,BV,topiBesi,dandan,ambil,urai,ZIRAH,halus,PAKET,bahanP,resepB,capKain,capLambang,orang,muat,pudar,q0,va,sumbuY,vs_};
+export {usU,US_,jenisP,jenisUsang,usang,usangBenda,usangKuda,BV,topiBesi,dandan,ambil,urai,ZIRAH,halus,PAKET,bahanP,resepB,capKain,capLambang,gambarMuka,orang,muat,pudar,q0,va,sumbuY,vs_};

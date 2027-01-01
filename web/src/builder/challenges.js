@@ -5,6 +5,7 @@ import {Tb,esc,tbB,srcB,AKS} from '../ui/atlas.js';
 import {RKT} from './builder.js';
 import {GRP,RKL,DUAT,PDK,RKA,benR,tulisR,gantiR} from './layers.js';
 import {slotR,ambilS,taruhS,bintangH,jndR} from './share.js';
+import {KOSONGW} from './finishes.js';
 
 // ==== tantangan: susun zirah untuk satu tahun, lalu diperiksa bagian demi bagian ====
 // rentang: kira-kira tahun sebuah bentuk dipakai di medan perang Eropa, dan sumbernya. angka batasnya pembulatan, bukan tanggal pasti
@@ -56,8 +57,8 @@ function nilaiT(T,S){const H=[],W=T.w.split(' '),dua=DUAT.has(S.senjata),ord={};
 // ---- halaman tantangan ----
 const skorT=()=>ambilS('panoply_tantangan',{});
 function daftarT(){const S=skorT();jndR(Dw('Tantangan','Challenges'),`<p>${Dw('Mulai dari manekin kosong, pilih perlengkapan yang cocok dengan tahunnya, lalu tekan Periksa. Topi dalam dan sabuk tidak dinilai.','Start from a bare mannequin, pick the gear that fits the year, then press Check. The cap and belt are not scored.')}</p><div class="ttL">${TTG.map(T=>`<button data-x="ttmulai" data-i="${T.id}"><span><b>${Tb(T.j)}</b><span>${Tb(T.d)}</span></span>${bintangH(S[T.id]??0,20)}</button>`).join('')}</div>`)}
-function mulaiT(id){const T=TTG.find(q=>q.id===id);if(!T)return;$('bkP').close();u_ttK({...T,h0:null});u_rkTab('kepala');u_rkLp({kepala:'helm',badan:'kain',lengan:'tangan',kaki:'pkaki'});const S={z:T.z};for(const s of Object.keys(RKA[T.z]))S[s]='tanpa';u_rkPesan('');if(rkS.z===T.z&&rute==='rakit/'+T.z){gantiR({...S,w:undefined,l:undefined})}else{u_rkMasuk(S);aksi.pergi('rakit/'+T.z,true)}}
-function keluarT(){const z=ttK?.z??rkS.z;u_ttK(null);u_rkPesan('');gantiR({z,...RKA[z],w:undefined,l:undefined})}
+function mulaiT(id){const T=TTG.find(q=>q.id===id);if(!T)return;$('bkP').close();u_ttK({...T,h0:null});u_rkTab('kepala');u_rkLp({kepala:'helm',badan:'kain',lengan:'tangan',kaki:'pkaki'});const S={z:T.z};for(const s of Object.keys(RKA[T.z]))S[s]='tanpa';u_rkPesan('');if(rkS.z===T.z&&rute==='rakit/'+T.z){gantiR({...S,...KOSONGW})}else{u_rkMasuk(S);aksi.pergi('rakit/'+T.z,true)}}
+function keluarT(){const z=ttK?.z??rkS.z;u_ttK(null);u_rkPesan('');gantiR({z,...RKA[z],...KOSONGW})}
 function periksaT(){if(!ttK)return;const N=nilaiT(ttK,rkS);ttK.hsl=N;const S=skorT();if(!ttK.contek&&N.b>(S[ttK.id]??0)){S[ttK.id]=N.b;taruhS('panoply_tantangan',S)}u_kunciB_('');tulisR();hasilT()}
 function hasilT(){const N=ttK.hsl,sal=N.H.filter(q=>!q.ok),ben=N.H.filter(q=>q.ok),src=[...new Set(N.H.flatMap(q=>q.r?.s??[]))],bar=q=>`<li data-ok="${q.ok}"><b>${esc(q.nm)}</b><span>${esc(q.a)}</span></li>`;
   jndR(Tb(ttK.j),`<div class="hslT">${ttK.contek?'':bintangH(N.b,40)}<p><b>${N.b===3?Dw('Semua cocok.','Everything fits.'):Dw(`${N.ok} dari ${N.n} bagian cocok.`,`${N.ok} of ${N.n} parts fit.`)}</b>${ttK.contek?'<br>'+Dw('Contohnya sudah dibuka, jadi bintangnya tidak dicatat. Mulai lagi untuk mendapatkannya.','The example has been opened, so no stars are recorded. Start again to earn them.'):''}</p></div>${sal.length?`<h3>${Dw('Perlu diperbaiki','To fix')}</h3><ul class="nlT">${sal.map(bar).join('')}</ul>`:''}${ben.length?`<h3>${Dw('Sudah cocok','Already right')}</h3><ul class="nlT">${ben.map(bar).join('')}</ul>`:''}<div class="brs2" style="margin-top:14px;flex-wrap:wrap">${N.b===3?tbB(Dw('Bagikan','Share'),'rkbagi')+tbB(Dw('Tantangan lain','More challenges'),'ttdaftar',1):tbB(Dw('Lihat contoh','See an example'),'ttcontoh')+tbB(Dw('Perbaiki','Fix it'),'tutupP',1)}</div>
