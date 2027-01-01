@@ -1,0 +1,8 @@
+# helm kulit berlapis sisik perunggu, puncak bertombol, tepi kulit merah, tali dagu -> kepala.npy
+from toolkit import *
+K=Kaku(); M=Mangkuk(np.array([0,.10,.22,.34,.46,.58,.70,.80,.90,.97,1.]),np.array([0,.022,.048,.075,.102,.127,.152,.174,.198,.216,.224]),np.array([1.01,1.015,.995,.955,.885,.785,.645,.495,.315,.165,.050]),YR=.022,ZC=.002,AX=.1070,AF=.1250,AB=.1250); print('kepala ke helm mm',M.jarak_kepala())
+a=np.linspace(0,2*pi,97); K.lembar('kabuto_dalam__kulit_alas',M,a,np.linspace(.0,.99,30),-.0030,.0034,M.luar); n=helm_sisik(K,'kabuto_sisik__sisik_kecil',M,.008,.93,8,.030,dasar=.0010,tumpang=.55,bulat=(0.,.28),nv=5,ol=.14,rng=np.random.default_rng(3)); print('sisik helm',n)
+y1=M.YR+M.H; KP=Kaku(); balok(KP,'p',np.array([-.030,-.028,-.012,.0,.012,.020,.024]),np.array([.040,.040,.030,.013,.0105,.0115,.0050]),np.array([.044,.044,.033,.013,.0105,.0115,.0050]),2.,nn=24); K.tambah('kabuto_puncak__perunggu',putar(KP.hasil()['p'],np.eye(3),np.array([0,y1+.004,M.ZC])))
+for s0,nm in((.0,'kabuto_dalam__kulit_merah'),): K.lembar(nm,M,a,np.linspace(.0,.060,4),.0006,.0052,M.luar); K.pipa(nm,M(a[:-1],.0,.0012),.0036,True,ns=7)
+KT=Kulit(np.load(SINI+'medan.npz')['dT'],np.array([-.47,yF-.04,-.40]),.004); u0=W(84); q0=M(np.array([u0,-u0]),.02,-.002); pt=np.array([q0[0],[.092,-.010,.010],[.083,-.060,.030],[.058,-.108,.056],[.030,-.128,.078],[0,-.133,.086],[-.030,-.128,.078],[-.058,-.108,.056],[-.083,-.060,.030],[-.092,-.010,.010],q0[1]]); c=Cs(np.arange(11),pt)(np.linspace(0,10,70)); c[5:-5]=KT.tempel(c[5:-5],.0032,4); K.pipa('kabuto_tali__kulit_merah',N.gaussian_filter1d(c,1.5,axis=0,mode='nearest'),.0030,ns=6)
+o={n:(m if 'sisik' in n else m[:3]) for n,m in K.hasil().items()}; simpan('kepala.npy',o); jumlah(o)
