@@ -1,0 +1,15 @@
+# Hoplites Sparta di Sphakteria 425 SM: perisai perunggu rampasan dari Pylos, helm pilos, tunik satu bahu
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('sphakteria'); K=Z.K
+Z.bahan('besi','besi_tempa','perunggu','perunggu_terang','linen','linen_putih','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','gading','kulit_perisai','tali_pegangan','tepi_sepatu','bulu_kuda','rambut_kepala','gagang',wol_tunik='wol_halus #7e2a24',tepi_merah='wol_halus #6c221e',sabuk_='pita #5a3a24')
+Z.sandal(naik=.034)
+exomis(Z,'tunik','wol_tunik',hem=-.985,tepi='tepi_merah')
+Z.sabuk('sabuk','sabuk_',y=-.600,w=.0150,ujung=.10)
+Z.rambut(janggut=True); rambut_panjang(Z,nm='janggut')
+H=helm_pilos(Z)
+KP=Kaku(); g=sarung_xiphos(KP,LB=.34,gagang='gagang'); Z.telamon(KP,g)
+S=Kaku(); dl,bl,HZ=aspis(S,R=.46,bibir=.056,muka='perunggu_terang',dalam_=.100)
+Z.ikut=dict(janggut='tunik')
+T=Kaku(); b=dory(T,L_atas=1.32,bawah=-1.10,mata=.28,r=.0125)
+Z.selesai(['sepatu','tunik','sabuk','helm','pedang','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0125,titik=(-.40,-.52,.225),lantai=b),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=HZ,r=.0082,hadap=65))
