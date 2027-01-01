@@ -64,7 +64,7 @@ vec3 pn=normalize(no+vec3(0.,tx.y,tx.x)*bw.x+vec3(ty.x,0.,ty.y)*bw.y+vec3(tz.x,t
   m.customProgramCacheKey=()=>'tiga-arah';m.userData.tk=nm;return m}
 const kulit=(c,r=.62)=>()=>new THREE.MeshStandardMaterial({color:c,roughness:r}),logam=(c,r)=>()=>new THREE.MeshStandardMaterial({color:c,metalness:1,roughness:r});
 const B={
-  tangan:()=>B.manekin(),tubuh:()=>B.manekin(),
+  tangan:()=>B.manekin(),tubuh:()=>B.manekin(),telapak_kaki:()=>B.manekin(),
   sarung_tangan:()=>bahan('mail',.036,1.25,{color:0xa9adb4,metalness:.9,roughness:.42}),
   telapak:kulit(0x7a4a26,.75),sabuk_pedang:kulit(0x8a5a30),
   pedang_bilah:logam(0xd6d9de,.2),pedang_logam:logam(0xb0b3b8,.34),pedang_gagang:kulit(0x4a2414,.7),
