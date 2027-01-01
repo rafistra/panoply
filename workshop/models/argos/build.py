@@ -1,0 +1,16 @@
+# Prajurit Argos sekitar 720 SM: helm kerucut berjambul tinggi dan zirah lonceng dari makam 45 di Argos
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('argos'); K=Z.K
+Z.bahan('besi','besi_tempa','perunggu','perunggu_terang','linen','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','gading',wol_tunik='wol_halus #dccfae',hem_bata='pita #97452d',bulu_='polos #2c1714')
+Z.sandal(naik=.034)
+Z.baju('tunik','wol_tunik',hem=-.985,leher=-.135,lengan=.18,longgar=.004,lengan_prof=[(0,.005),(.18,.016)],kibar=.040,lipat=.022,tepi='hem_bata',tepi_w=.011,tepi_di=('hem',),ikat=-.60)
+Z.zirah_dada('zirah','perunggu_terang',y0=-.690,y_leher=-.215,y_ketiak=-.400,ruang=.007,teb=.0020,relief=lonceng(),kembang=.040,tepi=.0034,nu=97,nv=81); Z.tambah_medan(('zirah__',))
+for y,o in((-.580,.0010),(-.594,.0010),(-.608,.0014),(-.676,.0010)): F=Z.pita_badan('zirah','perunggu_terang',y-.003,y+.003,off=o,teb=.0022)
+H=Helm(Z,AX=.1010,AF=.1230,AB=.1260,Yb=.046,Yt=.215,pang=2.1,profil=[(0,1),(.12,.965),(.32,.83),(.54,.62),(.76,.37),(.92,.19),(1,.09)])
+H.kubah('perunggu_terang',gulung=.0016); H.dinding_garis('perunggu_terang',[(180,.120),(150,.118),(128,.108),(110,.084),(98,.088),(88,.122),(76,.160),(66,.178),(60,.180),(60,.180),(48,.150),(40,.105),(37,.060),(35,.020),(33,.008),(33,.008),(16,.005),(0,.004)],lu=lambda t,d:.014*np.clip((d-.06)/.05,0,1)**2*(q_(t)>115)+.004*np.clip(1-q_(t)/40,0,1)); H.tepi_garis('perunggu_terang',jarak=.006)
+for y in(.006,-.006): a=np.linspace(-np.pi,np.pi,25)[:-1]; a=a[np.abs(a)>W(36)] if y<0 else a; P_=np.array([H(t,max(y,0)/H.LP,.0008) if y>=0 else H(t,.035,.0008) for t in a]); paku(K,H.tahap('hias',15,[0,.02,.10])+'__perunggu_terang',P_,u_(P_*[1,0,1]),.0034,.0022)
+jambul_tinggi(H,'bulu_',tiang=.092,busur=.100,lebar=.020,bulu=.050)
+LB=.72; lb=[(0,.0200),(.5,.0190),(.88,.0140),(1,.0010)]; KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='perunggu',gelang=(.05,.18),nm='pedang',gelang_h=.008,ujung=.035); gagang_pedang(KP,'pedang__gading',GP=.050,lilit=0); palang_pedang(KP,'pedang__gading',.008,L=.026,h=.0060,t=.0095); palang_pedang(KP,'pedang__gading',-.052,L=.030,h=.0060,t=.0095); Z.telamon(KP,g)
+T=Kaku(); b=dory(T,L_atas=1.10,bawah=-1.10,mata=.30,r=.0122,tumit='besi')
+Z.selesai(['sepatu','tunik','zirah','helm','pedang','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0122,titik=(-.40,-.52,.235),lantai=b))
