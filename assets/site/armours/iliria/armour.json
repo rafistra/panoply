@@ -1,0 +1,769 @@
+{
+ "id": "iliria",
+ "nama": "Prajurit Iliria",
+ "tahun": -500,
+ "tempat": "Balkan barat, sekitar 500 SM",
+ "sub": "Balkan barat",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Prajurit dari masa makam Trebenishte, dengan helm perunggu berwajah terbuka dan dua rusuk di puncaknya."
+ },
+ "lambang": "iliria illyria illyrian trebenishte ohrid makedonia balkan helm perunggu bronze helmet tombak spear perisai shield kuno ancient",
+ "pembuka": "Helmnya mengikuti helm dari makam V di Trebenishte dekat Danau Ohrid. Ukuran dan senjatanya diambil dari makam di dekat Neum, Bosnia-Herzegovina.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a3f2c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_tenun": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#d9c79a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4a2c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "cat_perisai": {
+   "jenis": "polos",
+   "warna": "#d8cba6",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   3.02,
+   4.02
+  ]
+ ],
+ "atas_dekat": 0.35,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sepatu kulit rendah dengan tali di punggung kaki.",
+   "kenapa": "Alas kaki dari makam ini tidak selamat. Sepatu sederhana ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol",
+   "petak": 1,
+   "teks": "Tunik berlengan pendek sampai atas lutut, dengan tepi bermotif tenun.",
+   "kenapa": "Zirah pelat di dunia Iliria hanya dikenal dari Slovenia, dan umurnya lebih tua dari prajurit ini.",
+   "tombol": "Pakai tunik wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sabuk berpelat bundar",
+   "petak": 2,
+   "teks": "Sabuk kulit dengan satu pelat perunggu bergaris tengah 8,2 cm.",
+   "kenapa": "Pelat seperti ini ditemukan di makam dekat Neum. Letaknya di perut adalah tafsiran kami.",
+   "tombol": "Pakai sabuk berpelat bundar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm tipe Iliria",
+   "petak": 3,
+   "teks": "Kubah perunggu dengan bukaan persegi, pelindung pipi runcing, dan dua rusuk di puncak.",
+   "kenapa": "Tipe ini berawal di Peloponnesos dan juga dipakai orang Yunani dan Makedonia. Namanya datang dari para peneliti.",
+   "tombol": "Pasang helm tipe Iliria",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang lengkung",
+   "petak": 4,
+   "teks": "Pedang besi bermata satu yang tajam di sisi dalam lengkungnya.",
+   "kenapa": "Bentuk ini memusatkan tenaga tebasan di ujung. Dari makam Neum hanya pecahannya yang selamat, jadi panjang dan gagangnya perkiraan.",
+   "tombol": "Ambil pedang lengkung",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 5,
+   "teks": "Mata besi berbentuk daun dengan rusuk tengah, pada gagang kayu.",
+   "kenapa": "Di makam Neum panjangnya 24 sampai 51 cm. Kami memakai sekitar 35 cm. Gagangnya perkiraan karena kayunya sudah hilang.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai bundar",
+   "petak": 6,
+   "teks": "Perisai bundar sekitar 60 cm dengan hiasan lingkaran dan setengah lingkaran.",
+   "kenapa": "Hiasannya mengikuti uraian umum tentang perisai Iliria. Ukuran dan warnanya perkiraan kami.",
+   "tombol": "Ambil perisai bundar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah dengan tali di punggung kaki. Alas kaki dari makam ini tidak selamat. Sepatu sederhana ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol",
+   "teks": "Tunik berlengan pendek sampai atas lutut, dengan tepi bermotif tenun. Zirah pelat di dunia Iliria hanya dikenal dari Slovenia, dan umurnya lebih tua dari prajurit ini.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berpelat bundar",
+   "teks": "Sabuk kulit dengan satu pelat perunggu bergaris tengah 8,2 cm. Pelat seperti ini ditemukan di makam dekat Neum. Letaknya di perut adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang lengkung",
+   "teks": "Pedang besi bermata satu yang tajam di sisi dalam lengkungnya. Bentuk ini memusatkan tenaga tebasan di ujung. Dari makam Neum hanya pecahannya yang selamat, jadi panjang dan gagangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Mata besi berbentuk daun dengan rusuk tengah, pada gagang kayu. Di makam Neum panjangnya 24 sampai 51 cm. Kami memakai sekitar 35 cm. Gagangnya perkiraan karena kayunya sudah hilang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar",
+   "teks": "Perisai bundar sekitar 60 cm dengan hiasan lingkaran dan setengah lingkaran. Hiasannya mengikuti uraian umum tentang perisai Iliria. Ukuran dan warnanya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul",
+   "teks": "Rambut kuda di antara dua rusuk. Pengaitnya ada pada helm asli, tetapi rambutnya sendiri tidak selamat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_palmet",
+   "nama": "Palmet perak",
+   "teks": "Hiasan perak berbentuk daun palem di sudut antara pipi dan tengkuk. Yang kiri selamat, yang kanan kami cerminkan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_palmet(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_lembar",
+   "nama": "Pita emas",
+   "teks": "Pita emas bercetak anyaman di dahi. Motifnya sama dengan topeng emas dari makam I.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_lembar(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Dua rusuk",
+   "teks": "Dua garis timbul dari dahi sampai tengkuk. Lajur di antaranya adalah tempat jambul.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk_dalam",
+   "nama": "Rusuk dalam",
+   "teks": "Garis timbul yang membatasi lajur jambul dari sisi dalam.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk_dalam(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi menyatu dengan helm dan meruncing ke bawah. Panjangnya 14 cm pada helm dari Neum.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Satu lembar perunggu yang ditempa. Helm dari Neum tingginya 24,6 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "iliria_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah dengan tali di punggung kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "iliria_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek sampai atas lutut, dengan tepi bermotif tenun.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "iliria_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berpelat bundar",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit dengan satu pelat perunggu bergaris tengah 8,2 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "iliria_helm",
+   "kat": "helm",
+   "nama": "Helm tipe Iliria",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 4,
+   "bahan": "Perunggu, emas, perak",
+   "teks": "Kubah perunggu dengan bukaan persegi, pelindung pipi runcing, dan dua rusuk di puncak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "iliria_pedang",
+   "kat": "senjata",
+   "nama": "Pedang lengkung",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 5,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang besi bermata satu yang tajam di sisi dalam lengkungnya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "iliria_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 6,
+   "bahan": "Besi, kayu",
+   "teks": "Mata besi berbentuk daun dengan rusuk tengah, pada gagang kayu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "iliria_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 7,
+   "bahan": "Kayu, kulit",
+   "teks": "Perisai bundar sekitar 60 cm dengan hiasan lingkaran dan setengah lingkaran.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul",
+   "teks": "Rambut kuda di antara dua rusuk. Pengaitnya ada pada helm asli, tetapi rambutnya sendiri tidak selamat.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Palmet perak",
+   "teks": "Hiasan perak berbentuk daun palem di sudut antara pipi dan tengkuk. Yang kiri selamat, yang kanan kami cerminkan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita emas",
+   "teks": "Pita emas bercetak anyaman di dahi. Motifnya sama dengan topeng emas dari makam I.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dua rusuk",
+   "teks": "Dua garis timbul dari dahi sampai tengkuk. Lajur di antaranya adalah tempat jambul.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rusuk dalam",
+   "teks": "Garis timbul yang membatasi lajur jambul dari sisi dalam.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pipi dan tengkuk",
+   "teks": "Pelindung pipi menyatu dengan helm dan meruncing ke bawah. Panjangnya 14 cm pada helm dari Neum.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Satu lembar perunggu yang ditempa. Helm dari Neum tingginya 24,6 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit jalan kaki berhelm perunggu, tanpa zirah badan.",
+   "kenapa": "Makam dari masa ini berisi helm dan senjata, tetapi zirah dada dari daerah ini tidak ditemukan.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Kubah perunggu dengan bukaan persegi, pelindung pipi runcing, dan dua rusuk di puncak.",
+   "kenapa": "Tipe ini berawal di Peloponnesos dan juga dipakai orang Yunani dan Makedonia. Namanya datang dari para peneliti.",
+   "t": 4
+  },
+  "badan": {
+   "isi": "Tunik berlengan pendek sampai atas lutut, dengan tepi bermotif tenun.",
+   "kenapa": "Zirah pelat di dunia Iliria hanya dikenal dari Slovenia, dan umurnya lebih tua dari prajurit ini.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Perisai bundar sekitar 60 cm dengan hiasan lingkaran dan setengah lingkaran.",
+   "kenapa": "Hiasannya mengikuti uraian umum tentang perisai Iliria. Ukuran dan warnanya perkiraan kami.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah dengan tali di punggung kaki.",
+   "kenapa": "Alas kaki dari makam ini tidak selamat. Sepatu sederhana ini perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang besi bermata satu yang tajam di sisi dalam lengkungnya.",
+   "kenapa": "Bentuk ini memusatkan tenaga tebasan di ujung. Dari makam Neum hanya pecahannya yang selamat, jadi panjang dan gagangnya perkiraan.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Helm dengan pita emas, palmet perak, dan lubang paku di sepanjang tepi.",
+   "judul": "Illyrian type helmet, Trebenishte, grave V, NAIM Sofia",
+   "url": "https://naim.bg/en/content/exhibits/39/"
+  },
+  {
+   "klaim": "Ukuran helm, mata tombak, dan pelat sabuk dari makam Vranjevo Selo.",
+   "judul": "M. Blečić Kavur, I. Miličević-Capek 2011, Vranjevo Selo",
+   "url": "https://hrcak.srce.hr/file/123050"
+  },
+  {
+   "klaim": "Asal tipe helm ini di Peloponnesos dan siapa saja yang memakainya.",
+   "judul": "Illyrian type helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Illyrian_type_helmet"
+  },
+  {
+   "klaim": "Penemuan pemakaman, topeng emas, dan perdebatan tentang sukunya.",
+   "judul": "Trebeništa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trebeništa"
+  },
+  {
+   "klaim": "Gambaran umum perisai, pedang, dan zirah Iliria.",
+   "judul": "Illyrian weaponry, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Illyrian_weaponry"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah helm ini ciptaan Iliria?",
+    [
+     0.03,
+     0.116,
+     0.087
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Bukan. Tipe ini berawal di Peloponnesos dan juga dipakai orang Yunani dan Makedonia. Namanya datang dari para peneliti."
+   ],
+   [
+    "tunik",
+    "Kenapa hanya tunik?",
+    [
+     0.066,
+     -0.547,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah pelat di dunia Iliria hanya dikenal dari Slovenia, dan umurnya lebih tua dari prajurit ini."
+   ],
+   [
+    "tunik",
+    "Kenapa hanya tunik?",
+    [
+     0.066,
+     -0.547,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah pelat di dunia Iliria hanya dikenal dari Slovenia, dan umurnya lebih tua dari prajurit ini."
+   ],
+   [
+    "sabuk",
+    "Dari mana pelat bundar itu?",
+    [
+     0.03,
+     -0.59,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelat seperti ini ditemukan di makam dekat Neum. Letaknya di perut adalah tafsiran kami."
+   ]
+  ]
+ }
+}
