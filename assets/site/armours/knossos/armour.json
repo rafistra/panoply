@@ -1,0 +1,645 @@
+{
+ "id": "knossos",
+ "nama": "Prajurit Knossos",
+ "tahun": -1425,
+ "tempat": "Knossos, Kreta, sekitar 1425 SM",
+ "sub": "Knossos, Kreta",
+ "peta": {
+  "w": "yunani",
+  "x": "Prajurit dari makam dekat Knossos di Kreta, dengan salah satu helm logam tertua yang dikenal di Eropa."
+ },
+ "lambang": "knossos kreta crete minoa minoan makam prajurit warrior grave helm perunggu bronze helmet helm lonceng bell helmet tombak spear pedang pendek short sword zaman perunggu bronze age kuno ancient",
+ "pembuka": "Helm, pedang, dan tombaknya mengikuti isi Makam V di dekat Knossos. Helmnya ditemukan pecah menjadi lebih dari seratus keping.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2f3f5c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bata": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#9a4a30",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kilt_": {
+   "jenis": "ubin",
+   "peta": "kilt.jpg"
+  },
+  "lapis_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a5838",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "rok",
+  "sabuk",
+  "helm",
+  "pedang",
+  "tombak"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rok": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "atas_dekat": 0.44,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sandal kulit",
+   "petak": 0,
+   "teks": "Sandal kulit sederhana dengan tali.",
+   "kenapa": "Alas kaki dari makam ini tidak selamat. Sandal ini perkiraan kami.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik linen",
+   "petak": 1,
+   "teks": "Tunik polos berlengan pendek.",
+   "kenapa": "Kami tidak menemukan laporan tentang kain dari makam ini. Bentuk tuniknya perkiraan.",
+   "tombol": "Pakai tunik linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kilt berpita",
+   "petak": 2,
+   "teks": "Kain yang dililit di pinggang sampai atas lutut, dengan pita biru dan merah.",
+   "kenapa": "Warna dan motif kilt ini perkiraan kami. Makamnya tidak memberi petunjuk tentang pakaian.",
+   "tombol": "Pakai kilt berpita",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 3,
+   "teks": "Sabuk kulit yang menahan kilt.",
+   "kenapa": "Sabuk ini tambahan kami. Kulit jarang selamat di dalam makam.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm lonceng perunggu",
+   "petak": 4,
+   "teks": "Kubah perunggu berbentuk lonceng dengan kenop dan dua pelindung pipi.",
+   "kenapa": "Lubang itu untuk menjahit lapisan dalam dan memasang pelindung pipi. Lapisannya sendiri sudah hilang.",
+   "tombol": "Pasang helm lonceng perunggu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang tusuk pendek",
+   "petak": 5,
+   "teks": "Pedang perunggu pendek dan runcing di pinggul kiri.",
+   "kenapa": "Pedang dari makam ini lebih pendek daripada mata tombaknya. Karena rusak berat, bentuknya kami tafsirkan dari pedang sezaman.",
+   "tombol": "Ambil pedang tusuk pendek",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak bermata besar",
+   "petak": 6,
+   "teks": "Tombak kayu dengan mata perunggu sepanjang 49 cm.",
+   "kenapa": "Serpihan kayu zaitun tersisa pada satu tombak dari pemakaman ini. Panjang gagangnya perkiraan kami.",
+   "tombol": "Ambil tombak bermata besar",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit sederhana dengan tali. Alas kaki dari makam ini tidak selamat. Sandal ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik linen",
+   "teks": "Tunik polos berlengan pendek. Kami tidak menemukan laporan tentang kain dari makam ini. Bentuk tuniknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Kilt berpita",
+   "teks": "Kain yang dililit di pinggang sampai atas lutut, dengan pita biru dan merah. Warna dan motif kilt ini perkiraan kami. Makamnya tidak memberi petunjuk tentang pakaian.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk kulit yang menahan kilt. Sabuk ini tambahan kami. Kulit jarang selamat di dalam makam.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang tusuk pendek",
+   "teks": "Pedang perunggu pendek dan runcing di pinggul kiri. Pedang dari makam ini lebih pendek daripada mata tombaknya. Karena rusak berat, bentuknya kami tafsirkan dari pedang sezaman.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak bermata besar",
+   "teks": "Tombak kayu dengan mata perunggu sepanjang 49 cm. Serpihan kayu zaitun tersisa pada satu tombak dari pemakaman ini. Panjang gagangnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul",
+   "teks": "Rambut kuda yang keluar dari pipa di dalam kenop. Pipanya ada pada helm asli, tetapi rambutnya tidak selamat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop",
+   "teks": "Kenop berbentuk gulungan benang setinggi 3,9 cm. Dibuat terpisah, lalu dipasang dengan tujuh paku kecil.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua lembar perunggu berukuran 16,5 x 9 cm. Tepi depannya berlekuk di dekat mata dan mulut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Lubang di tepi",
+   "teks": "Deret lubang kecil di sepanjang tepi bawah. Lapisan dalam, pelindung pipi, dan tali dagu dijahit lewat lubang ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah perunggu polos setinggi 17 cm, setebal 1 sampai 1,5 mm. Bentuknya disusun ulang dari pecahan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "knossos_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit sederhana dengan tali.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "knossos_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik linen",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Linen",
+   "teks": "Tunik polos berlengan pendek.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "knossos_rok",
+   "kat": "pakaian",
+   "nama": "Kilt berpita",
+   "sebutan": "",
+   "jala": "^rok__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Kain yang dililit di pinggang sampai atas lutut, dengan pita biru dan merah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "knossos_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit",
+   "teks": "Sabuk kulit yang menahan kilt.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "knossos_helm",
+   "kat": "helm",
+   "nama": "Helm lonceng perunggu",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit, rambut kuda",
+   "teks": "Kubah perunggu berbentuk lonceng dengan kenop dan dua pelindung pipi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "knossos_pedang",
+   "kat": "senjata",
+   "nama": "Pedang tusuk pendek",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Perunggu, kayu",
+   "teks": "Pedang perunggu pendek dan runcing di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "knossos_tombak",
+   "kat": "senjata",
+   "nama": "Tombak bermata besar",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 7,
+   "bahan": "Perunggu, kayu zaitun",
+   "teks": "Tombak kayu dengan mata perunggu sepanjang 49 cm.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul",
+   "teks": "Rambut kuda yang keluar dari pipa di dalam kenop. Pipanya ada pada helm asli, tetapi rambutnya tidak selamat.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kenop",
+   "teks": "Kenop berbentuk gulungan benang setinggi 3,9 cm. Dibuat terpisah, lalu dipasang dengan tujuh paku kecil.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua lembar perunggu berukuran 16,5 x 9 cm. Tepi depannya berlekuk di dekat mata dan mulut.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lubang di tepi",
+   "teks": "Deret lubang kecil di sepanjang tepi bawah. Lapisan dalam, pelindung pipi, dan tali dagu dijahit lewat lubang ini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah perunggu polos setinggi 17 cm, setebal 1 sampai 1,5 mm. Bentuknya disusun ulang dari pecahan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit berhelm perunggu dengan tombak dan pedang pendek.",
+   "kenapa": "Hanya benda yang ada di makamnya yang kami pasang sebagai senjata. Pakaiannya perkiraan.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Kubah perunggu berbentuk lonceng dengan kenop dan dua pelindung pipi.",
+   "kenapa": "Lubang itu untuk menjahit lapisan dalam dan memasang pelindung pipi. Lapisannya sendiri sudah hilang.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tunik polos berlengan pendek.",
+   "kenapa": "Kami tidak menemukan laporan tentang kain dari makam ini. Bentuk tuniknya perkiraan.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Tidak ada perisai yang dilaporkan dari makam ini, jadi kami tidak memasangnya.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Sandal kulit sederhana dengan tali.",
+   "kenapa": "Alas kaki dari makam ini tidak selamat. Sandal ini perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang perunggu pendek dan runcing di pinggul kiri.",
+   "kenapa": "Pedang dari makam ini lebih pendek daripada mata tombaknya. Karena rusak berat, bentuknya kami tafsirkan dari pedang sezaman.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, berat, pelindung pipi, dan keadaan helm saat ditemukan.",
+   "judul": "M. Mödlinger 2017, Protecting the Body in War and Combat, no. 2",
+   "url": "https://e-book.fwf.ac.at/api/object/o:1148/download"
+  },
+  {
+   "klaim": "Isi makam, mata tombak, pedang, dan kayu zaitun.",
+   "judul": "S. Hood, P. de Jong 1952, Annual of the British School at Athens 47",
+   "url": "https://www.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/late-minoan-warriorgraves-from-ayios-ioannis-and-the-new-hospital-site-at-knossos/88F8EA958AF3820CD58F1150140C50B9"
+  },
+  {
+   "klaim": "Kenop, pipa jambul, lubang di tepi, dan tanggalnya.",
+   "judul": "H. Hencken, Beitzsch and Knossos, Proceedings of the Prehistoric Society 18",
+   "url": "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/beitzsch-and-knossos/972A01CBD23C13AB58921778892EA511"
+  },
+  {
+   "klaim": "Pembanding untuk bentuk pedang perunggu yang lebih tua.",
+   "judul": "Dartmouth College, The Shaft Graves",
+   "url": "https://sites.dartmouth.edu/aegean-prehistory/?p=788"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Untuk apa deret lubang di tepinya?",
+    [
+     0.031,
+     0.118,
+     0.089
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Lubang itu untuk menjahit lapisan dalam dan memasang pelindung pipi. Lapisannya sendiri sudah hilang."
+   ],
+   [
+    "tunik",
+    "Apakah kainnya ditemukan?",
+    [
+     0.052,
+     -0.356,
+     0.092
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kami tidak menemukan laporan tentang kain dari makam ini. Bentuk tuniknya perkiraan."
+   ],
+   [
+    "tunik",
+    "Apakah kainnya ditemukan?",
+    [
+     0.052,
+     -0.356,
+     0.092
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kami tidak menemukan laporan tentang kain dari makam ini. Bentuk tuniknya perkiraan."
+   ],
+   [
+    "rok",
+    "Dari mana warnanya?",
+    [
+     0.038,
+     -0.805,
+     0.102
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna dan motif kilt ini perkiraan kami. Makamnya tidak memberi petunjuk tentang pakaian."
+   ]
+  ]
+ }
+}
