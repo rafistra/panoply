@@ -1,0 +1,752 @@
+{
+ "id": "vergina",
+ "nama": "Raja dari Makam II Vergina",
+ "tahun": -336,
+ "tempat": "Aigai (Vergina), sekitar 336 SM",
+ "sub": "Aigai, Makedonia",
+ "peta": {
+  "w": "yunani",
+  "x": "Zirah besi berlis emas dari makam kerajaan Makedonia, mungkin milik Philippos II, ayah Alexander Agung."
+ },
+ "lambang": "vergina aigai aegae philippos philip II arrhidaios makedonia macedonia macedonian raja king makam tomb emas gold besi iron cuirass zirah gading ivory shield yunani greek",
+ "pembuka": "Semua logam di sini mengikuti temuan dari Makam II di Vergina, yang dibuka pada 1977. Pemiliknya seorang raja, tetapi namanya masih diperdebatkan.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "ungu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#57305a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#e2dac6",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_abu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8f8068",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "besi_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#63656a",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "kayu_hitam": {
+   "jenis": "polos",
+   "warna": "#231d1b",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg"
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "betis",
+  "zirah",
+  "leher",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "leher": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "atas_dekat": 0.38,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sandal kulit dengan tali di punggung kaki.",
+   "kenapa": "Kulit mudah lapuk, dan sumber kami tidak menyebut sandal. Bentuk ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik ungu",
+   "petak": 1,
+   "teks": "Tunik berlengan pendek yang tampak di lengan dan di bawah rumbai zirah.",
+   "kenapa": "Ungu adalah warna mahal yang pantas untuk raja. Tunik asli tidak ditemukan, jadi warna ini perkiraan kami.",
+   "tombol": "Pakai tunik ungu",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung kaki berlapis emas",
+   "petak": 2,
+   "teks": "Dua pelindung kaki yang tidak sama: kanan 41,5 cm, kiri 38 cm.",
+   "kenapa": "Pelindung ini mungkin dibuat untuk orang yang kakinya tidak sama. Keduanya ditemukan di ruang depan, jadi pemiliknya belum pasti.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah besi berlis emas",
+   "petak": 3,
+   "teks": "Pelat besi berengsel dengan pita emas dan kepala singa emas.",
+   "kenapa": "Cincin di mulut singa menahan tali kulit yang mengikat pelat bahu dan sisi. Jadi, hiasan ini juga pengikat.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung leher besi",
+   "petak": 4,
+   "teks": "Pelat bulan sabit dengan motif sisik kecil dan kerah tegak pendek.",
+   "kenapa": "Di ruang utama makam, bersama zirah dan helm. Memakainya di bawah zirah ini adalah tafsiran kami.",
+   "tombol": "Pasang pelindung leher besi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm besi",
+   "petak": 5,
+   "teks": "Helm besi dengan sirip tinggi dan kepala kecil dewi Athena di dahi.",
+   "kenapa": "Itu Athena, dewi perang dan kebijaksanaan, yang juga memakai helm. Ia dianggap melindungi pemakainya.",
+   "tombol": "Pasang helm besi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang berhias gading",
+   "petak": 6,
+   "teks": "Pedang lurus dengan mulut dan ujung sarung dari gading.",
+   "kenapa": "Helm emas mungil dengan sphinx di atasnya. Gagangnya juga berhias daun palem emas. Panjang pedangnya perkiraan.",
+   "tombol": "Ambil pedang berhias gading",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 7,
+   "teks": "Mata besi berbentuk daun sepanjang 45 cm pada gagang kayu.",
+   "kenapa": "Katalog mencatat tiga mata tombak dari ruang utama, 33 sampai 55 cm. Kami memakai yang paling lebar. Gagangnya perkiraan.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai upacara",
+   "petak": 8,
+   "teks": "Perisai hitam dengan cincin gading, emas, dan kaca, serta dua tokoh gading.",
+   "kenapa": "Gading dan kacanya terlalu rapuh, jadi mungkin dibuat untuk upacara. Garis tengah 90 cm adalah perkiraan kami.",
+   "tombol": "Ambil perisai upacara",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sandal kulit dengan tali di punggung kaki. Kulit mudah lapuk, dan sumber kami tidak menyebut sandal. Bentuk ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik ungu",
+   "teks": "Tunik berlengan pendek yang tampak di lengan dan di bawah rumbai zirah. Ungu adalah warna mahal yang pantas untuk raja. Tunik asli tidak ditemukan, jadi warna ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung kaki berlapis emas",
+   "teks": "Dua pelindung kaki yang tidak sama: kanan 41,5 cm, kiri 38 cm. Pelindung ini mungkin dibuat untuk orang yang kakinya tidak sama. Keduanya ditemukan di ruang depan, jadi pemiliknya belum pasti.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah besi berlis emas",
+   "teks": "Pelat besi berengsel dengan pita emas dan kepala singa emas. Cincin di mulut singa menahan tali kulit yang mengikat pelat bahu dan sisi. Jadi, hiasan ini juga pengikat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "leher",
+   "nama": "Pelindung leher besi",
+   "teks": "Pelat bulan sabit dengan motif sisik kecil dan kerah tegak pendek. Di ruang utama makam, bersama zirah dan helm. Memakainya di bawah zirah ini adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^leher__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang berhias gading",
+   "teks": "Pedang lurus dengan mulut dan ujung sarung dari gading. Helm emas mungil dengan sphinx di atasnya. Gagangnya juga berhias daun palem emas. Panjang pedangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Mata besi berbentuk daun sepanjang 45 cm pada gagang kayu. Katalog mencatat tiga mata tombak dari ruang utama, 33 sampai 55 cm. Kami memakai yang paling lebar. Gagangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai upacara",
+   "teks": "Perisai hitam dengan cincin gading, emas, dan kaca, serta dua tokoh gading. Gading dan kacanya terlalu rapuh, jadi mungkin dibuat untuk upacara. Garis tengah 90 cm adalah perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Sirip tinggi",
+   "teks": "Sirip besi tegak yang kira-kira setinggi kubahnya. Dari depan hanya tampak sebagai garis tipis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Kepala Athena",
+   "teks": "Kepala kecil dewi Athena dari besi, tepat di atas dahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat besi berengsel yang menutup pipi dan diikat di dagu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat pendek yang melindungi bagian belakang leher.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah besi yang mengikuti bentuk kepala. Tinggi total helm sekitar 34 cm adalah perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "vergina_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit dengan tali di punggung kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik ungu",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek yang tampak di lengan dan di bawah rumbai zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_betis",
+   "kat": "zirah",
+   "nama": "Pelindung kaki berlapis emas",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Perunggu, emas, kulit",
+   "teks": "Dua pelindung kaki yang tidak sama: kanan 41,5 cm, kiri 38 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_zirah",
+   "kat": "zirah",
+   "nama": "Zirah besi berlis emas",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Besi, emas, kulit",
+   "teks": "Pelat besi berengsel dengan pita emas dan kepala singa emas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_leher",
+   "kat": "zirah",
+   "nama": "Pelindung leher besi",
+   "sebutan": "",
+   "jala": "^leher__",
+   "langkah": 5,
+   "bahan": "Besi, kulit",
+   "teks": "Pelat bulan sabit dengan motif sisik kecil dan kerah tegak pendek.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_helm",
+   "kat": "helm",
+   "nama": "Helm besi",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Besi",
+   "teks": "Helm besi dengan sirip tinggi dan kepala kecil dewi Athena di dahi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vergina_pedang",
+   "kat": "senjata",
+   "nama": "Pedang berhias gading",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, gading, emas",
+   "teks": "Pedang lurus dengan mulut dan ujung sarung dari gading.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "vergina_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Mata besi berbentuk daun sepanjang 45 cm pada gagang kayu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "vergina_perisai",
+   "kat": "senjata",
+   "nama": "Perisai upacara",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, gading, emas, kaca",
+   "teks": "Perisai hitam dengan cincin gading, emas, dan kaca, serta dua tokoh gading.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Sirip tinggi",
+   "teks": "Sirip besi tegak yang kira-kira setinggi kubahnya. Dari depan hanya tampak sebagai garis tipis.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kepala Athena",
+   "teks": "Kepala kecil dewi Athena dari besi, tepat di atas dahi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat besi berengsel yang menutup pipi dan diikat di dagu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat pendek yang melindungi bagian belakang leher.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah besi yang mengikuti bentuk kepala. Tinggi total helm sekitar 34 cm adalah perkiraan kami.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perlengkapan perang kerajaan dari satu makam.",
+   "kenapa": "Hampir semua logamnya selamat. Kain, kulit, dan kayu sudah hilang dan kami bentuk ulang.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm besi dengan sirip tinggi dan kepala kecil dewi Athena di dahi.",
+   "kenapa": "Itu Athena, dewi perang dan kebijaksanaan, yang juga memakai helm. Ia dianggap melindungi pemakainya.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Pelat besi berengsel dengan pita emas dan kepala singa emas.",
+   "kenapa": "Cincin di mulut singa menahan tali kulit yang mengikat pelat bahu dan sisi. Jadi, hiasan ini juga pengikat.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai hitam dengan cincin gading, emas, dan kaca, serta dua tokoh gading.",
+   "kenapa": "Gading dan kacanya terlalu rapuh, jadi mungkin dibuat untuk upacara. Garis tengah 90 cm adalah perkiraan kami.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Dua pelindung kaki yang tidak sama: kanan 41,5 cm, kiri 38 cm.",
+   "kenapa": "Pelindung ini mungkin dibuat untuk orang yang kakinya tidak sama. Keduanya ditemukan di ruang depan, jadi pemiliknya belum pasti.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang lurus dengan mulut dan ujung sarung dari gading.",
+   "kenapa": "Helm emas mungil dengan sphinx di atasnya. Gagangnya juga berhias daun palem emas. Panjang pedangnya perkiraan.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto dan uraian zirah, helm, pelindung leher, pedang, dan perisai.",
+   "judul": "A. Kottaridi, Aigai, Latsis Foundation",
+   "url": "https://www.latsis-foundation.org/content/elib/book_20/aiges_en.pdf"
+  },
+  {
+   "klaim": "Ukuran pelindung kaki dan mata tombak, serta cerita penggalian.",
+   "judul": "The Search for Alexander, 1980",
+   "url": "https://archive.org/details/the-search-for-alexander-an-exhibition"
+  },
+  {
+   "klaim": "Letak pelindung kaki, tulang, dan perdebatan pemilik.",
+   "judul": "G. S. Delides 2019, IJFP",
+   "url": "https://zenodo.org/records/5715973/files/IJFP-2332-287X-06-301.pdf"
+  },
+  {
+   "klaim": "Label museum untuk senjata dari makam ini.",
+   "judul": "Museum of the Royal Tombs of Aigai, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:%2B_1977_wurden_die_Königsgräber_in_Vergina_entdeckt._04.jpg"
+  },
+  {
+   "klaim": "Tempat busur dan panah berlapis emas.",
+   "judul": "Gorytos, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Θεσσαλονίκη_-_Αρχαιολογικό_Μουσείο_1419.jpg"
+  },
+  {
+   "klaim": "Pendapat bahwa makam ini milik Philippos III.",
+   "judul": "Vergina, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vergina"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Siapa wajah kecil di dahinya?",
+    [
+     0.03,
+     0.122,
+     0.086
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Itu Athena, dewi perang dan kebijaksanaan, yang juga memakai helm. Ia dianggap melindungi pemakainya."
+   ],
+   [
+    "zirah",
+    "Untuk apa kepala singanya?",
+    [
+     0.034,
+     -0.496,
+     0.113
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Cincin di mulut singa menahan tali kulit yang mengikat pelat bahu dan sisi. Jadi, hiasan ini juga pengikat."
+   ],
+   [
+    "tunik",
+    "Kenapa tuniknya ungu?",
+    [
+     0.032,
+     -0.55,
+     0.09
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ungu adalah warna mahal yang pantas untuk raja. Tunik asli tidak ditemukan, jadi warna ini perkiraan kami."
+   ]
+  ]
+ }
+}
