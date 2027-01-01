@@ -2,7 +2,7 @@
 import json,glob,re,collections,sys
 KUNCI={'teks','t','klaim','judul','nama','n','kenapa','isi','bahan','tombol','pembuka','x','sebutan','tempat','sub'  ,'pasang'}
 T=collections.OrderedDict(); LAIN=collections.defaultdict(set)
-LEWAT={'warna','tekstur','peta_uv','normal','orm','jenis','usang','id','url','kena','jala','r','s','lambang'}
+LEWAT={'warna','tekstur','peta_uv','normal','orm','jenis','usang','id','url','kena','jala','r','s','lambang','pakai'}
 def c(o,ok,k=''):
     if k in LEWAT or k=='peta' and isinstance(o,dict) and 'w' not in o: return
     if k=='henti':

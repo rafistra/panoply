@@ -91,6 +91,12 @@ Bahan bawaan: kain kerah tali bulu kulit besi(hitam lak) emas baja(polos terang)
 - `tur`: [id bagian, pertanyaan, titik sasaran, azimut rad, elevasi rad, jarak m, teks khusus opsional], 3 sampai 5 henti di helm/kepala atau zirah.
 - Sudut di JSON radian. `banding.t` = langkah yang ditampilkan untuk topik itu.
 
+## Bahan dan lambang bersama
+Sebelum menulis resep bahan sendiri, lihat `web/src/data/materials.json`. Isinya kain, besi, dan lambang yang sudah jadi.
+- **Bahan:** `"wol": {"pakai": "wol_merah"}`. Yang ditulis di zirah mengalahkan isi pustaka, misalnya `{"pakai": "baja", "warna": "#a3a6ab", "kasar": 0.45}`. `warnaTitik` tetap ditulis di zirah, karena bergantung pada modelnya.
+- **Lambang di kain:** `"wol": {"pakai": "wol_merah", "tanda": [{"lambang": "hospitaller"}]}`. Lambangnya digambar di kain, jadi tidak perlu jala `__lambang`. Letaknya bisa diganti dengan `kotak` `[x0, x1, y0, y1]` dalam meter, dan `"sisi": -1` untuk punggung. Hanya untuk bahan `anyam`.
+- **Menambah isi:** tulis nama dalam dua bahasa. Bahan dengan `"rakit": "kain"` atau `"logam"` muncul di halaman Rakit, dan kuncinya harus ditambahkan di akhir `KDW` di `web/src/builder/share.js`. Lambang baru ditambahkan di akhir `KDB`. Lambang harus punya sumber, yaitu zirah yang disebut di `zirah`.
+
 ## Bahasa
 Indonesia sederhana dan akrab, kalimat pendek, untuk orang awam. Jelaskan istilah asing saat pertama muncul. Fakta dari sumber, ditulis ulang, tidak disalin. Tanpa tanda pisah panjang, tanpa jargon pembuatan model ("jala", "mesh"), tanpa berlebihan. Kalau suatu bagian perkiraan, katakan di teksnya. Sebut contoh aslinya (museum, temuan) bila ada.
 

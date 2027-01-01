@@ -23,7 +23,7 @@ Perlu juga [Python](https://python.org) 3.10 ke atas dan `pip install -r require
 4. `npm run test` membuka 77 halaman di ukuran laptop dan HP. `npm run test:motion` memeriksa zirah bergerak, dan `npm run test:explore` memeriksa halaman Jelajahi. Ketiganya memakai Chrome atau Edge yang sudah terpasang.
 5. Untuk memastikan tampilan tidak berubah: `npm run reference` sekali, lalu `npm run test:visual`. Acuannya diambil dari tag Git `visual-reference`; versi lain bisa dipilih dengan `npm run reference -- <commit>`.
 
-`npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run test:build` memeriksa perintah bangunnya sendiri, dan `npm run test:modules` memeriksa susunan modul kodenya.
+`npm run dev` memeriksa data dengan cara yang sama, tetapi hanya saat dimulai. `npm run test:build` memeriksa perintah bangunnya sendiri, dan `npm run test:modules` memeriksa susunan modul kodenya. `npm run test:materials` memeriksa pustaka bahan dan lambang beserta tautannya di Rakit.
 
 | Folder | Isi |
 |---|---|
@@ -55,6 +55,7 @@ Isi situs yang disunting tangan ada di `web/src/data/`, dan sisanya di data tiap
 | `poses.json`, `sources.json` | Pose bertempur, dan sumber yang dirujuknya |
 | `horse-parts.json`, `helmets.json` | Bagian kuda, dan pilihan helm Teutonik dan Kirasir |
 | `dressing.json`, `wear.json` | Cara tiap lapisan dipakai, dan seberapa lusuh tiap zirah |
+| `materials.json` | Pustaka bahan (kain dan besi) dan lambang, dipakai bersama oleh data zirah dan halaman Rakit. Cara memakainya ada di `workshop/models/GUIDE.md` |
 | `armours.json` | Daftar zirah yang datanya di `assets/site/armours/` |
 | `assets/site/armours/<id>/armour.json` | Nama, tahun, tempat, bahan, langkah, bagian, dan sumber zirah itu |
 

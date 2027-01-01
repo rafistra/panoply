@@ -163,31 +163,14 @@
  ],
  "bahan": {
   "wol": {
-   "jenis": "anyam",
-   "tekstur": "weave",
-   "ubin": 0.055,
-   "kuat": 0.8,
-   "warna": "#7c2a24",
-   "kasar": 0.95,
-   "dua": true,
+   "pakai": "wol_merah",
    "warnaTitik": true
   },
   "lambang": {
-   "jenis": "anyam",
-   "tekstur": "weave",
-   "ubin": 0.06,
-   "kuat": 0.6,
-   "warna": "#e9e2d2",
-   "kasar": 0.95,
-   "dua": true
+   "pakai": "kain_lambang"
   },
   "lapis": {
-   "jenis": "anyam",
-   "tekstur": "gambeson",
-   "ubin": 0.115,
-   "kuat": 1.1,
-   "warna": "#bca684",
-   "kasar": 0.92
+   "pakai": "kain_berisi"
   },
   "sabuk": {
    "jenis": "polos",
@@ -222,10 +205,7 @@
    "kasar": 0.6
   },
   "logam": {
-   "jenis": "polos",
-   "warna": "#9da0a4",
-   "logam": 1,
-   "kasar": 0.4
+   "pakai": "logam_polos"
   },
   "helm": {
    "jenis": "ubin",
@@ -252,18 +232,11 @@
    "kasar": 0.75
   },
   "paku": {
-   "jenis": "polos",
-   "warna": "#8d9298",
-   "logam": 1,
-   "kasar": 0.4
+   "pakai": "paku"
   },
   "baja": {
-   "jenis": "anyam",
-   "tekstur": "steel",
-   "ubin": 0.11,
-   "kuat": 0.3,
+   "pakai": "baja",
    "warna": "#a3a6ab",
-   "logam": 1,
    "kasar": 0.45
   }
  },
