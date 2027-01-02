@@ -1,0 +1,38 @@
+# Penunggang kuda New Model Army 1645 ("Ironside"): helm pot berekor udang berjeruji tiga (Met 2012.15), mantel buff (V&A T.34-1948), pelat dada dan punggung, sarung tangan kekang kiri
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/europe/pike_shot.py').read(),'europe/pike_shot.py','exec'))
+Z=Zirah('ironside'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','kuningan','linen_putih','sol','tali_kulit','kulit_sabuk','kulit_sarung','gagang','gading',kaus='linen #d8cdb4',celana_i='wol_halus #5b4a3c',buff='kulit #b08c55',buff_tepi='kulit #a07c42',bot='kulit #3e2a1d',bot_dalam='kulit #7a5636',pelat='logam #8f9298',pelat_helm='logam #888b91',rambut_i='polos #4a3322',sarung='kulit #a88250',pengikat='pita #8c7a56',kayu='polos #5d3a22')
+Z.selubung_kaki('kaus','kaus',-1.06,tebal=.0050,naik=.0036)
+celana_kembung(Z,'celana','celana_i',y0=-.690,y1=-1.165,puff=((0,.003),(.15,.010),(.40,.018),(.68,.020),(.86,.017),(.95,.010),(1,.002)),n=12,lipat=.0030,nu=85,nv=31,pita='celana_i')
+Z.sepatu('bot','bot',tinggi=.420,sol='sol',longgar=.006,tebal=.0052,tepi='bot')
+Z.tambah_medan(('celana__',))
+manset_bot(Z,'bot','bot',-1.155,[(.030,.006),(-.015,.010),(-.050,.022),(-.078,.036),(-.098,.048)],condong=.010,keliman=.0028,dalam='bot_dalam',teb=.0040)
+taji(Z,'taji','bot',logam='besi_tempa',tali='bot_dalam')
+Z.baju('mantel','buff',hem=-.990,lengan=ALL-.014,lengan_prof=[(0,.008),(.12,.008),(.27,.005),(.42,.003),(ALL,.002)],tebal=.0066,longgar=.0015,kibar=.080,lipat=.005,nl=6,pinggang=-.580,leher=-.116,ikat=-.585,cekik=.003,kerut=.0003,belah=[('depan',-.600),('belakang',-.640)],n=20000)
+Z.tudung('kerahmantel','buff',rb=.092,atas=-.112,miring=.42,muka=((0,.3),(.01,.01)),tebal=.0054,n=7000)
+Z.tambah_medan(('bot__',))
+F=Z.muka_badan(1); y=np.linspace(-.150,-.590,60); K.pipa('mantel__buff_tepi',F(0*y+.003,y,.0004),.0010,ns=4)
+for i,y in enumerate(np.linspace(-.165,-.585,14)): K.pipa('mantel__pengikat',F(np.array([-.013,-.005,.005,.013]),0*np.zeros(4)+y,np.array([.0008,.0018,.0018,.0008])),.0016,ns=5); [K.bola('mantel__pengikat',F(np.array([x]),np.array([y]),.0012)[0],.0026,(1,1,.7),1) for x in(-.014,.014)]
+kerah_jatuh(Z,'kerah','linen_putih',lebar=lambda t:.078+.020*np.clip(np.cos(t),0,1)**2,celah=(2.,7.),tali='linen_putih',ytop=-.118,teb=.0012)
+Z.zirah_dada('dada','pelat',y0=-.600,y_leher=-.212,y_ketiak=-.382,ruang=.007,teb=.0026,relief=lambda t,y:np.where(np.cos(t)>0,.0070*np.exp(-np.abs(t)/.07)*np.clip((-.235-y)/.08,0,1)+.022*np.clip(np.cos(t),0,1)**1.6*np.exp(-np.abs((y+.440)/.130)**2.),0),kembang=.014,tepi=.0038,nu=53,nv=35,bawah=lambda t:-.012*np.clip(np.cos(t),0,1)**8)
+Z.tambah_medan(('dada',))
+F=Z.muka_badan(1); Fb=Z.muka_badan(-1)
+for sg in(1,-1):      # tali bahu kulit berlapis keping logam, dari punggung ke dada
+    w_=Z.tali_badan('dada','kulit_sabuk',[[sg*.100,-.230,-.10],[sg*.108,-.150,-.02],[sg*.104,-.205,.07],[sg*.088,-.300,.13],[sg*.084,-.335,.14]],w=.0120,teb=.0030,n=50); Z.tali_pola('dada','pelat',w_,.0120,jarak=.0150,lb=.0068,tg=.0052); p,n_=w_[0][-1],w_[1][-1]; K.bola('dada__kuningan',p+n_*.0050+[0,.006,0],.0070,(1,1,.7),2); lidah(K,'dada__kuningan',p+n_*.003,n_,np.array([0,1.,0]),.018,.0125,.0026)
+Z.tambah_medan(('dada__kulit_sabuk','dada__pelat'))      # selempang pedang lewat di atas tali bahu
+for x in(-.055,0,.055): paku(K,'dada__besi_tempa',F(np.array([x]),np.array([-.585]),.0006),[[0,0,1.]],.0032,.0020)
+Z.sabuk('ikat','kulit_sabuk',y=-.598,w=.0125,logam='kuningan',ujung=.09); Z.tambah_medan(('ikat__kulit_sabuk',))
+Z.sarung_tangan('sarungtangan','sarung',tebal=.0024,lengan=.03); Z.pelindung_lengan('sarungtangan','sarung',x0=.110,x1=AL2-.004,penuh=True,tali=None,teb=.0026,tepi=.0018,lebih=.0045,relief=lambda a,x:.020*np.clip((.225-x)/.12,0,1)**1.3); Z.satu_sisi(('sarungtangan__',),-1)
+gauntlet(Z,'pelat',nm='kekang',kulit='sarung',x0=-.030,corong=.018,lebih=.0062); Z.satu_sisi(('kekang__',),1)
+LB=.84; lb=[(0,.0165),(.5,.0150),(.9,.0110),(.97,.0065),(1,.0004)]; KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='besi_tempa',gelang=(.07,.22),nm='sarungpedang',gelang_h=.008); Z.telamon(KP,g,'kulit_sabuk',sisi=1,w=.0190,bahu=-.095)
+KX=Kaku(); pistol_roda(KX,'pistol',kayu='kayu',besi='besi_tempa',hias='kuningan',jenis='pipih',genggam=False,kait=True,L=.52,LL=.34); selip_sabuk(Z,KX,(-.055,-.598),(.42,-1.),maju=.020,sebar=(-.03,.14))
+H=Helm(Z,AX=.1030,AF=.1225,AB=.1290,Yb=.034,Yt=.168,pang=2.1,profil=[(0,1),(.22,.985),(.46,.91),(.66,.78),(.82,.58),(.93,.36),(1,.05)],relief=lambda t,f:.0016*np.cos(12*np.asarray(t))*np.clip((f-.10)/.15,0,1)*np.clip((.95-f)/.15,0,1)*0)
+H.kubah('pelat_helm',gulung=0,lapis='linen_putih'); sisir(H,'pelat_helm',tinggi=lambda s:.0075*np.sin(np.pi*np.clip(s,0,1))**.4,pangkal=.0040,ujung=.0014,f0=.12,f1=.10,gulung=.0018)
+H.pinggiran('pelat_helm',lebar=lambda t:.060*np.clip(np.cos(t*90/80),0,1)**.6+.001,turun=lambda t,v:.20*v,t0=-80,t1=80,gulung=.0022,nm='pet'); jeruji(H,'pelat_helm',sudut=(-24.,0.,24.),ikat=-.112,lebar=.0044,maju=.030)
+H.tengkuk('pelat_helm',n=4,w=74,h=.0270,luar_=.052,paku_='kuningan'); H.pita_datar('pelat_helm',.0,.055,teb=.0010,nm='dahi',paku_='kuningan')
+H.pipi('pelat_helm',panjang=.118,engsel='tali_kulit',lebar_x=.0980,profil=((0,.038),(.12,.047),(.40,.050),(.70,.042),(.90,.028),(1,.012)),paku_='kuningan'); H.tali_dagu('tali_kulit')
+q=H.tahap('pet',40,(0,-.05,0)); [paku(K,f'{q}__kuningan',H(W(np.array([a])),np.array([.10]),.0030),H.n(W(np.array([a])),np.array([.10])),.0062,.0034) for a in(-76,76)]
+T=Kaku(); bilah_pedang(T,'pedang__besi',LB,lb,YB=.069,jenis='satu',tb=.0044); hulu_rapier(T,'pedang',.065,logam='besi_tempa',gagang='gagang',jenis='mangkuk',bonggol_r=.0185)
+Z.ikut=dict(kerahmantel='mantel',taji='bot')
+Z.selesai(['kaus','celana','bot','mantel','kerah','dada','ikat','sarungtangan','kekang','sarungpedang','pistol','helm','pedang'],'helm',kanan=dict(K=T,grup='pedang',nama='pedang',r=.0125,titik=(-.36,-.60,.25),poros=(-.20,1.,.42),mata=(0,-.4,1.)))
