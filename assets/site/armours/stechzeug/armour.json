@@ -1,0 +1,787 @@
+{
+ "id": "stechzeug",
+ "nama": "Peserta Adu Tombak",
+ "tahun": 1500,
+ "tempat": "Nuremberg, Jerman, sekitar 1500",
+ "sub": "Nuremberg, Jerman",
+ "peta": {
+  "w": "jerman",
+  "x": "Penunggang kuda Jerman dengan zirah olahraga seberat 40 kg untuk adu tombak tumpul."
+ },
+ "lambang": "stechzeug gestech stechhelm mulut kodok frog-mouth helm jousting joust turnamen tournament adu tombak nuremberg nürnberg jerman german tartsche targe coronel tombak tumpul blunt lance olahraga sport 1500",
+ "pembuka": "Ini alat olahraga, bukan alat perang. Zirahnya dibuat hanya untuk satu hal, yaitu adu tombak tumpul di atas kuda.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "sarung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d5c3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6f2a26",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wams": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d8cbb0",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#33251c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#14110f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_tartsche": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3524",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_rami": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#cdbb93",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "wams",
+  "sepatu",
+  "dada",
+  "rok",
+  "lengan",
+  "bahu",
+  "sarungtangan",
+  "tartsche",
+  "helm",
+  "tombak"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "dada": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "rok": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tartsche": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "wams": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   9,
+   0.45,
+   0.16
+  ],
+  [
+   9.6,
+   0.45,
+   0.21
+  ],
+  [
+   10,
+   0.45,
+   0.21
+  ],
+  [
+   10.6,
+   0.54,
+   1.56
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana ketat",
+   "petak": 0,
+   "teks": "Celana wol ketat sampai mata kaki.",
+   "kenapa": "Memukul di bawah sabuk dilarang dalam adu tombak ini, jadi kaki tidak perlu dilindungi baja.",
+   "tombol": "Pakai celana ketat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jaket dalam berlapis",
+   "petak": 1,
+   "teks": "Jaket tebal di antara badan dan baja.",
+   "kenapa": "Pasti terasa. Jaket berlapis membantu meredamnya. Bentuk dan warna jaket di model ini perkiraan kami.",
+   "tombol": "Pakai jaket dalam berlapis",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit",
+   "petak": 2,
+   "teks": "Sepatu kulit biasa tanpa pelindung baja.",
+   "kenapa": "Aturan pertandingan melindungi kakinya, jadi sepatu biasa sudah cukup. Modelnya perkiraan kami.",
+   "tombol": "Pakai sepatu kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelat dada turnamen",
+   "petak": 3,
+   "teks": "Pelat dada tebal dengan penyangga tombak di kanan dan cakram di ketiak.",
+   "kenapa": "Tombaknya berat. Kait di depan menopangnya, dan palang panjang di belakang menahan pangkalnya supaya ujungnya tidak turun.",
+   "tombol": "Pasang pelat dada turnamen",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rok dan pelindung paha atas",
+   "petak": 4,
+   "teks": "Bilah baja di pinggang dan dua pelat di atas paha.",
+   "kenapa": "Pelat itu melindungi perut bawah dan pangkal paha saat ia duduk di pelana. Di zirah New York, satu pelat beratnya 2,7 kg.",
+   "tombol": "Pasang rok dan pelindung paha atas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan bilah susun",
+   "petak": 5,
+   "teks": "Bilah bertumpuk di lengan dan pelindung siku bersayap.",
+   "kenapa": "Lengan kanan harus bisa bergerak untuk mengarahkan tombak. Lengan kiri hanya memegang tali kekang, jadi boleh kaku.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung bahu turnamen",
+   "petak": 6,
+   "teks": "Pelat bahu licin dengan tiga bilah di bawahnya.",
+   "kenapa": "Permukaan licin membuat tombak lawan tergelincir dan tidak tersangkut. Jumlah bilahnya kami tafsirkan dari zirah di museum.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sarung tangan kiri kaku",
+   "petak": 7,
+   "teks": "Sarung baja panjang untuk tangan kiri. Tangan kanan hanya memakai kulit.",
+   "kenapa": "Corong baja di tombak sudah menutup tangan kanan. Dengan sarung kulit, genggamannya juga lebih kuat.",
+   "tombol": "Pasang sarung tangan kiri kaku",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tameng kecil",
+   "petak": 8,
+   "teks": "Papan kayu berlapis kulit yang diikat dengan tali di dada kiri.",
+   "kenapa": "Karena tameng inilah sasarannya. Tombak lawan diarahkan ke sini, dan papan yang digantung membantu meredam benturan.",
+   "tombol": "Pasang tameng kecil",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm mulut kodok",
+   "petak": 9,
+   "teks": "Helm tebal yang dibaut ke dada dan punggung. Celah matanya ada di atas bibir baja.",
+   "kenapa": "Ia melihat ke depan dengan membungkuk. Tepat sebelum benturan ia menegakkan badan, dan bibir baja menutup matanya dari serpihan kayu.",
+   "tombol": "Pasang helm mulut kodok",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak turnamen",
+   "petak": 10,
+   "teks": "Tombak tebal dengan corong pelindung tangan dan mata mahkota.",
+   "kenapa": "Tiga ujung tumpul mencengkeram tameng lawan tanpa menusuk. Tombak aslinya sekitar 3,5 m. Di sini sedikit lebih pendek.",
+   "tombol": "Ambil tombak turnamen",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana ketat",
+   "teks": "Celana wol ketat sampai mata kaki. Memukul di bawah sabuk dilarang dalam adu tombak ini, jadi kaki tidak perlu dilindungi baja.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "wams",
+   "nama": "Jaket dalam berlapis",
+   "teks": "Jaket tebal di antara badan dan baja. Pasti terasa. Jaket berlapis membantu meredamnya. Bentuk dan warna jaket di model ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^wams__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit",
+   "teks": "Sepatu kulit biasa tanpa pelindung baja. Aturan pertandingan melindungi kakinya, jadi sepatu biasa sudah cukup. Modelnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "dada",
+   "nama": "Pelat dada turnamen",
+   "teks": "Pelat dada tebal dengan penyangga tombak di kanan dan cakram di ketiak. Tombaknya berat. Kait di depan menopangnya, dan palang panjang di belakang menahan pangkalnya supaya ujungnya tidak turun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada__"
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Rok dan pelindung paha atas",
+   "teks": "Bilah baja di pinggang dan dua pelat di atas paha. Pelat itu melindungi perut bawah dan pangkal paha saat ia duduk di pelana. Di zirah New York, satu pelat beratnya 2,7 kg.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan bilah susun",
+   "teks": "Bilah bertumpuk di lengan dan pelindung siku bersayap. Lengan kanan harus bisa bergerak untuk mengarahkan tombak. Lengan kiri hanya memegang tali kekang, jadi boleh kaku.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Pelindung bahu turnamen",
+   "teks": "Pelat bahu licin dengan tiga bilah di bawahnya. Permukaan licin membuat tombak lawan tergelincir dan tidak tersangkut. Jumlah bilahnya kami tafsirkan dari zirah di museum.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan kiri kaku",
+   "teks": "Sarung baja panjang untuk tangan kiri. Tangan kanan hanya memakai kulit. Corong baja di tombak sudah menutup tangan kanan. Dengan sarung kulit, genggamannya juga lebih kuat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "tartsche",
+   "nama": "Tameng kecil",
+   "teks": "Papan kayu berlapis kulit yang diikat dengan tali di dada kiri. Karena tameng inilah sasarannya. Tombak lawan diarahkan ke sini, dan papan yang digantung membantu meredam benturan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tartsche__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak turnamen",
+   "teks": "Tombak tebal dengan corong pelindung tangan dan mata mahkota. Tiga ujung tumpul mencengkeram tameng lawan tanpa menusuk. Tombak aslinya sekitar 3,5 m. Di sini sedikit lebih pendek.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_baut",
+   "nama": "Baut depan dan belakang",
+   "teks": "Dua pelat yang dibaut ke dada dan punggung. Helm tidak bisa menoleh, tetapi benturan jatuh ke seluruh badan, bukan ke leher.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_baut(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tempurung",
+   "nama": "Atap helm",
+   "teks": "Pelat atas dan belakang dengan rusuk halus yang menyebar ke belakang. Di helm New York tebalnya membuat helm itu seberat 8 kg.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tempurung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_depan",
+   "nama": "Pelat depan",
+   "teks": "Pelat yang menonjol seperti mulut kodok. Ujung tombak yang mengenainya akan tergelincir ke samping atau ke bawah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_depan(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "stechzeug_celana",
+   "kat": "pakaian",
+   "nama": "Celana ketat",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol ketat sampai mata kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_wams",
+   "kat": "pakaian",
+   "nama": "Jaket dalam berlapis",
+   "sebutan": "",
+   "jala": "^wams__",
+   "langkah": 2,
+   "bahan": "Linen berisi",
+   "teks": "Jaket tebal di antara badan dan baja.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit biasa tanpa pelindung baja.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_dada",
+   "kat": "zirah",
+   "nama": "Pelat dada turnamen",
+   "sebutan": "",
+   "jala": "^dada__",
+   "langkah": 4,
+   "bahan": "Baja, kuningan",
+   "teks": "Pelat dada tebal dengan penyangga tombak di kanan dan cakram di ketiak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_rok",
+   "kat": "zirah",
+   "nama": "Rok dan pelindung paha atas",
+   "sebutan": "",
+   "jala": "^rok__",
+   "langkah": 5,
+   "bahan": "Baja",
+   "teks": "Bilah baja di pinggang dan dua pelat di atas paha.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan bilah susun",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Bilah bertumpuk di lengan dan pelindung siku bersayap.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_bahu",
+   "kat": "zirah",
+   "nama": "Pelindung bahu turnamen",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 7,
+   "bahan": "Baja",
+   "teks": "Pelat bahu licin dengan tiga bilah di bawahnya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan kiri kaku",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 8,
+   "bahan": "Baja, kulit",
+   "teks": "Sarung baja panjang untuk tangan kiri. Tangan kanan hanya memakai kulit.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_tartsche",
+   "kat": "zirah",
+   "nama": "Tameng kecil",
+   "sebutan": "",
+   "jala": "^tartsche__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, tali",
+   "teks": "Papan kayu berlapis kulit yang diikat dengan tali di dada kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_helm",
+   "kat": "helm",
+   "nama": "Helm mulut kodok",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Baja, kuningan",
+   "teks": "Helm tebal yang dibaut ke dada dan punggung. Celah matanya ada di atas bibir baja.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stechzeug_tombak",
+   "kat": "senjata",
+   "nama": "Tombak turnamen",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 11,
+   "bahan": "Kayu, baja",
+   "teks": "Tombak tebal dengan corong pelindung tangan dan mata mahkota.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Baut depan dan belakang",
+   "teks": "Dua pelat yang dibaut ke dada dan punggung. Helm tidak bisa menoleh, tetapi benturan jatuh ke seluruh badan, bukan ke leher.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Atap helm",
+   "teks": "Pelat atas dan belakang dengan rusuk halus yang menyebar ke belakang. Di helm New York tebalnya membuat helm itu seberat 8 kg.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat depan",
+   "teks": "Pelat yang menonjol seperti mulut kodok. Ujung tombak yang mengenainya akan tergelincir ke samping atau ke bawah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Zirah turnamen dengan helm mulut kodok, tameng kecil, dan tombak tumpul.",
+   "kenapa": "Beratnya sekitar 40 kg. Di medan perang orang akan cepat lelah, tetapi satu putaran adu tombak hanya sebentar.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm tebal yang dibaut ke dada dan punggung. Celah matanya ada di atas bibir baja.",
+   "kenapa": "Ia melihat ke depan dengan membungkuk. Tepat sebelum benturan ia menegakkan badan, dan bibir baja menutup matanya dari serpihan kayu.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Papan kayu berlapis kulit yang diikat dengan tali di dada kiri.",
+   "kenapa": "Karena tameng inilah sasarannya. Tombak lawan diarahkan ke sini, dan papan yang digantung membantu meredam benturan.",
+   "t": 9
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Kedua tangannya sudah terpakai. Tameng kecil digantung dengan tali di dada kirinya.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit biasa tanpa pelindung baja.",
+   "kenapa": "Aturan pertandingan melindungi kakinya, jadi sepatu biasa sudah cukup. Modelnya perkiraan kami.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Tombak tebal dengan corong pelindung tangan dan mata mahkota.",
+   "kenapa": "Tiga ujung tumpul mencengkeram tameng lawan tanpa menusuk. Tombak aslinya sekitar 3,5 m. Di sini sedikit lebih pendek.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Helm Nuremberg yang kami tiru: ukuran dan asalnya.",
+   "judul": "Helm for the Joust of Peace 29.156.67a, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/23216"
+  },
+  {
+   "klaim": "Berat tiap bagian zirah turnamen di New York.",
+   "judul": "Jousting Armor 04.3.291, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/21926"
+  },
+  {
+   "klaim": "Aturan, tombak, dan bagian zirah turnamen di Wina.",
+   "judul": "Stechzeug S X, Kunsthistorisches Museum Wien",
+   "url": "https://www.khm.at/en/artworks/stechzeug-1196138"
+  },
+  {
+   "klaim": "Zirah adu tombak untuk pesta nikah tahun 1494.",
+   "judul": "Armor for the Gestech, Philadelphia Museum of Art",
+   "url": "https://www.philamuseum.org/objects/44242"
+  },
+  {
+   "klaim": "Cara penunggang melihat lewat helm mulut kodok.",
+   "judul": "Frog-mouth helm, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frog-mouth_helm"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_tempurung",
+    "Bagaimana ia bisa melihat?",
+    [
+     0.018,
+     0.102,
+     0.145
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ia melihat ke depan dengan membungkuk. Tepat sebelum benturan ia menegakkan badan, dan bibir baja menutup matanya dari serpihan kayu."
+   ],
+   [
+    "tartsche",
+    "Kenapa tameng ini digantung?",
+    [
+     0.164,
+     -0.377,
+     0.127
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Karena tameng inilah sasarannya. Tombak lawan diarahkan ke sini, dan papan yang digantung membantu meredam benturan."
+   ],
+   [
+    "dada",
+    "Untuk apa kait dan palang di sisi kanannya?",
+    [
+     -0.099,
+     -0.406,
+     0.204
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tombaknya berat. Kait di depan menopangnya, dan palang panjang di belakang menahan pangkalnya supaya ujungnya tidak turun."
+   ],
+   [
+    "rok",
+    "Kenapa masih ada baja di atas paha?",
+    [
+     0.03,
+     -0.706,
+     0.161
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pelat itu melindungi perut bawah dan pangkal paha saat ia duduk di pelana. Di zirah New York, satu pelat beratnya 2,7 kg."
+   ]
+  ]
+ }
+}

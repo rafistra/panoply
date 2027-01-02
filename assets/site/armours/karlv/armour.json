@@ -1,0 +1,962 @@
+{
+ "id": "karlv",
+ "nama": "Kaisar Karl V",
+ "tahun": 1547,
+ "tempat": "Mühlberg, Jerman, 1547",
+ "sub": "Spanyol dan Jerman",
+ "peta": {
+  "w": "spanyol",
+  "x": "Kaisar Karl V dengan zirah kavaleri ringan berpita emas, seperti dalam lukisan Tiziano."
+ },
+ "lambang": "karl v charles v carlos v kaisar emperor spanyol spain habsburg mühlberg muhlberg 1547 tiziano titian helmschmid augsburg burgonet selempang merah red sash bulu domba emas golden fleece prado madrid",
+ "pembuka": "Zirah ini masih ada di Madrid, dan Tiziano melukisnya tahun 1548. Kami menggabungkan keduanya untuk menampilkan sang kaisar.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dec9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sarung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d5c3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2a2524",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wams": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#3a2b28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#221b18",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#9c2f3a",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.014,
+   "kuat": 0.35,
+   "warna": "#a3202b",
+   "kasar": 0.98,
+   "dua": true
+  },
+  "pita_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#a8323a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "pitaemas": {
+   "jenis": "ubin",
+   "peta": "pitaemas_c.jpg",
+   "orm": "pitaemas_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "dua": true,
+   "normal": "pitaemas_n.webp",
+   "kuat": 1
+  },
+  "pilin": {
+   "jenis": "ubin",
+   "peta": "tali_rim_c.jpg",
+   "orm": "tali_rim_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "dua": true,
+   "normal": "tali_rim_n.webp",
+   "kuat": 1
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#4d3a30",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#4d3a30",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "lubang": {
+   "jenis": "polos",
+   "warna": "#0b0a0a",
+   "logam": 0,
+   "kasar": 0.95
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "wams",
+  "rantai",
+  "dada",
+  "rok",
+  "lengan",
+  "bahu",
+  "sarungtangan",
+  "kalung",
+  "selempang",
+  "helm",
+  "tombak"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "dada": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kalung": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "rok": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "wams": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   11.02,
+   12.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   11,
+   0.45,
+   0.16
+  ],
+  [
+   11.6,
+   0.45,
+   0.23
+  ],
+  [
+   12,
+   0.45,
+   0.23
+  ],
+  [
+   12.6,
+   0.45,
+   0.9
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana ketat gelap",
+   "petak": 0,
+   "teks": "Celana ketat gelap sampai ke sepatu.",
+   "kenapa": "Di lukisan, kakinya hanya berbalut kain gelap. Ini zirah kavaleri ringan, jadi beratnya dikurangi di kaki.",
+   "tombol": "Pakai celana ketat gelap",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu kulit gelap",
+   "petak": 1,
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Di lukisan ia memakai taji. Kami tidak memasangnya karena di sini ia berdiri tanpa kuda.",
+   "tombol": "Pakai sepatu kulit gelap",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket dan kemeja",
+   "petak": 2,
+   "teks": "Jaket gelap di bawah zirah, dengan kerah kemeja putih di leher.",
+   "kenapa": "Ada. Kerah kemeja putih terlihat di atas baja. Jaketnya sendiri tertutup zirah, jadi bentuknya perkiraan kami.",
+   "tombol": "Pakai jaket dan kemeja",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai halus",
+   "petak": 3,
+   "teks": "Cincin besi kecil yang menutup lengan dan celah di antara pelat.",
+   "kenapa": "Begitulah yang dilukis Tiziano. Rantai lebih ringan dan lentur, cocok untuk perjalanan panjang di atas kuda.",
+   "tombol": "Pasang baju rantai halus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat dada berpita emas",
+   "petak": 4,
+   "teks": "Baja terang dengan pita emas yang diapit deretan lengkung runcing.",
+   "kenapa": "Desiderius Helmschmid dari Augsburg, pada tahun 1544. Lengkung runcing di tepi pita emas menjadi ciri zirah Karl V.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung paha panjang",
+   "petak": 5,
+   "teks": "Bilah baja dari pinggang sampai dekat lutut.",
+   "kenapa": "Karena ia tidak memakai pelindung kaki lain. Bilahnya bertumpuk, jadi tetap mengikuti paha saat ia duduk di pelana.",
+   "tombol": "Pasang pelindung paha panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan atas dan siku",
+   "petak": 6,
+   "teks": "Bilah di lengan atas dan siku bersayap.",
+   "kenapa": "Di lukisan sikunya sebagian tertutup bayangan. Bentuk sayapnya kami buat seperti zirah Augsburg pada masa itu.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung bahu berbilah",
+   "petak": 7,
+   "teks": "Pelat bahu besar dengan lima bilah yang turun ke lengan.",
+   "kenapa": "Museum melihat beberapa bagian disesuaikan dengan tubuhnya. Saat itu ia 44 tahun dan sudah menderita encok.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan berjari",
+   "petak": 8,
+   "teks": "Sarung tangan baja dengan manset melebar dan jari terpisah.",
+   "kenapa": "Penunggang kuda memegang tali kekang, tombak, dan pistol. Jari yang terpisah membuat semua itu lebih mudah.",
+   "tombol": "Pasang sarung tangan berjari",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kalung Bulu Domba Emas",
+   "petak": 9,
+   "teks": "Domba emas kecil yang tergantung pada pita merah.",
+   "kenapa": "Itu tanda Ordo Bulu Domba Emas, kelompok ksatria terhormat yang dipimpin Karl V. Bentuk dombanya kami sederhanakan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Selempang merah",
+   "petak": 10,
+   "teks": "Kain merah lebar dari bahu kiri ke pinggul kanan.",
+   "kenapa": "Selempang itu membuat kawan mudah mengenalinya. Merah adalah warna pihak Katolik dalam perang agama abad ke-16.",
+   "tombol": "Pakai selempang merah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Burgonet berjambul merah",
+   "petak": 11,
+   "teks": "Helm terbuka dengan rusuk emas, pelindung dahi, dan jambul merah di belakang.",
+   "kenapa": "Burgonet adalah helm terbuka untuk kavaleri ringan. Pemakainya bisa melihat, bernapas, dan memberi perintah dengan mudah.",
+   "tombol": "Pasang burgonet berjambul merah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak sang kaisar",
+   "petak": 12,
+   "teks": "Batang kayu cokelat dengan mata baja berbentuk daun.",
+   "kenapa": "Tombak mengingatkan orang pada Santo Georgius, ksatria pelindung Kristen. Panjang tombak di model ini perkiraan kami.",
+   "tombol": "Ambil tombak sang kaisar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana ketat gelap",
+   "teks": "Celana ketat gelap sampai ke sepatu. Di lukisan, kakinya hanya berbalut kain gelap. Ini zirah kavaleri ringan, jadi beratnya dikurangi di kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit gelap",
+   "teks": "Sepatu kulit setinggi mata kaki. Di lukisan ia memakai taji. Kami tidak memasangnya karena di sini ia berdiri tanpa kuda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "wams",
+   "nama": "Jaket dan kemeja",
+   "teks": "Jaket gelap di bawah zirah, dengan kerah kemeja putih di leher. Ada. Kerah kemeja putih terlihat di atas baja. Jaketnya sendiri tertutup zirah, jadi bentuknya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^wams__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai halus",
+   "teks": "Cincin besi kecil yang menutup lengan dan celah di antara pelat. Begitulah yang dilukis Tiziano. Rantai lebih ringan dan lentur, cocok untuk perjalanan panjang di atas kuda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "dada",
+   "nama": "Pelat dada berpita emas",
+   "teks": "Baja terang dengan pita emas yang diapit deretan lengkung runcing. Desiderius Helmschmid dari Augsburg, pada tahun 1544. Lengkung runcing di tepi pita emas menjadi ciri zirah Karl V.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada__"
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Pelindung paha panjang",
+   "teks": "Bilah baja dari pinggang sampai dekat lutut. Karena ia tidak memakai pelindung kaki lain. Bilahnya bertumpuk, jadi tetap mengikuti paha saat ia duduk di pelana.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan atas dan siku",
+   "teks": "Bilah di lengan atas dan siku bersayap. Di lukisan sikunya sebagian tertutup bayangan. Bentuk sayapnya kami buat seperti zirah Augsburg pada masa itu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Pelindung bahu berbilah",
+   "teks": "Pelat bahu besar dengan lima bilah yang turun ke lengan. Museum melihat beberapa bagian disesuaikan dengan tubuhnya. Saat itu ia 44 tahun dan sudah menderita encok.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan berjari",
+   "teks": "Sarung tangan baja dengan manset melebar dan jari terpisah. Penunggang kuda memegang tali kekang, tombak, dan pistol. Jari yang terpisah membuat semua itu lebih mudah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "kalung",
+   "nama": "Kalung Bulu Domba Emas",
+   "teks": "Domba emas kecil yang tergantung pada pita merah. Itu tanda Ordo Bulu Domba Emas, kelompok ksatria terhormat yang dipimpin Karl V. Bentuk dombanya kami sederhanakan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kalung__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Selempang merah",
+   "teks": "Kain merah lebar dari bahu kiri ke pinggul kanan. Selempang itu membuat kawan mudah mengenalinya. Merah adalah warna pihak Katolik dalam perang agama abad ke-16.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak sang kaisar",
+   "teks": "Batang kayu cokelat dengan mata baja berbentuk daun. Tombak mengingatkan orang pada Santo Georgius, ksatria pelindung Kristen. Panjang tombak di model ini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tempurung",
+   "nama": "Tempurung helm",
+   "teks": "Tempurung baja dengan rusuk emas di tengah. Bagian belakangnya turun melindungi tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tempurung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pet helm",
+   "teks": "Pelat yang menonjol di atas mata, untuk menahan sinar matahari dan tebasan dari atas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel di pipi dengan lubang kecil di dekat telinga supaya ia bisa mendengar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kain",
+   "nama": "Kain merah di tepi",
+   "teks": "Di lukisan, kain merah membingkai wajahnya. Kerutan dan simpulnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kain(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul merah",
+   "teks": "Jambul bulu yang bulat dan tebal di belakang helm, seperti di lukisan. Jenis bulunya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "karlv_celana",
+   "kat": "pakaian",
+   "nama": "Celana ketat gelap",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana ketat gelap sampai ke sepatu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit gelap",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_wams",
+   "kat": "pakaian",
+   "nama": "Jaket dan kemeja",
+   "sebutan": "",
+   "jala": "^wams__",
+   "langkah": 3,
+   "bahan": "Wol, linen",
+   "teks": "Jaket gelap di bawah zirah, dengan kerah kemeja putih di leher.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai halus",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Cincin besi",
+   "teks": "Cincin besi kecil yang menutup lengan dan celah di antara pelat.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_dada",
+   "kat": "zirah",
+   "nama": "Pelat dada berpita emas",
+   "sebutan": "",
+   "jala": "^dada__",
+   "langkah": 5,
+   "bahan": "Baja, emas",
+   "teks": "Baja terang dengan pita emas yang diapit deretan lengkung runcing.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_rok",
+   "kat": "zirah",
+   "nama": "Pelindung paha panjang",
+   "sebutan": "",
+   "jala": "^rok__",
+   "langkah": 6,
+   "bahan": "Baja, emas",
+   "teks": "Bilah baja dari pinggang sampai dekat lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan atas dan siku",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Baja, emas",
+   "teks": "Bilah di lengan atas dan siku bersayap.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_bahu",
+   "kat": "zirah",
+   "nama": "Pelindung bahu berbilah",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 8,
+   "bahan": "Baja, emas",
+   "teks": "Pelat bahu besar dengan lima bilah yang turun ke lengan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan berjari",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 9,
+   "bahan": "Baja, emas, kulit",
+   "teks": "Sarung tangan baja dengan manset melebar dan jari terpisah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_kalung",
+   "kat": "pakaian",
+   "nama": "Kalung Bulu Domba Emas",
+   "sebutan": "",
+   "jala": "^kalung__",
+   "langkah": 10,
+   "bahan": "Emas, sutra",
+   "teks": "Domba emas kecil yang tergantung pada pita merah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_selempang",
+   "kat": "pakaian",
+   "nama": "Selempang merah",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 11,
+   "bahan": "Sutra",
+   "teks": "Kain merah lebar dari bahu kiri ke pinggul kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_helm",
+   "kat": "helm",
+   "nama": "Burgonet berjambul merah",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 12,
+   "bahan": "Baja, emas, bulu",
+   "teks": "Helm terbuka dengan rusuk emas, pelindung dahi, dan jambul merah di belakang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karlv_tombak",
+   "kat": "senjata",
+   "nama": "Tombak sang kaisar",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 13,
+   "bahan": "Kayu, baja",
+   "teks": "Batang kayu cokelat dengan mata baja berbentuk daun.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Tempurung helm",
+   "teks": "Tempurung baja dengan rusuk emas di tengah. Bagian belakangnya turun melindungi tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pet helm",
+   "teks": "Pelat yang menonjol di atas mata, untuk menahan sinar matahari dan tebasan dari atas.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel di pipi dengan lubang kecil di dekat telinga supaya ia bisa mendengar.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kain merah di tepi",
+   "teks": "Di lukisan, kain merah membingkai wajahnya. Kerutan dan simpulnya perkiraan kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jambul merah",
+   "teks": "Jambul bulu yang bulat dan tebal di belakang helm, seperti di lukisan. Jenis bulunya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Zirah ringan berpita emas, selempang merah, dan jambul merah.",
+   "kenapa": "Warna merahnya tanda pihak kaisar yang Katolik. Kakinya tanpa baja supaya zirahnya lebih ringan dipakai berkuda.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Helm terbuka dengan rusuk emas, pelindung dahi, dan jambul merah di belakang.",
+   "kenapa": "Burgonet adalah helm terbuka untuk kavaleri ringan. Pemakainya bisa melihat, bernapas, dan memberi perintah dengan mudah.",
+   "t": 12
+  },
+  "badan": {
+   "isi": "Pelat bahu besar dengan lima bilah yang turun ke lengan.",
+   "kenapa": "Museum melihat beberapa bagian disesuaikan dengan tubuhnya. Saat itu ia 44 tahun dan sudah menderita encok.",
+   "t": 8
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Di lukisan sang kaisar tidak membawa perisai. Tangan kirinya memegang tali kekang kuda.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Di lukisan ia memakai taji. Kami tidak memasangnya karena di sini ia berdiri tanpa kuda.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Batang kayu cokelat dengan mata baja berbentuk daun.",
+   "kenapa": "Tombak mengingatkan orang pada Santo Georgius, ksatria pelindung Kristen. Panjang tombak di model ini perkiraan kami.",
+   "t": 13
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Zirah asli tahun 1544: pembuat, hiasan, dan pemakaiannya.",
+   "judul": "Armadura de Mühlberg, Galería de las Colecciones Reales",
+   "url": "https://www.galeriadelascoleccionesreales.es/en/artwork/armadura-de-muhlberg-para-caballeria/4f992b88-118f-44fd-9d8e-9e59293c6463"
+  },
+  {
+   "klaim": "Lukisan Tiziano tahun 1548 dan artinya.",
+   "judul": "Equestrian Portrait of Charles V, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Charles_V"
+  },
+  {
+   "klaim": "Jalannya pertempuran Mühlberg.",
+   "judul": "Battle of Mühlberg, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_M%C3%BChlberg"
+  },
+  {
+   "klaim": "Lawan sang kaisar di Mühlberg, Johann Friedrich dari Sachsen.",
+   "judul": "Riefelharnisch A 347, Kunsthistorisches Museum Wien",
+   "url": "https://www.khm.at/en/artworks/fluted-field-armour-372743"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm_tempurung",
+    "Kenapa wajah Karl V terlihat?",
+    [
+     0.028,
+     0.104,
+     0.101
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Burgonet adalah helm terbuka untuk kavaleri ringan. Pemakainya bisa melihat, bernapas, dan memberi perintah dengan mudah."
+   ],
+   [
+    "bahu",
+    "Apakah zirah ini dibuat khusus untuknya?",
+    [
+     0.103,
+     -0.251,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya. Museum melihat beberapa bagian disesuaikan dengan tubuhnya. Saat itu ia 44 tahun dan sudah menderita encok."
+   ],
+   [
+    "rantai",
+    "Kenapa lengan bawahnya tidak memakai pelat?",
+    [
+     0.072,
+     -0.45,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Begitulah yang dilukis Tiziano. Rantai lebih ringan dan lentur, cocok untuk perjalanan panjang di atas kuda."
+   ],
+   [
+    "dada",
+    "Siapa yang membuat zirah ini?",
+    [
+     0.036,
+     -0.37,
+     0.134
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Desiderius Helmschmid dari Augsburg, pada tahun 1544. Lengkung runcing di tepi pita emas menjadi ciri zirah Karl V."
+   ]
+  ]
+ }
+}

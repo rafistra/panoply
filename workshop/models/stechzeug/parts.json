@@ -1,0 +1,192 @@
+{
+ "id": "stechzeug",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "sarung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d5c3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6f2a26",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wams": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d8cbb0",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#33251c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#14110f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_tartsche": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3524",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_rami": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#cdbb93",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "wams",
+  "sepatu",
+  "dada",
+  "rok",
+  "lengan",
+  "bahu",
+  "sarungtangan",
+  "tartsche",
+  "helm",
+  "tombak"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {},
+ "grup": [
+  "bahu",
+  "celana",
+  "dada",
+  "helm",
+  "lengan",
+  "rok",
+  "sarungtangan",
+  "sepatu",
+  "tartsche",
+  "tombak",
+  "wams"
+ ],
+ "tahap": [
+  "baut",
+  "tempurung",
+  "depan",
+  "dalam"
+ ],
+ "jala": [
+  "bahu__baja",
+  "bahu__kuningan",
+  "celana__hose",
+  "dada__baja",
+  "dada__kuningan",
+  "dada__tali_kulit",
+  "kabuto_baut__baja",
+  "kabuto_baut__kuningan",
+  "kabuto_dalam__gelap",
+  "kabuto_depan__baja",
+  "kabuto_depan__kuningan",
+  "kabuto_tempurung__baja",
+  "kabuto_tempurung__kuningan",
+  "lengan__baja",
+  "lengan__kuningan",
+  "rok__baja",
+  "rok__kuningan",
+  "sarungtangan__baja",
+  "sarungtangan__besi_tempa",
+  "sarungtangan__sarung_kulit",
+  "sepatu__kulit_sepatu",
+  "sepatu__sol",
+  "tartsche__kulit_tartsche",
+  "tartsche__kuningan",
+  "tartsche__tali_rami",
+  "tombak__baja",
+  "tombak__kayu_tombak",
+  "tombak__kuningan",
+  "wams__wams"
+ ],
+ "siaga": 10.0
+}

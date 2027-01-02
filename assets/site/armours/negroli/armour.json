@@ -1,0 +1,768 @@
+{
+ "id": "negroli",
+ "nama": "Zirah Romawi Negroli",
+ "tahun": 1532,
+ "tempat": "Milan, Italia, 1532",
+ "sub": "Milan dan Urbino, Italia",
+ "peta": {
+  "w": "italia",
+  "x": "Zirah hias bergaya Romawi karya Filippo Negroli, dengan helm berbentuk rambut ikal."
+ },
+ "lambang": "negroli filippo negroli milan milano italia italy urbino della rovere alla romana all antica roman style burgonet rambut ikal curly hair renaisans renaissance parade armour zirah pertunjukan ambras wina vienna 1532 1543",
+ "pembuka": "Helm ini bukan rambut sungguhan. Semua ikalnya ditempa dari satu lembar besi oleh seorang pemuda 22 tahun di Milan.",
+ "bahan": {
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "lubang": {
+   "jenis": "polos",
+   "warna": "#0b0a0a",
+   "logam": 0,
+   "kasar": 0.95
+  },
+  "cokelat": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#6a5649",
+   "logam": 1,
+   "kasar": 0.33,
+   "dua": true
+  },
+  "cokelat_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#33271f",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "pilin": {
+   "jenis": "ubin",
+   "peta": "tali_rim_c.jpg",
+   "orm": "tali_rim_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "dua": true,
+   "normal": "tali_rim_n.webp",
+   "kuat": 1
+  },
+  "ikal": {
+   "jenis": "ubin",
+   "peta": "ikal_c.jpg",
+   "orm": "ikal_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "dua": true,
+   "normal": "ikal_n.webp",
+   "kuat": 1
+  },
+  "sisik": {
+   "jenis": "ubin",
+   "peta": "sisik_c.jpg",
+   "orm": "sisik_r.jpg",
+   "logam": 1,
+   "kasar": 1,
+   "dua": true,
+   "normal": "sisik_n.webp",
+   "kuat": 1
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#1f1b1c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wams": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#1f1b1d",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "kuning": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.022,
+   "kuat": 0.35,
+   "warna": "#a97f2c",
+   "kasar": 0.55,
+   "dua": true
+  },
+  "sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#1f1815",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tongkat": {
+   "jenis": "polos",
+   "warna": "#7a5a34",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a4f2a",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "wams",
+  "dada",
+  "rok",
+  "bahu",
+  "helm",
+  "pedang",
+  "tongkat"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "dada": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rok": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tongkat": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "wams": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.22
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana ketat hitam",
+   "petak": 0,
+   "teks": "Celana wol hitam ketat sampai ke sepatu.",
+   "kenapa": "Yang tersimpan hanya helm dan baju sisiknya. Celana hitam ini perkiraan kami.",
+   "tombol": "Pakai celana ketat hitam",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit hitam",
+   "petak": 1,
+   "teks": "Sepatu kulit polos setinggi mata kaki.",
+   "kenapa": "Di pesta ada orang yang memakai sepatu bergaya kuno. Untuk set ini tidak ada buktinya, jadi kami memilih sepatu biasa.",
+   "tombol": "Pakai sepatu kulit hitam",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jaket hitam berpita kuning",
+   "petak": 2,
+   "teks": "Jaket hitam dengan pita kuning di lengan.",
+   "kenapa": "Hitam dan kuning adalah warna keluarga Montefeltro dari Urbino. Sang adipati memakainya di potret Tiziano. Letak pitanya perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju sisik berselang rantai",
+   "petak": 3,
+   "teks": "Pita sisik baja kecil dan pita rantai yang dipasang berselang-seling.",
+   "kenapa": "Pita rantai di antara sisik membuat baju ini lentur, dan garis tegaknya membuat pemakainya tampak lebih tinggi. Kerahnya pelat baja polos.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rok sisik",
+   "petak": 4,
+   "teks": "Lanjutan baju sisik sampai pinggul, dengan bukaan lengkung di depan.",
+   "kenapa": "Bukaan itu memudahkan pemakainya duduk di pelana. Lengkungnya ada juga di baju asli di Wina.",
+   "tombol": "Pasang rok sisik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tutup bahu berukir",
+   "petak": 5,
+   "teks": "Cangkang baja berukir dengan lidah rantai pendek di bawahnya.",
+   "kenapa": "Idenya dari patung kaisar Romawi, yang bahunya berhias deretan lidah kulit. Ukiran di tutup bahu ini kami sederhanakan.",
+   "tombol": "Pasang tutup bahu berukir",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm rambut ikal",
+   "petak": 6,
+   "teks": "Helm besi berbentuk rambut keriting, lengkap dengan telinga di pelindung pipinya.",
+   "kenapa": "Beratnya hanya 2,65 kg. Tempurungnya dari satu lembar besi, lalu tiap ikal dibentuk satu per satu dengan palu dan pahat.",
+   "tombol": "Pasang helm rambut ikal",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang samping",
+   "petak": 7,
+   "teks": "Pedang lurus dalam sarung kulit, tergantung di sabuk.",
+   "kenapa": "Set aslinya tidak punya pedang. Kami menambahkan bentuk yang umum di Italia pada masa itu.",
+   "tombol": "Ambil pedang samping",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tongkat komando",
+   "petak": 8,
+   "teks": "Tongkat pendek tanda seorang panglima.",
+   "kenapa": "Tongkat ini tanda jabatan panglima. Di potret Tiziano, sang adipati memegang tongkat dari Venesia. Hiasannya kami sederhanakan.",
+   "tombol": "Ambil tongkat komando",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana ketat hitam",
+   "teks": "Celana wol hitam ketat sampai ke sepatu. Yang tersimpan hanya helm dan baju sisiknya. Celana hitam ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit hitam",
+   "teks": "Sepatu kulit polos setinggi mata kaki. Di pesta ada orang yang memakai sepatu bergaya kuno. Untuk set ini tidak ada buktinya, jadi kami memilih sepatu biasa.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "wams",
+   "nama": "Jaket hitam berpita kuning",
+   "teks": "Jaket hitam dengan pita kuning di lengan. Hitam dan kuning adalah warna keluarga Montefeltro dari Urbino. Sang adipati memakainya di potret Tiziano. Letak pitanya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^wams__"
+    ]
+   ]
+  },
+  {
+   "id": "dada",
+   "nama": "Baju sisik berselang rantai",
+   "teks": "Pita sisik baja kecil dan pita rantai yang dipasang berselang-seling. Pita rantai di antara sisik membuat baju ini lentur, dan garis tegaknya membuat pemakainya tampak lebih tinggi. Kerahnya pelat baja polos.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada__"
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Rok sisik",
+   "teks": "Lanjutan baju sisik sampai pinggul, dengan bukaan lengkung di depan. Bukaan itu memudahkan pemakainya duduk di pelana. Lengkungnya ada juga di baju asli di Wina.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Tutup bahu berukir",
+   "teks": "Cangkang baja berukir dengan lidah rantai pendek di bawahnya. Idenya dari patung kaisar Romawi, yang bahunya berhias deretan lidah kulit. Ukiran di tutup bahu ini kami sederhanakan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang samping",
+   "teks": "Pedang lurus dalam sarung kulit, tergantung di sabuk. Set aslinya tidak punya pedang. Kami menambahkan bentuk yang umum di Italia pada masa itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tongkat",
+   "nama": "Tongkat komando",
+   "teks": "Tongkat pendek tanda seorang panglima. Tongkat ini tanda jabatan panglima. Di potret Tiziano, sang adipati memegang tongkat dari Venesia. Hiasannya kami sederhanakan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tongkat__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat licin yang melebar ke belakang di atas leher. Nama pembuat dan tahun 1532 tertulis di sini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_ikal",
+   "nama": "Rambut ikal",
+   "teks": "Puluhan ikal yang ditempa menonjol dari satu lembar besi. Lubang kecil di pelipis mungkin untuk memasang mahkota daun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_ikal(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_gulungan",
+   "nama": "Gulungan rambut",
+   "teks": "Rambut terpilin di dahi yang sekaligus menjadi pinggiran pelindung mata.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_gulungan(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pipi bertelinga",
+   "teks": "Pelindung pipi dengan telinga timbul. Cuping telinganya berlubang, tempat anting pernah tergantung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "negroli_celana",
+   "kat": "pakaian",
+   "nama": "Celana ketat hitam",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol hitam ketat sampai ke sepatu.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit hitam",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit polos setinggi mata kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_wams",
+   "kat": "pakaian",
+   "nama": "Jaket hitam berpita kuning",
+   "sebutan": "",
+   "jala": "^wams__",
+   "langkah": 3,
+   "bahan": "Sutra, linen",
+   "teks": "Jaket hitam dengan pita kuning di lengan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_dada",
+   "kat": "zirah",
+   "nama": "Baju sisik berselang rantai",
+   "sebutan": "",
+   "jala": "^dada__",
+   "langkah": 4,
+   "bahan": "Baja, kulit",
+   "teks": "Pita sisik baja kecil dan pita rantai yang dipasang berselang-seling.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_rok",
+   "kat": "zirah",
+   "nama": "Rok sisik",
+   "sebutan": "",
+   "jala": "^rok__",
+   "langkah": 5,
+   "bahan": "Baja",
+   "teks": "Lanjutan baju sisik sampai pinggul, dengan bukaan lengkung di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_bahu",
+   "kat": "zirah",
+   "nama": "Tutup bahu berukir",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Cangkang baja berukir dengan lidah rantai pendek di bawahnya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_helm",
+   "kat": "helm",
+   "nama": "Helm rambut ikal",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Besi",
+   "teks": "Helm besi berbentuk rambut keriting, lengkap dengan telinga di pelindung pipinya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "negroli_pedang",
+   "kat": "senjata",
+   "nama": "Pedang samping",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Baja, kulit",
+   "teks": "Pedang lurus dalam sarung kulit, tergantung di sabuk.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "negroli_tongkat",
+   "kat": "senjata",
+   "nama": "Tongkat komando",
+   "sebutan": "",
+   "jala": "^tongkat__",
+   "langkah": 9,
+   "bahan": "Kayu, logam berlapis emas",
+   "teks": "Tongkat pendek tanda seorang panglima.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat licin yang melebar ke belakang di atas leher. Nama pembuat dan tahun 1532 tertulis di sini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rambut ikal",
+   "teks": "Puluhan ikal yang ditempa menonjol dari satu lembar besi. Lubang kecil di pelipis mungkin untuk memasang mahkota daun.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gulungan rambut",
+   "teks": "Rambut terpilin di dahi yang sekaligus menjadi pinggiran pelindung mata.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pipi bertelinga",
+   "teks": "Pelindung pipi dengan telinga timbul. Cuping telinganya berlubang, tempat anting pernah tergantung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Helm berambut ikal, baju sisik baja cokelat, dan tongkat komando.",
+   "kenapa": "Pemiliknya ingin tampak seperti pahlawan Romawi kuno. Ini zirah untuk pawai dan pesta, bukan untuk perang.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm besi berbentuk rambut keriting, lengkap dengan telinga di pelindung pipinya.",
+   "kenapa": "Beratnya hanya 2,65 kg. Tempurungnya dari satu lembar besi, lalu tiap ikal dibentuk satu per satu dengan palu dan pahat.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Cangkang baja berukir dengan lidah rantai pendek di bawahnya.",
+   "kenapa": "Idenya dari patung kaisar Romawi, yang bahunya berhias deretan lidah kulit. Ukiran di tutup bahu ini kami sederhanakan.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Set asli di Wina tidak punya perisai. Negroli memang membuat perisai hias, tetapi untuk pelanggan lain.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sepatu kulit polos setinggi mata kaki.",
+   "kenapa": "Di pesta ada orang yang memakai sepatu bergaya kuno. Untuk set ini tidak ada buktinya, jadi kami memilih sepatu biasa.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lurus dalam sarung kulit, tergantung di sabuk.",
+   "kenapa": "Set aslinya tidak punya pedang. Kami menambahkan bentuk yang umum di Italia pada masa itu.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Helm Negroli tahun 1532: tanda tangan, ukuran, dan pemilik.",
+   "judul": "All'antica Sturmhaube A 498a, Kunsthistorisches Museum Wien",
+   "url": "https://www.khm.at/en/artworks/all-antica-sturmhaube-1415366"
+  },
+  {
+   "klaim": "Baju sisik dan rantai yang satu set dengan helm itu.",
+   "judul": "Armour alla Romana A 498, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/armour-alla-romana/YgE6h8EPO4x9oA"
+  },
+  {
+   "klaim": "Potret sang adipati, warna pakaian, dan tongkat komandonya.",
+   "judul": "Portrait of Francesco Maria della Rovere, Gallerie degli Uffizi",
+   "url": "https://www.uffizi.it/en/artworks/titian-portrait-of-francesco-maria-della-rovere"
+  },
+  {
+   "klaim": "Helm lain karya Negroli, tahun 1543.",
+   "judul": "Burgonet 17.190.1720, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/22634"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_ikal",
+    "Berapa berat helm rambut ini?",
+    [
+     0.03,
+     0.118,
+     0.099
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Beratnya hanya 2,65 kg. Tempurungnya dari satu lembar besi, lalu tiap ikal dibentuk satu per satu dengan palu dan pahat."
+   ],
+   [
+    "bahu",
+    "Dari mana ide lidah di bahu itu?",
+    [
+     0.139,
+     -0.248,
+     0.063
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Idenya dari patung kaisar Romawi, yang bahunya berhias deretan lidah kulit. Ukiran di tutup bahu ini kami sederhanakan."
+   ],
+   [
+    "dada",
+    "Kenapa dibuat dari pita-pita tegak?",
+    [
+     0.05,
+     -0.364,
+     0.117
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pita rantai di antara sisik membuat baju ini lentur, dan garis tegaknya membuat pemakainya tampak lebih tinggi. Kerahnya pelat baja polos."
+   ],
+   [
+    "rok",
+    "Untuk apa bukaan lengkung di depan?",
+    [
+     0.032,
+     -0.709,
+     0.148
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bukaan itu memudahkan pemakainya duduk di pelana. Lengkungnya ada juga di baju asli di Wina."
+   ]
+  ]
+ }
+}
