@@ -1,0 +1,30 @@
+# Prajurit Kuronia sekitar 1250: helm Pavirvyte, pedang berpomel tujuh lekuk, tombak, perisai bundar
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('kuronia'); K=Z.K
+Z.bahan('rantai','besi','besi_gelap','besi_tempa','perunggu','linen','kulit_sabuk','tali_kulit','kulit_sarung','kulit_sepatu','tepi_sepatu','sol','kayu_tombak','papan','tepi_perisai','tali_pegangan','gagang','rambut_kepala',wol_tunik='wol #6d7f8e',pita_tenun='pita #a8443a',wol_celana='wol #5a5244',wol_lilitan='wol #b3a684',wol_mantel='wol #2c3d63',muka='kulit #d6cdb4')
+Z.celana('celana','wol_celana',bawah=-1.48,prof=((-.72,.010),(-.95,.016),(-1.10,.012),(-1.19,.004),(-1.55,.0015)))
+Z.selubung_kaki('lilit','wol_lilitan',-1.185,gel=.046)
+Z.sepatu('sepatu','kulit_sepatu',tinggi=.042,tepi='tepi_sepatu')
+Z.baju('tunik','wol_tunik',hem=-1.04,lengan=ALL-.014,longgar=.003,lengan_prof=[(0,.003),(.25,.004),(.42,.003),(ALL,.0015)],kibar=.042,lipat=.022,tepi='pita_tenun',tepi_w=.014,tepi_di=('hem','lengan'),ikat=-.590)
+Z.baju('rantai','rantai',hem=-.90,lengan=.215,tebal=.0052,longgar=.004,lengan_prof=[(0,.005),(.215,.012)],kibar=.028,lipat=.010,ikat=-.590,leher=-.122,n=25000)
+Z.sabuk('sabuk','kulit_sabuk',y=-.592,w=.0145,logam='perunggu',ujung=.18)
+Z.jubah('mantel','wol_mantel',y1=-.92,bros=None,tepi='pita_tenun',tepi_w=.016,kembang=.03)
+p=np.array([0,-.178,0.]); U=np.minimum(Z.B,.2); z=float(radius(U,Z.lo,Z.h,np.array([[0,-.178,Z.CZ]]),np.array([[0,0,1.]]),.30)[0])+Z.CZ+.006; e=np.linspace(W(112),W(428),33); r_=.029; K.pipa('mantel__perunggu',np.stack([r_*np.cos(e),-.184+r_*np.sin(e),0*e+z+.16*(r_*np.sin(e)+.0)],1),.0032,ns=8); [K.bola('mantel__perunggu',[r_*np.cos(a),-.184+r_*np.sin(a),z+.16*r_*np.sin(a)],.0062,(1,1,1),1) for a in(e[0],e[-1])]; K.pipa('mantel__perunggu',np.array([[-.040,-.196,z+.004],[.036,-.172,z+.006]]),.0017,ns=6)
+Z.rambut(janggut=True)
+H=Helm(Z,AX=.1020,AF=.1200,AB=.1220,Yb=.024,Yt=.200,profil=[(0,1),(.16,.955),(.34,.84),(.54,.64),(.72,.42),(.88,.19),(1,.045)],rim=lambda t:-.030*np.clip(1-np.abs(t)/.20,0,1)**1.1)
+H.kubah('besi_gelap',gulung=.0016); H.pita_tegak('besi',4,.060,.004,.03,.97,teb=.0014,nm='segmen',bentuk=lambda v:np.clip(1-v,0.05,1)**.75/np.clip(1-v*.93,.07,1),cembung=.0006); H.pita_datar('besi',0,.20,paku_='besi_tempa',jarak=.030)
+for a in(0,90,180,270):
+    v=np.linspace(.24,.90,7)
+    for sg in(1,-1): w=.060*(1-v)**.80*.84; R_=H.Re(W(a))*H.r_(v); tt=W(a)+sg*w/np.maximum(R_,.01); paku(K,'kabuto_segmen__besi_tempa',H(tt,v,.0034),H.n(tt,v),.0024,.0016)
+q=H.tahap('salib',10,[0,.18,0]); c=H(0.,.995); 
+for d in(np.array([1.,0,0]),np.array([0,0,1.])): x=np.linspace(-.036,.036,15); tt,ff=H.di(d[0]*x+1e-5,H.CZ+d[2]*x+1e-5); P_=H(tt,ff,.0040); nn=np.repeat([np.cross(d,[0,1.,0])],15,0); K.isi(f'{q}__besi',[Sj.pita(P_,nn,.0014,.0050)]); paku(K,f'{q}__besi_tempa',P_[[1,13]]+H.n(tt,ff)[[1,13]]*.0008,H.n(tt,ff)[[1,13]],.0026,.0018)
+LB=.80; lb=[(0,.0255),(.3,.0245),(.7,.0205),(.90,.0150),(.97,.0085),(1,.0004)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='perunggu',gelang=(.05,.18),nm='pedang',ujung=.075); palang_pedang(KP,'pedang__perunggu',.012,L=.046,h=.0070,t=.0090,turun=.004); gagang_pedang(KP,'pedang__gagang'); palang_pedang(KP,'pedang__perunggu',-.052,L=.032,h=.0055,t=.0095)
+for i,a in enumerate(np.linspace(-78,78,7)): KP.bola('pedang__perunggu',[.0235*np.sin(W(a)),-.060-.0175*np.cos(W(a)),0],.0098 if i%2==0 else .0086,(1,1.05,.95),2)
+KP.bola('pedang__perunggu',[0,-.062,0],.0165,(1.3,.9,.7),2); Z.gantung(KP,g,sisi=1,logam='perunggu')
+PS=Kaku(); g=sarung_pedang(PS,.15,[(0,.0120),(.7,.0105),(1,.0006)],logam='perunggu',gelang=(.02,),nm='pisau',ujung=.02,mulut=.010,gelang_h=.006,tt=.0060); gagang_pedang(PS,'pisau__gagang',GP=.045,w=.0095,t=.0075,lilit=0); Z.gantung(PS,g,sisi=-1,pit=(78,84,88),yaw=(-8,0,8),zz=(.02,.05,.08))
+T=Kaku(); tombak_lengkap(T,-1.10,.94,.28,.0120,'tombak',bentuk=((0,.14,.24,.42,.80,1),(.0080,.0088,.0160,.0215,.0125,.0006)),besi='besi')
+S=Kaku(); dl,bl=perisai_lingkar(S,.35,.020,TK=.009,umbo='besi',umbo_r=.070,umbo_h=.055,paku_='besi_tempa')
+Z.ikut=dict(janggut='helm')
+Z.selesai(['celana','lilit','sepatu','tunik','rantai','sabuk','mantel','helm','pedang','pisau','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0120,titik=(-.40,-.52,.215),lantai=-1.112),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=[0,0,-.046],r=.0098))

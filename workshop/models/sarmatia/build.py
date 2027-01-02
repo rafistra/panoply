@@ -1,0 +1,21 @@
+# Penunggang berat Sarmatia sekitar 105: baju sisik selutut, helm berangka, contus, pedang bergagang cincin
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('sarmatia'); K=Z.K
+Z.bahan('besi','besi_gelap','besi_tempa','perunggu','linen','kulit_sabuk','tali_kulit','tepi_sepatu','sol','kayu_tombak','gagang','kulit','rambut_kepala','rantai_gelap',kulit_bot='kulit #5f3b22',wol_kemeja='wol #8b7a55',pita_tenun='pita #7a3226',wol_celana='wol #5b4a36',kulit_alas='kulit #4f3020',wol_jubah='wol #6f2a24',kulit_sarung='kulit #7a2a20')
+Z.celana('celana','wol_celana',bawah=-1.48,prof=((-.72,.012),(-.95,.026),(-1.15,.026),(-1.30,.018),(-1.42,.003),(-1.48,.0015)))
+Z.sepatu('bot','kulit_bot',tinggi=.130,tepi='tepi_sepatu')
+Z.baju('kemeja','wol_kemeja',hem=-.96,lengan=ALL-.012,longgar=.003,lengan_prof=[(0,.004),(.25,.006),(.42,.004),(ALL,.0015)],kibar=.032,lipat=.018,tepi='pita_tenun',tepi_w=.010,tepi_di=('lengan',),ikat=-.590)
+Z.baju('zirah','kulit_alas',hem=-1.085,lengan=.165,tebal=.0050,longgar=.003,lengan_prof=[(0,.004),(.165,.006)],kibar=.034,lipat=.008,leher=-.124,kerut=0,belah=[('depan',-.74),('belakang',-.74)])
+cel=lambda q:(np.abs(q[:,0])<.012+.045*np.clip((-.72-q[:,1])/.36,0,1))&(q[:,1]<-.72)
+Z.badan_lempeng('zirah','besi',-1.080,-.170,w=.0270,h=.040,step=.0250,jenis='sisik',lengan_batas=.190,celah=cel,na=3,nt=3); Z.lengan_lempeng('zirah','besi',s0=-.085,s1=.160,w=.0220,h=.032,step=.0200,jenis='sisik',nt=3); Z.tambah_medan(('zirah__besi',))
+Z.sabuk('sabuk','kulit_sabuk',y=-.592,w=.0200,logam='besi_tempa',ujung=.17)
+Z.jubah('jubah','wol_jubah',y1=-1.14,bros='perunggu',tepi='pita_tenun',tepi_w=.014)
+Z.rambut(janggut=True)
+H=Helm(Z,AX=.1010,AF=.1200,AB=.1220,Yb=.018,Yt=.222,profil=[(0,1),(.14,.975),(.32,.88),(.52,.69),(.72,.44),(.90,.18),(1,.05)])
+H.kubah('besi_gelap'); H.pita_tegak('besi',4,.0230,.0070,.04,.97,teb=.0016,paku_='besi_tempa',jarak=.026,nm='rusuk'); H.pita_datar('besi',0,.15,paku_='besi_tempa',jarak=.030); H.puncak('besi',((0,.014),(.004,.012),(.014,.0055),(.034,.0006))); H.pipi('besi',panjang=.125,engsel='kulit'); H.tirai('rantai_gelap',rb=.138,mk=.05,buka=96,cincin=None)
+LB=.46; lb=[(0,.0210),(.5,.0195),(.86,.0160),(.95,.0110),(1,.0006)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='perunggu',gelang=(.05,.20),nm='pedang',gelang_h=.008,ujung=.035); palang_pedang(KP,'pedang__besi',.012,L=.028,h=.0055,t=.0090); gagang_pedang(KP,'pedang__gagang',lilit=0); e=np.linspace(0,2*np.pi,23)[:-1]; KP.pipa('pedang__besi',np.stack([.024*np.cos(e),-.070+.023*np.sin(e),0*e],1),.0042,True,ns=8); Z.gantung(KP,g[:1],sisi=-1,pit=(70,78,86),yaw=(-8,0,8),zz=(.0,.03,.06))
+T=Kaku(); tombak_lengkap(T,-1.10,2.22,.26,.0165,'tombak',bentuk=((0,.16,.28,.45,.80,1),(.0100,.0108,.0185,.0240,.0140,.0006)),besi='besi')
+Z.ikut=dict(janggut='helm')
+Z.selesai(['celana','bot','kemeja','zirah','sabuk','jubah','helm','pedang','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0165,titik=(-.40,-.52,.215),lantai=-1.112))

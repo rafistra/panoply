@@ -1,0 +1,316 @@
+{
+ "id": "maroko",
+ "bahan": {
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kemeja": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dcc6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sirwal": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ded3ba",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6d3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b08a4a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7d3323",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kaftan_tepi": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b3915a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kancing": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#4c1d14",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "selempang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#2f4a5e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "selempang2": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#cdbb8f",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bonete": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8e2a22",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "serban": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#ebe4d4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#241a13",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_botol": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#33221a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_popor": {
+   "jenis": "polos",
+   "warna": "#5a3a22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#2a201a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sumbu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#8a7a60",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bara": {
+   "jenis": "polos",
+   "warna": "#c2491f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#241a13",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  }
+ },
+ "urut": [
+  "kemeja",
+  "sirwal",
+  "bot",
+  "sepatu",
+  "kaftan",
+  "selempang",
+  "nimcha",
+  "botol_mesiu",
+  "helm",
+  "arkebus"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   3.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "ikut": {
+  "janggut": "helm",
+  "rambut": "helm",
+  "serban_leher": "helm",
+  "sumbu": "arkebus"
+ },
+ "grup": [
+  "arkebus",
+  "bot",
+  "botol_mesiu",
+  "helm",
+  "janggut",
+  "kaftan",
+  "kemeja",
+  "nimcha",
+  "selempang",
+  "sepatu",
+  "serban_leher",
+  "sirwal",
+  "sumbu"
+ ],
+ "tahap": [
+  "bonete",
+  "kubah",
+  "dalam"
+ ],
+ "jala": [
+  "arkebus__besi",
+  "arkebus__besi_gelap",
+  "arkebus__kayu_popor",
+  "bot__bot",
+  "bot__sol",
+  "bot__tepi_sepatu",
+  "botol_mesiu__besi",
+  "botol_mesiu__kulit_botol",
+  "botol_mesiu__tali_kulit",
+  "janggut__rambut",
+  "janggut__rambut_kepala",
+  "kabuto_bonete__bonete",
+  "kabuto_dalam__linen",
+  "kabuto_kubah__serban",
+  "kaftan__kaftan",
+  "kaftan__kaftan_tepi",
+  "kaftan__kancing",
+  "kemeja__kemeja",
+  "nimcha__kulit_sabuk",
+  "nimcha__kulit_sarung",
+  "nimcha__kuningan",
+  "nimcha__tali_kulit",
+  "nimcha__tanduk",
+  "selempang__selempang",
+  "selempang__selempang2",
+  "sepatu__sepatu_kuning",
+  "sepatu__sol",
+  "serban_leher__serban",
+  "sirwal__sirwal",
+  "sumbu__bara",
+  "sumbu__sumbu"
+ ],
+ "siaga": 9.0
+}

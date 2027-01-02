@@ -1,0 +1,680 @@
+{
+ "id": "xenophon",
+ "nama": "Hoplites Sepuluh Ribu",
+ "tahun": -401,
+ "tempat": "Asia Kecil, 401 SM",
+ "sub": "Yunani dan Asia Kecil",
+ "peta": {
+  "w": "yunani",
+  "x": "Tentara bayaran Yunani yang dibayar pangeran Persia: helm perunggu, tunik merah, pelindung betis, dan perisai besar."
+ },
+ "lambang": "xenophon anabasis sepuluh ribu ten thousand tentara bayaran mercenary kyros cyrus persia hoplites hoplite helm khalkidia chalcidian helmet tunik merah red tunic perisai shield tombak spear yunani greece laut thalatta",
+ "pembuka": "Xenophon ikut dalam pasukan ini dan menulis apa yang mereka pakai saat parade pada 401 SM. Daftar itu kami ikuti satu per satu.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8b2e26",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg"
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "betis",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sandal kulit",
+   "petak": 0,
+   "teks": "Sandal kulit bersol tebal untuk perjalanan jauh.",
+   "kenapa": "Mereka masuk jauh ke wilayah Persia, lalu pulang lewat pegunungan Armenia. Bentuk sandalnya perkiraan.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik merah",
+   "petak": 1,
+   "teks": "Tunik merah tua yang diikat di pinggang, sampai atas lutut.",
+   "kenapa": "Pasukan ini datang dari banyak kota, dan semuanya memakai tunik merah saat parade. Warna itu bukan hanya milik Sparta.",
+   "tombol": "Pakai tunik merah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk sempit",
+   "petak": 2,
+   "teks": "Ikat pinggang polos yang membentuk lipatan di tunik.",
+   "kenapa": "Xenophon tidak menulis tentang sabuk. Tunik longgar perlu ikat pinggang, jadi kami menambahkannya sebagai perkiraan.",
+   "tombol": "Pakai sabuk sempit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung betis",
+   "petak": 3,
+   "teks": "Lembar perunggu berbentuk betis, dari lutut sampai pergelangan kaki.",
+   "kenapa": "Xenophon menyebut pelindung betis tanpa menguraikannya. Ukurannya mengikuti contoh Yunani abad ke-5 SM sepanjang 41,6 cm.",
+   "tombol": "Pasang pelindung betis",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm tipe Khalkidia",
+   "petak": 4,
+   "teks": "Helm perunggu dengan telinga terbuka dan pelindung hidung kecil.",
+   "kenapa": "Ia hanya menulis bahwa helmnya perunggu. Kami memilih satu helm Yunani dari abad ke-5 sampai ke-4 SM di New York.",
+   "tombol": "Pasang helm tipe Khalkidia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang pendek",
+   "petak": 5,
+   "teks": "Pedang besi bermata dua di sisi kiri, sekitar 60 cm.",
+   "kenapa": "Di Armenia mereka memakai pedang pendek untuk mencincang perisai anyam musuh. Panjang pedang ini perkiraan.",
+   "tombol": "Ambil pedang pendek",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak hoplites",
+   "petak": 6,
+   "teks": "Tombak sekitar 2,4 m dengan kaki logam runcing.",
+   "kenapa": "Gagang tombak Yunani biasanya sekitar 2,5 cm tebalnya, cukup ringan untuk satu tangan.",
+   "tombol": "Ambil tombak hoplites",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai bundar besar",
+   "petak": 7,
+   "teks": "Perisai cekung sekitar 90 cm dengan tepi perunggu dan bintang di mukanya.",
+   "kenapa": "Saat berjalan, perisai disimpan dalam sarung. Untuk parade sarungnya dilepas. Bintang di mukanya adalah pilihan kami.",
+   "tombol": "Ambil perisai bundar besar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit bersol tebal untuk perjalanan jauh. Mereka masuk jauh ke wilayah Persia, lalu pulang lewat pegunungan Armenia. Bentuk sandalnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah",
+   "teks": "Tunik merah tua yang diikat di pinggang, sampai atas lutut. Pasukan ini datang dari banyak kota, dan semuanya memakai tunik merah saat parade. Warna itu bukan hanya milik Sparta.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk sempit",
+   "teks": "Ikat pinggang polos yang membentuk lipatan di tunik. Xenophon tidak menulis tentang sabuk. Tunik longgar perlu ikat pinggang, jadi kami menambahkannya sebagai perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung betis",
+   "teks": "Lembar perunggu berbentuk betis, dari lutut sampai pergelangan kaki. Xenophon menyebut pelindung betis tanpa menguraikannya. Ukurannya mengikuti contoh Yunani abad ke-5 SM sepanjang 41,6 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang pendek",
+   "teks": "Pedang besi bermata dua di sisi kiri, sekitar 60 cm. Di Armenia mereka memakai pedang pendek untuk mencincang perisai anyam musuh. Panjang pedang ini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak hoplites",
+   "teks": "Tombak sekitar 2,4 m dengan kaki logam runcing. Gagang tombak Yunani biasanya sekitar 2,5 cm tebalnya, cukup ringan untuk satu tangan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar besar",
+   "teks": "Perisai cekung sekitar 90 cm dengan tepi perunggu dan bintang di mukanya. Saat berjalan, perisai disimpan dalam sarung. Untuk parade sarungnya dilepas. Bintang di mukanya adalah pilihan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua lembar berengsel. Pada helm asli keduanya sudah hilang, jadi bentuknya tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Garis takik",
+   "teks": "Lekuk di sekeliling kubah yang meruncing ke atas di tengah dahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Pelindung tengkuk",
+   "teks": "Bagian pendek yang melengkung keluar di tengkuk. Di depannya ada celah untuk telinga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah perunggu yang besar dan membulat. Seluruh helm tingginya 24,1 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "xenophon_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit bersol tebal untuk perjalanan jauh.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "xenophon_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah",
+   "sebutan": "chiton phoinikous",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik merah tua yang diikat di pinggang, sampai atas lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "xenophon_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk sempit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Ikat pinggang polos yang membentuk lipatan di tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "xenophon_betis",
+   "kat": "zirah",
+   "nama": "Pelindung betis",
+   "sebutan": "knemides",
+   "jala": "^betis__",
+   "langkah": 4,
+   "bahan": "Perunggu",
+   "teks": "Lembar perunggu berbentuk betis, dari lutut sampai pergelangan kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "xenophon_helm",
+   "kat": "helm",
+   "nama": "Helm tipe Khalkidia",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu",
+   "teks": "Helm perunggu dengan telinga terbuka dan pelindung hidung kecil.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "xenophon_pedang",
+   "kat": "senjata",
+   "nama": "Pedang pendek",
+   "sebutan": "xiphos",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang besi bermata dua di sisi kiri, sekitar 60 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "xenophon_tombak",
+   "kat": "senjata",
+   "nama": "Tombak hoplites",
+   "sebutan": "dory",
+   "jala": "^tombak__",
+   "langkah": 7,
+   "bahan": "Kayu, besi, perunggu",
+   "teks": "Tombak sekitar 2,4 m dengan kaki logam runcing.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "xenophon_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar besar",
+   "sebutan": "aspis",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Kayu, perunggu",
+   "teks": "Perisai cekung sekitar 90 cm dengan tepi perunggu dan bintang di mukanya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua lembar berengsel. Pada helm asli keduanya sudah hilang, jadi bentuknya tafsiran.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Garis takik",
+   "teks": "Lekuk di sekeliling kubah yang meruncing ke atas di tengah dahi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Bagian pendek yang melengkung keluar di tengkuk. Di depannya ada celah untuk telinga.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah perunggu yang besar dan membulat. Seluruh helm tingginya 24,1 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Persis daftar Xenophon: helm, tunik merah, pelindung betis, perisai.",
+   "kenapa": "Ia tidak menyebut zirah dada, jadi kami tidak memasangnya. Beberapa orang memang memilikinya.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Helm perunggu dengan telinga terbuka dan pelindung hidung kecil.",
+   "kenapa": "Ia hanya menulis bahwa helmnya perunggu. Kami memilih satu helm Yunani dari abad ke-5 sampai ke-4 SM di New York.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tunik merah tua yang diikat di pinggang, sampai atas lutut.",
+   "kenapa": "Pasukan ini datang dari banyak kota, dan semuanya memakai tunik merah saat parade. Warna itu bukan hanya milik Sparta.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Perisai cekung sekitar 90 cm dengan tepi perunggu dan bintang di mukanya.",
+   "kenapa": "Saat berjalan, perisai disimpan dalam sarung. Untuk parade sarungnya dilepas. Bintang di mukanya adalah pilihan kami.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Lembar perunggu berbentuk betis, dari lutut sampai pergelangan kaki.",
+   "kenapa": "Xenophon menyebut pelindung betis tanpa menguraikannya. Ukurannya mengikuti contoh Yunani abad ke-5 SM sepanjang 41,6 cm.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang besi bermata dua di sisi kiri, sekitar 60 cm.",
+   "kenapa": "Di Armenia mereka memakai pedang pendek untuk mencincang perisai anyam musuh. Panjang pedang ini perkiraan.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Daftar perlengkapan pada parade: helm, tunik merah, pelindung betis, perisai.",
+   "judul": "Xenophon, Anabasis 1.2.16",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0202%3Abook%3D1%3Achapter%3D2%3Asection%3D16"
+  },
+  {
+   "klaim": "Jumlah pasukan, parade, dan perjalanan pulang.",
+   "judul": "Xenophon, Anabasis, transl. Dakyns",
+   "url": "https://www.gutenberg.org/files/1170/1170-0.txt"
+  },
+  {
+   "klaim": "Ukuran pelindung betis Yunani dari abad ke-5 SM.",
+   "judul": "Metropolitan Museum of Art 06.1076",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247494"
+  },
+  {
+   "klaim": "Helm perunggu tipe Khalkidia dan ukurannya.",
+   "judul": "Metropolitan Museum of Art 2003.407.2",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/257636"
+  },
+  {
+   "klaim": "Ukuran umum tombak satu tangan zaman kuno.",
+   "judul": "B. Devereaux, The Mediterranean Iron Omni-Spear",
+   "url": "https://acoup.blog/2023/11/10/collections-the-mediterranean-iron-omni-spear/"
+  },
+  {
+   "klaim": "Kematian Leonymus dan kata spolas.",
+   "judul": "Xenophon, Anabasis 4.1.18, Greek text",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0201%3Abook%3D4%3Achapter%3D1%3Asection%3D18"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah Xenophon menyebut tipe helmnya?",
+    [
+     0.032,
+     0.123,
+     0.09
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ia hanya menulis bahwa helmnya perunggu. Kami memilih satu helm Yunani dari abad ke-5 sampai ke-4 SM di New York."
+   ],
+   [
+    "tunik",
+    "Apakah ia orang Sparta karena berbaju merah?",
+    [
+     0.034,
+     -0.577,
+     0.087
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pasukan ini datang dari banyak kota, dan semuanya memakai tunik merah saat parade. Warna itu bukan hanya milik Sparta."
+   ],
+   [
+    "tunik",
+    "Apakah ia orang Sparta karena berbaju merah?",
+    [
+     0.034,
+     -0.577,
+     0.087
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pasukan ini datang dari banyak kota, dan semuanya memakai tunik merah saat parade. Warna itu bukan hanya milik Sparta."
+   ],
+   [
+    "sabuk",
+    "Apakah sabuk ini disebut Xenophon?",
+    [
+     0.028,
+     -0.6,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Xenophon tidak menulis tentang sabuk. Tunik longgar perlu ikat pinggang, jadi kami menambahkannya sebagai perkiraan."
+   ]
+  ]
+ }
+}

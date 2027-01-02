@@ -1,0 +1,38 @@
+# Alexander Agung menurut Mosaik Alexander dari Pompeii (Napoli 10020)
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('aleksander'); K=Z.K
+AS='assets/site/armours/aleksander/'; r_=np.random.default_rng(5)
+im=kanvas(384,384,'#6b4a4c'); c=.5
+for i in range(15):      # ular
+    a=i*2*np.pi/15; q=np.linspace(0,1,14); garis(im,[(c+np.cos(a+.5*np.sin(t*5+i))*(.30+.16*t),c+np.sin(a+.5*np.sin(t*5+i))*(.30+.16*t)) for t in q],'#4f7d74' if i%2 else '#3d665f',7); x,y=c+np.cos(a+.5*np.sin(5+i))*.46,c+np.sin(a+.5*np.sin(5+i))*.46; bulat(im,(x,y),.020,'#5f9186','#27443f',2)
+for i in range(70): a=r_.uniform(0,2*np.pi); R0=.27; x,y=c+np.cos(a)*R0,c-.02+np.sin(a)*R0*1.05; garis(im,[(x,y),(x+np.cos(a+1)*.05,y+np.sin(a+1)*.05),(x+np.cos(a)*.08,y+np.sin(a)*.08)],['#7a4427','#925634','#5f321d'][i%3],6)
+d=ImageDraw.Draw(im); W_=im.width; d.ellipse([.26*W_,.23*W_,.74*W_,.78*W_],fill='#e2c6a4',outline='#8a5a3c',width=6)
+for sg in(1,-1):
+    x=c+sg*.105; d.ellipse([(x-.055)*W_,.425*W_,(x+.055)*W_,.490*W_],fill='#f3ead8',outline='#4a2f20',width=5); bulat(im,(x,.457),.022,'#3a2a1e'); garis(im,[(x-sg*.07,.415),(x,.385),(x+sg*.08,.400)],'#6a3d22',6); bulat(im,(c+sg*.15,.56),.035,'#d9a98a')
+garis(im,[(.49,.44),(.475,.56),(.50,.575),(.53,.56)],'#a5734f',5); poli(im,[(.40,.635),(.5,.615),(.60,.635),(.5,.690)],'#a13c30','#5f1f1a',3); garis(im,[(.41,.640),(.59,.640)],'#f0e4cf',4)
+simpan_cat(im,AS+'gorgon.jpg',aus=.3)
+im=kanvas(512,96,'#a8897a')      # pita bermotif jala
+for i in range(33): garis(im,[(i/16-.5,0),(i/16-.5+.1875,1)],'#e2d4b8',3); garis(im,[(i/16-.3,0),(i/16-.3-.1875,1)],'#6b4a4c',3)
+simpan_cat(im,AS+'net.jpg',aus=.25)
+Z.bahan('besi','besi_tempa','perunggu','emas','linen','linen_putih','kulit_sabuk','tali_kulit','sol','kayu_tombak','gading','tepi_sepatu','rambut_kepala',kulit_bot='kulit #6b4327',ungu='wol_halus #7d6670',dada='linen #6b4a4c',krem='linen #e6ddc8',abu='linen #cfcdc4',merah='pita #c23a22',garis_abu='pita #8f8a80',zaitun='sutra #a9a063',zaitun_tua='sutra #5f6a3a',tali_merah='pita #c8502c',jubah_ungu='wol_halus #6f5866',tepi_kuning='pita #b09a5a',gorgon=dict(jenis='ubin',peta='gorgon.jpg'),jala_=dict(jenis='ubin',peta='net.jpg'))
+Z.sepatu('sepatu','kulit_bot',tinggi=.055,tepi='tepi_sepatu')
+Z.baju('tunik','ungu',hem=-1.010,leher=-.135,lengan=ALL-.010,longgar=.004,lengan_prof=[(0,.005),(.25,.010),(ALL,.002)],kibar=.042,lipat=.024,ikat=-.60)
+Z.pteruges('zirah','krem',y0=-.625,panjang=.175,n=24,lapis=2,tepi='garis_abu',rumbai='krem')
+Z.zirah_dada('zirah','krem',y0=-.640,y_leher=-.235,y_ketiak=-.390,ruang=.006,teb=.0050,tepi=.0026,jns_tepi='merah',kembang=.006); Z.tambah_medan(('zirah__',))
+Z.pita_badan('zirah','dada',-.395,-.262,off=.0008,teb=.0012,sisi=52,nv=9); Z.pita_badan('zirah','garis_abu',-.437,-.400,off=.0006,teb=.0012,nv=5); Z.pita_badan('zirah','krem',-.426,-.411,off=.0018,teb=.0012); Z.pita_badan('zirah','jala_',-.638,-.545,off=.0010,teb=.0010,nv=9,uv=5.)
+for y in(-.402,-.436,-.545): Z.pita_badan('zirah','merah',y-.002,y+.002,off=.0016,teb=.0012)
+Z.lapis_dari('zirah'); Z.pteruges_bahu('zirah','krem',tepi='merah',s1=.120)
+bentuk=lambda e:np.interp(e,[0,.16,.20,.26,1],[.62,.62,.72,1,1.06])
+Z.epomis('zirah','abu',tepi='merah',lebar=.042,x=.086,cincin='emas',bentuk=bentuk,pusat=(.0,-.470),a0=2); Z.lencana('zirah','gorgon',0.,-.318,.052,.054,cembung=.006)
+for sg,F in Z.EP.items():      # tali merah bersimpul pita
+    q=F(0.,.045,.0065); z=Z._titik_dada(sg*.016,-.470); e=np.linspace(0,1,15)[:,None]; c_=q+(z-q)*e; c_[:,2]=[max(r,Z._titik_dada(a,b)[2]+.0042) for a,b,r in c_]; K.pipa('zirah__merah',c_,.0026,ns=6)
+    for dx,L in((.010,.060),(.022,.045)): y=np.linspace(0,1,9); K.pipa('zirah__merah',np.array([[z[0]+sg*dx*t,z[1]-L*t,Z._titik_dada(z[0]+sg*dx*t,z[1]-L*t)[2]+.0040] for t in y]),.0022,ns=5)
+    t=np.linspace(0,2*np.pi,17)[:-1]; K.pipa('zirah__merah',np.array([[z[0]+sg*(.013+.012*np.cos(a)),z[1]+.006+.007*np.sin(a),Z._titik_dada(z[0]+sg*(.013+.012*np.cos(a)),z[1])[2]+.0050] for a in t]),.0019,True,ns=5)
+Z.lapis_dari('zirah'); Z.sabuk('sabuk','zaitun',y=-.520,w=.0200,lilit=3,ujung=.17); Z.pita_badan('sabuk','merah',-.543,-.539,off=.006,teb=.0016); Z.lapis_dari('sabuk')
+Z.rambut(janggut=False,nm='rambut',garis=((0,.082),(.35,.076),(.75,.060),(1.10,.020),(1.25,-.040),(1.42,-.030),(1.55,.006),(1.80,-.060),(2.10,-.110),(3.15,-.122)),tebal=.0110)
+LB=.56; lb=[(0,.0200),(.5,.0185),(.9,.0150),(1,.0010)]; KP=Kaku(); g=sarung_pedang(KP,LB,lb,kulit='gading',logam='emas',gelang=(.05,.18),nm='pedang',gelang_h=.008,ujung=.035); gagang_pedang(KP,'pedang__gading',GP=.050,lilit=0); palang_pedang(KP,'pedang__emas',.008,L=.030,h=.0055,t=.0095); bubut(KP,'pedang__gading',[-.050,-.052,-.060,-.088,-.090],[.008,.0165,.0175,.0165,.0005],18); bubut(KP,'pedang__emas',[-.066,-.067,-.072,-.073],[.0172,.0188,.0188,.0172],18); Z.telamon(KP,g,bahan='tali_merah',w=.0130); Z.lapis_dari('pedang__tali_merah')
+Z.jubah_mulus('jubah','jubah_ungu',y1=-1.35,geser=-38,lebar=66.,bros='emas',lipat=.017,tepi='tepi_kuning',tepi_w=.034,tepi_j=4,halangan=('pedang__',))
+T=Kaku(); b=dory(T,L_atas=2.20,bawah=-1.10,mata=.30,r=.0155,tumit='besi')
+Z.ikut=dict(rambut='tunik')
+Z.selesai(['sepatu','tunik','zirah','sabuk','pedang','jubah','tombak'],'jubah',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0155,titik=(-.42,-.52,.235),lantai=b))

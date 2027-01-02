@@ -1,0 +1,835 @@
+{
+ "id": "skanderbeg",
+ "nama": "Skanderbeg menurut helm Wina",
+ "tahun": 1460,
+ "tempat": "Krujë, Albania, sekitar 1460",
+ "sub": "Albania",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Pahlawan Albania dengan helm berkepala kambing dan pedang di Wina yang lama dianggap miliknya."
+ },
+ "lambang": "skanderbeg skenderbeu gjergj kastrioti albania albanian kruje krujë lezhe wina vienna helm kambing goat helmet pedang sword balkan",
+ "pembuka": "Helm dan pedangnya ada di Wina. Seorang peneliti museum menyimpulkan keduanya dirakit pada abad ke-16, sesudah Skanderbeg wafat. Pakaiannya perkiraan.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a2f20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6e2224",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "berlapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#c9b88f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a2426",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lapis_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#c9b88f",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "emas_helm": {
+   "jenis": "polos",
+   "warna": "#c99a45",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "tembaga_emas": {
+   "jenis": "polos",
+   "warna": "#b98a3c",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a342c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#54371f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#1d1713",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "berlapis",
+  "rantai",
+  "sabuk",
+  "jubah",
+  "helm",
+  "sarung",
+  "pedang"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "berlapis": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.44,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol merah tua yang masuk ke bot.",
+   "kenapa": "Semua kain di set ini perkiraan kami.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Sepatu bot kulit setinggi lutut.",
+   "kenapa": "Ia terkenal karena serangan cepat dengan pasukan berkuda. Bentuk botnya perkiraan.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju berlapis selutut",
+   "petak": 2,
+   "teks": "Baju berjahit tebal di bawah rantai.",
+   "kenapa": "Seorang penulis Venesia mencatat baju seperti ini di Balkan pada 1480-an. Untuk Skanderbeg ini tafsiran.",
+   "tombol": "Pasang baju berlapis selutut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Baju rantai dengan lengan sampai siku.",
+   "kenapa": "Ia bersekutu dengan Napoli sejak 1451, jadi pelat Italia mungkin saja. Tetapi tidak ada bukti, jadi kami memilih rantai saja.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sabuk pedang",
+   "petak": 4,
+   "teks": "Sabuk kulit sempit dengan gesper sederhana.",
+   "kenapa": "Tidak ada contoh yang bisa ditiru. Kami memilih yang polos daripada mengarang hiasan.",
+   "tombol": "Pakai sabuk pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jubah merah",
+   "petak": 5,
+   "teks": "Jubah wol merah yang jatuh sampai betis.",
+   "kenapa": "Elang berkepala dua memang lambang keluarganya, tetapi elang di dada atau jubahnya tidak terbukti.",
+   "tombol": "Pakai jubah merah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm kepala kambing",
+   "petak": 6,
+   "teks": "Kubah baja dengan pita emas dan kepala kambing bertanduk di puncaknya.",
+   "kenapa": "Ada yang menghubungkannya dengan Aleksander Agung yang digambar bertanduk. Nama Skanderbeg sendiri berasal dari “Iskender”, Aleksander.",
+   "tombol": "Pasang helm kepala kambing",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung pedang",
+   "petak": 7,
+   "teks": "Sarung kulit di pinggul kiri.",
+   "kenapa": "“Scänderwech” dengan tinta merah. Tulisan itu lebih muda daripada bilahnya, dan kami tidak menirunya.",
+   "tombol": "Ambil sarung pedang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang lebar A 550",
+   "petak": 8,
+   "teks": "Bilah lurus lebar dengan ujung membulat.",
+   "kenapa": "Bilahnya memang dari abad ke-15, tetapi gagangnya lebih muda. Panjang 85,5 cm belum kami temukan di data museum.",
+   "tombol": "Ambil pedang lebar A 550",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol merah tua yang masuk ke bot. Semua kain di set ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Sepatu bot kulit setinggi lutut. Ia terkenal karena serangan cepat dengan pasukan berkuda. Bentuk botnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "berlapis",
+   "nama": "Baju berlapis selutut",
+   "teks": "Baju berjahit tebal di bawah rantai. Seorang penulis Venesia mencatat baju seperti ini di Balkan pada 1480-an. Untuk Skanderbeg ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^berlapis__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Baju rantai dengan lengan sampai siku. Ia bersekutu dengan Napoli sejak 1451, jadi pelat Italia mungkin saja. Tetapi tidak ada bukti, jadi kami memilih rantai saja.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pedang",
+   "teks": "Sabuk kulit sempit dengan gesper sederhana. Tidak ada contoh yang bisa ditiru. Kami memilih yang polos daripada mengarang hiasan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah merah",
+   "teks": "Jubah wol merah yang jatuh sampai betis. Elang berkepala dua memang lambang keluarganya, tetapi elang di dada atau jubahnya tidak terbukti.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung pedang",
+   "teks": "Sarung kulit di pinggul kiri. “Scänderwech” dengan tinta merah. Tulisan itu lebih muda daripada bilahnya, dan kami tidak menirunya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang lebar A 550",
+   "teks": "Bilah lurus lebar dengan ujung membulat. Bilahnya memang dari abad ke-15, tetapi gagangnya lebih muda. Panjang 85,5 cm belum kami temukan di data museum.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kambing",
+   "nama": "Kepala kambing",
+   "teks": "Lembaran tembaga sepuhan dengan dua tanduk panjang ke belakang. Mata aslinya kosong, mungkin dulu berisi kaca.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kambing(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pita emas berhuruf",
+   "teks": "Enam roset dan huruf “in pe ra to re bt”. Artinya tidak pasti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Tepi berpaku",
+   "teks": "Pita kulit dengan paku besar berkepala emas, menutup tepi yang dipotong kasar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah baja",
+   "teks": "Sisa sebuah helm Italia yang dipotong. Seluruh benda 3 kg, tinggi 34,5 cm dengan hiasannya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tambahan kami. Dalam keadaan sekarang, helm aslinya tidak bisa bertahan di kepala.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "skanderbeg_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol merah tua yang masuk ke bot.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot kulit setinggi lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_berlapis",
+   "kat": "zirah",
+   "nama": "Baju berlapis selutut",
+   "sebutan": "",
+   "jala": "^berlapis__",
+   "langkah": 3,
+   "bahan": "Katun, linen",
+   "teks": "Baju berjahit tebal di bawah rantai.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Baju rantai dengan lengan sampai siku.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk pedang",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, logam",
+   "teks": "Sabuk kulit sempit dengan gesper sederhana.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah merah",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Jubah wol merah yang jatuh sampai betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_helm",
+   "kat": "helm",
+   "nama": "Helm kepala kambing",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Baja, tembaga sepuhan",
+   "teks": "Kubah baja dengan pita emas dan kepala kambing bertanduk di puncaknya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "skanderbeg_sarung",
+   "kat": "senjata",
+   "nama": "Sarung pedang",
+   "sebutan": "",
+   "jala": "^sarung__",
+   "langkah": 8,
+   "bahan": "Kulit ikan, kayu",
+   "teks": "Sarung kulit di pinggul kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "skanderbeg_pedang",
+   "kat": "senjata",
+   "nama": "Pedang lebar A 550",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 9,
+   "bahan": "Baja",
+   "teks": "Bilah lurus lebar dengan ujung membulat.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kepala kambing",
+   "teks": "Lembaran tembaga sepuhan dengan dua tanduk panjang ke belakang. Mata aslinya kosong, mungkin dulu berisi kaca.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita emas berhuruf",
+   "teks": "Enam roset dan huruf “in pe ra to re bt”. Artinya tidak pasti.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tepi berpaku",
+   "teks": "Pita kulit dengan paku besar berkepala emas, menutup tepi yang dipotong kasar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah baja",
+   "teks": "Sisa sebuah helm Italia yang dipotong. Seluruh benda 3 kg, tinggi 34,5 cm dengan hiasannya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tambahan kami. Dalam keadaan sekarang, helm aslinya tidak bisa bertahan di kepala.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemimpin Albania dengan helm kambing, rantai, dan jubah merah.",
+   "kenapa": "Inilah rupa yang dikenal orang dari patung dan lukisan. Bendanya sendiri punya sejarah yang lebih rumit.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Kubah baja dengan pita emas dan kepala kambing bertanduk di puncaknya.",
+   "kenapa": "Ada yang menghubungkannya dengan Aleksander Agung yang digambar bertanduk. Nama Skanderbeg sendiri berasal dari “Iskender”, Aleksander.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baju rantai dengan lengan sampai siku.",
+   "kenapa": "Ia bersekutu dengan Napoli sejak 1451, jadi pelat Italia mungkin saja. Tetapi tidak ada bukti, jadi kami memilih rantai saja.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Tidak ada perisai Skanderbeg yang dikenal, jadi kami tidak menambahkannya.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sepatu bot kulit setinggi lutut.",
+   "kenapa": "Ia terkenal karena serangan cepat dengan pasukan berkuda. Bentuk botnya perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Sarung kulit di pinggul kiri.",
+   "kenapa": "“Scänderwech” dengan tinta merah. Tulisan itu lebih muda daripada bilahnya, dan kami tidak menirunya.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, bahan, dan tulisan pada helm.",
+   "judul": "Skanderbeg helmet A 127, Kunsthistorisches Museum",
+   "url": "https://www.khm.at/en/artworks/skanderbeg-helm-371645"
+  },
+  {
+   "klaim": "Pedang, sarung, dan riwayat koleksinya.",
+   "judul": "Skanderbeg, Imperial Armoury, Kunsthistorisches Museum",
+   "url": "https://www.khm.at/en/exhibitions/imperial-armoury/skanderbeg"
+  },
+  {
+   "klaim": "Kenapa kedua benda itu dirakit pada abad ke-16.",
+   "judul": "M. Pfaffenbichler 2015, Palaver 4",
+   "url": "https://ese-journals.unisalento.it/index.php/palaver/article/view/14816"
+  },
+  {
+   "klaim": "Jaket berlapis prajurit Balkan.",
+   "judul": "D. G. Wright, Surprised by Time",
+   "url": "https://surprisedbytime.blogspot.com/2009/12/singular-stratiote.html?m=0"
+  },
+  {
+   "klaim": "Hiasan helm dari dekat.",
+   "judul": "Helmet of Skanderbeg, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:KHM_Wien_A_127_-_Helmet_of_Skanderbeg.jpg"
+  },
+  {
+   "klaim": "Ukuran pedang yang banyak dikutip.",
+   "judul": "Arms of Skanderbeg, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arms_of_Skanderbeg"
+  },
+  {
+   "klaim": "Riwayat hidup Skanderbeg.",
+   "judul": "Skanderbeg, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Skanderbeg"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa kepala kambing?",
+    [
+     0.03,
+     0.101,
+     0.086
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ada yang menghubungkannya dengan Aleksander Agung yang digambar bertanduk. Nama Skanderbeg sendiri berasal dari “Iskender”, Aleksander."
+   ],
+   [
+    "rantai",
+    "Apakah ia juga memakai pelat Italia?",
+    [
+     0.069,
+     -0.501,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Mungkin. Ia bersekutu dengan Napoli sejak 1451. Tetapi tidak ada bukti, jadi kami memilih rantai saja."
+   ],
+   [
+    "berlapis",
+    "Apakah orang Balkan memakai baju seperti ini?",
+    [
+     0.035,
+     -0.569,
+     0.089
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, seorang penulis Venesia mencatatnya pada 1480-an. Untuk Skanderbeg ini tafsiran."
+   ],
+   [
+    "sabuk",
+    "Kenapa sabuknya polos?",
+    [
+     0.014,
+     -0.593,
+     0.122
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak ada contoh yang bisa ditiru. Kami memilih yang polos daripada mengarang hiasan."
+   ]
+  ]
+ }
+}

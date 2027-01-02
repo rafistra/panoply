@@ -1,0 +1,211 @@
+{
+ "id": "mesirbaru",
+ "bahan": {
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "linen_halus": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#eae3d0",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_alas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b2a1b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "jerami": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#8c7145",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "papirus": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#a08552",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "sisik_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2d1d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_merah2": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a2618",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#223f36",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#742a1b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#28483c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perunggu_khopesh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#6f5430",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "kayu_hitam": {
+   "jenis": "polos",
+   "warna": "#241a15",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#17120f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#e0cfa6",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "rok",
+  "sandal",
+  "zirah",
+  "gelang",
+  "helm",
+  "khopesh",
+  "perisai"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "ikatan": "zirah"
+ },
+ "grup": [
+  "gelang",
+  "helm",
+  "ikatan",
+  "khopesh",
+  "perisai",
+  "rok",
+  "sandal",
+  "zirah"
+ ],
+ "tahap": [
+  "rambut_sisi",
+  "rambut_atas",
+  "dalam"
+ ],
+ "jala": [
+  "gelang__tepi_hijau",
+  "gelang__tepi_merah",
+  "ikatan__tali_kulit",
+  "ikatan__tepi_hijau",
+  "ikatan__tepi_merah",
+  "kabuto_dalam__rambut_kepala",
+  "kabuto_rambut_atas__rambut_kepala",
+  "kabuto_rambut_sisi__rambut_kepala",
+  "khopesh__kayu_hitam",
+  "khopesh__perunggu_khopesh",
+  "perisai__muka",
+  "perisai__papan",
+  "perisai__tali_pegangan",
+  "perisai__tepi_perisai",
+  "rok__linen_halus",
+  "sandal__jerami",
+  "sandal__papirus",
+  "zirah__linen_alas",
+  "zirah__sisik_hijau",
+  "zirah__sisik_merah",
+  "zirah__sisik_merah2",
+  "zirah__tepi_merah"
+ ],
+ "siaga": 5.0
+}

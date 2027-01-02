@@ -1,0 +1,167 @@
+{
+ "id": "pengumban",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#e2d8c2",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "garis_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#2f4468",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "sabuk_kain": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7c6a4e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "umban_": {
+   "jenis": "polos",
+   "warna": "#a5855a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "timah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#6f7276",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "kulit_kantong": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a5230",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "belati",
+  "kantong",
+  "umban"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "ikut": {
+  "rambut": "tunik"
+ },
+ "grup": [
+  "belati",
+  "kantong",
+  "rambut",
+  "sabuk",
+  "sepatu",
+  "tunik",
+  "umban"
+ ],
+ "tahap": [],
+ "jala": [
+  "belati__besi",
+  "belati__gagang",
+  "belati__kulit_sarung",
+  "belati__perunggu",
+  "belati__tali_kulit",
+  "kantong__kulit_kantong",
+  "kantong__tali_kulit",
+  "kantong__timah",
+  "rambut__rambut_kepala",
+  "sabuk__sabuk_kain",
+  "sabuk__umban_",
+  "sepatu__sol",
+  "sepatu__tali_kulit",
+  "tunik__garis_biru",
+  "tunik__wol_tunik",
+  "umban__timah",
+  "umban__umban_"
+ ],
+ "siaga": 5.0
+}

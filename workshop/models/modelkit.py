@@ -147,7 +147,7 @@ def ekspor(id_,jala_,bobot_={},helm_tahap={},gerak=[],benda={},manekin=True,bata
     bobot_: nama jala -> cara (lihat bobot_untuk). helm_tahap: 'kabuto_<x>' -> (tahap,[gx,gy,gz],mulai,selesai) untuk Bongkar helm. gerak: daftar jalur [[{'t','pose'}...],...]. benda: bagian -> [{'t','tulang'?,'q','p'}...]"""
     M=dict(MANEKIN) if manekin else {}; Bb=dict(BOBOT_M) if manekin else {}; M.update(jala_)
     for n in jala_:
-        assert '__' in n or n in('manekin','tangan','braies','tubuh'),f'nama jala harus bagian__bahan: {n}'; c=bobot_.get(n,bobot_.get(n.split('__')[0])); B=bobot_untuk(n,jala_[n],c)
+        assert '__' in n or n in('manekin','tangan','braies','tubuh','telapak_kaki'),f'nama jala harus bagian__bahan: {n}'; c=bobot_.get(n,bobot_.get(n.split('__')[0])); B=bobot_untuk(n,jala_[n],c)
         if B is not None: Bb[n]=B
     acc=[];bv=[];mesh=[];nodes=[];bb=bytearray()
     def tb(x,tg=None,st=None): bv.append({'buffer':0,'byteOffset':len(bb),'byteLength':len(x)}|({'target':tg} if tg else {})|({'byteStride':st} if st else {})); bb.extend(x+b'\0'*(-len(x)%4)); return len(bv)-1

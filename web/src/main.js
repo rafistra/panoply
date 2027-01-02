@@ -21,6 +21,7 @@ import './ui/lists.js';
 import './ui/mobile.js';
 import './ui/explore.js';
 import './builder/builder.js';
+import './builder/finishes.js';
 import './builder/layers.js';
 import './builder/share.js';
 import './builder/challenges.js';

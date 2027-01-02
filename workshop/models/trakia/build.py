@@ -1,0 +1,27 @@
+# Bangsawan Trakia sekitar 425 SM menurut makam Ruets: zirah lonceng, pelat perut, torque, dan helm Khalkidia perunggu
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('trakia'); K=Z.K
+Z.bahan('perunggu','perunggu_terang','besi','perak','linen','kulit_sabuk','tali_kulit','kulit_sarung','tepi_sepatu','sol','kayu_tombak','gagang','kulit',kulit_bot='kulit #7d5230',wol_tunik='linen #dccfae',pita_tenun='pita #7c2a26')
+Z.sepatu('bot','kulit_bot',tinggi=.170,tepi='tepi_sepatu')
+Z.baju('tunik','wol_tunik',hem=-.94,leher=-.130,lengan=.19,longgar=.004,lengan_prof=[(0,.005),(.19,.016)],kibar=.050,lipat=.026,tepi='pita_tenun',tepi_w=.014,tepi_di=('hem','lengan'),ikat=-.625)
+Z.sabuk('sabuk','kulit_sabuk',y=-.628,w=.0120,ujung=0)
+g_=lambda d,w=.0065:np.exp(-(d/w)**2)
+def dada(t,y):
+    x=np.abs(np.sin(t))*.16; depan=np.cos(t)>0; yl=-.392-.030*np.clip(x/.13,0,1)**.5*0-.030*np.sin(np.clip(x/.125,0,1)*np.pi); k1=g_(y-yl)*np.clip((.135-x)/.02,0,1); ya=-.455-.110*np.clip(x/.115,0,1)**1.5; k2=g_(y-ya)*np.clip((.122-x)/.01,0,1); ot=.010*np.exp(-((x-.065)/.050)**2-((y+.345)/.050)**2); yb=-.335-.060*np.cos(np.clip((x-.075)/.060,-1,1)*np.pi/2); k3=g_(y-yb)*(np.abs(x-.075)<.060); return np.where(depan,ot+.0045*(k1+k2),.0045*k3+.008*np.exp(-((x-.075)/.05)**2-((y+.33)/.06)**2))
+Z.zirah_dada('zirah','perunggu',y0=-.600,y_leher=-.245,y_ketiak=-.400,ruang=.008,relief=dada,kembang=.040,tepi=.0030,nu=89,nv=61,y_leher_b=-.170)
+Z.tambah_medan(('zirah__',)); Z.tali_bahu('zirah','kulit',x=.092,y0=-.250,lebar=.0130,teb=.0036,logam='perunggu')
+Z.lempeng_badan('mitra','perunggu_terang',lambda v:np.interp(v,[0,.30,.45,.62,.80,.92,1],[.070,.100,.118,.108,.078,.045,.006]),-.648,-.815,ruang=.006,relief=lambda x,v:.0035*g_(v-.40,.05),tepi=.0020,nv=33)
+for x in(-.055,0,.055): p=Z.GP(np.array(x/.075),np.array(.90)); e=np.linspace(0,2*np.pi,15)[:-1]; K.pipa('mitra__perunggu',p+np.stack([.010*np.cos(e),.010*np.sin(e)+.006,0*e+.004],1),.0018,True,ns=6); K.isi('mitra__tali_kulit',[Sj.pita(np.array([p+[0,.014,.005],[p[0],-.625,p[2]+.018],[p[0]*1.02,-.598,p[2]+.030]]),np.repeat([[1.,0,0]],3,0),.0020,.0040)])
+Z.kalung('torque','perak',y=-.150,r=.0045,celah=16,ujung='perak',ujung_r=.0075)
+Z.rambut(janggut=False,nm='rambut')
+H=Helm(Z,AX=.1000,AF=.1200,AB=.1240,Yb=.022,Yt=.178,pang=2.1,profil=[(0,1),(.16,1.0),(.36,.95),(.56,.82),(.75,.62),(.90,.37),(1,.03)],relief=lambda t,f:.0030*(g_(f-.16-.10*np.clip(1-np.abs(np.abs(t)-.42)/.42,0,1),.030)+g_(f-.25-.10*np.clip(1-np.abs(np.abs(t)-.42)/.42,0,1),.022))*(np.abs(t)<.95),rim=lambda t:-.004*np.cos(t)+.010*np.exp(-((np.abs(t)-.42)/.25)**2))
+q_=lambda t:np.degrees(np.minimum(t,2*np.pi-t))
+H.kubah('perunggu',gulung=.0018); H.hidung('perunggu',w=.0060,panjang=.036,f0=.02,ujung=.6)
+H.dinding('perunggu',lambda t:np.interp(q_(t),[84,92,104,120,150,180],[.006,.010,.034,.066,.086,.090]),lambda t,v:(.004-.004)*v+.012*v**3-.010*np.sin(np.pi*v),t0=84.,nu=81,nv=17)
+H.pipi('perunggu',panjang=.128,profil=((0,.026),(.10,.036),(.30,.032),(.50,.041),(.72,.036),(.90,.022),(1,.006)),tengah=((0,.014),(.5,.022),(1,.036)),engsel='perunggu_terang')
+LB=.46; lb=[(0,.0200),(.5,.0190),(.86,.0160),(.95,.0100),(1,.0005)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='perunggu',gelang=(.05,.17),nm='pedang',gelang_h=.008,ujung=.035); gagang_pedang(KP,'pedang__gagang',GP=.046,lilit=0); palang_pedang(KP,'pedang__besi',.012,L=.032,h=.0055,t=.0090); bonggol(KP,'pedang__besi',-.046,'bola',r=.014); Z.gantung(KP,g,sisi=1)
+T=Kaku(); tombak_lengkap(T,-1.10,1.00,.30,.0125,'tombak',bentuk=((0,.14,.24,.42,.80,1),(.0085,.0092,.0170,.0225,.0130,.0006)),besi='besi')
+Z.ikut=dict(rambut='helm')
+Z.selesai(['bot','tunik','sabuk','zirah','mitra','torque','helm','pedang','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0125,titik=(-.40,-.52,.215),lantai=-1.112))

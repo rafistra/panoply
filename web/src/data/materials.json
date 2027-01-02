@@ -1,0 +1,29 @@
+{
+ "bahan": {
+  "wol_putih": {"n": ["Wol putih", "White wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#e9e1cf", "kasar": 0.95, "dua": true},
+  "wol_hitam": {"n": ["Wol hitam", "Black wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#262629", "kasar": 0.95, "dua": true},
+  "wol_merah": {"n": ["Wol merah", "Red wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#7c2a24", "kasar": 0.95, "dua": true},
+  "wol_biru": {"n": ["Wol biru", "Blue wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#22406b", "kasar": 0.95, "dua": true},
+  "wol_hijau": {"n": ["Wol hijau", "Green wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#41563a", "kasar": 0.95, "dua": true},
+  "wol_kuning": {"n": ["Wol kuning", "Yellow wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#b08a35", "kasar": 0.95, "dua": true},
+  "wol_cokelat": {"n": ["Wol cokelat", "Brown wool"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.055, "kuat": 0.8, "warna": "#6a4a2e", "kasar": 0.95, "dua": true},
+  "linen": {"n": ["Linen", "Linen"], "rakit": "kain", "jenis": "anyam", "tekstur": "weave", "ubin": 0.06, "kuat": 0.45, "warna": "#e9dfca", "kasar": 0.95, "dua": true},
+  "kain_berisi": {"n": ["Kain berisi", "Quilted cloth"], "rakit": "kain", "jenis": "anyam", "tekstur": "gambeson", "ubin": 0.115, "kuat": 1.1, "warna": "#bca684", "kasar": 0.92},
+  "baja_kilap": {"n": ["Baja mengilap", "Bright steel"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#d6d9de", "logam": 1, "kasar": 0.2},
+  "baja": {"n": ["Baja", "Steel"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#b2b5ba", "logam": 1, "kasar": 0.33},
+  "besi_tempa": {"n": ["Besi tempa", "Forged iron"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.16, "kuat": 0.8, "warna": "#7f848b", "logam": 1, "kasar": 0.5},
+  "besi_hitam": {"n": ["Besi hitam", "Black iron"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#4a4a4e", "logam": 1, "kasar": 0.46},
+  "baja_biru": {"n": ["Baja biru", "Blued steel"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#3c4f74", "logam": 1, "kasar": 0.3},
+  "kuningan": {"n": ["Kuningan", "Brass"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#b9884f", "logam": 1, "kasar": 0.36},
+  "emas": {"n": ["Sepuh emas", "Gilt"], "rakit": "logam", "jenis": "anyam", "tekstur": "steel", "ubin": 0.11, "kuat": 0.3, "warna": "#d69440", "logam": 1, "kasar": 0.36},
+  "kain_lambang": {"n": ["Kain lambang", "Emblem cloth"], "jenis": "anyam", "tekstur": "weave", "ubin": 0.06, "kuat": 0.6, "warna": "#e9e2d2", "kasar": 0.95, "dua": true},
+  "logam_polos": {"n": ["Besi kecil", "Small ironwork"], "jenis": "polos", "warna": "#9da0a4", "logam": 1, "kasar": 0.4},
+  "paku": {"n": ["Paku keling", "Rivets"], "jenis": "polos", "warna": "#8d9298", "logam": 1, "kasar": 0.4}
+ },
+ "lambang": {
+  "templar": {"n": ["Templar", "Templar"], "zirah": "templar1300", "kain": "wol_putih", "y": -0.371, "bentuk": [{"warna": "#8e1f1a", "poli": [[-0.0225, -0.1277], [0.0225, -0.1277], [0.018, -0.018], [0.0862, -0.0225], [0.0862, 0.0225], [0.018, 0.018], [0.0225, 0.1003], [-0.0225, 0.1003], [-0.018, 0.018], [-0.0862, 0.0225], [-0.0862, -0.0225], [-0.018, -0.018]]}], "perisai": {"zirah": "templar1300", "dasar": "#e4dccb", "bentuk": [{"warna": "#1c1916", "pita": [0.5, 1]}, {"warna": "#96201a", "t": 0.268, "poli": [[-0.0258, -0.103], [0.0258, -0.103], [0.023, -0.023], [0.1035, -0.0258], [0.1035, 0.0258], [0.023, 0.023], [0.0258, 0.103], [-0.0258, 0.103], [-0.023, 0.023], [-0.1035, 0.0258], [-0.1035, -0.0258], [-0.023, -0.023]]}]}},
+  "hospitaller": {"n": ["Hospitaller", "Hospitaller"], "zirah": "hospitaller", "kain": "wol_merah", "y": -0.371, "bentuk": [{"warna": "#e9e2d2", "poli": [[-0.023, -0.1427], [0.023, -0.1427], [0.023, -0.023], [0.094, -0.023], [0.094, 0.023], [0.023, 0.023], [0.023, 0.1033], [-0.023, 0.1033], [-0.023, 0.023], [-0.094, 0.023], [-0.094, -0.023], [-0.023, -0.023]]}], "perisai": {"zirah": "hospitaller", "dasar": "#8b1510", "bentuk": [{"warna": "#e6e2d6", "tegak": 0.076}, {"warna": "#e6e2d6", "datar": 0.076, "t": 0.222}]}},
+  "teutonik": {"n": ["Teutonik", "Teutonic"], "zirah": "teutonik", "kain": "wol_putih", "y": -0.378, "bentuk": [{"warna": "#1b1a1c", "poli": [[-0.0225, -0.1288], [0.0225, -0.1288], [0.018, -0.018], [0.088, -0.0225], [0.088, 0.0225], [0.018, 0.018], [0.0225, 0.1012], [-0.0225, 0.1012], [-0.018, 0.018], [-0.088, 0.0225], [-0.088, -0.0225], [-0.018, -0.018]]}], "perisai": {"zirah": "teutonik", "dasar": "#d9d5c9", "bentuk": [{"warna": "#121112", "tegak": 0.069}, {"warna": "#121112", "datar": 0.069, "t": 0.222}]}},
+  "hitam_putih": {"n": ["Hitam putih", "Black and white"], "kain": "wol_putih", "perisai": {"zirah": "templar", "dasar": "#e4dccb", "bentuk": [{"warna": "#1c1916", "pita": [0, 0.285]}]}}
+ }
+}

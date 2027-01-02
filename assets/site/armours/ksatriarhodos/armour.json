@@ -1,0 +1,870 @@
+{
+ "id": "ksatriarhodos",
+ "nama": "Ksatria Santo Yohanes di Rhodos",
+ "tahun": 1522,
+ "tempat": "Rhodos, Yunani, 1522",
+ "sub": "Rhodos, Yunani",
+ "peta": {
+  "w": "yunani",
+  "x": "Ksatria yang mempertahankan Rhodos selama enam bulan, dengan zirah Italia dan kain merah bersalib putih."
+ },
+ "lambang": "rhodos rhodes ksatria knight hospitaller hospitalier santo yohanes st john suleiman sulaiman ottoman pengepungan siege 1522 salib putih white cross zirah italia italian armour malta yunani greek",
+ "pembuka": "Pelat dadanya mengikuti pelat dada asli dari Rhodos, sekarang di London. Kain merahnya kami ambil dari gambar pengepungan kota itu.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#35302f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a8282a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "salib": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#ece6d8",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3c2a20",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "kaki",
+  "betis",
+  "paha",
+  "zirah",
+  "bahu",
+  "lengan",
+  "sarungtangan",
+  "rompi",
+  "helm",
+  "pedang"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "paha": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rompi": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   4.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana ketat",
+   "petak": 0,
+   "teks": "Celana wol ketat di bawah pelat kaki.",
+   "kenapa": "Kakinya tertutup baja dari paha sampai ujung kaki. Warna dan bahan celananya perkiraan kami.",
+   "tombol": "Pakai celana ketat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu baja",
+   "petak": 1,
+   "teks": "Bilah baja melintang di atas punggung kaki, berujung bulat.",
+   "kenapa": "Bilahnya bertumpuk dan bergerak mengikuti kaki. Solnya kulit. Bentuk ujungnya perkiraan kami.",
+   "tombol": "Pasang sepatu baja",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tulang kering",
+   "petak": 2,
+   "teks": "Dua pelat baja yang menutup seluruh betis.",
+   "kenapa": "Gambar pengepungan memperlihatkan kaki berlapis baja. Ukurannya mengikuti contoh Italia yang lebih tua di New York.",
+   "tombol": "Pasang pelindung tulang kering",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung paha dan lutut",
+   "petak": 3,
+   "teks": "Pelat paha yang mulus dan tempurung lutut bulat bersayap kecil.",
+   "kenapa": "Sebuah pelindung lutut dari Rhodos selamat, tetapi milik pelayan muda. Untuk orang dewasa kami membuatnya lebih besar.",
+   "tombol": "Pasang pelindung paha dan lutut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelat dada dan punggung",
+   "petak": 4,
+   "teks": "Pelat dada membulat, punggung, dan rok dari bilah baja. Baju rantai di bawahnya perkiraan.",
+   "kenapa": "Museum menulis mungkin. Pelat itu dari Rhodos, dibuat di Italia sekitar 1500 sampai 1510, dan tingginya 41,5 cm.",
+   "tombol": "Pasang pelat dada dan punggung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung bahu",
+   "petak": 5,
+   "teks": "Beberapa bilah baja melintang dari bahu sampai tengah lengan atas.",
+   "kenapa": "Bilah yang bertumpuk membuat lengan tetap bisa diangkat. Modelnya mengikuti zirah Milano sekitar 1510.",
+   "tombol": "Pasang pelindung bahu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung lengan",
+   "petak": 6,
+   "teks": "Tabung baja berengsel dan siku runcing dengan sayap bundar.",
+   "kenapa": "Sayap itu menutup lipatan siku, tempat baja harus terbuka supaya lengan dapat menekuk.",
+   "tombol": "Pasang pelindung lengan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sarung tangan besi",
+   "petak": 7,
+   "teks": "Manset melebar, bilah di punggung tangan, dan sisik kecil di jari.",
+   "kenapa": "Bagian dalamnya sarung tangan kulit, jadi genggamannya tetap kuat. Modelnya dari Milano, abad ke-15.",
+   "tombol": "Pasang sarung tangan besi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kain merah bersalib putih",
+   "petak": 8,
+   "teks": "Kain tanpa lengan sampai pinggul, dengan salib putih lurus yang tipis.",
+   "kenapa": "Di gambar, salib perangnya lurus dan tipis. Salib berujung delapan ada di jubah hitam sehari-hari.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm sallet terbuka",
+   "petak": 9,
+   "teks": "Helm satu pelat dengan rusuk tinggi dan tengkuk memanjang.",
+   "kenapa": "Di gambar pengepungan para pembela memakai helm terbuka. Dengan itu ia lebih mudah melihat dan bernapas.",
+   "tombol": "Pasang helm sallet terbuka",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang panjang",
+   "petak": 10,
+   "teks": "Pedang Italia sepanjang 103 cm, beratnya sekitar 900 gram.",
+   "kenapa": "Ukurannya mengikuti pedang Italia sekitar 1500 di New York. Bentuk gagangnya perkiraan kami.",
+   "tombol": "Ambil pedang panjang",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana ketat",
+   "teks": "Celana wol ketat di bawah pelat kaki. Kakinya tertutup baja dari paha sampai ujung kaki. Warna dan bahan celananya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Sepatu baja",
+   "teks": "Bilah baja melintang di atas punggung kaki, berujung bulat. Bilahnya bertumpuk dan bergerak mengikuti kaki. Solnya kulit. Bentuk ujungnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung tulang kering",
+   "teks": "Dua pelat baja yang menutup seluruh betis. Gambar pengepungan memperlihatkan kaki berlapis baja. Ukurannya mengikuti contoh Italia yang lebih tua di New York.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "paha",
+   "nama": "Pelindung paha dan lutut",
+   "teks": "Pelat paha yang mulus dan tempurung lutut bulat bersayap kecil. Sebuah pelindung lutut dari Rhodos selamat, tetapi milik pelayan muda. Untuk orang dewasa kami membuatnya lebih besar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^paha__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelat dada dan punggung",
+   "teks": "Pelat dada membulat, punggung, dan rok dari bilah baja. Baju rantai di bawahnya perkiraan. Museum menulis mungkin. Pelat itu dari Rhodos, dibuat di Italia sekitar 1500 sampai 1510, dan tingginya 41,5 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Pelindung bahu",
+   "teks": "Beberapa bilah baja melintang dari bahu sampai tengah lengan atas. Bilah yang bertumpuk membuat lengan tetap bisa diangkat. Modelnya mengikuti zirah Milano sekitar 1510.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan",
+   "teks": "Tabung baja berengsel dan siku runcing dengan sayap bundar. Sayap itu menutup lipatan siku, tempat baja harus terbuka supaya lengan dapat menekuk.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan besi",
+   "teks": "Manset melebar, bilah di punggung tangan, dan sisik kecil di jari. Bagian dalamnya sarung tangan kulit, jadi genggamannya tetap kuat. Modelnya dari Milano, abad ke-15.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "rompi",
+   "nama": "Kain merah bersalib putih",
+   "teks": "Kain tanpa lengan sampai pinggul, dengan salib putih lurus yang tipis. Di gambar, salib perangnya lurus dan tipis. Salib berujung delapan ada di jubah hitam sehari-hari.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rompi__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang panjang",
+   "teks": "Pedang Italia sepanjang 103 cm, beratnya sekitar 900 gram. Ukurannya mengikuti pedang Italia sekitar 1500 di New York. Bentuk gagangnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Rusuk tinggi",
+   "teks": "Rusuk tegak dari dahi ke belakang yang menguatkan helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_paku",
+   "nama": "Deret paku",
+   "teks": "Paku kecil di dahi dan tepi untuk memasang lapisan dalam.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_paku(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Tepi bergulung",
+   "teks": "Tepi baja yang digulung supaya tidak tajam dan tidak mudah bengkok.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Sisi dan tengkuk",
+   "teks": "Sisi helm turun menutup telinga dan pipi. Bagian belakangnya memanjang dan melengkung keluar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Satu pelat baja. Helm Italia yang kami tiru tingginya 29,2 cm dan dibuat sekitar 1510 sampai 1520.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "ksatriarhodos_celana",
+   "kat": "pakaian",
+   "nama": "Celana ketat",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol ketat di bawah pelat kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_kaki",
+   "kat": "zirah",
+   "nama": "Sepatu baja",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 2,
+   "bahan": "Baja, kulit",
+   "teks": "Bilah baja melintang di atas punggung kaki, berujung bulat.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_betis",
+   "kat": "zirah",
+   "nama": "Pelindung tulang kering",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Baja",
+   "teks": "Dua pelat baja yang menutup seluruh betis.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_paha",
+   "kat": "zirah",
+   "nama": "Pelindung paha dan lutut",
+   "sebutan": "",
+   "jala": "^paha__",
+   "langkah": 4,
+   "bahan": "Baja",
+   "teks": "Pelat paha yang mulus dan tempurung lutut bulat bersayap kecil.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_zirah",
+   "kat": "zirah",
+   "nama": "Pelat dada dan punggung",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Baja, kulit",
+   "teks": "Pelat dada membulat, punggung, dan rok dari bilah baja. Baju rantai di bawahnya perkiraan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_bahu",
+   "kat": "zirah",
+   "nama": "Pelindung bahu",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Beberapa bilah baja melintang dari bahu sampai tengah lengan atas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Baja",
+   "teks": "Tabung baja berengsel dan siku runcing dengan sayap bundar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan besi",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 8,
+   "bahan": "Baja, kulit",
+   "teks": "Manset melebar, bilah di punggung tangan, dan sisik kecil di jari.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_rompi",
+   "kat": "pakaian",
+   "nama": "Kain merah bersalib putih",
+   "sebutan": "",
+   "jala": "^rompi__",
+   "langkah": 9,
+   "bahan": "Wol atau linen",
+   "teks": "Kain tanpa lengan sampai pinggul, dengan salib putih lurus yang tipis.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_helm",
+   "kat": "helm",
+   "nama": "Helm sallet terbuka",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Baja",
+   "teks": "Helm satu pelat dengan rusuk tinggi dan tengkuk memanjang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ksatriarhodos_pedang",
+   "kat": "senjata",
+   "nama": "Pedang panjang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 11,
+   "bahan": "Baja, kuningan, kulit",
+   "teks": "Pedang Italia sepanjang 103 cm, beratnya sekitar 900 gram.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Rusuk tinggi",
+   "teks": "Rusuk tegak dari dahi ke belakang yang menguatkan helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Deret paku",
+   "teks": "Paku kecil di dahi dan tepi untuk memasang lapisan dalam.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tepi bergulung",
+   "teks": "Tepi baja yang digulung supaya tidak tajam dan tidak mudah bengkok.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sisi dan tengkuk",
+   "teks": "Sisi helm turun menutup telinga dan pipi. Bagian belakangnya memanjang dan melengkung keluar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Satu pelat baja. Helm Italia yang kami tiru tingginya 29,2 cm dan dibuat sekitar 1510 sampai 1520.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Ksatria berzirah baja penuh di bawah kain merah.",
+   "kenapa": "Zirah melindungi tubuhnya, dan salib putih membuat kawan mudah mengenalinya.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm satu pelat dengan rusuk tinggi dan tengkuk memanjang.",
+   "kenapa": "Di gambar pengepungan para pembela memakai helm terbuka. Dengan itu ia lebih mudah melihat dan bernapas.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Tabung baja berengsel dan siku runcing dengan sayap bundar.",
+   "kenapa": "Sayap itu menutup lipatan siku, tempat baja harus terbuka supaya lengan dapat menekuk.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Dengan zirah baja penuh, ia tidak harus membawa perisai. Tangan kirinya bebas untuk ikut memegang pedang.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Dua pelat baja yang menutup seluruh betis.",
+   "kenapa": "Gambar pengepungan memperlihatkan kaki berlapis baja. Ukurannya mengikuti contoh Italia yang lebih tua di New York.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang Italia sepanjang 103 cm, beratnya sekitar 900 gram.",
+   "kenapa": "Ukurannya mengikuti pedang Italia sekitar 1500 di New York. Bentuk gagangnya perkiraan kami.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pelat dada dari Rhodos: ukuran dan umur.",
+   "judul": "Breastplate 2603, Museum of the Order of St John",
+   "url": "https://collectionsonline.museumstjohn.org.uk/object-2603"
+  },
+  {
+   "klaim": "Jubah hitam dengan salib berujung delapan.",
+   "judul": "G. Caoursin, BnF Latin 6067, fol. 3v, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Gestorum_Rhodie_obsidionis_commentarii_-_BNF_Lat6067_f3v.jpg"
+  },
+  {
+   "klaim": "Para pembela Rhodos berkain merah, sekitar 1483.",
+   "judul": "Siege of Rhodes 1480, G. Caoursin, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:SiegeOfRhodes1480.jpg"
+  },
+  {
+   "klaim": "Jalannya pengepungan tahun 1522.",
+   "judul": "Siege of Rhodes (1522), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)"
+  },
+  {
+   "klaim": "Ukuran pelindung tulang kering Italia.",
+   "judul": "Pair of Greaves 29.158.279, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/23284"
+  },
+  {
+   "klaim": "Pelindung lutut pelayan muda dari Rhodos.",
+   "judul": "Poleyn 2617, Museum of the Order of St John",
+   "url": "https://collectionsonline.museumstjohn.org.uk/object-2617"
+  },
+  {
+   "klaim": "Bentuk dada, bahu, dan siku sekitar 1510.",
+   "judul": "Italian Light-Cavalry Armor 14.25.716, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/22275"
+  },
+  {
+   "klaim": "Pelat punggung bawah dari Rhodos.",
+   "judul": "Lower part of a backplate 2601, Museum of the Order of St John",
+   "url": "https://collectionsonline.museumstjohn.org.uk/object-2601"
+  },
+  {
+   "klaim": "Sarung tangan besi dari Milano.",
+   "judul": "Gauntlet 29.150.7j, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/35851"
+  },
+  {
+   "klaim": "Kepala ordo dengan kain merah bersalib putih.",
+   "judul": "Pierre d’Aubusson, BnF Latin 6067, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Pierre_d%27Aubusson_(BnF).jpg"
+  },
+  {
+   "klaim": "Ukuran dan bentuk helm sallet.",
+   "judul": "Sallet 11.89.5, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/22136"
+  },
+  {
+   "klaim": "Ukuran pedang.",
+   "judul": "Sword 14.25.1104, Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/27905"
+  },
+  {
+   "klaim": "Pelayan muda dan surat keluarga Merle.",
+   "judul": "The Child Armour of Rhodes, Museum of the Order of St John",
+   "url": "https://museumstjohn.org.uk/child-armour-rhodes-medieval-childhood-knightly-education-experiences-order-st-john/"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa wajahnya terbuka?",
+    [
+     0.031,
+     0.128,
+     0.089
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di gambar pengepungan para pembela memakai helm terbuka. Dengan itu ia lebih mudah melihat dan bernapas."
+   ],
+   [
+    "lengan",
+    "Untuk apa sayap bundar di siku?",
+    [
+     0.267,
+     -0.541,
+     0.043
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sayap itu menutup lipatan siku, tempat baja harus terbuka supaya lengan dapat menekuk."
+   ],
+   [
+    "zirah",
+    "Apakah pelat dada ini dipakai tahun 1522?",
+    [
+     0.03,
+     -0.563,
+     0.105
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Museum menulis mungkin. Pelat itu dari Rhodos, dibuat di Italia sekitar 1500 sampai 1510, dan tingginya 41,5 cm."
+   ],
+   [
+    "bahu",
+    "Kenapa terdiri dari banyak bilah?",
+    [
+     0.197,
+     -0.34,
+     0.037
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bilah yang bertumpuk membuat lengan tetap bisa diangkat. Modelnya mengikuti zirah Milano sekitar 1510."
+   ]
+  ]
+ }
+}

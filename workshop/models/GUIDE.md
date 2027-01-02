@@ -91,6 +91,13 @@ Bahan bawaan: kain kerah tali bulu kulit besi(hitam lak) emas baja(polos terang)
 - `tur`: [id bagian, pertanyaan, titik sasaran, azimut rad, elevasi rad, jarak m, teks khusus opsional], 3 sampai 5 henti di helm/kepala atau zirah.
 - Sudut di JSON radian. `banding.t` = langkah yang ditampilkan untuk topik itu.
 
+## Bahan dan lambang bersama
+Sebelum menulis resep bahan sendiri, lihat `web/src/data/materials.json`. Isinya kain, besi, dan lambang yang sudah jadi.
+- **Bahan:** `"wol": {"pakai": "wol_merah"}`. Yang ditulis di zirah mengalahkan isi pustaka, misalnya `{"pakai": "baja", "warna": "#a3a6ab", "kasar": 0.45}`. `warnaTitik` tetap ditulis di zirah, karena bergantung pada modelnya.
+- **Lambang di kain:** `"wol": {"pakai": "wol_merah", "tanda": [{"lambang": "hospitaller"}]}`. Lambangnya digambar di kain, jadi tidak perlu jala `__lambang`. Letaknya bisa diganti dengan `kotak` `[x0, x1, y0, y1]` dalam meter, dan `"sisi": -1` untuk punggung. Hanya untuk bahan `anyam`.
+- **Lambang di perisai:** `"muka": {"jenis": "ubin", "muka": "hospitaller", "ukuran": [0.58, 0.72], "kasar": 0.62}`. `ukuran` adalah lebar dan tinggi papan dalam meter, dan UV mukanya harus datar penuh 0..1. Catnya yang aus digambar sendiri, jadi tidak perlu `shield.jpg`. Untuk dipakai di Rakit, daftarkan perisainya di `CATW` di `web/src/builder/finishes.js`.
+- **Menambah isi:** tulis nama dalam dua bahasa. Bahan dengan `"rakit": "kain"` atau `"logam"` muncul di halaman Rakit, dan kuncinya harus ditambahkan di akhir `KDW` di `web/src/builder/share.js`. Lambang baru ditambahkan di akhir `KDB`: `bentuk` untuk kain, `perisai` untuk perisai, atau keduanya. Lambang harus punya sumber, yaitu zirah yang disebut di `zirah`.
+
 ## Bahasa
 Indonesia sederhana dan akrab, kalimat pendek, untuk orang awam. Jelaskan istilah asing saat pertama muncul. Fakta dari sumber, ditulis ulang, tidak disalin. Tanpa tanda pisah panjang, tanpa jargon pembuatan model ("jala", "mesh"), tanpa berlebihan. Kalau suatu bagian perkiraan, katakan di teksnya. Sebut contoh aslinya (museum, temuan) bila ada.
 
@@ -109,3 +116,45 @@ Id paket, contoh rujukan dan tahun, apa yang terbukti/ditafsirkan/perkiraan, has
 - Perintah lain: `daftar`, `baru <id> dari <id> jenis=bagian`, `ganti <bagian> dari <id>`, `bersih`. Nama bagian bersama: `bengkel/part_names.json`.
 - Zirah yang belum dipecah tetap jalan sebagai model utuh. Syarat ikut pustaka: rangka badan sama (dicek otomatis).
 - Pemeriksaan: `node bengkel/capture.mjs <folder>` sebelum dan sesudah, lalu `python3 bengkel/compare_capture.py lama baru`.
+
+## Zirah Jepang: alat bersama di `japan/`
+Dua belas zirah Jepang (`tanko`, `keiko`, `menko`, `domaru`, `haramaki`, `haraate`, `mogami`, `tatami`, `nanban`, `niodo`, `shinsengumi`, `ashigaru`) memakai alat yang sama. `toolkit.py` di tiap folder memuat berkas yang diperlukan dari sini.
+- `toolkit.py`: badan (`Badan`), rok (`rok`), pelindung bahu (`sode`), tali bahu (`TaliBahu`), dan `siap_kain` yang merapikan pakaian sebelum ekspor.
+- `domaru_kit.py`: pakaian dasar (`kain_dasar`) dan permukaan kaki. `kofun_kit.py`: sisik tegak (`lamel`), celana longgar, dan pedang lurus.
+- `clothing.py`: lengan baju, lipit, rambut, dan `rata_bawah` untuk zirah yang bajunya tampil sebelum celana dipakai. `helmet.py`, `mask.py`, `weapons.py`, `textures.py`, `materials.py`: sesuai namanya.
+- `export.py`: bagian ekspor yang dipakai bersama.
+- `data_kit.py`: menyusun `armour.json`. Teks ditulis berpasangan `"Indonesia|English"`. Sisi Inggrisnya keluar di `translations.txt` folder zirah; pindahkan baris baru ke `translations/additions.txt`.
+
+Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus celana di bokong. Ganti nama jala sesudah `siap_kain`. Jangan memakai kata Indonesia yang sudah punya arti Inggris lain di `translations/`.
+
+## Zirah Eropa Timur dan Kaukasus
+39 zirah dari Iliria sampai SN-42 memakai alat bersama di `workshop/models/eastern/`.
+- `<id>/build.py` membuat bentuknya, `<id>/data.py` berisi semua teks dua bahasa dan sumbernya, `<id>/notes.md` berisi risetnya.
+- `eastern/run.sh <id> ringkas` membangun satu zirah lalu memotretnya. `eastern/many.sh` mengerjakan beberapa sekaligus.
+- `eastern/text.py` menyusun `armour.json`, `content.js`, `stories.json`, `exploded.json`, dan `translations/` dari `data.py`. Jangan menyunting hasilnya dengan tangan: ubah `data.py`, lalu jalankan lagi.
+- `eastern/standalone.py` berisi jawaban yang ditulis ulang supaya bisa dibaca tanpa pertanyaannya. `eastern/parts.py` berisi nama dan teks tiap bahan untuk halaman Urai bagian.
+- Gambar situs: `node workshop/models/eastern/pictures.mjs <folder> <id>`, lalu `python3 workshop/models/eastern/pictures.py <folder> <id>`. Keduanya memakai `dist/`, jadi bangun dulu.
+
+## Zirah Afrika
+23 zirah dari Nubia sampai Maasai memakai alat Eropa Timur di atas, ditambah `workshop/models/africa/kit.py` (kain lilit, celemek, umbai, sorban, bulu, perisai kulit, senapan, jimat, dan pedang kaskara). Perintahnya sama: `eastern/run.sh <id> ringkas` dan `eastern/text.py <id>`.
+
+- Catatan sumber tiap zirah ada di `<id>/notes.md`. Gambar peta Afrika dan latarnya dibuat `maps/africa_map.py` dan `maps/africa_backgrounds.py`.
+- `africa/kit.py` menyalakan `Zirah.mulut`: ujung lengan baju yang lebar terbuka, dan rok memberi jarak pada lengan supaya keduanya tidak menempel.
+- Kain yang melewati bahu harus memakai titik `(x, y, z)`, bukan `(derajat, y)`, karena permukaan bahu hampir datar.
+- Ukiran yang lebih halus dari jala masuk ke peta normal, contohnya `pelat_timbul` di `kartago/build.py`.
+- Ujung tali badan tidak ikut menyusut saat dihaluskan, jadi potongan depan dan belakang bertemu di bahu. Rambut tebal memakai `rambut_gumpal`. Benda yang tergantung di atas rok memakai `luar=` pada `gantung`.
+- `ruang` dihitung sendiri oleh `eastern/text.py` dari tinggi topi dan senjata. Isi `ruang` di `data.py` hanya kalau perlu lain.
+- Id `kongo` adalah bangsawan pemanah dari pedalaman Angola, bukan Kerajaan Kongo.
+
+## Zirah Yunani: alat tambahan di `greek/`
+
+40 zirah dari Akrotiri sampai Kolokotronis memakai alat `eastern/` ditambah `workshop/models/greek/kit.py`. Cara membangun, memotret, dan menyusun teksnya sama dengan bagian Eropa Timur. Dendra termasuk wilayah Yunani, tetapi modelnya lebih lama dan tidak memakai alat ini.
+
+- Tiap folder berisi `notes.md` (hasil riset: sumber, ukuran, dan label tiap bagian), `data.py` (teks situs), `build.py` (model), dan `parts.json` (hasil bangun yang dibaca `eastern/text.py`).
+- Helm: `helm_korintus`, `garis_khalkidia`, `helm_pilos`, `helm_babi` (taring babi), `jambul_sikat`, `jambul_tinggi`, `ekor_puncak`. Pakai `H.pusat(o)` untuk puncak helm, bukan koordinat hitungan sendiri, supaya jambul tidak mengambang.
+- Zirah dada: `otot_perunggu`, `lonceng`, `linotoraks`, `pteruges`, `epomis`. Tali pedang: `telamon`, yang memakai satu tali utuh lewat bahu (`tali_penuh`).
+- Perisai: `aspis`, `perisai_makedonia`, dan bentuk `delapan`, `menara`, `dipylon_`, `lonjong`, `pelte_` untuk `perisai_bentuk`.
+- Gambar timbul: `peta_tinggi` mengubah gambar abu-abu menjadi tinggi, lalu `timbul`, `cakram_timbul`, atau `relief_di` memasangnya.
+- Fungsi yang mengubah bentuk bagian lentur harus mengubah `Z.kunci` juga. Kalau tidak, bobot lama dari simpanan terpakai lagi dan jumlah titiknya tidak cocok.
+- Nama tahap helm di `data.py` (`tahap=dict(...)`) harus sama dengan nama di `H.tahap(...)`. `eastern/text.py` melaporkan tahap yang belum punya teks.
+- Latar `greece` dan `aegean` dibuat dengan `workshop/models/maps/greek_backgrounds.py`.

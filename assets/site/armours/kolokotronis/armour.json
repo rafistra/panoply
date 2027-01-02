@@ -1,0 +1,979 @@
+{
+ "id": "kolokotronis",
+ "nama": "Theodoros Kolokotronis",
+ "tahun": 1828,
+ "tempat": "Peloponnesos, Yunani, sekitar 1828",
+ "sub": "Peloponnesos, Yunani",
+ "peta": {
+  "w": "yunani",
+  "x": "Panglima perang kemerdekaan Yunani dengan helm berjambul, rok lipit gelap, dan pistol berhias."
+ },
+ "lambang": "kolokotronis colocotronis theodoros revolusi yunani 1821 greek revolution war of independence kemerdekaan foustanella helm berjambul crested helmet klepht morea peloponnesos peloponnese dervenakia tripoli zakynthos pistol",
+ "pembuka": "Helm, pistol, pedang, dan hiasan bahunya masih ada di museum di Athena. Cara memakainya kami lihat di lukisan dari sekitar 1828.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dec9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "biru_tua": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#262b40",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "biru_muda": {
+   "jenis": "polos",
+   "warna": "#7f9ec0",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "pita_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#7f9ec0",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "bot_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#43291c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rompi_": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#33261f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "sulam": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "lapis_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#8a2f2a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "perak_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.6,
+   "warna": "#7f7b74",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "emas_tua": {
+   "jenis": "polos",
+   "warna": "#b58c41",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "emas_ukir": {
+   "jenis": "polos",
+   "warna": "#bd9346",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "sash": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7d8a9c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_tokas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3020",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "beludru_": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.014,
+   "kuat": 0.35,
+   "warna": "#7c2024",
+   "kasar": 0.98,
+   "dua": true
+  },
+  "kuning_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c2983f",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "bulu_abu": {
+   "jenis": "polos",
+   "warna": "#8b8d77",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "bulu_abu2": {
+   "jenis": "polos",
+   "warna": "#6f715f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "ekor_": {
+   "jenis": "polos",
+   "warna": "#3a2f28",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "pet": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#1e1b1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "putih_logam": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#cfd0cf",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "sarung_logam": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#b39253",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  }
+ },
+ "urut": [
+  "kemeja",
+  "bot",
+  "rok",
+  "rompi",
+  "zirah",
+  "jaket",
+  "bahu",
+  "sabuk",
+  "pistol",
+  "helm",
+  "pedang"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jaket": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "kemeja": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pistol": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rok": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "rompi": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "atas_dekat": 0.4,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kemeja putih",
+   "petak": 0,
+   "teks": "Kemeja putih berlengan lebar dengan kerah terbuka.",
+   "kenapa": "Kemeja berlengan lebar terlihat di potret karya Krazeisen. Jenis kainnya perkiraan kami.",
+   "tombol": "Pakai kemeja putih",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Sepatu bot cokelat sampai bawah lutut.",
+   "kenapa": "Di lukisan ini ia memakai bot tinggi cokelat. Jadi kami tidak memasang sepatu berpompon.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rok lipit gelap",
+   "petak": 2,
+   "teks": "Rok biru tua dengan garis biru muda, sampai sekitar lutut.",
+   "kenapa": "Di lukisan, para pengawalnya memakai rok putih, tetapi rok Kolokotronis biru tua. Jumlah lipitnya perkiraan.",
+   "tombol": "Pakai rok lipit gelap",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rompi bersulam tali",
+   "petak": 3,
+   "teks": "Rompi gelap penuh sulaman tali, dengan lapisan dalam merah.",
+   "kenapa": "Rompi aslinya dipajang bersama senjatanya di Athena. Kami meniru pola talinya secara sederhana.",
+   "tombol": "Pakai rompi bersulam tali",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung dada berhias",
+   "petak": 4,
+   "teks": "Lima baris pelat logam timbul yang menutup dada.",
+   "kenapa": "Museum menyebutnya pelindung dada, tetapi benda ini juga perhiasan. Ukuran dan cara memakainya perkiraan.",
+   "tombol": "Pasang pelindung dada berhias",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jaket biru tua",
+   "petak": 5,
+   "teks": "Jaket pendek bertepi biru muda dengan lengan tergantung bebas.",
+   "kenapa": "Kami membukanya supaya pelindung dada terlihat. Di lukisan, dadanya tertutup dengan deretan kancing.",
+   "tombol": "Pakai jaket biru tua",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Hiasan bahu kepala singa",
+   "petak": 6,
+   "teks": "Sepasang hiasan bersisik emas dengan kepala singa dan rantai.",
+   "kenapa": "Hiasan ini menunjukkan pangkatnya. Menurut museum, ia mendapatkannya saat bertugas bagi Inggris.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk dan kotak peluru",
+   "petak": 7,
+   "teks": "Kain pinggang, sabuk senjata kulit, dan dua kotak peluru perak.",
+   "kenapa": "Kotak itu menyimpan peluru dan mesiu. Hiasannya burung, vas bunga, dan medali gelap.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepasang pistol",
+   "petak": 8,
+   "teks": "Dua pistol batu api dengan gagang berhias emas.",
+   "kenapa": "Pistol seperti ini hanya menembak sekali, lalu harus diisi lagi. Dua pistol berarti dua tembakan. Panjangnya perkiraan.",
+   "tombol": "Ambil sepasang pistol",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm berjambul",
+   "petak": 9,
+   "teks": "Helm merah dengan jengger kuningan, jambul bulu, dan salib putih di dahi.",
+   "kenapa": "Menurut catatan yang dibaca seorang pematung, ia bertempur dengan fes. Helm ini mungkin untuk tampil resmi.",
+   "tombol": "Pasang helm berjambul",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang melengkung",
+   "petak": 10,
+   "teks": "Pedang melengkung dalam sarung berukir, di pinggul kiri.",
+   "kenapa": "Di museum ada dua. Menurut labelnya, salah satunya dari masa tugasnya bagi tentara Inggris. Panjangnya perkiraan.",
+   "tombol": "Ambil pedang melengkung",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "kemeja",
+   "nama": "Kemeja putih",
+   "teks": "Kemeja putih berlengan lebar dengan kerah terbuka. Kemeja berlengan lebar terlihat di potret karya Krazeisen. Jenis kainnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kemeja__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Sepatu bot cokelat sampai bawah lutut. Di lukisan ini ia memakai bot tinggi cokelat. Jadi kami tidak memasang sepatu berpompon.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "rok",
+   "nama": "Rok lipit gelap",
+   "teks": "Rok biru tua dengan garis biru muda, sampai sekitar lutut. Di lukisan, para pengawalnya memakai rok putih, tetapi rok Kolokotronis biru tua. Jumlah lipitnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "rompi",
+   "nama": "Rompi bersulam tali",
+   "teks": "Rompi gelap penuh sulaman tali, dengan lapisan dalam merah. Rompi aslinya dipajang bersama senjatanya di Athena. Kami meniru pola talinya secara sederhana.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rompi__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelindung dada berhias",
+   "teks": "Lima baris pelat logam timbul yang menutup dada. Museum menyebutnya pelindung dada, tetapi benda ini juga perhiasan. Ukuran dan cara memakainya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "jaket",
+   "nama": "Jaket biru tua",
+   "teks": "Jaket pendek bertepi biru muda dengan lengan tergantung bebas. Kami membukanya supaya pelindung dada terlihat. Di lukisan, dadanya tertutup dengan deretan kancing.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jaket__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Hiasan bahu kepala singa",
+   "teks": "Sepasang hiasan bersisik emas dengan kepala singa dan rantai. Hiasan ini menunjukkan pangkatnya. Menurut museum, ia mendapatkannya saat bertugas bagi Inggris.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk dan kotak peluru",
+   "teks": "Kain pinggang, sabuk senjata kulit, dan dua kotak peluru perak. Kotak itu menyimpan peluru dan mesiu. Hiasannya burung, vas bunga, dan medali gelap.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pistol",
+   "nama": "Sepasang pistol",
+   "teks": "Dua pistol batu api dengan gagang berhias emas. Pistol seperti ini hanya menembak sekali, lalu harus diisi lagi. Dua pistol berarti dua tembakan. Panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pistol__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang melengkung",
+   "teks": "Pedang melengkung dalam sarung berukir, di pinggul kiri. Di museum ada dua. Menurut labelnya, salah satunya dari masa tugasnya bagi tentara Inggris. Panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul bulu",
+   "teks": "Bulu abu-abu kehijauan yang menggulung ke depan, dengan ekor rambut panjang di tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jengger",
+   "nama": "Jengger kuningan",
+   "teks": "Jengger tinggi berhias timbul yang membawa jambul.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jengger(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_salib",
+   "nama": "Salib putih",
+   "teks": "Salib logam putih di dahi. Museum menulis bahwa salibnya ditambahkan pada helm Inggris ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_salib(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pita sisik",
+   "teks": "Pita sisik kuningan di atas pet, dengan roset di tiap sisi. Mungkin dulu tali dagu yang dilipat ke atas.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pet",
+   "nama": "Pet",
+   "teks": "Pet hitam bertepi logam yang meneduhi mata.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pet(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah merah",
+   "teks": "Kubah berlapis kain merah seperti beludru. Di lukisan sekitar 1828 kubahnya tampak gelap, dan kami tidak tahu sebabnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "kolokotronis_kemeja",
+   "kat": "pakaian",
+   "nama": "Kemeja putih",
+   "sebutan": "",
+   "jala": "^kemeja__",
+   "langkah": 1,
+   "bahan": "Linen atau katun",
+   "teks": "Kemeja putih berlengan lebar dengan kerah terbuka.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot cokelat sampai bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_rok",
+   "kat": "pakaian",
+   "nama": "Rok lipit gelap",
+   "sebutan": "foustanella",
+   "jala": "^rok__",
+   "langkah": 3,
+   "bahan": "Kain",
+   "teks": "Rok biru tua dengan garis biru muda, sampai sekitar lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_rompi",
+   "kat": "pakaian",
+   "nama": "Rompi bersulam tali",
+   "sebutan": "",
+   "jala": "^rompi__",
+   "langkah": 4,
+   "bahan": "Kain, tali sulam",
+   "teks": "Rompi gelap penuh sulaman tali, dengan lapisan dalam merah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_zirah",
+   "kat": "zirah",
+   "nama": "Pelindung dada berhias",
+   "sebutan": "tokas",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Logam berhias, kulit",
+   "teks": "Lima baris pelat logam timbul yang menutup dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_jaket",
+   "kat": "pakaian",
+   "nama": "Jaket biru tua",
+   "sebutan": "",
+   "jala": "^jaket__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Jaket pendek bertepi biru muda dengan lengan tergantung bebas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_bahu",
+   "kat": "zirah",
+   "nama": "Hiasan bahu kepala singa",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 7,
+   "bahan": "Perak bersepuh emas",
+   "teks": "Sepasang hiasan bersisik emas dengan kepala singa dan rantai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk dan kotak peluru",
+   "sebutan": "palaska",
+   "jala": "^sabuk__",
+   "langkah": 8,
+   "bahan": "Kain, kulit, perak",
+   "teks": "Kain pinggang, sabuk senjata kulit, dan dua kotak peluru perak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_pistol",
+   "kat": "senjata",
+   "nama": "Sepasang pistol",
+   "sebutan": "",
+   "jala": "^pistol__",
+   "langkah": 9,
+   "bahan": "Besi, logam bersepuh",
+   "teks": "Dua pistol batu api dengan gagang berhias emas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "kolokotronis_helm",
+   "kat": "helm",
+   "nama": "Helm berjambul",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Kulit, kain, kuningan",
+   "teks": "Helm merah dengan jengger kuningan, jambul bulu, dan salib putih di dahi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kolokotronis_pedang",
+   "kat": "senjata",
+   "nama": "Pedang melengkung",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 11,
+   "bahan": "Baja, logam berukir",
+   "teks": "Pedang melengkung dalam sarung berukir, di pinggul kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul bulu",
+   "teks": "Bulu abu-abu kehijauan yang menggulung ke depan, dengan ekor rambut panjang di tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jengger kuningan",
+   "teks": "Jengger tinggi berhias timbul yang membawa jambul.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Salib putih",
+   "teks": "Salib logam putih di dahi. Museum menulis bahwa salibnya ditambahkan pada helm Inggris ini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita sisik",
+   "teks": "Pita sisik kuningan di atas pet, dengan roset di tiap sisi. Mungkin dulu tali dagu yang dilipat ke atas.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pet",
+   "teks": "Pet hitam bertepi logam yang meneduhi mata.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah merah",
+   "teks": "Kubah berlapis kain merah seperti beludru. Di lukisan sekitar 1828 kubahnya tampak gelap, dan kami tidak tahu sebabnya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Panglima dengan helm berjambul, rok lipit, dan senjata berhias.",
+   "kenapa": "Pakaian Yunani dan helm tentara Inggris bertemu di satu orang. Ia pernah bertugas di bawah Inggris.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm merah dengan jengger kuningan, jambul bulu, dan salib putih di dahi.",
+   "kenapa": "Menurut catatan yang dibaca seorang pematung, ia bertempur dengan fes. Helm ini mungkin untuk tampil resmi.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Sepasang hiasan bersisik emas dengan kepala singa dan rantai.",
+   "kenapa": "Hiasan ini menunjukkan pangkatnya. Menurut museum, ia mendapatkannya saat bertugas bagi Inggris.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Pada masa senapan dan pistol, perisai sudah tidak dipakai lagi.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu bot cokelat sampai bawah lutut.",
+   "kenapa": "Di lukisan ini ia memakai bot tinggi cokelat. Jadi kami tidak memasang sepatu berpompon.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Dua pistol batu api dengan gagang berhias emas.",
+   "kenapa": "Pistol seperti ini hanya menembak sekali, lalu harus diisi lagi. Dua pistol berarti dua tembakan. Panjangnya perkiraan.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Semua benda milik Kolokotronis dan label museumnya.",
+   "judul": "National Historical Museum, Athens, display case, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Kolokotronis_uniform.jpg"
+  },
+  {
+   "klaim": "Pelindung dada dari dekat.",
+   "judul": "Kolokotronis weapons and equipment, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Kolokotronis_weapons_and_equipment.jpg"
+  },
+  {
+   "klaim": "Helm dari dekat.",
+   "judul": "Personal items of T. Kolokotronis, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Personal_items_of_T._Kolokotronis_(4552360912).jpg"
+  },
+  {
+   "klaim": "Rompi dan dua pedang.",
+   "judul": "Personal items of T. Kolokotronis, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Personal_items_of_T._Kolokotronis_(4552374018).jpg"
+  },
+  {
+   "klaim": "Lukisan Kolokotronis dan pengawalnya, sekitar 1828.",
+   "judul": "Peytier, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Peytier_-_Kololotronis_and_his_personal_escort.jpg"
+  },
+  {
+   "klaim": "Potret dengan kemeja berlengan lebar.",
+   "judul": "K. Krazeisen, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Theodoros_Kolokotronis_by_Karl_Krazeisen.jpg"
+  },
+  {
+   "klaim": "Hiasan bahu di potret tahun 1824.",
+   "judul": "A. Friedel 1824, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Theodore_Colocotroni._Commander_in_Chief_of_the_Troops_in_the_Morea_-_Adam_Friedel_-_1824_-_Lithograph.jpg"
+  },
+  {
+   "klaim": "Kotak peluru perak.",
+   "judul": "Palaska of Theodoros Kolokotronis, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Palaska_of_Theodoros_Kolokotronis_-_National_Historical_Museum,_Athens.jpg"
+  },
+  {
+   "klaim": "Pistol berhias emas.",
+   "judul": "Personal items of T. Kolokotronis, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Personal_items_of_T._Kolokotronis_(4552369030).jpg"
+  },
+  {
+   "klaim": "Hidupnya, tugas di Zakynthos, dan Dervenakia.",
+   "judul": "Theodoros Kolokotronis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Theodoros_Kolokotronis"
+  },
+  {
+   "klaim": "Fes, helm, dan pesan rahasia pematung.",
+   "judul": "Ta Nea, 25 March 2024",
+   "url": "https://www.tanea.gr/2024/03/25/people/forouse-telika-o-kolokotronis-perikefalaia-online/"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ia bertempur dengan helm ini?",
+    [
+     0.033,
+     0.13,
+     0.093
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Menurut catatan yang dibaca seorang pematung, ia bertempur dengan fes. Helm ini mungkin untuk tampil resmi."
+   ],
+   [
+    "bahu",
+    "Untuk apa hiasan bahu ini?",
+    [
+     0.213,
+     -0.232,
+     0.056
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Hiasan ini menunjukkan pangkatnya. Menurut museum, ia mendapatkannya saat bertugas bagi Inggris."
+   ],
+   [
+    "zirah",
+    "Apakah ini zirah sungguhan?",
+    [
+     0.068,
+     -0.383,
+     0.115
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Museum menyebutnya pelindung dada, tetapi benda ini juga perhiasan. Ukuran dan cara memakainya perkiraan."
+   ],
+   [
+    "kemeja",
+    "Apakah ia dilukis dengan kemeja ini?",
+    [
+     0.061,
+     -0.494,
+     0.089
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kemeja berlengan lebar terlihat di potret karya Krazeisen. Jenis kainnya perkiraan kami."
+   ]
+  ]
+ }
+}

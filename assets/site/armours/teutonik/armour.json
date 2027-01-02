@@ -163,13 +163,8 @@
  ],
  "bahan": {
   "wol": {
-   "jenis": "anyam",
-   "tekstur": "weave",
-   "ubin": 0.055,
-   "kuat": 0.8,
+   "pakai": "wol_putih",
    "warna": "#ddd3bf",
-   "kasar": 0.95,
-   "dua": true,
    "warnaTitik": true
   },
   "wolm": {
@@ -183,21 +178,11 @@
    "warnaTitik": true
   },
   "lambang": {
-   "jenis": "anyam",
-   "tekstur": "weave",
-   "ubin": 0.06,
-   "kuat": 0.6,
-   "warna": "#1b1a1c",
-   "kasar": 0.95,
-   "dua": true
+   "pakai": "kain_lambang",
+   "warna": "#1b1a1c"
   },
   "lapis": {
-   "jenis": "anyam",
-   "tekstur": "gambeson",
-   "ubin": 0.115,
-   "kuat": 1.1,
-   "warna": "#bca684",
-   "kasar": 0.92
+   "pakai": "kain_berisi"
   },
   "sabuk": {
    "jenis": "polos",
@@ -238,10 +223,7 @@
    "kasar": 0.6
   },
   "logam": {
-   "jenis": "polos",
-   "warna": "#9da0a4",
-   "logam": 1,
-   "kasar": 0.4
+   "pakai": "logam_polos"
   },
   "helm": {
    "jenis": "ubin",
@@ -268,10 +250,7 @@
    "kasar": 0.75
   },
   "paku": {
-   "jenis": "polos",
-   "warna": "#8d9298",
-   "logam": 1,
-   "kasar": 0.4
+   "pakai": "paku"
   }
  },
  "langkah": [

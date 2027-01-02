@@ -1,0 +1,38 @@
+# Ksatria Serbia sekitar 1389 menurut santo prajurit di fresko Ravanica: zirah sisik, mantel biru, perisai bundar
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/eastern/kit.py').read(),'eastern/kit.py','exec'))
+Z=Zirah('serbia'); K=Z.K
+Z.bahan('rantai','baja','baja_biru','besi','linen','kulit_sabuk','tali_kulit','sol','kayu_tombak','papan','tali_pegangan','gagang','tepi_sepatu',kulit_bot='kulit #3c2a22',hose='wol_halus #3a3436',tunik_ungu='wol_halus #533057',pita_emas='pita #cfa44e',rok_jingga='sutra #c4642f',kulit_sisik='kulit #59371f',sisik='logam #a9783a',pita_biru='pita #2d4a78',pita_dada='pita #7a2f26',lengan_jingga='kulit #b8703a',bahu_='kulit #a1582c',mantel_biru='wol #2f4f86',emas_sepuh='emas #cf9f45',kulit_sarung='kulit #5d2422',tepi_perisai='kulit #b04a28',muka=dict(jenis='ubin',peta='shield.jpg',kasar=.62))
+import os; AS=os.path.join(os.getcwd(),'assets/site/armours',Z.id)+'/'; os.makedirs(AS,exist_ok=True)
+
+im=kanvas(768,768,'#b5482a'); bulat(im,(.5,.5),.497,'#b5482a'); n=36
+for i in range(n): a=i*2*np.pi/n; poli(im,[(.5+.445*np.sin(a+k*np.pi/n),.5-.445*np.cos(a+k*np.pi/n)) if k else (.5+.492*np.sin(a),.5-.492*np.cos(a)) for k in(-1,0,1)],'#d2a24a')
+bulat(im,(.5,.5),.405,'#2f4b76','#1f2f4a',5); bulat(im,(.5,.5),.365,'#d9ceb0','#1f2f4a',4)
+for i in range(8):
+    a=i*np.pi/4; f=lambda r,o:(.5+r*np.sin(a)+o*np.cos(a),.5-r*np.cos(a)+o*np.sin(a)); garis(im,[f(.18,0),f(.335,0)],'#8a6a3c',5)
+    for r in(.215,.250,.285,.315): garis(im,[f(r-.018,0),f(r,.020),f(r+.016,.034)],'#8a6a3c',4); garis(im,[f(r-.018,0),f(r,-.020),f(r+.016,-.034)],'#8a6a3c',4)
+bulat(im,(.5,.5),.165,'#61748c','#1f2f4a',4); simpan_cat(im,AS+'shield.jpg',aus=.35)
+Z.celana('celana','hose',bawah=-1.44,prof=((-.72,.003),(-.95,.003),(-1.10,.0025),(-1.20,.0015),(-1.44,.0010)),lipat=.0012)
+Z.sepatu('bot','kulit_bot',tinggi=.190,tepi='tepi_sepatu')
+Z.baju('tunik','tunik_ungu',hem=-.90,lengan=ALL-.012,longgar=.002,lengan_prof=[(0,.003),(.25,.004),(.42,.002),(ALL,.0012)],kibar=.022,lipat=.012,tepi='pita_emas',tepi_w=.016,tepi_di=('lengan',),ikat=-.590)
+Z.baju('rok','rok_jingga',hem=-1.055,lengan=0,longgar=.002,kibar=.036,lipat=.022,leher=-.128,tepi='pita_ungu' if False else 'tunik_ungu',tepi_w=.018,tepi_di=('hem',),ikat=-.590)
+Z.lengan_lempeng('bahu','lengan_jingga',s0=.060,s1=.262,w=.0300,h=.150,step=.160,jenis='lamelar',teb=.0022,nt=6,cembung=.0024,bulat=.22)
+Z.baju('zirah','kulit_sisik',hem=-.640,lengan=.060,tebal=.0050,longgar=.002,lengan_prof=[(0,.003),(.060,.004)],kibar=0,lipat=0,leher=-.130,kerut=0,tepi='pita_biru',tepi_w=.008,tepi_di=('hem','leher'))
+Z.badan_lempeng('zirah','sisik',-.655,-.165,w=.0250,h=.050,step=.0390,jenis='sisik',bulat=.80,cembung=.0022,lengan_batas=.186)
+Z.lengan_lempeng('bahu','bahu_',s0=-.085,s1=.075,w=.0330,h=.058,step=.0400,jenis='sisik',teb=.0020,cembung=.0030,bulat=.35); Z.tambah_medan(('zirah__','bahu__'))
+p=[]; U=np.minimum(Z.B,.2)
+for y,nm_ in((-.345,'pita_dada'),): a=np.linspace(0,2*np.pi,97)[:-1]; d=np.stack([np.sin(a),0*a,np.cos(a)],-1); R=np.max([radius(U,Z.lo,Z.h,np.stack([0*a,0*a+y+q,0*a+Z.CZ],-1),d,.34) for q in(-.016,0,.016)],0); R=np.minimum(np.maximum(N.gaussian_filter1d(R,3,mode='wrap'),R-.001),.196); Fp=lambda u,v:(lambda u,v:(lambda r:np.stack([r*np.sin(u),y+.019*v,Z.CZ+r*np.cos(u)],-1))(np.interp(np.mod(u,2*np.pi),np.r_[a,2*np.pi],np.r_[R,R[0]])))(*np.broadcast_arrays(np.asarray(u,float),np.asarray(v,float))); K.lembar('zirah__pita_dada',Fp,np.linspace(0,2*np.pi,97),np.linspace(-1,1,3),.0006,.0026,lambda Q:(Q-[0,0,Z.CZ])*[1,0,1])
+Z.tali_bahu('zirah','pita_dada',x=.088,y0=-.300,lebar=.018)
+Z.sabuk('sabuk','pita_biru',y=-.606,w=.0150,logam='emas_sepuh',keping=14,ujung=0)
+for i in range(26): t=(i+.5)*2*np.pi/26; Z._juntai('sabuk__lengan_jingga',t,-.618,-.700,.0045,.0135,.0026,n=7)
+Z.jubah('mantel','mantel_biru',y1=-1.36,bros='emas_sepuh',lipat=.016,tepi='pita_emas',tepi_w=.010)
+Z.tudung('tudung','rantai',rb=.120,muka=((0,-.020),(.050,.066)),tebal=.0050)
+H=Helm(Z,AX=.1030,AF=.1210,AB=.1260,Yb=.030,Yt=.222,pang=2.1,profil=[(0,1),(.14,.985),(.32,.90),(.52,.74),(.72,.49),(.89,.215),(1,.035)],condong=-.016); q_=lambda t:np.degrees(np.minimum(t,2*np.pi-t))
+H.kubah('baja',gulung=0); H.dinding('baja',lambda t:np.interp(q_(t),[38,48,64,95,120,180],[.118,.146,.152,.146,.140,.136]),lambda t,v:-.010*v*np.clip((90-q_(t))/40,0,1)+.016*v**4,t0=38.,nu=101,nv=19,gulung=.0018)
+a=W(np.linspace(-34,34,13)); paku(K,'kabuto_kubah__besi',H(a,.055,.0016),H.n(a,.055+0*a),.0020,.0010)
+LB=.80; lb=[(0,.0270),(.3,.0260),(.7,.0220),(.90,.0160),(.97,.0085),(1,.0004)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='emas_sepuh',gelang=(.05,.18),nm='pedang'); palang_pedang(KP,'pedang__emas_sepuh',.012,L=.088,h=.0055,t=.0075,turun=.022); gagang_pedang(KP,'pedang__gagang'); bonggol(KP,'pedang__emas_sepuh',-.046,'bola',r=.018); Z.gantung(KP,g,sisi=1,logam='emas_sepuh')
+T=Kaku(); tombak_lengkap(T,-1.10,1.04,.24,.0110,'tombak',bentuk=((0,.14,.24,.42,.80,1),(.0078,.0084,.0130,.0160,.0100,.0006)),besi='baja_biru')
+S=Kaku(); dl,bl=perisai_lingkar(S,.30,.040,TK=.009,umbo=None,relief=lambda u,v:.022*np.sqrt(np.clip(1-(v/.33)**2,0,1))); wj=lambda x,y:np.array([x,y,.0225]); Kb=S; Kb.bola('perisai__besi',[0,-.004,.0235],.010,(.55,1.5,.9),2); [Kb.bola('perisai__besi',[sg*.024,.022,.0205],.0085,(1.2,.75,.6),2) for sg in(1,-1)]; [Kb.pipa('perisai__besi',np.array([[sg*.006,.030,.0235],[sg*.024,.039,.0215],[sg*.042,.030,.0165]]),.0034,ns=7) for sg in(1,-1)]; Kb.pipa('perisai__besi',np.array([[-.022,-.036,.0195],[0,-.041,.0215],[.022,-.036,.0195]]),.0036,ns=7)
+Z.ikut=dict(tudung='helm')
+Z.selesai(['celana','bot','tunik','rok','bahu','zirah','sabuk','mantel','helm','pedang','tombak','perisai'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0110,titik=(-.40,-.52,.215),lantai=-1.112),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=[0,0,-.046],r=.0098))

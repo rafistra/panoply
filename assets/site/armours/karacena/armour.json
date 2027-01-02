@@ -1,0 +1,920 @@
+{
+ "id": "karacena",
+ "nama": "Karacena Polandia",
+ "tahun": 1680,
+ "tempat": "Polandia-Lituania, sekitar 1680",
+ "sub": "Polandia-Lituania",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Zirah sisik perwira kaya dari masa Raja Jan Sobieski, dengan wajah Gorgon emas di kedua bahu."
+ },
+ "lambang": "karacena polandia poland polish sisik scale sarmatia sarmatism sobieski hetman husar hussar gorgon szyszak bulawa krakow szlachta",
+ "pembuka": "Helm, pelindung dada, leher, dan bahunya mengikuti satu zirah di Museum Nasional Kraków. Pelindung lengannya dari contoh lain di Warsawa.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b08a3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7f2427",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "zupan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#94292b",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "sisik": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#8d8f94",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b98f45",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "lapis": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#8a2a28",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2a1c1a",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "bot",
+  "zupan",
+  "zirah",
+  "leher",
+  "bahu",
+  "lengan",
+  "sarungtangan",
+  "sabuk",
+  "helm",
+  "sabel",
+  "gada"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "gada": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "leher": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sabel": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "zupan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana merah yang masuk ke bot.",
+   "kenapa": "Merah tua sangat digemari. Untuk set ini warnanya perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu bot kulit",
+   "petak": 1,
+   "teks": "Bot kulit kuning setinggi betis.",
+   "kenapa": "Bot kuning dikenal sebagai tanda bangsawan di Polandia. Bentuk yang ini perkiraan.",
+   "tombol": "Pakai sepatu bot kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Żupan merah",
+   "petak": 2,
+   "teks": "Jubah dalam panjang dengan kerah tegak.",
+   "kenapa": "Pakaian harian bangsawan, dipakai di bawah zirah atau di bawah mantel. Potongan yang ini perkiraan.",
+   "tombol": "Pakai żupan merah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung dada bersisik",
+   "petak": 3,
+   "teks": "Sisik besi dipaku ke kulit, dengan mawar kuningan di dada.",
+   "kenapa": "5.758 gram, dengan tinggi 53,5 cm. Pelat punggungnya tidak tercatat, jadi punggungnya tafsiran kami.",
+   "tombol": "Pasang pelindung dada bersisik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung leher (obojczyk)",
+   "petak": 4,
+   "teks": "Kerah besi polos dengan dua sampai tiga baris sisik.",
+   "kenapa": "Lubang di tepi atasnya untuk menjahit lapisan kain supaya besinya tidak melecetkan leher. Beratnya 1.089 gram.",
+   "tombol": "Pasang pelindung leher (obojczyk)",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bahu berwajah Gorgon",
+   "petak": 5,
+   "teks": "Wajah kuningan timbul dengan lidah-lidah sisik di bawahnya.",
+   "kenapa": "Kepala Gorgon menakuti musuh dan mengingatkan pada zaman kuno. Bentuk wajahnya kami sederhanakan.",
+   "tombol": "Pasang bahu berwajah Gorgon",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Karwasz",
+   "petak": 6,
+   "teks": "Pelindung lengan bawah dari besi dengan pinggir kuningan.",
+   "kenapa": "Di set Kraków pelindung lengannya tidak ada. Kami mengambilnya dari karacena lain.",
+   "tombol": "Pasang karwasz",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Penutup tangan bersisik",
+   "petak": 7,
+   "teks": "Sisik di punggung tangan, disambung ke pelindung lengan.",
+   "kenapa": "Telapaknya terbuka supaya gagang sabel tetap terasa di tangan. Bentuknya tafsiran dari zirah di Warsawa.",
+   "tombol": "Pasang penutup tangan bersisik",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk sabel",
+   "petak": 8,
+   "teks": "Sabuk kulit dengan pelat kuningan.",
+   "kenapa": "Sabuk ini perkiraan kami.",
+   "tombol": "Pakai sabuk sabel",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Szyszak bersisik",
+   "petak": 9,
+   "teks": "Helm tertutup sisik kecil dengan palang pelindung wajah.",
+   "kenapa": "3,5 kg, hampir dua kali helm biasa. Sisiknya menumpuk di atas kubah besi.",
+   "tombol": "Pasang szyszak bersisik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Szabla",
+   "petak": 10,
+   "teks": "Sabel melengkung di pinggul kiri.",
+   "kenapa": "Setiap bangsawan membawanya, juga di masa damai. Ukurannya dari sabel Polandia di New York, 95,2 cm.",
+   "tombol": "Ambil szabla",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Gada komando (buława)",
+   "petak": 11,
+   "teks": "Gada berkepala bulat, tanda pangkat.",
+   "kenapa": "Gada ini lebih untuk memerintah daripada memukul. Hetman mengangkatnya supaya terlihat pasukannya. Bentuk yang ini perkiraan.",
+   "tombol": "Ambil gada komando (buława)",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana merah yang masuk ke bot. Merah tua sangat digemari. Untuk set ini warnanya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu bot kulit",
+   "teks": "Bot kulit kuning setinggi betis. Bot kuning dikenal sebagai tanda bangsawan di Polandia. Bentuk yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "zupan",
+   "nama": "Żupan merah",
+   "teks": "Jubah dalam panjang dengan kerah tegak. Pakaian harian bangsawan, dipakai di bawah zirah atau di bawah mantel. Potongan yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^zupan__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelindung dada bersisik",
+   "teks": "Sisik besi dipaku ke kulit, dengan mawar kuningan di dada. 5.758 gram, dengan tinggi 53,5 cm. Pelat punggungnya tidak tercatat, jadi punggungnya tafsiran kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "leher",
+   "nama": "Pelindung leher (obojczyk)",
+   "teks": "Kerah besi polos dengan dua sampai tiga baris sisik. Lubang di tepi atasnya untuk menjahit lapisan kain supaya besinya tidak melecetkan leher. Beratnya 1.089 gram.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^leher__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Bahu berwajah Gorgon",
+   "teks": "Wajah kuningan timbul dengan lidah-lidah sisik di bawahnya. Kepala Gorgon menakuti musuh dan mengingatkan pada zaman kuno. Bentuk wajahnya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Karwasz",
+   "teks": "Pelindung lengan bawah dari besi dengan pinggir kuningan. Di set Kraków pelindung lengannya tidak ada. Kami mengambilnya dari karacena lain.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Penutup tangan bersisik",
+   "teks": "Sisik di punggung tangan, disambung ke pelindung lengan. Telapaknya terbuka supaya gagang sabel tetap terasa di tangan. Bentuknya tafsiran dari zirah di Warsawa.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk sabel",
+   "teks": "Sabuk kulit dengan pelat kuningan. Sabuk ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "sabel",
+   "nama": "Szabla",
+   "teks": "Sabel melengkung di pinggul kiri. Setiap bangsawan membawanya, juga di masa damai. Ukurannya dari sabel Polandia di New York, 95,2 cm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabel__"
+    ]
+   ]
+  },
+  {
+   "id": "gada",
+   "nama": "Gada komando (buława)",
+   "teks": "Gada berkepala bulat, tanda pangkat. Gada ini lebih untuk memerintah daripada memukul. Hetman mengangkatnya supaya terlihat pasukannya. Bentuk yang ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^gada__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Piring puncak",
+   "teks": "Piring kuningan cembung dengan gelang besi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_palang",
+   "nama": "Pelindung wajah",
+   "teks": "Palang mendatar, pelindung hidung tegak, dan busur besi di bawah, dikeling menjadi satu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_palang(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_sisik",
+   "nama": "Sisik kubah",
+   "teks": "Sisik kecil sekitar 2 cm di seluruh kubah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_sisik(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Tepi kubah",
+   "teks": "Pita besi di tepi bawah kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi bersisik",
+   "teks": "Sisik besi di atas kulit cokelat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Sisik di atas kulit yang menutup tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah besi",
+   "teks": "Kubah agak tinggi, garis tengah 19 x 17 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "karacena_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana merah yang masuk ke bot.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu bot kulit",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Bot kulit kuning setinggi betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_zupan",
+   "kat": "pakaian",
+   "nama": "Żupan merah",
+   "sebutan": "żupan",
+   "jala": "^zupan__",
+   "langkah": 3,
+   "bahan": "Wol atau sutra",
+   "teks": "Jubah dalam panjang dengan kerah tegak.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_zirah",
+   "kat": "zirah",
+   "nama": "Pelindung dada bersisik",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Besi, kulit, kuningan",
+   "teks": "Sisik besi dipaku ke kulit, dengan mawar kuningan di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_leher",
+   "kat": "zirah",
+   "nama": "Pelindung leher (obojczyk)",
+   "sebutan": "obojczyk",
+   "jala": "^leher__",
+   "langkah": 5,
+   "bahan": "Besi, kuningan",
+   "teks": "Kerah besi polos dengan dua sampai tiga baris sisik.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_bahu",
+   "kat": "zirah",
+   "nama": "Bahu berwajah Gorgon",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 6,
+   "bahan": "Kuningan, besi",
+   "teks": "Wajah kuningan timbul dengan lidah-lidah sisik di bawahnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_lengan",
+   "kat": "zirah",
+   "nama": "Karwasz",
+   "sebutan": "karwasz",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Besi, kuningan",
+   "teks": "Pelindung lengan bawah dari besi dengan pinggir kuningan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_sarungtangan",
+   "kat": "zirah",
+   "nama": "Penutup tangan bersisik",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 8,
+   "bahan": "Besi, kain",
+   "teks": "Sisik di punggung tangan, disambung ke pelindung lengan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk sabel",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 9,
+   "bahan": "Kulit, kuningan",
+   "teks": "Sabuk kulit dengan pelat kuningan.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_helm",
+   "kat": "helm",
+   "nama": "Szyszak bersisik",
+   "sebutan": "szyszak",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Besi, kuningan, kulit",
+   "teks": "Helm tertutup sisik kecil dengan palang pelindung wajah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karacena_sabel",
+   "kat": "senjata",
+   "nama": "Szabla",
+   "sebutan": "szabla",
+   "jala": "^sabel__",
+   "langkah": 11,
+   "bahan": "Besi, kulit, kuningan",
+   "teks": "Sabel melengkung di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "karacena_gada",
+   "kat": "senjata",
+   "nama": "Gada komando (buława)",
+   "sebutan": "buława",
+   "jala": "^gada__",
+   "langkah": 12,
+   "bahan": "Logam emas",
+   "teks": "Gada berkepala bulat, tanda pangkat.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Piring puncak",
+   "teks": "Piring kuningan cembung dengan gelang besi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung wajah",
+   "teks": "Palang mendatar, pelindung hidung tegak, dan busur besi di bawah, dikeling menjadi satu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sisik kubah",
+   "teks": "Sisik kecil sekitar 2 cm di seluruh kubah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tepi kubah",
+   "teks": "Pita besi di tepi bawah kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung pipi bersisik",
+   "teks": "Sisik besi di atas kulit cokelat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Sisik di atas kulit yang menutup tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah besi",
+   "teks": "Kubah agak tinggi, garis tengah 19 x 17 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perwira berzirah sisik dari kepala sampai pinggul.",
+   "kenapa": "Bangsawan Polandia menganggap diri keturunan bangsa Sarmatia kuno. Sisik membuat mereka tampak begitu.",
+   "t": 12
+  },
+  "helm": {
+   "isi": "Helm tertutup sisik kecil dengan palang pelindung wajah.",
+   "kenapa": "3,5 kg, hampir dua kali helm biasa. Sisiknya menumpuk di atas kubah besi.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Sisik besi dipaku ke kulit, dengan mawar kuningan di dada.",
+   "kenapa": "5.758 gram, dengan tinggi 53,5 cm. Pelat punggungnya tidak tercatat, jadi punggungnya tafsiran kami.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Perwira dengan zirah seberat ini tidak memakai perisai. Tangan kirinya memegang kendali kuda.",
+   "t": 12
+  },
+  "kaki": {
+   "isi": "Bot kulit kuning setinggi betis.",
+   "kenapa": "Bot kuning dikenal sebagai tanda bangsawan di Polandia. Bentuk yang ini perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Sabel melengkung di pinggul kiri.",
+   "kenapa": "Setiap bangsawan membawanya, juga di masa damai. Ukurannya dari sabel Polandia di New York, 95,2 cm.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran dan berat kelima bagian zirah Kraków.",
+   "judul": "Karacena MNK V-6/1-5, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Karacena_scale_armour_composed_of_helmet,_breastplate,_gorget,_and_pair_of_spaulders_-_MNK_V-6-1-5_(18475).jpg"
+  },
+  {
+   "klaim": "Karacena lengkap seberat 23 kg.",
+   "judul": "Karacena 690/1-6, Sakıp Sabancı Museum",
+   "url": "https://www.sakipsabancimuzesi.org/en/sergiler-ve-etkinlikler/sergi/53/1323"
+  },
+  {
+   "klaim": "Pelindung lengan dan tangan.",
+   "judul": "Karacena, Polish Army Museum, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Karacena.JPG"
+  },
+  {
+   "klaim": "Nama, mode, dan berat karacena.",
+   "judul": "Jan III Sobieski’s karacena, Wilanów Palace Museum",
+   "url": "https://skhep.wilanow-palac.pl/en/knowledge/jan-iii-sobieski-s-karacena"
+  },
+  {
+   "klaim": "Topeng Gorgon dan zirah Jabłonowski.",
+   "judul": "Brzezinski and McBride, Polish Armies 1569–1696",
+   "url": "https://cartalana.com/005-07.php"
+  },
+  {
+   "klaim": "Karacena di Dresden sebagai pembanding.",
+   "judul": "Armour of John III Sobieski, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Armour_of_John_III_Sobieski.JPG"
+  },
+  {
+   "klaim": "Ukuran sabel Polandia.",
+   "judul": "Saber with Scabbard 33998, Metropolitan Museum of Art",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/33998"
+  }
+ ],
+ "tur": {
+  "t": 12,
+  "henti": [
+   [
+    "helm_kubah",
+    "Seberapa berat helmnya?",
+    [
+     0.03,
+     0.114,
+     0.085
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "3,5 kg, hampir dua kali helm biasa. Sisiknya menumpuk di atas kubah besi."
+   ],
+   [
+    "zirah",
+    "Seberapa berat bagian ini?",
+    [
+     0.034,
+     -0.446,
+     0.124
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "5.758 gram, dengan tinggi 53,5 cm. Pelat punggungnya tidak tercatat, jadi punggungnya tafsiran kami."
+   ],
+   [
+    "bahu",
+    "Kenapa ada wajah di bahunya?",
+    [
+     0.203,
+     -0.288,
+     0.054
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kepala Gorgon menakuti musuh dan mengingatkan pada zaman kuno. Bentuk wajahnya kami sederhanakan."
+   ],
+   [
+    "lengan",
+    "Kenapa dari Warsawa?",
+    [
+     0.296,
+     -0.639,
+     0.074
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di set Kraków pelindung lengannya tidak ada. Kami mengambilnya dari karacena lain."
+   ]
+  ]
+ }
+}

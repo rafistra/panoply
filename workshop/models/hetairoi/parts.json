@@ -1,0 +1,196 @@
+{
+ "id": "hetairoi",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_hitam": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#242022",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4327",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#e6e0d0",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b08a4c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuning": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d9a12e",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tepi_ungu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#6e2440",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "bot",
+  "tunik",
+  "zirah",
+  "helm",
+  "pedang",
+  "jubah",
+  "tombak"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "ikut": {},
+ "grup": [
+  "bot",
+  "helm",
+  "jubah",
+  "pedang",
+  "tombak",
+  "tunik",
+  "zirah"
+ ],
+ "tahap": [
+  "tali",
+  "pinggiran",
+  "kubah",
+  "dalam"
+ ],
+ "jala": [
+  "bot__kulit_bot",
+  "bot__sol",
+  "bot__tepi_sepatu",
+  "jubah__kuning",
+  "jubah__perunggu_terang",
+  "jubah__tepi_ungu",
+  "kabuto_dalam__linen",
+  "kabuto_kubah__perunggu_terang",
+  "kabuto_pinggiran__perunggu_terang",
+  "kabuto_tali__tali_kulit",
+  "pedang__besi",
+  "pedang__gading",
+  "pedang__kulit_hitam",
+  "pedang__perunggu",
+  "pedang__tali_kulit",
+  "tombak__besi",
+  "tombak__kayu_tombak",
+  "tunik__putih",
+  "zirah__kulit_kuning",
+  "zirah__perunggu_terang"
+ ],
+ "siaga": 6.0
+}

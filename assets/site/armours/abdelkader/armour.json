@@ -1,0 +1,689 @@
+{
+ "id": "abdelkader",
+ "nama": "Emir Abdelkader",
+ "tahun": 1840,
+ "tempat": "Aljazair, 1840",
+ "sub": "Mascara, Aljazair",
+ "peta": {
+  "w": "afrika",
+  "x": "Emir Abdelkader saat memimpin perlawanan Aljazair: haik putih bertali bulu unta, dua burnus, dan senapan panjang."
+ },
+ "lambang": "abdelkader abd el-kader abd al-qadir emir amir aljazair algeria algerie burnus burnous haik mascara damascus perlawanan resistance 1832 1847",
+ "pembuka": "Ia pemimpin perang, tetapi berpakaian seperti orang biasa. Saksi mata menulis bahwa ia tidak memakai emas atau sulaman.",
+ "bahan": {
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "gamis": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#f0eadb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "gandoura": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#e6ddc8",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "haik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#ece4d1",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tali_unta": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.045,
+   "kuat": 0.4,
+   "warna": "#d2c4a2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "burnus_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#e4dac3",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "burnus_gelap": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#33241b",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pinggir_krem": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c9b88f",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "selop": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b98f3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#1d1611",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_popor": {
+   "jenis": "polos",
+   "warna": "#3c2317",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#55565a",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "batu_api": {
+   "jenis": "polos",
+   "warna": "#55504a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "koral": {
+   "jenis": "polos",
+   "warna": "#b8442c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#1d1611",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "gamis",
+  "gandoura",
+  "selop",
+  "helm",
+  "burnus_putih",
+  "burnus_gelap",
+  "senapan"
+ ],
+ "ikut": {
+  "janggut": "helm",
+  "haik": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "burnus_gelap": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "burnus_putih": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "gamis": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "gandoura": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "haik": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "selop": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "senapan": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   3.02,
+   4.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   3,
+   0.45,
+   0.16
+  ],
+  [
+   3.6,
+   0.45,
+   0.25
+  ],
+  [
+   5,
+   0.45,
+   0.25
+  ],
+  [
+   5.6,
+   0.48,
+   0.25
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Gamis putih halus",
+   "petak": 0,
+   "teks": "Kemeja panjang dengan garis sutra tipis di jahitannya.",
+   "kenapa": "Menurut tawanan bernama De France, yang melihatnya dari dekat pada 1836.",
+   "tombol": "Pakai gamis putih halus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gandoura wol",
+   "petak": 1,
+   "teks": "Kemeja wol longgar sampai mata kaki, tanpa kerah.",
+   "kenapa": "Potongannya mengikuti gandoura miliknya yang dipotret pada 1907. Saksi mata menyebut wol putih di atas kemeja katun.",
+   "tombol": "Pakai gandoura wol",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Selop kulit",
+   "petak": 2,
+   "teks": "Selop kuning yang dipakai tanpa kaus kaki.",
+   "kenapa": "Di perkemahan ia memakai selop. Bot hanya untuk berkuda. Warna kuningnya perkiraan.",
+   "tombol": "Pakai selop kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Haik dan tali bulu unta",
+   "petak": 3,
+   "teks": "Kain wol putih yang membingkai wajah, ditahan lilitan tali.",
+   "kenapa": "Haik adalah satu kain panjang yang menutup kepala lalu membungkus badan.",
+   "tombol": "Pasang haik",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Burnus putih",
+   "petak": 4,
+   "teks": "Mantel setengah lingkaran tanpa lengan, dipakai di dalam.",
+   "kenapa": "Malam di dataran tinggi Aljazair dingin. Dua burnus, putih lalu gelap, dicatat oleh beberapa saksi.",
+   "tombol": "Pakai burnus putih",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Burnus gelap bertudung",
+   "petak": 5,
+   "teks": "Mantel cokelat sangat tua dengan tudung di punggung dan tepi krem.",
+   "kenapa": "Saksi berbeda pendapat. Roches dan potretnya cokelat, De France dan Scott menulis hitam.",
+   "tombol": "Pakai burnus gelap bertudung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Senapan panjang",
+   "petak": 6,
+   "teks": "Senapan batu api dengan popor seperti ekor ikan.",
+   "kenapa": "Di Musée de l'Armée, Paris. Kalibernya 18 mm dan beratnya 3,8 kg; panjangnya perkiraan kami.",
+   "tombol": "Ambil senapan panjang",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "gamis",
+   "nama": "Gamis putih halus",
+   "teks": "Kemeja panjang dengan garis sutra tipis di jahitannya. Menurut tawanan bernama De France, yang melihatnya dari dekat pada 1836.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gamis__"
+    ]
+   ]
+  },
+  {
+   "id": "gandoura",
+   "nama": "Gandoura wol",
+   "teks": "Kemeja wol longgar sampai mata kaki, tanpa kerah. Potongannya mengikuti gandoura miliknya yang dipotret pada 1907. Saksi mata menyebut wol putih di atas kemeja katun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gandoura__"
+    ]
+   ]
+  },
+  {
+   "id": "selop",
+   "nama": "Selop kulit",
+   "teks": "Selop kuning yang dipakai tanpa kaus kaki. Di perkemahan ia memakai selop. Bot hanya untuk berkuda. Warna kuningnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^selop__"
+    ]
+   ]
+  },
+  {
+   "id": "burnus_putih",
+   "nama": "Burnus putih",
+   "teks": "Mantel setengah lingkaran tanpa lengan, dipakai di dalam. Malam di dataran tinggi Aljazair dingin. Dua burnus, putih lalu gelap, dicatat oleh beberapa saksi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^burnus_putih__"
+    ]
+   ]
+  },
+  {
+   "id": "burnus_gelap",
+   "nama": "Burnus gelap bertudung",
+   "teks": "Mantel cokelat sangat tua dengan tudung di punggung dan tepi krem. Saksi berbeda pendapat. Roches dan potretnya cokelat, De France dan Scott menulis hitam.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^burnus_gelap__"
+    ]
+   ]
+  },
+  {
+   "id": "senapan",
+   "nama": "Senapan panjang",
+   "teks": "Senapan batu api dengan popor seperti ekor ikan. Di Musée de l'Armée, Paris. Kalibernya 18 mm dan beratnya 3,8 kg; panjangnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^senapan__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali_unta",
+   "nama": "Tali bulu unta",
+   "teks": "Empat atau lima lilitan tali terpilin di atas dahi, berwarna krem.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tali_unta(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kain",
+   "nama": "Kain haik",
+   "teks": "Kain wol tipis di atas dua atau tiga topi merah. Topinya tidak terlihat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kain(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "abdelkader_gamis",
+   "kat": "pakaian",
+   "nama": "Gamis putih halus",
+   "sebutan": "",
+   "jala": "^gamis__",
+   "langkah": 1,
+   "bahan": "Linen atau katun",
+   "teks": "Kemeja panjang dengan garis sutra tipis di jahitannya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_gandoura",
+   "kat": "pakaian",
+   "nama": "Gandoura wol",
+   "sebutan": "",
+   "jala": "^gandoura__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Kemeja wol longgar sampai mata kaki, tanpa kerah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_selop",
+   "kat": "pakaian",
+   "nama": "Selop kulit",
+   "sebutan": "",
+   "jala": "^selop__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Selop kuning yang dipakai tanpa kaus kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_helm",
+   "kat": "helm",
+   "nama": "Haik dan tali bulu unta",
+   "sebutan": "haik",
+   "jala": "helm",
+   "langkah": 4,
+   "bahan": "Wol, bulu unta",
+   "teks": "Kain wol putih yang membingkai wajah, ditahan lilitan tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_burnus_putih",
+   "kat": "pakaian",
+   "nama": "Burnus putih",
+   "sebutan": "burnus",
+   "jala": "^burnus_putih__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Mantel setengah lingkaran tanpa lengan, dipakai di dalam.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_burnus_gelap",
+   "kat": "pakaian",
+   "nama": "Burnus gelap bertudung",
+   "sebutan": "",
+   "jala": "^burnus_gelap__",
+   "langkah": 6,
+   "bahan": "Wol, bulu unta",
+   "teks": "Mantel cokelat sangat tua dengan tudung di punggung dan tepi krem.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "abdelkader_senapan",
+   "kat": "senjata",
+   "nama": "Senapan panjang",
+   "sebutan": "",
+   "jala": "^senapan__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, perak",
+   "teks": "Senapan batu api dengan popor seperti ekor ikan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Haik dan tali utuh",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Tali bulu unta",
+   "teks": "Empat atau lima lilitan tali terpilin di atas dahi, berwarna krem.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kain haik",
+   "teks": "Kain wol tipis di atas dua atau tiga topi merah. Topinya tidak terlihat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pakaian wol dan katun putih, dengan satu burnus gelap di luar.",
+   "kenapa": "Haik, tali, dan dua burnusnya terbukti dari potret dan saksi. Ukuran senapan dan warna selopnya perkiraan.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Kain wol putih yang membingkai wajah, ditahan lilitan tali.",
+   "kenapa": "Haik adalah satu kain panjang yang menutup kepala lalu membungkus badan.",
+   "t": 4
+  },
+  "badan": {
+   "isi": "Mantel cokelat sangat tua dengan tudung di punggung dan tepi krem.",
+   "kenapa": "Saksi berbeda pendapat. Roches dan potretnya cokelat, De France dan Scott menulis hitam.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Pasukannya bertempur dengan senapan dan pedang. Tidak ada saksi yang menyebut perisai.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Selop kuning yang dipakai tanpa kaus kaki.",
+   "kenapa": "Di perkemahan ia memakai selop. Bot hanya untuk berkuda. Warna kuningnya perkiraan.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Senapan batu api dengan popor seperti ekor ikan.",
+   "kenapa": "Di Musée de l'Armée, Paris. Kalibernya 18 mm dan beratnya 3,8 kg; panjangnya perkiraan kami.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Potret Godefroid dan cetakan yang keliru.",
+   "judul": "Dossier Abd el-Kader, Mucem, Marseille",
+   "url": "https://admin.mucem.org/wp-content/uploads/2025/07/Mucem_Dossierpedagogique_AbdelKader_V5.pdf"
+  },
+  {
+   "klaim": "Surat Léon Roches, 1837, dan tanda jasa kemudian.",
+   "judul": "François Pouillon, REMMM 132, 2012",
+   "url": "https://journals.openedition.org/remmm/7892"
+  },
+  {
+   "klaim": "Wajah dan pakaian menurut tawanan, 1836.",
+   "judul": "A. de France, The Prisoners of Abd-el-Kader, 1838",
+   "url": "https://archive.org/details/prisonersofabdel00alby"
+  },
+  {
+   "klaim": "Burnus putih dan hitam, tali bulu unta.",
+   "judul": "Colonel Scott, A Journal of a Residence in the Esmailla",
+   "url": "https://archive.org/details/journalofresiden00scotuoft"
+  },
+  {
+   "klaim": "Foto gandoura miliknya, 1907.",
+   "judul": "Musée de l'Armée, BnF Gallica",
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b53210107k"
+  },
+  {
+   "klaim": "Senapan, kaliber, dan beratnya.",
+   "judul": "The Total Conquest of Algeria, Musée de l'Armée",
+   "url": "https://www.musee-armee.fr/ExpositionAlgerie/pdf/pdf-the-total-conquest-of-algeria.pdf"
+  },
+  {
+   "klaim": "Seragam pasukan dan kunjungan ke Tekedemt.",
+   "judul": "C. H. Churchill, The Life of Abdel Kader, 1867",
+   "url": "https://archive.org/details/lifeofabdelkader00churuoft"
+  },
+  {
+   "klaim": "Larangan emas dan lolos pada 1846.",
+   "judul": "A. Bellemare, Abd-el-Kader, 1863",
+   "url": "https://archive.org/details/abdelkadersaviep00bell"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm",
+    "Apakah ini serban?",
+    [
+     0.031,
+     0.112,
+     0.113
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Bukan. Haik adalah satu kain panjang yang menutup kepala lalu membungkus badan."
+   ],
+   [
+    "burnus_gelap",
+    "Cokelat atau hitam?",
+    [
+     0.318,
+     -0.532,
+     -0.02
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Saksi berbeda pendapat. Roches dan potretnya cokelat, De France dan Scott menulis hitam."
+   ],
+   [
+    "gamis",
+    "Apakah itu satu-satunya hiasan?",
+    [
+     0.049,
+     -0.589,
+     0.079
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, menurut tawanan bernama De France, yang melihatnya dari dekat pada 1836."
+   ],
+   [
+    "gandoura",
+    "Dari mana potongannya?",
+    [
+     0.039,
+     -0.658,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Potongannya mengikuti gandoura miliknya yang dipotret pada 1907. Saksi mata menyebut wol putih di atas kemeja katun."
+   ]
+  ]
+ }
+}

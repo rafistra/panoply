@@ -1,0 +1,862 @@
+{
+ "id": "maasai",
+ "nama": "Moran Maasai",
+ "tahun": 1905,
+ "tempat": "Padang rumput Maasai, sekitar 1905",
+ "sub": "Kenya dan Tanzania",
+ "peta": {
+  "w": "afrika",
+  "x": "Pejuang muda dengan hiasan surai singa, tombak besi berbilah panjang, dan perisai kulit yang dilukis."
+ },
+ "lambang": "maasai masai moran morani il-muran kenya tanzania tombak spear perisai shield sirata singa lion surai mane simi olalem colobus afrika timur east africa 1905",
+ "pembuka": "Ia seorang il-muran, pejuang muda dalam kelompok usianya. Bendanya mengikuti foto British Museum dan buku Hollis tahun 1905.",
+ "bahan": {
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_kambing": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#7a5335",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "kulit_sapi": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#5a3b27",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "tepi_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a2f1e",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sarung_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e2a1f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "manik_putih": {
+   "jenis": "polos",
+   "warna": "#e9e4d6",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "manik_merah": {
+   "jenis": "polos",
+   "warna": "#9c2b22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "manik_biru": {
+   "jenis": "polos",
+   "warna": "#2f5d8c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#b9a077",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "colobus_hitam": {
+   "jenis": "polos",
+   "warna": "#17140f",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "colobus_putih": {
+   "jenis": "polos",
+   "warna": "#e6dfd0",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#57291c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "surai": {
+   "jenis": "polos",
+   "warna": "#8f6a3c",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "surai_gelap": {
+   "jenis": "polos",
+   "warna": "#4a3220",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "kulit_singa": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#a17c4c",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4a31",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b271a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#5b3c24",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "celemek",
+  "sandal",
+  "colobus",
+  "kain",
+  "manik",
+  "gelang",
+  "pedang",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celemek": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "colobus": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kain": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "manik": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.45,
+   0.26
+  ],
+  [
+   8,
+   0.45,
+   0.26
+  ],
+  [
+   8.6,
+   0.45,
+   0.38
+  ],
+  [
+   9,
+   0.45,
+   0.38
+  ],
+  [
+   9.6,
+   0.61,
+   0.38
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celemek kulit kambing",
+   "petak": 0,
+   "teks": "Kulit berbulu pendek yang diikat di pinggang, menutup depan dan belakang.",
+   "kenapa": "Hollis memasukkannya dalam daftar perlengkapan. Penutup belakangnya kami tambahkan supaya badan tertutup.",
+   "tombol": "Pakai celemek kulit kambing",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sandal kulit sapi",
+   "petak": 1,
+   "teks": "Selembar kulit sapi datar dengan tali di antara jari.",
+   "kenapa": "Kulit sapi selalu ada karena mereka hidup dari ternak. Tebal solnya perkiraan kami.",
+   "tombol": "Pakai sandal kulit sapi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Hiasan kaki colobus",
+   "petak": 2,
+   "teks": "Pita bulu hitam putih di bawah lutut.",
+   "kenapa": "Bulu panjang itu ikut bergerak saat pemakainya berlari atau menari. Letak dan panjangnya perkiraan.",
+   "tombol": "Pakai hiasan kaki colobus",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kain bahu kulit sapi muda",
+   "petak": 3,
+   "teks": "Kulit lembut yang disimpul di bahu kiri dan melintang di dada.",
+   "kenapa": "Kain kotak merah baru lazim belakangan. Sekitar tahun 1905 kulit masih dipakai, walau katun mulai masuk.",
+   "tombol": "Pakai kain bahu kulit sapi muda",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Manik dan anting",
+   "petak": 4,
+   "teks": "Dua untai manik menyilang di dada, cincin leher, dan anting logam.",
+   "kenapa": "Foto lamanya hitam putih. Warna putih, merah, dan biru adalah perkiraan kami.",
+   "tombol": "Pakai manik dan anting",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Gelang dan jepit lengan",
+   "petak": 5,
+   "teks": "Gelang di pergelangan tangan dan penjepit tanduk di lengan kiri atas.",
+   "kenapa": "Penjepit itu hiasan, tulis Hollis. Namanya e-rap, berbentuk huruf U dengan kawat di ujungnya.",
+   "tombol": "Pakai gelang dan jepit lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang ol-alem",
+   "petak": 6,
+   "teks": "Pedang pendek 65 cm dalam sarung kulit merah pada sabuk lebar.",
+   "kenapa": "Berat di ujung membuat sabetannya lebih kuat. Warna merah sarungnya kami tafsirkan.",
+   "tombol": "Ambil pedang ol-alem",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Hiasan surai singa",
+   "petak": 7,
+   "teks": "Kerudung kulit dengan surai yang berdiri mengelilingi wajah.",
+   "kenapa": "Kami tidak tahu. Sumber kami tidak menulis bahwa setiap pemakai surai pernah membunuh singa.",
+   "tombol": "Pasang hiasan kepala",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak berbilah panjang",
+   "petak": 8,
+   "teks": "Tombak 197 cm yang hampir seluruhnya besi, dengan gagang kayu pendek.",
+   "kenapa": "Hollis menggambar tombak sekitar 1885 dengan bilah jauh lebih pendek. Bentuk ini khas masa sekitar 1905.",
+   "tombol": "Ambil tombak berbilah panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai lukis",
+   "petak": 9,
+   "teks": "Kulit lonjong setinggi 102 cm yang dilukis putih, hitam, dan merah.",
+   "kenapa": "Putih dari tanah liat, merah dari tanah merah, dan hitam dari abu. Letak warna merahnya kami tafsirkan.",
+   "tombol": "Ambil perisai lukis",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celemek",
+   "nama": "Celemek kulit kambing",
+   "teks": "Kulit berbulu pendek yang diikat di pinggang, menutup depan dan belakang. Hollis memasukkannya dalam daftar perlengkapan. Penutup belakangnya kami tambahkan supaya badan tertutup.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celemek__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal kulit sapi",
+   "teks": "Selembar kulit sapi datar dengan tali di antara jari. Kulit sapi selalu ada karena mereka hidup dari ternak. Tebal solnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "colobus",
+   "nama": "Hiasan kaki colobus",
+   "teks": "Pita bulu hitam putih di bawah lutut. Bulu panjang itu ikut bergerak saat pemakainya berlari atau menari. Letak dan panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^colobus__"
+    ]
+   ]
+  },
+  {
+   "id": "kain",
+   "nama": "Kain bahu kulit sapi muda",
+   "teks": "Kulit lembut yang disimpul di bahu kiri dan melintang di dada. Kain kotak merah baru lazim belakangan. Sekitar tahun 1905 kulit masih dipakai, walau katun mulai masuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kain__"
+    ]
+   ]
+  },
+  {
+   "id": "manik",
+   "nama": "Manik dan anting",
+   "teks": "Dua untai manik menyilang di dada, cincin leher, dan anting logam. Foto lamanya hitam putih. Warna putih, merah, dan biru adalah perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^manik__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang dan jepit lengan",
+   "teks": "Gelang di pergelangan tangan dan penjepit tanduk di lengan kiri atas. Penjepit itu hiasan, tulis Hollis. Namanya e-rap, berbentuk huruf U dengan kawat di ujungnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang ol-alem",
+   "teks": "Pedang pendek 65 cm dalam sarung kulit merah pada sabuk lebar. Berat di ujung membuat sabetannya lebih kuat. Warna merah sarungnya kami tafsirkan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berbilah panjang",
+   "teks": "Tombak 197 cm yang hampir seluruhnya besi, dengan gagang kayu pendek. Hollis menggambar tombak sekitar 1885 dengan bilah jauh lebih pendek. Bentuk ini khas masa sekitar 1905.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lukis",
+   "teks": "Kulit lonjong setinggi 102 cm yang dilukis putih, hitam, dan merah. Putih dari tanah liat, merah dari tanah merah, dan hitam dari abu. Letak warna merahnya kami tafsirkan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_sisi",
+   "nama": "Rambut belakang",
+   "teks": "Helai pilinan yang jatuh ke tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rambut_sisi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kuncir",
+   "nama": "Kuncir berbalut kulit",
+   "teks": "Rambut belakang yang dikumpulkan dan dibalut kulit sampai ke punggung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kuncir(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_surai",
+   "nama": "Surai singa",
+   "teks": "Helai surai yang berdiri keluar dari tepi kulit, mengelilingi wajah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_surai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kulit_surai",
+   "nama": "Pita kulit surai",
+   "teks": "Kulit tempat surai tumbuh, melingkar dari dahi sampai ke bawah telinga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kulit_surai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_atas",
+   "nama": "Rambut dipilin",
+   "teks": "Helai rambut yang dipilin halus dan diberi lemak serta tanah merah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rambut_atas(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "maasai_celemek",
+   "kat": "pakaian",
+   "nama": "Celemek kulit kambing",
+   "sebutan": "",
+   "jala": "^celemek__",
+   "langkah": 1,
+   "bahan": "Kulit kambing",
+   "teks": "Kulit berbulu pendek yang diikat di pinggang, menutup depan dan belakang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal kulit sapi",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Kulit sapi",
+   "teks": "Selembar kulit sapi datar dengan tali di antara jari.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_colobus",
+   "kat": "pakaian",
+   "nama": "Hiasan kaki colobus",
+   "sebutan": "",
+   "jala": "^colobus__",
+   "langkah": 3,
+   "bahan": "Kulit monyet colobus",
+   "teks": "Pita bulu hitam putih di bawah lutut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_kain",
+   "kat": "pakaian",
+   "nama": "Kain bahu kulit sapi muda",
+   "sebutan": "",
+   "jala": "^kain__",
+   "langkah": 4,
+   "bahan": "Kulit sapi muda",
+   "teks": "Kulit lembut yang disimpul di bahu kiri dan melintang di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_manik",
+   "kat": "pakaian",
+   "nama": "Manik dan anting",
+   "sebutan": "",
+   "jala": "^manik__",
+   "langkah": 5,
+   "bahan": "Manik, besi, kuningan",
+   "teks": "Dua untai manik menyilang di dada, cincin leher, dan anting logam.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang dan jepit lengan",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 6,
+   "bahan": "Tanduk, kulit, besi",
+   "teks": "Gelang di pergelangan tangan dan penjepit tanduk di lengan kiri atas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_pedang",
+   "kat": "senjata",
+   "nama": "Pedang ol-alem",
+   "sebutan": "ol-alem",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kulit, kayu",
+   "teks": "Pedang pendek 65 cm dalam sarung kulit merah pada sabuk lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "maasai_helm",
+   "kat": "helm",
+   "nama": "Hiasan surai singa",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Kulit dan surai singa",
+   "teks": "Kerudung kulit dengan surai yang berdiri mengelilingi wajah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maasai_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berbilah panjang",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak 197 cm yang hampir seluruhnya besi, dengan gagang kayu pendek.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "maasai_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lukis",
+   "sebutan": "el-longo",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kulit tebal, kayu",
+   "teks": "Kulit lonjong setinggi 102 cm yang dilukis putih, hitam, dan merah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Hiasan surai singa",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Rambut belakang",
+   "teks": "Helai pilinan yang jatuh ke tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kuncir berbalut kulit",
+   "teks": "Rambut belakang yang dikumpulkan dan dibalut kulit sampai ke punggung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Surai singa",
+   "teks": "Helai surai yang berdiri keluar dari tepi kulit, mengelilingi wajah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita kulit surai",
+   "teks": "Kulit tempat surai tumbuh, melingkar dari dahi sampai ke bawah telinga.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rambut dipilin",
+   "teks": "Helai rambut yang dipilin halus dan diberi lemak serta tanah merah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perlengkapan pejuang muda penjaga ternak.",
+   "kenapa": "Tombak, perisai, dan hiasan surainya terbukti. Warna manik dan beberapa ukuran perkiraan kami.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Kerudung kulit dengan surai yang berdiri mengelilingi wajah.",
+   "kenapa": "Kami tidak tahu. Sumber kami tidak menulis bahwa setiap pemakai surai pernah membunuh singa.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Kulit lembut yang disimpul di bahu kiri dan melintang di dada.",
+   "kenapa": "Kain kotak merah baru lazim belakangan. Sekitar tahun 1905 kulit masih dipakai, walau katun mulai masuk.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Kulit lonjong setinggi 102 cm yang dilukis putih, hitam, dan merah.",
+   "kenapa": "Putih dari tanah liat, merah dari tanah merah, dan hitam dari abu. Letak warna merahnya kami tafsirkan.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Selembar kulit sapi datar dengan tali di antara jari.",
+   "kenapa": "Kulit sapi selalu ada karena mereka hidup dari ternak. Tebal solnya perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang pendek 65 cm dalam sarung kulit merah pada sabuk lebar.",
+   "kenapa": "Berat di ujung membuat sabetannya lebih kuat. Warna merah sarungnya kami tafsirkan.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pakaian, hiasan kepala, dan pola perisai.",
+   "judul": "British Museum, Handbook, 1910, fig. 178",
+   "url": "https://commons.wikimedia.org/wiki/File:Handbook_to_the_ethnographical_collections_(1910)_(14596859637).jpg"
+  },
+  {
+   "klaim": "Perlengkapan pejuang, warna perisai, dan bentuk tombak.",
+   "judul": "Hollis, The Masai, 1905",
+   "url": "https://archive.org/download/masaitheirlangua00holl/masaitheirlangua00holl_djvu.txt"
+  },
+  {
+   "klaim": "Ukuran perisai kulit.",
+   "judul": "Shield 42-21-238, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/184542"
+  },
+  {
+   "klaim": "Ukuran pedang pendek.",
+   "judul": "Sword AF3355A, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/45261"
+  },
+  {
+   "klaim": "Ukuran hiasan kepala surai.",
+   "judul": "Headdress 42-21-269, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/142845"
+  },
+  {
+   "klaim": "Warna perisai Maasai.",
+   "judul": "Shield, American Museum of Natural History",
+   "url": "https://commons.wikimedia.org/wiki/File:Shield,_Masai_-_African_objects_in_the_American_Museum_of_Natural_History_-_DSC05971.JPG"
+  },
+  {
+   "klaim": "Panjang dan lebar tombak, 1900-1908.",
+   "judul": "Spear 42-21-223, Penn Museum",
+   "url": "https://collections.penn.museum/collections/object/135051"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm",
+    "Apakah ia pernah membunuh singa?",
+    [
+     0.033,
+     0.059,
+     0.098
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kami tidak tahu. Sumber kami tidak menulis bahwa setiap pemakai surai pernah membunuh singa."
+   ],
+   [
+    "kain",
+    "Kenapa bukan kain merah?",
+    [
+     0.065,
+     -0.71,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain kotak merah baru lazim belakangan. Sekitar tahun 1905 kulit masih dipakai, walau katun mulai masuk."
+   ],
+   [
+    "celemek",
+    "Apakah semua pejuang memakainya?",
+    [
+     0.044,
+     -0.759,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Hollis memasukkannya dalam daftar perlengkapan. Penutup belakangnya kami tambahkan supaya badan tertutup."
+   ],
+   [
+    "colobus",
+    "Untuk apa bulu di kaki?",
+    [
+     0.171,
+     -1.224,
+     0.031
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bulu panjang itu ikut bergerak saat pemakainya berlari atau menari. Letak dan panjangnya perkiraan."
+   ]
+  ]
+ }
+}

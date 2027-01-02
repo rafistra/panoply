@@ -1,0 +1,23 @@
+# Prajurit makam New Hospital Knossos sekitar 1425 SM: helm lonceng perunggu berpelindung pipi, tombak bermata 49 cm
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/greek/kit.py').read(),'greek/kit.py','exec'))
+Z=Zirah('knossos'); K=Z.K
+AS='assets/site/armours/knossos/'; im=kanvas(512,512,'#2f3f5c')
+for k,(y,w) in enumerate(((.16,.05),(.50,.05),(.84,.05))): poli(im,[(0,y-w),(1,y-w),(1,y+w),(0,y+w)],'#9a4a30'); garis(im,[(0,y-w),(1,y-w)],'#dccfae',3); garis(im,[(0,y+w),(1,y+w)],'#dccfae',3)
+for y in(.33,.67): garis(im,[(i/16,y+(.035 if i%2 else -.035)) for i in range(17)],'#dccfae',4)
+simpan_cat(im,AS+'kilt.jpg',aus=.2)
+Z.bahan('besi','perunggu','perunggu_terang','emas','linen','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','gading','tepi_sepatu','bulu_kuda','papan','tali_pegangan','rambut_kepala',biru='wol_halus #2f3f5c',bata='pita #9a4a30',kilt_=dict(jenis='ubin',peta='kilt.jpg'),lapis_kulit='kulit #7a5838')
+Z.sandal(naik=.036,silang=3)
+Z.baju('tunik','linen',hem=-.655,leher=-.135,lengan=.12,longgar=.002,kibar=.006,lipat=.004,ikat=-.60,cekik=.006)
+rok(Z,'rok','biru',hem=-.990,kibar=.030,lipat=.010,nl=8); F=Z.pita_badan('rok','kilt_',-.985,-.625,off=.0016,teb=.0012,uv=3.,nv=25); a=np.linspace(-np.pi,np.pi,121); 
+Z.sabuk('sabuk','kulit_sabuk',y=-.606,w=.0250,logam=None,ujung=0); Z.pita_badan('sabuk','bata',-.609,-.603,off=.0006,teb=.0010)
+H=Helm(Z,AX=.1010,AF=.1200,AB=.1230,Yb=.040,Yt=.205,pang=2.1,profil=[(0,1.035),(.05,1.),(.20,.955),(.42,.84),(.62,.66),(.80,.43),(.93,.22),(1,.14)]); H.kubah('perunggu_terang',gulung=.0014,lapis='lapis_kulit')
+q=H.tahap('tepi',35,[0,-.02,.05]); a=np.linspace(0,2*np.pi,57)[:-1]; paku(K,f'{q}__lapis_kulit',H(a,0*a+.035,.0016),H.n(a,0*a+.035),.0017,.0004)
+top=H.pusat(0.); nk=H.tahap('puncak',10,[0,.16,0]); h=np.array([0,.0015,.006,.016,.027,.036,.039,.039]); r=np.array([.0262,.0255,.0190,.0100,.0098,.0165,.0175,.0060]); K.loft(f'{nk}__perunggu_terang',top[1]-.004+h,0.,r,r,nj=28,pos=None) if False else bubut(K,f'{nk}__perunggu_terang',h,r,28,R=np.eye(3),T=top-[0,.006,0])
+t7=np.arange(7)*2*np.pi/7; paku(K,f'{nk}__perunggu_terang',top+np.stack([.0225*np.cos(t7),0*t7-.0035,.0225*np.sin(t7)],1),[[0,1.,0]]*7,.0026,.0018)
+ekor_puncak(H,'bulu_kuda',L=.36,n=150,pangkal=.036)
+def lub_pipi(Kc,G,qq): A,B_=garis_tepi(G,18); p=G(A*.88,B_*.92); paku(Kc,f'{qq}__lapis_kulit',p+[.0016,0,0],[[1.,0,0]],.0016,.0004)
+H.pipi('perunggu_terang',engsel='lapis_kulit',panjang=.165,y0=.050,tepi='perunggu',dekor=lub_pipi,profil=((0,.040),(.10,.043),(.24,.034),(.38,.036),(.50,.041),(.62,.034),(.74,.026),(.88,.022),(1,.010)),tengah=((0,.000),(.24,-.006),(.50,.006),(.74,.010),(1,.034)))
+KP=Kaku(); g=pedang_perunggu(KP,.37,[(0,.0200),(.3,.0150),(.8,.0085),(1,.0010)],gagang='gading',GP=.044,bahu=.036,tanduk=1,r=.0170,ujung=.022); Z.telamon(KP,g,w=.0150)
+T=Kaku(); tombak_lengkap(T,-1.10,1.20,.49,.0130,'tombak',besi='perunggu_terang',kayu='kayu_tombak',bentuk=((0,.22,.30,.42,.70,1),(.0095,.0100,.0170,.0240,.0170,.0006)))
+Z.selesai(['sepatu','tunik','rok','sabuk','helm','pedang','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0130,titik=(-.40,-.52,.225),lantai=-1.10))

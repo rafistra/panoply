@@ -1,0 +1,942 @@
+{
+ "id": "berkasovo",
+ "nama": "Perwira Romawi akhir",
+ "tahun": 320,
+ "tempat": "Berkasovo, Serbia, sekitar 320",
+ "sub": "Pannonia, Serbia",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Perwira dengan helm Berkasovo: besi berlapis perak sepuhan emas, bertabur kaca warna, dan bertuliskan nama pemiliknya."
+ },
+ "lambang": "berkasovo romawi roman late empire serbia pannonia dizzon helm emas gilded helmet permata spatha rantai mail kavaleri cavalry constantine",
+ "pembuka": "Helmnya ditemukan di ladang dekat Berkasovo, Serbia, pada 1955. Bagian lain kami susun dari temuan Romawi pada masa yang sama.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#ddd2b8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_ungu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#5d2b4d",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7c6a4c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a5a33",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "kaca_hijau": {
+   "jenis": "polos",
+   "warna": "#1f6b46",
+   "logam": 0,
+   "kasar": 0.16
+  },
+  "kaca_oniks": {
+   "jenis": "polos",
+   "warna": "#2e1b2c",
+   "logam": 0,
+   "kasar": 0.16
+  },
+  "kaca_biru": {
+   "jenis": "polos",
+   "warna": "#27447f",
+   "logam": 0,
+   "kasar": 0.16
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#86291f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "sabuk",
+  "jubah",
+  "helm",
+  "spatha",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "spatha": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol sempit sampai mata kaki.",
+   "kenapa": "Pada abad ke-4 celana sudah biasa di tentara, terutama di perbatasan utara yang dingin.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu kulit tertutup",
+   "petak": 1,
+   "teks": "Sepatu kulit tertutup.",
+   "kenapa": "Sandal berpaku sudah ditinggalkan. Di Deurne, Belanda, sepatu tertutup ditemukan bersama helm dari masa yang sama.",
+   "tombol": "Pakai sepatu kulit tertutup",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tunik berhias",
+   "petak": 2,
+   "teks": "Tunik gading selutut dengan pita dan bulatan tenun ungu.",
+   "kenapa": "Hiasan tenun seperti ini lazim di pakaian Romawi akhir. Polanya di sini perkiraan kami.",
+   "tombol": "Pakai tunik berhias",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah rantai",
+   "petak": 3,
+   "teks": "Baju rantai berlengan pendek sampai tengah paha.",
+   "kenapa": "Zirah bersegmen sudah tidak dipakai lagi. Rantai lebih mudah diperbaiki dan pas di banyak badan.",
+   "tombol": "Pasang zirah rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk militer",
+   "petak": 4,
+   "teks": "Sabuk kulit lebar dengan gesper perunggu.",
+   "kenapa": "Sabuk adalah tanda dinas tentara, selain untuk membawa pedang. Ukuran sabuk ini perkiraan.",
+   "tombol": "Pakai sabuk militer",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jubah dan bros",
+   "petak": 5,
+   "teks": "Jubah panjang yang dikancing di bahu kanan dengan bros berkepala bawang.",
+   "kenapa": "Lengan kanannya bebas memegang senjata. Bros seperti ini, panjangnya 7,2 cm, ditemukan di Deurne.",
+   "tombol": "Pakai jubah dan bros",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm Berkasovo",
+   "petak": 6,
+   "teks": "Helm berjambul dengan pelindung hidung, pipi, dan tengkuk, penuh batu kaca.",
+   "kenapa": "Batu hijau dan ungu itu membuatnya terlihat seperti perhiasan. Dua di dahi bahkan tersusun seperti mata dan alis.",
+   "tombol": "Pasang helm Berkasovo",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Spatha",
+   "petak": 7,
+   "teks": "Pedang lurus bermata dua, bilahnya sekitar 75 cm, di pinggul kiri.",
+   "kenapa": "Pedang panjang cocok untuk penunggang kuda dan barisan yang lebih renggang. Bilah sezaman panjangnya 71 sampai 81 cm.",
+   "tombol": "Ambil spatha",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 8,
+   "teks": "Tombak bermata daun sepanjang dua meter lebih.",
+   "kenapa": "Tombak. Pedang dipakai kalau barisan sudah rapat. Panjang tombak ini mengikuti uraian umum tentang tentara Romawi akhir.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai lonjong",
+   "petak": 9,
+   "teks": "Perisai kayu lonjong, dicat merah polos, dengan tonjolan besi di tengah.",
+   "kenapa": "Lambang satuan dikenal dari naskah yang lebih muda, dan kami tidak tahu satuannya. Lebih jujur dibiarkan polos.",
+   "tombol": "Ambil perisai lonjong",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol sempit sampai mata kaki. Pada abad ke-4 celana sudah biasa di tentara, terutama di perbatasan utara yang dingin.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit tertutup",
+   "teks": "Sepatu kulit tertutup. Sandal berpaku sudah ditinggalkan. Di Deurne, Belanda, sepatu tertutup ditemukan bersama helm dari masa yang sama.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik berhias",
+   "teks": "Tunik gading selutut dengan pita dan bulatan tenun ungu. Hiasan tenun seperti ini lazim di pakaian Romawi akhir. Polanya di sini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Zirah rantai",
+   "teks": "Baju rantai berlengan pendek sampai tengah paha. Zirah bersegmen sudah tidak dipakai lagi. Rantai lebih mudah diperbaiki dan pas di banyak badan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk militer",
+   "teks": "Sabuk kulit lebar dengan gesper perunggu. Sabuk adalah tanda dinas tentara, selain untuk membawa pedang. Ukuran sabuk ini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah dan bros",
+   "teks": "Jubah panjang yang dikancing di bahu kanan dengan bros berkepala bawang. Lengan kanannya bebas memegang senjata. Bros seperti ini, panjangnya 7,2 cm, ditemukan di Deurne.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "spatha",
+   "nama": "Spatha",
+   "teks": "Pedang lurus bermata dua, bilahnya sekitar 75 cm, di pinggul kiri. Pedang panjang cocok untuk penunggang kuda dan barisan yang lebih renggang. Bilah sezaman panjangnya 71 sampai 81 cm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^spatha__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Tombak bermata daun sepanjang dua meter lebih. Tombak. Pedang dipakai kalau barisan sudah rapat. Panjang tombak ini mengikuti uraian umum tentang tentara Romawi akhir.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong",
+   "teks": "Perisai kayu lonjong, dicat merah polos, dengan tonjolan besi di tengah. Lambang satuan dikenal dari naskah yang lebih muda, dan kami tidak tahu satuannya. Lebih jujur dibiarkan polos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul logam",
+   "teks": "Pita logam di atas tiang-tiang kecil, dari dahi sampai tengkuk. Ia menutup sambungan tengah helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_batu",
+   "nama": "Batu kaca",
+   "teks": "Kaca hijau, biru, dan tiruan oniks dalam dudukan berbingkai manik.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_batu(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hidung",
+   "nama": "Pelindung hidung",
+   "teks": "Berbentuk huruf T dan mengikuti alis, dipasang dengan sembilan paku keling.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hidung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita selebar 4,6 cm dengan dua lengkung di atas mata.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Pelat besar yang menutup pipi dan telinga. Tidak ada lubang untuk mendengar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Dipasang terpisah dengan dua gesper perak dan tali kulit, jadi bisa dilepas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pitasamping",
+   "nama": "Pita samping",
+   "teks": "Dua pita tegak yang menutup sambungan di kiri dan kanan kubah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pitasamping(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Empat bidang kubah",
+   "teks": "Empat bidang besi segitiga yang dilapisi perak sepuhan. Ukuran dalamnya 21,8 x 18 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "berkasovo_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol sempit sampai mata kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit tertutup",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit tertutup.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik berhias",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik gading selutut dengan pita dan bulatan tenun ungu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_rantai",
+   "kat": "zirah",
+   "nama": "Zirah rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Baju rantai berlengan pendek sampai tengah paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk militer",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit lebar dengan gesper perunggu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah dan bros",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol, perunggu",
+   "teks": "Jubah panjang yang dikancing di bahu kanan dengan bros berkepala bawang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_helm",
+   "kat": "helm",
+   "nama": "Helm Berkasovo",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Besi, perak sepuhan, kaca",
+   "teks": "Helm berjambul dengan pelindung hidung, pipi, dan tengkuk, penuh batu kaca.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "berkasovo_spatha",
+   "kat": "senjata",
+   "nama": "Spatha",
+   "sebutan": "spatha",
+   "jala": "^spatha__",
+   "langkah": 8,
+   "bahan": "Besi, kulit",
+   "teks": "Pedang lurus bermata dua, bilahnya sekitar 75 cm, di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "berkasovo_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak bermata daun sepanjang dua meter lebih.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "berkasovo_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai kayu lonjong, dicat merah polos, dengan tonjolan besi di tengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul logam",
+   "teks": "Pita logam di atas tiang-tiang kecil, dari dahi sampai tengkuk. Ia menutup sambungan tengah helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Batu kaca",
+   "teks": "Kaca hijau, biru, dan tiruan oniks dalam dudukan berbingkai manik.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung hidung",
+   "teks": "Berbentuk huruf T dan mengikuti alis, dipasang dengan sembilan paku keling.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita selebar 4,6 cm dengan dua lengkung di atas mata.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Pelat besar yang menutup pipi dan telinga. Tidak ada lubang untuk mendengar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Dipasang terpisah dengan dua gesper perak dan tali kulit, jadi bisa dilepas.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita samping",
+   "teks": "Dua pita tegak yang menutup sambungan di kiri dan kanan kubah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Empat bidang kubah",
+   "teks": "Empat bidang besi segitiga yang dilapisi perak sepuhan. Ukuran dalamnya 21,8 x 18 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perwira Romawi berhelm mewah dengan zirah rantai sederhana.",
+   "kenapa": "Helm seperti ini menunjukkan pangkat dan kesetiaan. Besinya tetap kuat untuk bertempur.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm berjambul dengan pelindung hidung, pipi, dan tengkuk, penuh batu kaca.",
+   "kenapa": "Batu hijau dan ungu itu membuatnya terlihat seperti perhiasan. Dua di dahi bahkan tersusun seperti mata dan alis.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baju rantai berlengan pendek sampai tengah paha.",
+   "kenapa": "Zirah bersegmen sudah tidak dipakai lagi. Rantai lebih mudah diperbaiki dan pas di banyak badan.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai kayu lonjong, dicat merah polos, dengan tonjolan besi di tengah.",
+   "kenapa": "Lambang satuan dikenal dari naskah yang lebih muda, dan kami tidak tahu satuannya. Lebih jujur dibiarkan polos.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu kulit tertutup.",
+   "kenapa": "Sandal berpaku sudah ditinggalkan. Di Deurne, Belanda, sepatu tertutup ditemukan bersama helm dari masa yang sama.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lurus bermata dua, bilahnya sekitar 75 cm, di pinggul kiri.",
+   "kenapa": "Pedang panjang cocok untuk penunggang kuda dan barisan yang lebih renggang. Bilah sezaman panjangnya 71 sampai 81 cm.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Gambaran helm Berkasovo dan tulisannya.",
+   "judul": "Roman Gilded Helmets, Museum of Vojvodina",
+   "url": "https://muzejvojvodine.org.rs/wp-content/uploads/2021/04/Roman-Gilded-Helmets.pdf"
+  },
+  {
+   "klaim": "Semua ukuran helm, cerita penemuan, dan temuan Deurne.",
+   "judul": "H. Klumbach (ed.) 1973, Spätrömische Gardehelme",
+   "url": "https://archiv.badw.de/de/005714448/005714448.pdf"
+  },
+  {
+   "klaim": "Perbandingan kedua helm Berkasovo.",
+   "judul": "Berkasovo helmets, Magister Militum",
+   "url": "https://magister-militum.co.uk/articles/berkasovo-helmets"
+  },
+  {
+   "klaim": "Pakaian, zirah, perisai, dan tombak tentara Romawi akhir.",
+   "judul": "Late Roman army, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Late_Roman_army"
+  },
+  {
+   "klaim": "Ukuran bilah pada abad ke-3 dan ke-4.",
+   "judul": "Spatha, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spatha"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ada kaca di helmnya?",
+    [
+     0.032,
+     0.106,
+     0.091
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Batu hijau dan ungu itu membuatnya terlihat seperti perhiasan. Dua di dahi bahkan tersusun seperti mata dan alis."
+   ],
+   [
+    "rantai",
+    "Kenapa bukan pelat besi bersegmen?",
+    [
+     0.059,
+     -0.486,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah bersegmen sudah tidak dipakai lagi. Rantai lebih mudah diperbaiki dan pas di banyak badan."
+   ],
+   [
+    "tunik",
+    "Apa arti bulatan di tuniknya?",
+    [
+     0.025,
+     -0.74,
+     0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Hiasan tenun seperti ini lazim di pakaian Romawi akhir. Polanya di sini perkiraan kami."
+   ],
+   [
+    "sabuk",
+    "Kenapa sabuk penting bagi tentara?",
+    [
+     0.026,
+     -0.591,
+     0.11
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk adalah tanda dinas tentara, selain untuk membawa pedang. Ukuran sabuk ini perkiraan."
+   ]
+  ]
+ }
+}

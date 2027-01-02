@@ -1,0 +1,257 @@
+{
+ "id": "basotho",
+ "bahan": {
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "kulit_lunak": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a9814f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_bulu": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#80603c",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "kulit_pucat": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#c9b48a",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "anak_sapi": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#cbb182",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "macan": {
+   "jenis": "ubin",
+   "peta": "leopard.jpg",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tembaga_kilap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#8a4a2c",
+   "logam": 1,
+   "kasar": 0.38,
+   "dua": true
+  },
+  "sarung_kayu": {
+   "jenis": "polos",
+   "warna": "#6d4a2a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "manik_pucat": {
+   "jenis": "polos",
+   "warna": "#e2d8bf",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "manik_hitam": {
+   "jenis": "polos",
+   "warna": "#27201b",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#19130f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "bulu_halus": {
+   "jenis": "polos",
+   "warna": "#241d18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "bulu_unta": {
+   "jenis": "polos",
+   "warna": "#161413",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "bulu_unta2": {
+   "jenis": "polos",
+   "warna": "#262120",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "bambu": {
+   "jenis": "polos",
+   "warna": "#a3834c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#7d5b38",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gelap": {
+   "jenis": "polos",
+   "warna": "#43291a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.055,
+   "kuat": 0.9,
+   "warna": "#d8bf92",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a7c52",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a5836",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#19130f",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "tseha",
+  "kulit_pinggul",
+  "betis",
+  "mantel",
+  "khau",
+  "pisau",
+  "gelang",
+  "helm",
+  "pentung",
+  "perisai"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "rambut": "helm",
+  "janggut": "helm",
+  "mokhele": "perisai",
+  "tombak": "perisai"
+ },
+ "grup": [
+  "betis",
+  "gelang",
+  "helm",
+  "janggut",
+  "khau",
+  "kulit_pinggul",
+  "mantel",
+  "mokhele",
+  "pentung",
+  "perisai",
+  "pisau",
+  "rambut",
+  "tombak",
+  "tseha"
+ ],
+ "tahap": [
+  "jambul"
+ ],
+ "jala": [
+  "betis__anak_sapi",
+  "betis__tali_kulit",
+  "gelang__kuningan",
+  "janggut__rambut",
+  "janggut__rambut_kepala",
+  "kabuto_jambul__bulu_halus",
+  "kabuto_jambul__tali_kulit",
+  "khau__tali_kulit",
+  "khau__tembaga_kilap",
+  "kulit_pinggul__kulit_bulu",
+  "kulit_pinggul__kulit_lunak",
+  "kulit_pinggul__kulit_pucat",
+  "mantel__kulit_bulu",
+  "mantel__macan",
+  "mokhele__bambu",
+  "mokhele__bulu_unta",
+  "mokhele__bulu_unta2",
+  "pentung__kayu_gelap",
+  "perisai__kulit_perisai",
+  "perisai__tali_pegangan",
+  "perisai__tepi_perisai",
+  "pisau__kayu_gelap",
+  "pisau__manik_hitam",
+  "pisau__manik_pucat",
+  "pisau__sarung_kayu",
+  "pisau__tali_kulit",
+  "rambut__rambut_kepala",
+  "tombak__besi",
+  "tombak__kayu_tombak",
+  "tombak__tali_kulit",
+  "tseha__kulit_lunak"
+ ],
+ "siaga": 8.0
+}

@@ -1,0 +1,911 @@
+{
+ "id": "corvinus",
+ "nama": "Pavis Pasukan Hitam",
+ "tahun": 1480,
+ "tempat": "Kerajaan Hungaria, sekitar 1480",
+ "sub": "Kerajaan Hungaria",
+ "peta": {
+  "w": "eropatimur",
+  "x": "Infanteri berat Raja Matthias Corvinus, tembok hidup di balik perisai setinggi dada."
+ },
+ "lambang": "corvinus korvin matthias hunyadi pasukan hitam black army fekete sereg hungaria hungary pavis pavise wina vienna sallet infanteri tentara bayaran mercenary",
+ "pembuka": "Perisainya mengikuti pavis asli dari gudang senjata kota Wina. Zirah badannya disusun dari gambar tahun 1504 dan sebuah helm Jerman.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2b211c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8c2a28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "jaket": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#2a2729",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "jaket",
+  "rantai",
+  "zirah",
+  "lengan",
+  "sarungtangan",
+  "sabuk",
+  "tudung",
+  "helm",
+  "sarung",
+  "pedang",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jaket": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tudung": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Hose infanteri",
+   "petak": 0,
+   "teks": "Hose ketat tanpa pelat kaki.",
+   "kenapa": "Pavis sudah menutup kakinya. Warna hose ini perkiraan kami.",
+   "tombol": "Pakai hose infanteri",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit berujung bulat.",
+   "kenapa": "Pada akhir abad ke-15 mode sepatu bergeser dari runcing ke bulat. Bentuk ini perkiraan.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jaket berlapis",
+   "petak": 2,
+   "teks": "Jaket sepinggul dengan kerah tegak di bawah pelat.",
+   "kenapa": "Meredam pukulan dan menjadi tempat mengikat pelat. Potongannya perkiraan.",
+   "tombol": "Pakai jaket berlapis",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Rantai pendek yang terlihat di ketiak dan kelim.",
+   "kenapa": "Ukuran cincinnya perkiraan.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelat dada dan rok bilah",
+   "petak": 4,
+   "teks": "Pelat dada membulat dengan lima bilah di bawah pinggang.",
+   "kenapa": "Infanteri di barisan depan memakai pelat seperti ini. Bentuknya dari gambar 1504 tentang seorang penunggang; kait tombaknya kami tinggalkan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bilah bahu dan pelat lengan",
+   "petak": 5,
+   "teks": "Bilah bertumpuk di bahu, siku berujung, dan pelat lengan bawah.",
+   "kenapa": "Bilah bertumpuk bisa bergeser, jadi lengan tetap bebas bergerak. Bentuknya dari gambar 1504.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sarung tangan berjari",
+   "petak": 6,
+   "teks": "Sarung tangan pelat dengan jari terpisah.",
+   "kenapa": "Ia memegang pedang dan tali pavis bergantian. Gambar 1504 menunjukkan jari terpisah.",
+   "tombol": "Pasang sarung tangan berjari",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Ikat pinggang hitam",
+   "petak": 7,
+   "teks": "Ikat pinggang kulit untuk pedang.",
+   "kenapa": "Ini perkiraan sederhana untuk menggantung pedang.",
+   "tombol": "Pakai ikat pinggang hitam",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kerah rantai",
+   "petak": 8,
+   "teks": "Rantai yang menutup leher dan dagu di bawah helm.",
+   "kenapa": "Sallet sering dipakai dengan pelindung dagu besi. Kami memilih kerah rantai yang lebih umum bagi infanteri.",
+   "tombol": "Pasang kerah rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sallet berekor",
+   "petak": 9,
+   "teks": "Helm bulat dengan ekor panjang di tengkuk dan penutup muka setengah.",
+   "kenapa": "Ekor membelokkan pukulan dari tengkuk saat ia menunduk. Contoh di Baltimore sedalam 39,6 cm dan seberat 2,15 kg.",
+   "tombol": "Pasang sallet berekor",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sarung pedang",
+   "petak": 10,
+   "teks": "Sarung bergelang besi di pinggul kiri.",
+   "kenapa": "Di balik pavis yang rapat, pedang panjang sulit diayunkan. Sarung ini perkiraan.",
+   "tombol": "Ambil sarung pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang berpalang S",
+   "petak": 11,
+   "teks": "Pedang satu tangan dengan palang berujung lengkung.",
+   "kenapa": "Palang berbentuk S disukai di Hungaria dan Balkan. Panjang 90 cm adalah perkiraan.",
+   "tombol": "Ambil pedang berpalang S",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pavis Santo Georgius",
+   "petak": 12,
+   "teks": "Perisai berdiri 117 x 64 cm dengan Santo Georgius di tengah.",
+   "kenapa": "Santo Georgius, diapit dua pohon berujung lambang. Museum menduga salah satunya lambang Corvinus. Warnanya perkiraan.",
+   "tombol": "Ambil pavis Santo Georgius",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Hose infanteri",
+   "teks": "Hose ketat tanpa pelat kaki. Pavis sudah menutup kakinya. Warna hose ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit berujung bulat. Pada akhir abad ke-15 mode sepatu bergeser dari runcing ke bulat. Bentuk ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "jaket",
+   "nama": "Jaket berlapis",
+   "teks": "Jaket sepinggul dengan kerah tegak di bawah pelat. Meredam pukulan dan menjadi tempat mengikat pelat. Potongannya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^jaket__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Rantai pendek yang terlihat di ketiak dan kelim. Ukuran cincinnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelat dada dan rok bilah",
+   "teks": "Pelat dada membulat dengan lima bilah di bawah pinggang. Infanteri di barisan depan memakai pelat seperti ini. Bentuknya dari gambar 1504 tentang seorang penunggang; kait tombaknya kami tinggalkan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Bilah bahu dan pelat lengan",
+   "teks": "Bilah bertumpuk di bahu, siku berujung, dan pelat lengan bawah. Bilah bertumpuk bisa bergeser, jadi lengan tetap bebas bergerak. Bentuknya dari gambar 1504.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan berjari",
+   "teks": "Sarung tangan pelat dengan jari terpisah. Ia memegang pedang dan tali pavis bergantian. Gambar 1504 menunjukkan jari terpisah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Ikat pinggang hitam",
+   "teks": "Ikat pinggang kulit untuk pedang. Ini perkiraan sederhana untuk menggantung pedang.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Kerah rantai",
+   "teks": "Rantai yang menutup leher dan dagu di bawah helm. Sallet sering dipakai dengan pelindung dagu besi. Kami memilih kerah rantai yang lebih umum bagi infanteri.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tudung__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sarung pedang",
+   "teks": "Sarung bergelang besi di pinggul kiri. Di balik pavis yang rapat, pedang panjang sulit diayunkan. Sarung ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang berpalang S",
+   "teks": "Pedang satu tangan dengan palang berujung lengkung. Palang berbentuk S disukai di Hungaria dan Balkan. Panjang 90 cm adalah perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Pavis Santo Georgius",
+   "teks": "Perisai berdiri 117 x 64 cm dengan Santo Georgius di tengah. Santo Georgius, diapit dua pohon berujung lambang. Museum menduga salah satunya lambang Corvinus. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Penutup muka setengah",
+   "teks": "Menutup dahi sampai hidung dengan satu celah pandang, dan bisa diangkat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Rusuk puncak",
+   "teks": "Rusuk rendah dari depan ke belakang yang menguatkan kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Sisi dan ekor",
+   "teks": "Sisi pendek yang memanjang menjadi ekor runcing di belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah bulat",
+   "teks": "Ditempa menyatu dengan ekornya dari satu lembar baja.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "corvinus_celana",
+   "kat": "pakaian",
+   "nama": "Hose infanteri",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Hose ketat tanpa pelat kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit berujung bulat.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_jaket",
+   "kat": "pakaian",
+   "nama": "Jaket berlapis",
+   "sebutan": "",
+   "jala": "^jaket__",
+   "langkah": 3,
+   "bahan": "Linen, wol",
+   "teks": "Jaket sepinggul dengan kerah tegak di bawah pelat.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Rantai pendek yang terlihat di ketiak dan kelim.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_zirah",
+   "kat": "zirah",
+   "nama": "Pelat dada dan rok bilah",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Baja",
+   "teks": "Pelat dada membulat dengan lima bilah di bawah pinggang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_lengan",
+   "kat": "zirah",
+   "nama": "Bilah bahu dan pelat lengan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Bilah bertumpuk di bahu, siku berujung, dan pelat lengan bawah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan berjari",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 7,
+   "bahan": "Baja, kulit",
+   "teks": "Sarung tangan pelat dengan jari terpisah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_sabuk",
+   "kat": "pakaian",
+   "nama": "Ikat pinggang hitam",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 8,
+   "bahan": "Kulit, besi",
+   "teks": "Ikat pinggang kulit untuk pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_tudung",
+   "kat": "zirah",
+   "nama": "Kerah rantai",
+   "sebutan": "",
+   "jala": "^tudung__",
+   "langkah": 9,
+   "bahan": "Besi",
+   "teks": "Rantai yang menutup leher dan dagu di bawah helm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_helm",
+   "kat": "helm",
+   "nama": "Sallet berekor",
+   "sebutan": "Schaller",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Baja",
+   "teks": "Helm bulat dengan ekor panjang di tengkuk dan penutup muka setengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "corvinus_sarung",
+   "kat": "senjata",
+   "nama": "Sarung pedang",
+   "sebutan": "",
+   "jala": "^sarung__",
+   "langkah": 11,
+   "bahan": "Kulit, kayu, besi",
+   "teks": "Sarung bergelang besi di pinggul kiri.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "corvinus_pedang",
+   "kat": "senjata",
+   "nama": "Pedang berpalang S",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 12,
+   "bahan": "Baja",
+   "teks": "Pedang satu tangan dengan palang berujung lengkung.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "corvinus_perisai",
+   "kat": "senjata",
+   "nama": "Pavis Santo Georgius",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 13,
+   "bahan": "Kayu, kanvas, cat",
+   "teks": "Perisai berdiri 117 x 64 cm dengan Santo Georgius di tengah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Penutup muka setengah",
+   "teks": "Menutup dahi sampai hidung dengan satu celah pandang, dan bisa diangkat.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rusuk puncak",
+   "teks": "Rusuk rendah dari depan ke belakang yang menguatkan kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sisi dan ekor",
+   "teks": "Sisi pendek yang memanjang menjadi ekor runcing di belakang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah bulat",
+   "teks": "Ditempa menyatu dengan ekornya dari satu lembar baja.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Infanteri berpelat setengah badan dengan sallet dan pavis besar.",
+   "kenapa": "Ia berdiri diam dan menahan serangan. Prajurit ringan menyerang dari belakangnya, lalu kembali.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Helm bulat dengan ekor panjang di tengkuk dan penutup muka setengah.",
+   "kenapa": "Ekor membelokkan pukulan dari tengkuk saat ia menunduk. Contoh di Baltimore sedalam 39,6 cm dan seberat 2,15 kg.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Pelat dada membulat dengan lima bilah di bawah pinggang.",
+   "kenapa": "Infanteri di barisan depan memakai pelat seperti ini. Bentuknya dari gambar 1504 tentang seorang penunggang; kait tombaknya kami tinggalkan.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai berdiri 117 x 64 cm dengan Santo Georgius di tengah.",
+   "kenapa": "Santo Georgius, diapit dua pohon berujung lambang. Museum menduga salah satunya lambang Corvinus. Warnanya perkiraan.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Sepatu kulit berujung bulat.",
+   "kenapa": "Pada akhir abad ke-15 mode sepatu bergeser dari runcing ke bulat. Bentuk ini perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Sarung bergelang besi di pinggul kiri.",
+   "kenapa": "Di balik pavis yang rapat, pedang panjang sulit diayunkan. Sarung ini perkiraan.",
+   "t": 11
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, bahan, dan gambar pavis.",
+   "judul": "Setztartsche 126135, Wien Museum",
+   "url": "https://sammlung.wienmuseum.at/en/object/575192-setztartsche-pavese-schildfigur-hl-georg-begleitet-von-zwei-lebensbaeumen-die-oben-in-medaillons-mit-wappen-von-neu-ungarn-links-und-matthias-corvinus-rechts-ausmuenden-unten-wiener-stadtwappen-wahrscheinlich-nachtraeglich-ueber-neu-ungarn-auf/"
+  },
+  {
+   "klaim": "Gambar zirah pada piagam tahun 1504.",
+   "judul": "Soldier from a patent letter, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Soldier_of_the_Black_Army,_from_a_patent_letter.jpg"
+  },
+  {
+   "klaim": "Ukuran sallet Jerman.",
+   "judul": "Visored sallet 51.470, Walters Art Museum",
+   "url": "https://artsandculture.google.com/asset/visoreal-sallet/WQGU88vQGI9law"
+  },
+  {
+   "klaim": "Surat 1481, taktik, gaji, dan akhir pasukan.",
+   "judul": "Black Army of Hungary, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Army_of_Hungary"
+  },
+  {
+   "klaim": "Rusuk dan berat pavis Bohemia yang mirip.",
+   "judul": "Infantry shield (pavise), Metropolitan Museum of Art",
+   "url": "https://artsandculture.google.com/incognito/asset/infantry-shield-pavise/bwH03aRQppPDxw"
+  },
+  {
+   "klaim": "Perisai Corvinus di Paris yang dibuat untuk pemakaman.",
+   "judul": "Targe I 7, Musée de l’Armée",
+   "url": "https://artsandculture.google.com/asset/targe-with-the-emblem-of-the-king-of-hungary-matthias-corvinus/oAHA8OSBZBezVA?hl=en"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm_kubah",
+    "Untuk apa ekornya?",
+    [
+     0.032,
+     0.113,
+     0.089
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ekor membelokkan pukulan dari tengkuk saat ia menunduk. Contoh di Baltimore sedalam 39,6 cm dan seberat 2,15 kg."
+   ],
+   [
+    "zirah",
+    "Apakah infanteri memakai pelat sebagus ini?",
+    [
+     0.031,
+     -0.592,
+     0.124
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Yang di depan, ya. Bentuknya dari gambar 1504 tentang seorang penunggang; kait tombaknya kami tinggalkan."
+   ],
+   [
+    "rantai",
+    "Di mana rantai masih terlihat?",
+    [
+     0.082,
+     -0.425,
+     0.098
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Hanya di celah pelat. Ukuran cincinnya perkiraan."
+   ],
+   [
+    "lengan",
+    "Kenapa bahunya dibuat dari bilah?",
+    [
+     0.232,
+     -0.479,
+     0.042
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bilah bertumpuk bisa bergeser, jadi lengan tetap bebas bergerak. Bentuknya dari gambar 1504."
+   ]
+  ]
+ }
+}

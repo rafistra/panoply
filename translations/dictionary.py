@@ -24,4 +24,4 @@ def susun_kamus():
     kartu=[s for i in json.load(buka('web/src/data/armours.json')) for z in [json.load(buka(f'assets/site/armours/{i}/armour.json'))] for s in (z['nama'],z['tempat'],z.get('sub'),z['peta']['x'])]
     muka|={s:semua[s] for s in kartu if s in semua}|awal
     sama=set(buka('translations/unchanged.txt').read().split('\n'))
-    return kamus,muka,[s for s in teks if s and s not in semua and s not in kamus and s not in sama and not s.endswith('.jpg')]
+    return kamus,muka,[s for s in teks if s and s not in semua and s not in kamus and s not in sama and not s.endswith(('.jpg','.webp'))]

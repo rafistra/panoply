@@ -1,0 +1,670 @@
+{
+ "id": "mesirbaru",
+ "nama": "Perwira kereta Mesir",
+ "tahun": -1325,
+ "tempat": "Thebes, sekitar 1325 SM",
+ "sub": "Mesir, Kerajaan Baru",
+ "peta": {
+  "w": "afrika",
+  "x": "Awak kereta perang dari masa Tutankhamun, dengan zirah sisik kulit merah hijau, khopesh perunggu, dan perisai kulit."
+ },
+ "lambang": "mesir egypt egyptian thebes tutankhamun tutankhamon kv62 khopesh sisik scale kulit leather kereta chariot perunggu bronze kerajaan baru new kingdom firaun pharaoh kuno ancient africa",
+ "pembuka": "Zirah, khopesh, perisai, dan sandalnya ditiru dari makam Tutankhamun. Itu satu-satunya zirah sisik Mesir yang hampir utuh.",
+ "bahan": {
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "linen_halus": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#eae3d0",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_alas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b2a1b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "jerami": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#8c7145",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "papirus": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.03,
+   "kuat": 1.1,
+   "warna": "#a08552",
+   "kasar": 0.92,
+   "dua": true
+  },
+  "sisik_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2d1d",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_merah2": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a2618",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#223f36",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#742a1b",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_hijau": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#28483c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perunggu_khopesh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#6f5430",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "kayu_hitam": {
+   "jenis": "polos",
+   "warna": "#241a15",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#17120f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#e0cfa6",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "rok",
+  "sandal",
+  "zirah",
+  "gelang",
+  "helm",
+  "khopesh",
+  "perisai"
+ ],
+ "ikut": {
+  "ikatan": "zirah"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "gelang": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "ikatan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "khopesh": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rok": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.21
+  ],
+  [
+   6,
+   0.45,
+   0.21
+  ],
+  [
+   6.6,
+   0.55,
+   0.21
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Rok linen",
+   "petak": 0,
+   "teks": "Kain putih yang dililit di pinggang dan berhenti di atas lutut.",
+   "kenapa": "Kainnya linen, dari serat tanaman rami. Potongan di bawah zirah tidak diketahui, jadi panjangnya perkiraan.",
+   "tombol": "Pakai rok linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal rumput",
+   "petak": 1,
+   "teks": "Sol dari rumput halfa yang dijahit daun palem, dengan tali papirus.",
+   "kenapa": "Di makam ada puluhan pasang alas kaki, banyak dari rumput. Sepasang sandal seperti ini tersimpan di kotak zirahnya.",
+   "tombol": "Pakai sandal rumput",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah sisik kulit",
+   "petak": 2,
+   "teks": "Baris sisik merah dan hijau yang saling menindih di atas linen dan kulit.",
+   "kenapa": "Merahnya dari akar madder dan hijaunya dari tembaga. Setelah satu baris hijau ada dua baris merah; urutan itu dari diagram peneliti.",
+   "tombol": "Pasang zirah sisik kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pergelangan",
+   "petak": 3,
+   "teks": "Tabung kulit merah bertepi hijau di lengan kiri.",
+   "kenapa": "Tali busur memukul pergelangan tangan yang memegang busur. Contohnya berasal dari makam Thutmose IV.",
+   "tombol": "Pasang pelindung pergelangan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Rambut pendek",
+   "petak": 4,
+   "teks": "Rambut hitam bulat yang menutup telinga. Ia tidak memakai helm.",
+   "kenapa": "Di peti lukis Tutankhamun para awak kereta tampil dengan kepala terbuka. Panjang rambutnya kami tafsirkan.",
+   "tombol": "Pasang rambut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Khopesh",
+   "petak": 5,
+   "teks": "Pedang melengkung 60 cm yang dicor menjadi satu dengan gagangnya.",
+   "kenapa": "Sisi luar lengkungnya. Bentuk ini memotong seperti kapak, tetapi lebih mudah diayun.",
+   "tombol": "Ambil khopesh",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai kulit",
+   "petak": 6,
+   "teks": "Papan ringan beratap bulat, 74 kali 52 cm, dilapisi kulit berbulu.",
+   "kenapa": "Di atas kereta ruangnya sempit. Dua perisai di makam berlapis kulit antelop; yang lain memakai kulit cheetah untuk raja.",
+   "tombol": "Ambil perisai kulit",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "rok",
+   "nama": "Rok linen",
+   "teks": "Kain putih yang dililit di pinggang dan berhenti di atas lutut. Kainnya linen, dari serat tanaman rami. Potongan di bawah zirah tidak diketahui, jadi panjangnya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rok__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal rumput",
+   "teks": "Sol dari rumput halfa yang dijahit daun palem, dengan tali papirus. Di makam ada puluhan pasang alas kaki, banyak dari rumput. Sepasang sandal seperti ini tersimpan di kotak zirahnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah sisik kulit",
+   "teks": "Baris sisik merah dan hijau yang saling menindih di atas linen dan kulit. Merahnya dari akar madder dan hijaunya dari tembaga. Setelah satu baris hijau ada dua baris merah; urutan itu dari diagram peneliti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ],
+    [
+     "^ikatan__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Pelindung pergelangan",
+   "teks": "Tabung kulit merah bertepi hijau di lengan kiri. Tali busur memukul pergelangan tangan yang memegang busur. Contohnya berasal dari makam Thutmose IV.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "khopesh",
+   "nama": "Khopesh",
+   "teks": "Pedang melengkung 60 cm yang dicor menjadi satu dengan gagangnya. Sisi luar lengkungnya. Bentuk ini memotong seperti kapak, tetapi lebih mudah diayun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^khopesh__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai kulit",
+   "teks": "Papan ringan beratap bulat, 74 kali 52 cm, dilapisi kulit berbulu. Di atas kereta ruangnya sempit. Dua perisai di makam berlapis kulit antelop; yang lain memakai kulit cheetah untuk raja.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_sisi",
+   "nama": "Rambut samping dan belakang",
+   "teks": "Rambut menutup telinga dan berhenti di tengkuk. Di peti lukis, awak kereta tampil dengan rambut hitam seperti ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rambut_sisi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rambut_atas",
+   "nama": "Rambut atas",
+   "teks": "Bagian atas rambut yang bulat. Gelombang halusnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rambut_atas(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "mesirbaru_rok",
+   "kat": "pakaian",
+   "nama": "Rok linen",
+   "sebutan": "",
+   "jala": "^rok__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain putih yang dililit di pinggang dan berhenti di atas lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mesirbaru_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal rumput",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Rumput halfa, palem, papirus",
+   "teks": "Sol dari rumput halfa yang dijahit daun palem, dengan tali papirus.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mesirbaru_zirah",
+   "kat": "zirah",
+   "nama": "Zirah sisik kulit",
+   "sebutan": "",
+   "jala": "^(zirah|ikatan)__",
+   "langkah": 3,
+   "bahan": "Kulit mentah, linen",
+   "teks": "Baris sisik merah dan hijau yang saling menindih di atas linen dan kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mesirbaru_gelang",
+   "kat": "zirah",
+   "nama": "Pelindung pergelangan",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 4,
+   "bahan": "Kulit",
+   "teks": "Tabung kulit merah bertepi hijau di lengan kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mesirbaru_helm",
+   "kat": "helm",
+   "nama": "Rambut pendek",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Rambut",
+   "teks": "Rambut hitam bulat yang menutup telinga. Ia tidak memakai helm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "mesirbaru_khopesh",
+   "kat": "senjata",
+   "nama": "Khopesh",
+   "sebutan": "khopesh",
+   "jala": "^khopesh__",
+   "langkah": 6,
+   "bahan": "Perunggu, kayu hitam",
+   "teks": "Pedang melengkung 60 cm yang dicor menjadi satu dengan gagangnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "mesirbaru_perisai",
+   "kat": "senjata",
+   "nama": "Perisai kulit",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 7,
+   "bahan": "Kayu, kulit antelop",
+   "teks": "Papan ringan beratap bulat, 74 kali 52 cm, dilapisi kulit berbulu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Rambut pendek",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Rambut samping dan belakang",
+   "teks": "Rambut menutup telinga dan berhenti di tengkuk. Di peti lukis, awak kereta tampil dengan rambut hitam seperti ini.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Rambut atas",
+   "teks": "Bagian atas rambut yang bulat. Gelombang halusnya perkiraan kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Perlengkapan awak kereta perang: ringan, lentur, dan berwarna.",
+   "kenapa": "Bendanya terbukti dari satu makam. Memakai set ini untuk seorang perwira adalah tafsiran kami.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Rambut hitam bulat yang menutup telinga. Ia tidak memakai helm.",
+   "kenapa": "Di peti lukis Tutankhamun para awak kereta tampil dengan kepala terbuka. Panjang rambutnya kami tafsirkan.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tabung kulit merah bertepi hijau di lengan kiri.",
+   "kenapa": "Tali busur memukul pergelangan tangan yang memegang busur. Contohnya berasal dari makam Thutmose IV.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Papan ringan beratap bulat, 74 kali 52 cm, dilapisi kulit berbulu.",
+   "kenapa": "Di atas kereta ruangnya sempit. Dua perisai di makam berlapis kulit antelop; yang lain memakai kulit cheetah untuk raja.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Sol dari rumput halfa yang dijahit daun palem, dengan tali papirus.",
+   "kenapa": "Di makam ada puluhan pasang alas kaki, banyak dari rumput. Sepasang sandal seperti ini tersimpan di kotak zirahnya.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang melengkung 60 cm yang dicor menjadi satu dengan gagangnya.",
+   "kenapa": "Sisi luar lengkungnya. Bentuk ini memotong seperti kapak, tetapi lebih mudah diayun.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Bahan, susunan, warna, dan uji coba zirah sisik.",
+   "judul": "Veldmeijer, Tutankhamun's Cuirass, JEOL 48",
+   "url": "https://archleathgrp.org.uk/wp-content/uploads/2022/09/cuirass.pdf"
+  },
+  {
+   "klaim": "Foto zirah yang sudah dipulihkan.",
+   "judul": "Tutankhamun's Cuirass, Egypt Museum",
+   "url": "https://egypt-museum.com/tutankhamuns-cuirass/"
+  },
+  {
+   "klaim": "Daftar benda makam: 582a, 587a, dan 620.",
+   "judul": "Murray and Nuttall, Handlist, Griffith Institute",
+   "url": "https://tutankhamun.griffith.ox.ac.uk/sites/default/files/2026-03/Murray%20Nuttall%20Handlist-ocr.pdf"
+  },
+  {
+   "klaim": "Ukuran dan foto khopesh, busur, dan perisai.",
+   "judul": "Carter, The Tomb of Tut.ankh.Amen 3, 1933",
+   "url": "https://tutankhamun.griffith.ox.ac.uk/sites/default/files/2026-03/Carter_The_Tomb_of_Tut.ankh_.amen_Volume_III.pdf"
+  },
+  {
+   "klaim": "Bahan, ukuran, dan tali sandal.",
+   "judul": "Veldmeijer, Tutankhamun's Footwear, 2011",
+   "url": "https://www.sidestone.com/openaccess/9789088900761.pdf"
+  },
+  {
+   "klaim": "Pelindung pergelangan dari makam Thutmose IV.",
+   "judul": "Chariots in Ancient Egypt, Sidestone, 2018",
+   "url": "https://www.sidestone.com/openaccess/9789088904660.pdf"
+  },
+  {
+   "klaim": "Awak kereta tanpa helm di peti lukis.",
+   "judul": "Chest of Tutankhamun, Egypt Museum",
+   "url": "https://egypt-museum.com/chest-of-tutankhamun-miniature-panoramas/"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm",
+    "Kenapa ia tidak memakai helm?",
+    [
+     0.033,
+     0.058,
+     0.099
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di peti lukis Tutankhamun para awak kereta tampil dengan kepala terbuka. Panjang rambutnya kami tafsirkan."
+   ],
+   [
+    "gelang",
+    "Kenapa hanya di tangan kiri?",
+    [
+     0.303,
+     -0.627,
+     0.053
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tali busur memukul pergelangan tangan yang memegang busur. Contohnya berasal dari makam Thutmose IV."
+   ],
+   [
+    "zirah",
+    "Kenapa warnanya merah dan hijau?",
+    [
+     0.036,
+     -0.488,
+     0.095
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Merahnya dari akar madder dan hijaunya dari tembaga. Setelah satu baris hijau ada dua baris merah; urutan itu dari diagram peneliti."
+   ],
+   [
+    "rok",
+    "Dari apa kainnya dibuat?",
+    [
+     0.047,
+     -0.834,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kainnya linen, dari serat tanaman rami. Potongan di bawah zirah tidak diketahui, jadi panjangnya perkiraan."
+   ]
+  ]
+ }
+}
