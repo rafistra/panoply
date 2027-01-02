@@ -16,7 +16,7 @@ N=dict(
  kulit_sabuk='Sabuk kulit|Leather belt|Kulit yang dipotong memanjang, dengan ujung yang dibiarkan menjuntai.|A long strip of leather with its end left hanging.',
  kulit_alas='Alas kulit|Leather backing|Lempeng atau sisik dipasang pada lapisan ini.|The plates or scales are fixed to this layer.', kulit_sisik='kulit_alas',
  lapis='Lapisan dalam|Lining|Kain yang memisahkan logam dari baju.|Cloth that keeps the metal off the clothes.', lapis_jubah='lapis', lapis_jingga='lapis', katun='lapis',
- kayu='Batang kayu|Wooden shaft|Kayu keras yang lentur, misalnya kayu ash. Jenisnya perkiraan.|A tough, springy wood such as ash. The kind is an estimate.', kayu_tombak='kayu', kayu_falx='kayu', kayu_kapak='kayu',
+ kayu='Batang dari kayu|Wooden shaft|Kayu keras yang lentur, misalnya kayu ash. Jenisnya perkiraan.|A tough, springy wood such as ash. The kind is an estimate.', kayu_tombak='kayu', kayu_falx='kayu', kayu_kapak='kayu',
  kayu_popor='Popor kayu|Wooden stock|Kayu yang menahan laras dan bersandar di bahu.|Wood that holds the barrel and rests on the shoulder.',
  kayu_panah='Batang panah|Arrow shafts|Batang kayu lurus yang ringan.|Light, straight wooden shafts.',
  bulu_panah='Bulu panah|Fletching|Bulu burung yang menjaga panah tetap lurus.|Feathers that keep the arrow straight.',
@@ -66,7 +66,7 @@ HIAS=re.compile('pita|emas|perak|kuningan|perunggu|gading|tali_|sol$|tepi_|sutra
 LEMPENG={'sisik','lempeng','bilah_merah','sisik_hitam'}
 # di Afrika: kayu, kulit, dan kantongnya lain
 AFRIKA=dict(
- kayu_tombak='Batang kayu|Wooden shaft|Kayu keras yang lentur. Jenis pohonnya perkiraan.|Tough, springy wood. The kind of tree is an estimate.',
+ kayu_tombak='Batang dari kayu|Wooden shaft|Kayu keras yang lentur. Jenis pohonnya perkiraan.|Tough, springy wood. The kind of tree is an estimate.',
  papan='Sisi dalam|Inner face|Sisi perisai yang menghadap pembawanya.|The side of the shield that faces its bearer.',
  tepi_perisai='Tepi perisai|Shield rim|Pinggir yang diperkuat supaya perisai tidak berubah bentuk.|An edge strengthened so the shield keeps its shape.',
  kantong='Kantong kulit|Leather pouch|Kulit yang dilipat dan dijahit.|Leather, folded and stitched.')

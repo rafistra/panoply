@@ -1,5 +1,5 @@
 """Menyusun teks dua bahasa menjadi armour.json, content.js, stories.json, dan translations/.
-    python3 workshop/models/run.py workshop/models/eastern/text.py <id> ...     (tanpa id: semua yang punya data.py)
+    python3 workshop/models/run.py workshop/models/eastern/text.py <id> ...     (tanpa id: semua yang punya data.py; tambahkan --periksa untuk memeriksa saja tanpa menulis)
 Sumbernya workshop/models/<id>/data.py. Tiap teks ditulis 'Indonesia|English'. Bentuk, bahan, dan urutan pasang dibaca dari parts.json buatan build.py."""
 import sys,os,json,re,runpy
 from pathlib import Path
@@ -77,9 +77,10 @@ def susun(z,lapor):
     for s in {s for l in z['lapis'] for s in l['s']}: k,j,u=z['sumber'][s]; US[f'{i}_{s}']=dict(klaim=ID(k),judul=ID(j),url=u)
     o['sumber']=[dict(klaim=ID(k),judul=ID(j),url=u) for k,j,u in z['sumber']]
     hd=[g for g in ([ 'helm'] if h is not None else [])+[wakil['badan']]+[g for g in pk if g!=wakil['badan']]+[g for g in lap if lap[g]['kat']=='pakaian' and g not in('celana','sepatu','bot','lilit','sandal','selop')] if g and G(g)][:4]; T=[]; hen=[]
+    inti=next((x for x in('kubah','tempurung','ikal','haube') if x in th),None)      # bagian helm yang dituju kamera tur
     for g in hd:
-        n=main[g]; kb=V.get(next((m for m in V if m.startswith('kabuto_kubah')),''),None) if g=='helm' else None; p=titik(kb if kb is not None else np.concatenate(G(g))); T.append([n+1,*p,[.35,.1,1],dua(lap[g]['nama'])])
-        hen.append(['helm_kubah' if g=='helm' and 'kubah' in th else g,ID(lap[g]['q']),p,.35,.08 if g!='helm' else .10,.62 if g=='helm' else .95,ID(lap[g]['a'])])
+        n=main[g]; kb=V.get(next((m for m in V if m.startswith(f'kabuto_{inti}')),''),None) if g=='helm' else None; p=titik(kb if kb is not None else np.concatenate(G(g))); T.append([n+1,*p,[.35,.1,1],dua(lap[g]['nama'])])
+        hen.append([f'helm_{inti}' if g=='helm' and inti else g,ID(lap[g]['q']),p,.35,.08 if g!='helm' else .10,.62 if g=='helm' else .95,ID(lap[g]['a'])])
     o['tur']=dict(t=len(lap),henti=hen)
     S=z['S']; c=dict(n=dua(z['n']),p=dua(z['p']),**({} if z['tahun']<0 else dict(th=z.get('th') or str(z['tahun']))),bk=z.get('bk','europe'),**({'tokoh':1} if z.get('tokoh') else {}),u=[dua(z['lapis'][0]['nama']),dua(z['lapis'][-1]['nama'])],S=dict(q=dua(S['q']),a=dua(S['a']),k=S['k'],y=Y[S['y']],l=dua(S['l']),d=[[dua(j),dua(v)] for j,v in zip(('Kedudukan|Rank','Wilayah|Region','Senjata|Weapons','Dasar model|Based on'),z['d'])],s=S['s']),
         L=[dict(q=dua(z['buka'][0]),a=dua(z['buka'][1]),s=z['buka'][2])]+[dict(q=dua(l['q']),a=dua(l['a']),s=l['s'],**({'k':l['k']} if l['k'] else {})) for l in z['lapis']],T=T,X=dua(z['X']),KS=list(z['kisah']))
@@ -104,22 +105,25 @@ def sisip(f,ganti,pola,akhir):
 def utama(ids):
     if ids and ids[0].startswith('--awal='):      # mulai lagi dari isi berkas pada suatu commit, supaya teks yang sudah diganti tidak tertinggal
         import subprocess; r=ids.pop(0)[7:]; [(A/f).write_bytes(subprocess.run(['git','show',f'{r}:{f}'],cwd=A,capture_output=True,check=True).stdout) for f in('web/src/data/content.js','web/src/data/stories.json','translations/additions.txt','translations/unchanged.txt')]
+    hanya_periksa='--periksa' in ids; ids=[x for x in ids if x!='--periksa']
     ids=ids or sorted(p.parent.name for p in M.glob('*/data.py') if '\nsemua=(' in p.read_text(encoding='utf-8'))
     lapor=[]; C,KS,K={},{},{}; D=lambda s:json.dumps(s,ensure_ascii=False)
     for i in ids:
         z=runpy.run_path(str(M/i/'data.py'),init_globals=dict(L=L,celana=celana,sepatu=sepatu,bot=bot,lilit=lilit))['Z']; r=susun(z,lapor)
         if not r: continue
-        o,c,ks,k=r; p=A/f'assets/site/armours/{i}/armour.json'; p.write_text(json.dumps(o,ensure_ascii=False,indent=1)+'\n',encoding='utf-8'); C[i]=f'{i}:'+json.dumps(c,ensure_ascii=False,separators=(',',':'))+','
+        o,c,ks,k=r; p=A/f'assets/site/armours/{i}/armour.json'; hanya_periksa or p.write_text(json.dumps(o,ensure_ascii=False,indent=1)+'\n',encoding='utf-8'); C[i]=f'{i}:'+json.dumps(c,ensure_ascii=False,separators=(',',':'))+','
         for q,v in ks.items(): assert q not in KS,('kunci kisah ganda',q); KS[q]=f' "{q}": '+D(v)+','
         for a,b in k.items():
             if K.get(a,b)!=b: lapor.append(f'{i}: terjemahan lain di zirah baru: {a[:60]}')
             K.setdefault(a,b)
+    semua={}; T=A/'translations'
+    for f in ['initial.txt']+[f'en_{n}.txt' for n in range(1,8)]+['additions.txt']: semua.update(b.split('|',1) for b in (T/f).read_text(encoding='utf-8').rstrip('\n').split('\n') if '|' in b)
+    if hanya_periksa:      # tidak menulis apa pun: laporkan catatan, dan teks yang di situs sudah punya terjemahan lain (yang lama yang akan tampil)
+        lapor+=[f'sudah ada terjemahan lain: {a[:70]} => {semua[a][:70]} | punyamu: {b[:70]}' for a,b in K.items() if a in semua and semua[a]!=b]; print('\n'.join(lapor)); print(len(C),'zirah,',len(KS),'kisah,',len(lapor),'catatan (hanya diperiksa)'); return C
     B,t=sisip('web/src/data/content.js',C,r'(\w+):\{',None); n=max(j for j,b in enumerate(B) if re.match(r'\w+:\{"n"',b)); B[n]=B[n].removesuffix('});').rstrip(',')+','; B[n+1:n+1]=t; n+=len(t); B[n]=B[n].rstrip(',')+'});'; (A/'web/src/data/content.js').write_text('\n'.join(B),encoding='utf-8')
     B,t=sisip('web/src/data/stories.json',KS,r' "(\w+)": \{',None); n=max(j for j,b in enumerate(B) if re.match(r' "\w+": \{',b)); B[n]=B[n].rstrip(',')+(',' if t else ''); B[n+1:n+1]=t; n+=len(t); B[n]=B[n].rstrip(','); (A/'web/src/data/stories.json').write_text('\n'.join(B),encoding='utf-8'); json.loads('\n'.join(B))
     p=A/'assets/site/data/exploded.json'; u=json.loads(p.read_text(encoding='utf-8')); S=u.pop('_sumber'); milik=lambda k:any(k.startswith(i+'_') for i in ids)
     u={k:v for k,v in u.items() if not milik(k)}; u.update({k:v for k,v in UR.items() if v}); u['_sumber']={**{k:v for k,v in S.items() if not milik(k)},**US}; p.write_text(json.dumps(u,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    semua={}; T=A/'translations'
-    for f in ['initial.txt']+[f'en_{n}.txt' for n in range(1,8)]+['additions.txt']: semua.update(b.split('|',1) for b in (T/f).read_text(encoding='utf-8').rstrip('\n').split('\n') if '|' in b)
     sama=set((T/'unchanged.txt').read_text(encoding='utf-8').split('\n')); baru=[]; sm=[]
     for a,b in K.items():
         if a in semua:

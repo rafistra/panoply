@@ -158,3 +158,19 @@ Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus ce
 - Fungsi yang mengubah bentuk bagian lentur harus mengubah `Z.kunci` juga. Kalau tidak, bobot lama dari simpanan terpakai lagi dan jumlah titiknya tidak cocok.
 - Nama tahap helm di `data.py` (`tahap=dict(...)`) harus sama dengan nama di `H.tahap(...)`. `eastern/text.py` melaporkan tahap yang belum punya teks.
 - Latar `greece` dan `aegean` dibuat dengan `workshop/models/maps/greek_backgrounds.py`.
+
+## Zirah Eropa Barat dan Utara: alat tambahan di `europe/`
+
+40 zirah dari Nuraghe sampai farina 1915 memakai alat `eastern/` dan `greek/kit.py`, ditambah satu berkas dari `workshop/models/europe/` sesuai masanya: `bronze.py` (Zaman Perunggu), `iron.py` (Zaman Besi), `early.py` (550 sampai 1066), `medieval.py` (1280 sampai 1390), `plate.py` (pelat penuh), `infantry.py` (pejalan kaki 1480 sampai 1545), `pike_shot.py` (1560 sampai 1690), dan `modern.py` (1746 sampai 1917).
+
+- Membangun dan memotret: `workshop/models/europe/build.sh <id> [susunan foto]`. Perintah ini mengantre, paling banyak tiga bersamaan, supaya memori tidak habis. `LEWAT=1` hanya memotret, `T=<n>` memotret langkah ke-n. Foto ada di `~/.cache/panoply-eropa-tmp/foto/`.
+- Teks: `eastern/text.py --periksa <id>` memeriksa tanpa menulis. Saat menulis, sebut semua id sekaligus; kalau hanya sebagian, zirah lain yang belum masuk Git ikut hilang dari daftar. Urutan isi `assets/site/data/exploded.json` bisa berubah tanpa ada isi yang berubah.
+- Terjemahan berlaku untuk seluruh situs: satu kalimat Indonesia hanya punya satu padanan Inggris. Kalau artinya berbeda, pakai kata Indonesia yang berbeda, misalnya "Pet helm" untuk `Helmet peak` karena "Pelindung dahi" sudah berarti `Brow guard`.
+- `Z.baju` memotong kain yang lebih rendah dari `hem` dikurangi 7 cm. Isi `hem` dengan titik terendah, lalu naikkan bagian lain lewat `hem_prof`.
+- Lapisan kain berikutnya memulihkan bentuk kain sebelumnya dari simpanan, jadi ubah bentuk kain hanya sesudah `Z.baju` yang terakhir.
+- `Z.celana` mengikuti lekuk di bawah perut, sehingga celana terang tampak bernoda gelap di depan. Ratakan dengan `datar_depan` di `modern.py`.
+- Kain dan rantai yang meregang di ketiak dirapikan dengan `haluskan_ketiak` di `modern.py`. Di `medieval.py` ada `tambal='angkat'` untuk kain tipis, `tambal='bagi'` untuk kain tebal berjahit, dan `sembunyi_ketiak` untuk kain di bawahnya.
+- `photo.mjs` membaca `armour.json` bila ada, bukan `parts.json`. Sesudah menambah grup baru, jalankan `text.py` dulu supaya foto memakai daftar `sembunyi` yang baru.
+- Batas satu model 260.000 segitiga. `kirasir1815`, `gustavadolf`, `landsknecht`, `suttonhoo`, `clifford`, dan `maximilian` sudah hampir penuh.
+- Latar `downs`, `skerries`, `sierra`, `lowland`, `towers`, dan `trench` dibuat dengan `workshop/models/maps/europe_backgrounds.py`.
+- Id `farina` adalah pasukan pemotong kawat Italia 1915 (Compagnie della Morte). `porcuna` adalah prajurit Iberia dari Cerrillo Blanco.
