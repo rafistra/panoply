@@ -1,0 +1,822 @@
+{
+ "id": "vekso",
+ "nama": "Pemakai helm Veksø",
+ "tahun": -900,
+ "tempat": "Veksø, Zealand, sekitar 900 SM",
+ "sub": "Veksø, Denmark",
+ "peta": {
+  "w": "nordik",
+  "x": "Pemimpin Zaman Perunggu dengan helm bertanduk dari rawa Veksø. Helm ini untuk upacara dan jauh lebih tua dari Viking."
+ },
+ "lambang": "veksø vekso viksø viksoe denmark helm bertanduk horned helmet bukan viking not viking zaman perunggu nordik nordic bronze age rawa bog upacara ritual kapak axe perisai perunggu bronze shield kuno ancient",
+ "pembuka": "Ini helm bertanduk yang asli dari Denmark, tetapi bukan helm Viking. Umurnya sekitar 1.700 tahun lebih tua dari masa Viking.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "wol_cokelat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#5a4230",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_kaki": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a7355",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#3f2f24",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6b5138",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a5434",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tanduk_gagang": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "sepatu",
+  "kain",
+  "sabuk",
+  "pedang",
+  "jubah",
+  "helm",
+  "kapak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kain": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "atas_dekat": 0.52,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   5,
+   0.45,
+   0.16
+  ],
+  [
+   5.6,
+   0.45,
+   0.47
+  ],
+  [
+   6,
+   0.45,
+   0.47
+  ],
+  [
+   6.6,
+   0.46,
+   0.47
+  ],
+  [
+   7,
+   0.46,
+   0.47
+  ],
+  [
+   7.6,
+   0.59,
+   0.47
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Pembungkus kaki dan sepatu",
+   "petak": 0,
+   "teks": "Kain wol yang melilit kaki, lalu sepatu kulit rendah.",
+   "kenapa": "Kain pembungkus kaki ada di peti kayu ek Trindhøj dan Muldbjerg, sekitar 1350 SM. Bentuk sepatunya perkiraan kami.",
+   "tombol": "Pakai pembungkus kaki dan sepatu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kain badan wol",
+   "petak": 1,
+   "teks": "Kain cokelat dari dada sampai lutut, digantung dua tali kulit.",
+   "kenapa": "Pakaian ini dari makam yang sekitar 450 tahun lebih tua. Kain sebaik itu dari masa helmnya tidak selamat.",
+   "tombol": "Pakai kain badan wol",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 2,
+   "teks": "Sabuk kulit sempit dengan satu cakram perunggu.",
+   "kenapa": "Kainnya diikat dengan sabuk kulit. Cakram perunggu di sini adalah tambahan perkiraan kami.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang perunggu",
+   "petak": 3,
+   "teks": "Pedang perunggu dalam sarung di pinggul kiri.",
+   "kenapa": "Begitulah tokoh bertanduk dalam pahatan batu di Tanum, Swedia. Bentuk pedang ini perkiraan kami.",
+   "tombol": "Ambil pedang perunggu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jubah wol",
+   "petak": 4,
+   "teks": "Jubah tebal yang ditutup satu peniti perunggu di dada.",
+   "kenapa": "Jubah dari peti kayu ek berbentuk seperti ginjal dan sangat tebal. Salah satunya berbulu di sisi luar.",
+   "tombol": "Pakai jubah wol",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm bertanduk Veksø",
+   "petak": 5,
+   "teks": "Helm perunggu dengan dua mata besar, paruh, bonggol, jambul, dan tanduk melengkung.",
+   "kenapa": "Museum melihatnya sebagai wajah burung pemangsa. Tanduknya dari sapi jantan, hewan kuat lain.",
+   "tombol": "Pasang helm bertanduk Veksø",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kapak upacara",
+   "petak": 6,
+   "teks": "Kapak dengan bilah sabit yang sangat lebar.",
+   "kenapa": "Patung kecil bertanduk dari Grevensvænge memegang kapak besar. Bilah ini mengikuti gagasan itu, bukan satu benda.",
+   "tombol": "Ambil kapak upacara",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai perunggu tipis",
+   "petak": 7,
+   "teks": "Perisai bundar 66 cm dengan rusuk melingkar dan deret bonggol.",
+   "kenapa": "Percobaan dengan tiruan menunjukkan perunggu setipis ini mudah terbelah. Perisai seperti ini untuk upacara.",
+   "tombol": "Ambil perisai perunggu tipis",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Pembungkus kaki dan sepatu",
+   "teks": "Kain wol yang melilit kaki, lalu sepatu kulit rendah. Kain pembungkus kaki ada di peti kayu ek Trindhøj dan Muldbjerg, sekitar 1350 SM. Bentuk sepatunya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kain",
+   "nama": "Kain badan wol",
+   "teks": "Kain cokelat dari dada sampai lutut, digantung dua tali kulit. Pakaian ini dari makam yang sekitar 450 tahun lebih tua. Kain sebaik itu dari masa helmnya tidak selamat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kain__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk kulit sempit dengan satu cakram perunggu. Kainnya diikat dengan sabuk kulit. Cakram perunggu di sini adalah tambahan perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang perunggu",
+   "teks": "Pedang perunggu dalam sarung di pinggul kiri. Begitulah tokoh bertanduk dalam pahatan batu di Tanum, Swedia. Bentuk pedang ini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah wol",
+   "teks": "Jubah tebal yang ditutup satu peniti perunggu di dada. Jubah dari peti kayu ek berbentuk seperti ginjal dan sangat tebal. Salah satunya berbulu di sisi luar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak upacara",
+   "teks": "Kapak dengan bilah sabit yang sangat lebar. Patung kecil bertanduk dari Grevensvænge memegang kapak besar. Bilah ini mengikuti gagasan itu, bukan satu benda.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai perunggu tipis",
+   "teks": "Perisai bundar 66 cm dengan rusuk melingkar dan deret bonggol. Percobaan dengan tiruan menunjukkan perunggu setipis ini mudah terbelah. Perisai seperti ini untuk upacara.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Rambut kuda",
+   "teks": "Alur di jambul mungkin berisi rambut kuda seperti surai. Rambutnya sendiri tidak selamat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tanduk",
+   "nama": "Dua tanduk",
+   "teks": "Dua tanduk perunggu melengkung seperti huruf S, dipasang di dudukan bundar di sisi helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tanduk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_mata",
+   "nama": "Mata dan alis",
+   "teks": "Dua mata bulat menonjol dengan alis tebal. Bersama paruhnya, helm ini menatap seperti burung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_mata(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul_logam",
+   "nama": "Pita silang dan paruh",
+   "teks": "Dua pita menutup sambungan helm. Jambul tengahnya beralur dan berakhir sebagai paruh kait di depan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul_logam(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_bonggol",
+   "nama": "Bonggol dan kapal matahari",
+   "teks": "Bonggol menutup seluruh helm. Di tepi bawah ada kapal dari bintik kecil, dengan haluan berbentuk kepala unggas air.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_bonggol(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Mangkuk helm",
+   "teks": "Mangkuk ini dibuat dari dua paruh perunggu yang dipaku jadi satu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "vekso_sepatu",
+   "kat": "pakaian",
+   "nama": "Pembungkus kaki dan sepatu",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Wol, kulit",
+   "teks": "Kain wol yang melilit kaki, lalu sepatu kulit rendah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vekso_kain",
+   "kat": "pakaian",
+   "nama": "Kain badan wol",
+   "sebutan": "",
+   "jala": "^kain__",
+   "langkah": 2,
+   "bahan": "Wol, kulit",
+   "teks": "Kain cokelat dari dada sampai lutut, digantung dua tali kulit.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vekso_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit sempit dengan satu cakram perunggu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vekso_pedang",
+   "kat": "senjata",
+   "nama": "Pedang perunggu",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 4,
+   "bahan": "Perunggu, kayu, kulit",
+   "teks": "Pedang perunggu dalam sarung di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "vekso_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah wol",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 5,
+   "bahan": "Wol, perunggu",
+   "teks": "Jubah tebal yang ditutup satu peniti perunggu di dada.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vekso_helm",
+   "kat": "helm",
+   "nama": "Helm bertanduk Veksø",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Perunggu, rambut kuda",
+   "teks": "Helm perunggu dengan dua mata besar, paruh, bonggol, jambul, dan tanduk melengkung.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "vekso_kapak",
+   "kat": "senjata",
+   "nama": "Kapak upacara",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 7,
+   "bahan": "Perunggu, kayu",
+   "teks": "Kapak dengan bilah sabit yang sangat lebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "vekso_perisai",
+   "kat": "senjata",
+   "nama": "Perisai perunggu tipis",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Perunggu",
+   "teks": "Perisai bundar 66 cm dengan rusuk melingkar dan deret bonggol.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Rambut kuda",
+   "teks": "Alur di jambul mungkin berisi rambut kuda seperti surai. Rambutnya sendiri tidak selamat.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Dua tanduk",
+   "teks": "Dua tanduk perunggu melengkung seperti huruf S, dipasang di dudukan bundar di sisi helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mata dan alis",
+   "teks": "Dua mata bulat menonjol dengan alis tebal. Bersama paruhnya, helm ini menatap seperti burung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita silang dan paruh",
+   "teks": "Dua pita menutup sambungan helm. Jambul tengahnya beralur dan berakhir sebagai paruh kait di depan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bonggol dan kapal matahari",
+   "teks": "Bonggol menutup seluruh helm. Di tepi bawah ada kapal dari bintik kecil, dengan haluan berbentuk kepala unggas air.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mangkuk helm",
+   "teks": "Mangkuk ini dibuat dari dua paruh perunggu yang dipaku jadi satu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemimpin upacara dengan helm bertanduk dan kapak besar.",
+   "kenapa": "Helm dan perisainya terlalu tipis atau terlalu rumit untuk perang. Semuanya untuk dilihat orang.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Helm perunggu dengan dua mata besar, paruh, bonggol, jambul, dan tanduk melengkung.",
+   "kenapa": "Museum melihatnya sebagai wajah burung pemangsa. Tanduknya dari sapi jantan, hewan kuat lain.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Ia memakai kain wol, bukan zirah.",
+   "kenapa": "Tidak ada zirah badan dari Denmark masa ini. Ia memakai pakaian wol.",
+   "t": 8
+  },
+  "perisai": {
+   "isi": "Perisai bundar 66 cm dengan rusuk melingkar dan deret bonggol.",
+   "kenapa": "Percobaan dengan tiruan menunjukkan perunggu setipis ini mudah terbelah. Perisai seperti ini untuk upacara.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Kain wol yang melilit kaki, lalu sepatu kulit rendah.",
+   "kenapa": "Kain pembungkus kaki ada di peti kayu ek Trindhøj dan Muldbjerg, sekitar 1350 SM. Bentuk sepatunya perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang perunggu dalam sarung di pinggul kiri.",
+   "kenapa": "Begitulah tokoh bertanduk dalam pahatan batu di Tanum, Swedia. Bentuk pedang ini perkiraan kami.",
+   "t": 4
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Penemuan, nampan kayu, dan asal yang belum jelas.",
+   "judul": "National Museum of Denmark: The Viksø helmets",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/"
+  },
+  {
+   "klaim": "Cara helm dibuat, jambul, paruh, mata, dan tanduk.",
+   "judul": "National Museum of Denmark: The construction of the Viksø helmets",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/the-construction-of-the-viksoe-helmets"
+  },
+  {
+   "klaim": "Arti burung, sapi, kuda, dan kapal matahari.",
+   "judul": "National Museum of Denmark: Helmets with holy symbols",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/helmets-with-holy-symbols/"
+  },
+  {
+   "klaim": "Kegunaan helm, patung Grevensvænge, dan pahatan batu Tanum.",
+   "judul": "National Museum of Denmark: What were the helmets used for?",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/what-were-the-helmets-used-for"
+  },
+  {
+   "klaim": "Pakaian, jubah, dan pedang dari peti Trindhøj.",
+   "judul": "National Museum of Denmark: The man from Trindhøj",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/men-and-woman-in-the-bronze-age/the-man-from-trindhoej"
+  },
+  {
+   "klaim": "Pakaian, sabuk, dan jubah dari peti Muldbjerg.",
+   "judul": "National Museum of Denmark: The man from Muldbjerg",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/men-and-woman-in-the-bronze-age/the-man-from-muldbjerg"
+  },
+  {
+   "klaim": "Tahun penemuan, umur tar, dan campuran logamnya.",
+   "judul": "Wikipedia: Veksø Helmets",
+   "url": "https://en.wikipedia.org/wiki/Veks%C3%B8_Helmets"
+  },
+  {
+   "klaim": "Wawancara tentang umur helm, upacara, dan kaitan dengan Sardinia.",
+   "judul": "T. Metcalfe, Live Science",
+   "url": "https://www.livescience.com/horned-viking-helmets-from-different-civilization"
+  },
+  {
+   "klaim": "Perisai perunggu di Denmark, umur, dan asalnya.",
+   "judul": "National Museum of Denmark: The Bronze Age shields",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-bronze-age-shields/"
+  },
+  {
+   "klaim": "Percobaan dengan tiruan perisai perunggu.",
+   "judul": "National Museum of Denmark: Leaping ritual dancers",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-bronze-age-shields/leaping-ritual-dancers/"
+  },
+  {
+   "klaim": "Patung kecil Grevensvænge dan kembarnya yang hilang.",
+   "judul": "Wikipedia: Grevensvænge hoard",
+   "url": "https://en.wikipedia.org/wiki/Grevensv%C3%A6nge_hoard"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa helmnya punya mata dan paruh?",
+    [
+     0.028,
+     0.101,
+     0.101
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Museum melihatnya sebagai wajah burung pemangsa. Tanduknya dari sapi jantan, hewan kuat lain."
+   ],
+   [
+    "kain",
+    "Apakah pakaian ini sezaman dengan helmnya?",
+    [
+     0.075,
+     -0.557,
+     0.085
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Pakaian ini dari makam yang sekitar 450 tahun lebih tua. Kain sebaik itu dari masa helmnya tidak selamat."
+   ],
+   [
+    "sabuk",
+    "Apakah laki-laki Muldbjerg juga bersabuk?",
+    [
+     0.025,
+     -0.6,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, kainnya diikat dengan sabuk kulit. Cakram perunggu di sini adalah tambahan perkiraan kami."
+   ],
+   [
+    "jubah",
+    "Seperti apa jubah aslinya?",
+    [
+     0.218,
+     -0.616,
+     -0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Jubah dari peti kayu ek berbentuk seperti ginjal dan sangat tebal. Salah satunya berbulu di sisi luar."
+   ]
+  ]
+ }
+}

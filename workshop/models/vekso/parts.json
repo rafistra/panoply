@@ -1,0 +1,235 @@
+{
+ "id": "vekso",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_kuda": {
+   "jenis": "polos",
+   "warna": "#241c18",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "wol_cokelat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#5a4230",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_kaki": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a7355",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#3f2f24",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6b5138",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a5434",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tanduk_gagang": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "sepatu",
+  "kain",
+  "sabuk",
+  "pedang",
+  "jubah",
+  "helm",
+  "kapak",
+  "perisai"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "ikut": {
+  "rambut": "helm"
+ },
+ "grup": [
+  "helm",
+  "jubah",
+  "kain",
+  "kapak",
+  "pedang",
+  "perisai",
+  "rambut",
+  "sabuk",
+  "sepatu"
+ ],
+ "tahap": [
+  "jambul",
+  "tanduk",
+  "mata",
+  "jambul_logam",
+  "bonggol",
+  "kubah",
+  "dalam"
+ ],
+ "jala": [
+  "jubah__perunggu_terang",
+  "jubah__tepi_jubah",
+  "jubah__wol_jubah",
+  "kabuto_bonggol__perunggu_terang",
+  "kabuto_dalam__linen",
+  "kabuto_jambul__bulu_kuda",
+  "kabuto_jambul_logam__perunggu_terang",
+  "kabuto_kubah__perunggu_terang",
+  "kabuto_mata__perunggu_terang",
+  "kabuto_tanduk__perunggu_terang",
+  "kain__kulit_sabuk",
+  "kain__perunggu_terang",
+  "kain__tepi_jubah",
+  "kain__wol_cokelat",
+  "kapak__kayu",
+  "kapak__perunggu_terang",
+  "pedang__kulit_sarung",
+  "pedang__perunggu",
+  "pedang__perunggu_terang",
+  "pedang__tali_kulit",
+  "pedang__tanduk_gagang",
+  "perisai__perunggu",
+  "perisai__perunggu_terang",
+  "perisai__tali_pegangan",
+  "rambut__rambut_kepala",
+  "sabuk__kulit_sabuk",
+  "sabuk__perunggu_terang",
+  "sepatu__kulit_sepatu",
+  "sepatu__sol",
+  "sepatu__tepi_sepatu",
+  "sepatu__wol_kaki"
+ ],
+ "siaga": 6.0
+}

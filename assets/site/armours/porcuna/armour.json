@@ -1,0 +1,890 @@
+{
+ "id": "porcuna",
+ "nama": "Prajurit Iberia Porcuna",
+ "tahun": -450,
+ "tempat": "Cerrillo Blanco, Porcuna, sekitar 450 SM",
+ "sub": "Porcuna, Andalusia",
+ "peta": {
+  "w": "spanyol",
+  "x": "Prajurit Iberia menurut patung batu dari Porcuna, dengan cakram perunggu besar di dada dan punggung."
+ },
+ "lambang": "porcuna cerrillo blanco jaén jaen iberia iberian íbero spanyol spain andalusia guerrero de la doble armadura cakram dada disc cuirass kardiophylax falcata soliferreum caetra perisai bundar round shield kuno ancient",
+ "pembuka": "Patung batu dari Porcuna ini dihancurkan dan dikubur lebih dari 2.300 tahun lalu. Zirahnya masih bisa dibaca sampai ke tali-talinya.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e8dec6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8c2f2a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a3f25",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_bahu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a5532",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d4a2a",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "bahu",
+  "cakram",
+  "gelang",
+  "helm",
+  "falcata",
+  "soliferreum",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "bahu": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "cakram": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "falcata": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "soliferreum": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.29
+  ],
+  [
+   8,
+   0.45,
+   0.29
+  ],
+  [
+   8.6,
+   0.45,
+   0.41
+  ],
+  [
+   9,
+   0.45,
+   0.41
+  ],
+  [
+   9.6,
+   0.62,
+   0.41
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sepatu kulit rendah yang sederhana.",
+   "kenapa": "Kaki patung sudah hilang. Sepatu ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik pendek Iberia",
+   "petak": 1,
+   "teks": "Tunik putih ketat berleher V dengan tepi merah.",
+   "kenapa": "Beberapa patung dari Porcuna memakai tunik pendek. Warna putih dan merahnya perkiraan kami.",
+   "tombol": "Pakai tunik pendek Iberia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk lebar bergesper",
+   "petak": 2,
+   "teks": "Sabuk lebar dengan gesper perunggu persegi.",
+   "kenapa": "Kami mengikuti patungnya. Sabuk selebar ini juga dipakai tokoh lain dari Porcuna, jadi tampaknya lazim di kalangan mereka.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung dada dan bahu",
+   "petak": 3,
+   "teks": "Lapisan kulit di dada, punggung, dan bahu, di bawah cakram.",
+   "kenapa": "Kulit menahan gesekan dan meredam pukulan, sedangkan cakram menahan tusukan. Bahan kulit adalah tafsiran kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Cakram perunggu",
+   "petak": 4,
+   "teks": "Satu cakram besar di dada, satu di punggung, dan dua yang kecil di bahu.",
+   "kenapa": "Tali kulit lebar bersilang di badan dan menahan semuanya. Pada patung, tali-tali itu dipahat dengan jelas.",
+   "tombol": "Pasang cakram perunggu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang pilin",
+   "petak": 5,
+   "teks": "Gelang yang melilit lengan kiri beberapa kali.",
+   "kenapa": "Lengan kiri patung selamat sebagian dan memakai gelang ini. Lengan kanannya hilang, jadi kami biarkan polos.",
+   "tombol": "Pakai gelang pilin",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm berbinatang",
+   "petak": 6,
+   "teks": "Helm halus dengan seekor kucing besar di puncaknya.",
+   "kenapa": "Di patung hanya kaki depan binatang itu yang selamat. Kami melengkapinya sebagai kucing besar, sesuai dugaan peneliti.",
+   "tombol": "Pasang helm berbinatang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Falcata",
+   "petak": 7,
+   "teks": "Pedang lengkung dalam sarung, tergantung tali bahu lebar.",
+   "kenapa": "Di patung sarungnya kosong karena pedang sudah dihunus. Kami menyarungkannya supaya tangan kanan bisa memegang lembing.",
+   "tombol": "Ambil falcata",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Soliferreum",
+   "petak": 8,
+   "teks": "Lembing yang seluruhnya besi, dengan ujung berkait.",
+   "kenapa": "Semua beratnya ada pada batang setipis jari, jadi ia menembus dalam. Patung ini tidak membawanya. Kami menambahkannya.",
+   "tombol": "Ambil soliferreum",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Caetra",
+   "petak": 9,
+   "teks": "Perisai bundar kecil dengan bonggol di tengah.",
+   "kenapa": "Garis tengahnya 30 sampai 90 cm. Kami memakai sekitar 54 cm. Pola di permukaannya perkiraan.",
+   "tombol": "Ambil caetra",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah yang sederhana. Kaki patung sudah hilang. Sepatu ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik pendek Iberia",
+   "teks": "Tunik putih ketat berleher V dengan tepi merah. Beberapa patung dari Porcuna memakai tunik pendek. Warna putih dan merahnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk lebar bergesper",
+   "teks": "Sabuk lebar dengan gesper perunggu persegi. Kami mengikuti patungnya. Sabuk selebar ini juga dipakai tokoh lain dari Porcuna, jadi tampaknya lazim di kalangan mereka.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "bahu",
+   "nama": "Pelindung dada dan bahu",
+   "teks": "Lapisan kulit di dada, punggung, dan bahu, di bawah cakram. Kulit menahan gesekan dan meredam pukulan, sedangkan cakram menahan tusukan. Bahan kulit adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^bahu__"
+    ]
+   ]
+  },
+  {
+   "id": "cakram",
+   "nama": "Cakram perunggu",
+   "teks": "Satu cakram besar di dada, satu di punggung, dan dua yang kecil di bahu. Tali kulit lebar bersilang di badan dan menahan semuanya. Pada patung, tali-tali itu dipahat dengan jelas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cakram__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang pilin",
+   "teks": "Gelang yang melilit lengan kiri beberapa kali. Lengan kiri patung selamat sebagian dan memakai gelang ini. Lengan kanannya hilang, jadi kami biarkan polos.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "falcata",
+   "nama": "Falcata",
+   "teks": "Pedang lengkung dalam sarung, tergantung tali bahu lebar. Di patung sarungnya kosong karena pedang sudah dihunus. Kami menyarungkannya supaya tangan kanan bisa memegang lembing.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^falcata__"
+    ]
+   ]
+  },
+  {
+   "id": "soliferreum",
+   "nama": "Soliferreum",
+   "teks": "Lembing yang seluruhnya besi, dengan ujung berkait. Semua beratnya ada pada batang setipis jari, jadi ia menembus dalam. Patung ini tidak membawanya. Kami menambahkannya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^soliferreum__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Caetra",
+   "teks": "Perisai bundar kecil dengan bonggol di tengah. Garis tengahnya 30 sampai 90 cm. Kami memakai sekitar 54 cm. Pola di permukaannya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Kucing besar",
+   "teks": "Binatang yang berbaring di puncak helm. Yang selamat hanya kaki depannya, jadi badan dan kepalanya tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Hiasan pilin",
+   "teks": "Hiasan berbentuk pilin di sisi helm. Pada patung, hiasan ini selamat di sisi kanan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita perunggu di tepi bawah helm. Letak bagian logamnya adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung telinga",
+   "teks": "Lembar kulit yang menggantung di depan telinga. Pada patung, keduanya turun sampai rahang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pita tengah",
+   "teks": "Pita perunggu dari dahi ke tengkuk. Pada patung terlihat garis pemisah di tempat yang sama.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi kulit tebal",
+   "teks": "Permukaan helm di patung halus seperti kulit. Peneliti menduga helm aslinya dari kulit dan logam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "porcuna_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah yang sederhana.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik pendek Iberia",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Linen",
+   "teks": "Tunik putih ketat berleher V dengan tepi merah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk lebar bergesper",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk lebar dengan gesper perunggu persegi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_bahu",
+   "kat": "zirah",
+   "nama": "Pelindung dada dan bahu",
+   "sebutan": "",
+   "jala": "^bahu__",
+   "langkah": 4,
+   "bahan": "Kulit tebal",
+   "teks": "Lapisan kulit di dada, punggung, dan bahu, di bawah cakram.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_cakram",
+   "kat": "zirah",
+   "nama": "Cakram perunggu",
+   "sebutan": "",
+   "jala": "^cakram__",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit",
+   "teks": "Satu cakram besar di dada, satu di punggung, dan dua yang kecil di bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang pilin",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 6,
+   "bahan": "Perunggu",
+   "teks": "Gelang yang melilit lengan kiri beberapa kali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_helm",
+   "kat": "helm",
+   "nama": "Helm berbinatang",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Kulit, perunggu",
+   "teks": "Helm halus dengan seekor kucing besar di puncaknya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "porcuna_falcata",
+   "kat": "senjata",
+   "nama": "Falcata",
+   "sebutan": "",
+   "jala": "^falcata__",
+   "langkah": 8,
+   "bahan": "Besi, perunggu, kulit",
+   "teks": "Pedang lengkung dalam sarung, tergantung tali bahu lebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "porcuna_soliferreum",
+   "kat": "senjata",
+   "nama": "Soliferreum",
+   "sebutan": "",
+   "jala": "^soliferreum__",
+   "langkah": 9,
+   "bahan": "Besi",
+   "teks": "Lembing yang seluruhnya besi, dengan ujung berkait.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "porcuna_perisai",
+   "kat": "senjata",
+   "nama": "Caetra",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, kulit, perunggu",
+   "teks": "Perisai bundar kecil dengan bonggol di tengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kucing besar",
+   "teks": "Binatang yang berbaring di puncak helm. Yang selamat hanya kaki depannya, jadi badan dan kepalanya tafsiran.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Hiasan pilin",
+   "teks": "Hiasan berbentuk pilin di sisi helm. Pada patung, hiasan ini selamat di sisi kanan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita perunggu di tepi bawah helm. Letak bagian logamnya adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung telinga",
+   "teks": "Lembar kulit yang menggantung di depan telinga. Pada patung, keduanya turun sampai rahang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita tengah",
+   "teks": "Pita perunggu dari dahi ke tengkuk. Pada patung terlihat garis pemisah di tempat yang sama.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi kulit tebal",
+   "teks": "Permukaan helm di patung halus seperti kulit. Peneliti menduga helm aslinya dari kulit dan logam.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit dengan cakram di dada, punggung, dan bahu.",
+   "kenapa": "Zirah dan helmnya dari satu patung. Lembing besi dan sepatunya tambahan dari sumber lain atau perkiraan.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm halus dengan seekor kucing besar di puncaknya.",
+   "kenapa": "Di patung hanya kaki depan binatang itu yang selamat. Kami melengkapinya sebagai kucing besar, sesuai dugaan peneliti.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Satu cakram besar di dada, satu di punggung, dan dua yang kecil di bahu.",
+   "kenapa": "Tali kulit lebar bersilang di badan dan menahan semuanya. Pada patung, tali-tali itu dipahat dengan jelas.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai bundar kecil dengan bonggol di tengah.",
+   "kenapa": "Garis tengahnya 30 sampai 90 cm. Kami memakai sekitar 54 cm. Pola di permukaannya perkiraan.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah yang sederhana.",
+   "kenapa": "Kaki patung sudah hilang. Sepatu ini perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang lengkung dalam sarung, tergantung tali bahu lebar.",
+   "kenapa": "Di patung sarungnya kosong karena pedang sudah dihunus. Kami menyarungkannya supaya tangan kanan bisa memegang lembing.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, umur, helm, dan zirah patung.",
+   "judul": "Universidad de Jaén, CAAI: Guerrero de la doble armadura",
+   "url": "https://caai.ujaen.es/print/pdf/node/164"
+  },
+  {
+   "klaim": "Patung grifon, tunik pendek, sabuk, dan kisah Ipolka.",
+   "judul": "Universidad de Jaén, CAAI: Grifomaquia",
+   "url": "https://caai.ujaen.es/print/pdf/node/167"
+  },
+  {
+   "klaim": "Cakram, tali, gelang, sarung kosong, dan perisai patung.",
+   "judul": "Wikipedia: Guerrero de la doble armadura (Español)",
+   "url": "https://es.wikipedia.org/wiki/Guerrero_de_la_doble_armadura"
+  },
+  {
+   "klaim": "Perbandingan senjata dan zirah patung Porcuna.",
+   "judul": "J. M. Blázquez, M. P. García-Gelabert, Zephyrus",
+   "url": "https://revistas.usal.es/uno/index.php/0514-7336/article/download/1729/1787/3875"
+  },
+  {
+   "klaim": "Bentuk, gagang, dan nama falcata.",
+   "judul": "Wikipedia: Falcata",
+   "url": "https://en.wikipedia.org/wiki/Falcata"
+  },
+  {
+   "klaim": "Ukuran dan cara pakai lembing besi.",
+   "judul": "Wikipedia: Soliferrum",
+   "url": "https://en.wikipedia.org/wiki/Soliferrum"
+  },
+  {
+   "klaim": "Ukuran dan bahan perisai caetra.",
+   "judul": "Wikipedia: Caetra",
+   "url": "https://en.wikipedia.org/wiki/Caetra"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah binatangnya masih ada di patung?",
+    [
+     0.03,
+     0.115,
+     0.109
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di patung hanya kaki depan binatang itu yang selamat. Kami melengkapinya sebagai kucing besar, sesuai dugaan peneliti."
+   ],
+   [
+    "cakram",
+    "Bagaimana cakramnya tetap di tempat?",
+    [
+     0.031,
+     -0.344,
+     0.102
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tali kulit lebar bersilang di badan dan menahan semuanya. Pada patung, tali-tali itu dipahat dengan jelas."
+   ],
+   [
+    "bahu",
+    "Apa gunanya dua lapis?",
+    [
+     0.132,
+     -0.166,
+     0.027
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kulit menahan gesekan dan meredam pukulan, sedangkan cakram menahan tusukan. Bahan kulit adalah tafsiran kami."
+   ],
+   [
+    "tunik",
+    "Apakah tuniknya memang pendek?",
+    [
+     0.061,
+     -0.462,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ya, beberapa patung dari Porcuna memakai tunik pendek. Warna putih dan merahnya perkiraan kami."
+   ]
+  ]
+ }
+}

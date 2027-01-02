@@ -1,0 +1,938 @@
+{
+ "id": "glauberg",
+ "nama": "Pemimpin Kelt Glauberg",
+ "tahun": -430,
+ "tempat": "Glauberg, Hessen, sekitar 430 SM",
+ "sub": "Glauberg, Hessen",
+ "peta": {
+  "w": "jerman",
+  "x": "Pemimpin Kelt menurut patung batu Glauberg, dengan mahkota daun, torc emas, dan zirah bergaya Laut Tengah."
+ },
+ "lambang": "glauberg glauburg keltenfürst keltenfurst celtic prince kelt celts hessen hesse jerman germany mahkota daun leaf crown blattkrone mistletoe torc emas gold la tène latene zirah linen cuirass perisai shield pedang sword kuno ancient",
+ "pembuka": "Patung batu setinggi orang dewasa berdiri di dekat makam Glauberg. Perhiasan di patung mirip dengan perhiasan di dalam makamnya.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dec9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#46566b",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#b58a45",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7b4526",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a2a1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_daun": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4a2a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#96613a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5a3520",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "pedang",
+  "torc",
+  "gelang",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "torc": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "atas_dekat": 0.35,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.3
+  ],
+  [
+   9,
+   0.45,
+   0.3
+  ],
+  [
+   9.6,
+   0.45,
+   0.79
+  ],
+  [
+   10,
+   0.45,
+   0.79
+  ],
+  [
+   10.6,
+   0.49,
+   0.79
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol biru yang mengikuti bentuk kaki.",
+   "kenapa": "Kaki patung polos. Sebagian orang membacanya sebagai celana, dan kami mengikutinya. Warnanya perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit rendah yang sederhana.",
+   "kenapa": "Tidak ada yang tahu, karena kaki patung sudah patah. Sepatu ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol",
+   "petak": 2,
+   "teks": "Tunik kuning tua berlengan pendek di bawah zirah.",
+   "kenapa": "Patung batunya tidak memberi petunjuk warna. Kami memilih warna yang mudah dibuat dari tumbuhan.",
+   "tombol": "Pakai tunik wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Zirah berpanel",
+   "petak": 3,
+   "teks": "Zirah dengan panel bahu, baris kotak di pinggang, dan rumbai pendek.",
+   "kenapa": "Peneliti melihat pengaruh zirah linen Yunani atau Etruska. Tukang atau modelnya bisa sampai lewat perdagangan. Bahannya tafsiran kami.",
+   "tombol": "Pasang zirah berpanel",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 4,
+   "teks": "Sabuk sempit yang juga menahan pedang.",
+   "kenapa": "Pinggang patung tertutup hiasan zirah, jadi bentuk sabuknya sulit dibaca. Yang ini perkiraan kami.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang pendek",
+   "petak": 5,
+   "teks": "Pedang besi dalam sarung, tergantung di sisi kanan.",
+   "kenapa": "Begitulah letaknya pada patung. Pedang sungguhan juga ditemukan di makam 1. Gagangnya kami sederhanakan.",
+   "tombol": "Ambil pedang pendek",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Torc emas",
+   "petak": 6,
+   "teks": "Kalung kaku dengan tiga bandul di depan.",
+   "kenapa": "Torc emas dengan tiga bandul ditemukan di makam 1, dan patungnya memakai yang sama. Hiasan kecilnya kami sederhanakan.",
+   "tombol": "Pakai torc emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang lengan",
+   "petak": 7,
+   "teks": "Tiga gelang di lengan kiri atas dan satu di pergelangan kanan.",
+   "kenapa": "Kami mengikuti patungnya. Patung itu juga memakai cincin jari, tetapi cincinnya terlalu kecil untuk model ini.",
+   "tombol": "Pakai gelang lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mahkota daun",
+   "petak": 8,
+   "teks": "Topi berhias dengan dua daun besar yang berdiri di kiri dan kanan.",
+   "kenapa": "Mahkota seperti ini lebih mirip tanda kedudukan atau kesucian. Bahan kulitnya perkiraan kami.",
+   "tombol": "Pasang mahkota daun",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 9,
+   "teks": "Tombak kayu dengan mata besi berbentuk daun.",
+   "kenapa": "Tombak ini ditambahkan karena ujung tombak ditemukan di makam 1. Panjangnya perkiraan.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai lonjong kecil",
+   "petak": 10,
+   "teks": "Perisai setinggi 66 cm dengan rusuk tegak dan bonggol panjang.",
+   "kenapa": "Di patung, perisainya hanya menutup perut dan dada. Mungkin pemahat mengecilkannya supaya zirahnya tetap terlihat.",
+   "tombol": "Ambil perisai lonjong kecil",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol biru yang mengikuti bentuk kaki. Kaki patung polos. Sebagian orang membacanya sebagai celana, dan kami mengikutinya. Warnanya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah yang sederhana. Tidak ada yang tahu, karena kaki patung sudah patah. Sepatu ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol",
+   "teks": "Tunik kuning tua berlengan pendek di bawah zirah. Patung batunya tidak memberi petunjuk warna. Kami memilih warna yang mudah dibuat dari tumbuhan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah berpanel",
+   "teks": "Peneliti melihat pengaruh zirah linen Yunani atau Etruska. Tukang atau modelnya bisa sampai lewat perdagangan. Bahannya tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk sempit yang juga menahan pedang. Pinggang patung tertutup hiasan zirah, jadi bentuk sabuknya sulit dibaca. Yang ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang pendek",
+   "teks": "Pedang besi dalam sarung, tergantung di sisi kanan. Begitulah letaknya pada patung. Pedang sungguhan juga ditemukan di makam 1. Gagangnya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "torc",
+   "nama": "Torc emas",
+   "teks": "Kalung kaku dengan tiga bandul di depan. Torc emas dengan tiga bandul ditemukan di makam 1, dan patungnya memakai yang sama. Hiasan kecilnya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^torc__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang lengan",
+   "teks": "Tiga gelang di lengan kiri atas dan satu di pergelangan kanan. Kami mengikuti patungnya. Patung itu juga memakai cincin jari, tetapi cincinnya terlalu kecil untuk model ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Tombak kayu dengan mata besi berbentuk daun. Tombak ini ditambahkan karena ujung tombak ditemukan di makam 1. Panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong kecil",
+   "teks": "Perisai setinggi 66 cm dengan rusuk tegak dan bonggol panjang. Di patung, perisainya hanya menutup perut dan dada. Mungkin pemahat mengecilkannya supaya zirahnya tetap terlihat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_daun",
+   "nama": "Dua daun besar",
+   "teks": "Dua daun tebal yang berdiri di sisi kepala. Patung batu Kelt lain juga punya bentuk serupa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_daun(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Hiasan topi",
+   "teks": "Hiasan daun timbul di dahi dan puncak topi. Motif seperti ini khas seni Kelt awal.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita di tepi bawah topi. Pada patung ada dua garis sejajar di tempat ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi kulit",
+   "teks": "Topi yang menutup rambut. Patung hanya menampilkan bentuknya, jadi bahannya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "glauberg_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol biru yang mengikuti bentuk kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah yang sederhana.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik kuning tua berlengan pendek di bawah zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_zirah",
+   "kat": "zirah",
+   "nama": "Zirah berpanel",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Linen, kulit",
+   "teks": "Zirah dengan panel bahu, baris kotak di pinggang, dan rumbai pendek.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk sempit yang juga menahan pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_pedang",
+   "kat": "senjata",
+   "nama": "Pedang pendek",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, perunggu",
+   "teks": "Pedang besi dalam sarung, tergantung di sisi kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "glauberg_torc",
+   "kat": "pakaian",
+   "nama": "Torc emas",
+   "sebutan": "",
+   "jala": "^torc__",
+   "langkah": 7,
+   "bahan": "Emas",
+   "teks": "Kalung kaku dengan tiga bandul di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang lengan",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 8,
+   "bahan": "Emas",
+   "teks": "Tiga gelang di lengan kiri atas dan satu di pergelangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_helm",
+   "kat": "helm",
+   "nama": "Mahkota daun",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Kulit",
+   "teks": "Topi berhias dengan dua daun besar yang berdiri di kiri dan kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "glauberg_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak kayu dengan mata besi berbentuk daun.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "glauberg_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong kecil",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai setinggi 66 cm dengan rusuk tegak dan bonggol panjang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Dua daun besar",
+   "teks": "Dua daun tebal yang berdiri di sisi kepala. Patung batu Kelt lain juga punya bentuk serupa.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Hiasan topi",
+   "teks": "Hiasan daun timbul di dahi dan puncak topi. Motif seperti ini khas seni Kelt awal.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita di tepi bawah topi. Pada patung ada dua garis sejajar di tempat ini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi kulit",
+   "teks": "Topi yang menutup rambut. Patung hanya menampilkan bentuknya, jadi bahannya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemimpin dengan daun besar di kedua sisi kepala.",
+   "kenapa": "Bentuknya dari patung. Warna dan bahan kainnya tidak diketahui, jadi itu perkiraan kami.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Topi berhias dengan dua daun besar yang berdiri di kiri dan kanan.",
+   "kenapa": "Mahkota seperti ini lebih mirip tanda kedudukan atau kesucian. Bahan kulitnya perkiraan kami.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Zirah dengan panel bahu, baris kotak di pinggang, dan rumbai pendek.",
+   "kenapa": "Peneliti melihat pengaruh zirah linen Yunani atau Etruska. Tukang atau modelnya bisa sampai lewat perdagangan. Bahannya tafsiran kami.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai setinggi 66 cm dengan rusuk tegak dan bonggol panjang.",
+   "kenapa": "Di patung, perisainya hanya menutup perut dan dada. Mungkin pemahat mengecilkannya supaya zirahnya tetap terlihat.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah yang sederhana.",
+   "kenapa": "Tidak ada yang tahu, karena kaki patung sudah patah. Sepatu ini perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang besi dalam sarung, tergantung di sisi kanan.",
+   "kenapa": "Begitulah letaknya pada patung. Pedang sungguhan juga ditemukan di makam 1. Gagangnya kami sederhanakan.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran patung, mahkota daun, perhiasan, dan sebutan pangeran.",
+   "judul": "Wikipedia: Glauberg (Deutsch)",
+   "url": "https://de.wikipedia.org/wiki/Glauberg"
+  },
+  {
+   "klaim": "Penelitian cara patung dibuat, pecahan lain, dan pengaruh zirah linen.",
+   "judul": "M. Trefný and others 2022, PLoS ONE 17",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9371317"
+  },
+  {
+   "klaim": "Celana, zirah, perisai, pedang, dan gelang pada patung.",
+   "judul": "Wikipedia: Glauberg",
+   "url": "https://en.wikipedia.org/wiki/Glauberg"
+  },
+  {
+   "klaim": "Makam, torc, ujung tombak, dan keraguan soal potret.",
+   "judul": "University of Texas, Iron Age Celts: Glauberg",
+   "url": "https://www.laits.utexas.edu/ironagecelts/glauberg.php"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ini sebuah helm?",
+    [
+     0.03,
+     0.103,
+     0.086
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Mungkin bukan. Mahkota seperti ini lebih mirip tanda kedudukan atau kesucian. Bahan kulitnya perkiraan kami."
+   ],
+   [
+    "zirah",
+    "Kenapa mirip zirah Yunani?",
+    [
+     0.03,
+     -0.394,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Peneliti melihat pengaruh zirah linen Yunani atau Etruska. Tukang atau modelnya bisa sampai lewat perdagangan. Bahannya tafsiran kami."
+   ],
+   [
+    "tunik",
+    "Kenapa kuning tua?",
+    [
+     0.06,
+     -0.364,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Patung batunya tidak memberi petunjuk warna. Kami memilih warna yang mudah dibuat dari tumbuhan."
+   ],
+   [
+    "sabuk",
+    "Apakah sabuknya ada di patung?",
+    [
+     0.02,
+     -0.578,
+     0.125
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pinggang patung tertutup hiasan zirah, jadi bentuk sabuknya sulit dibaca. Yang ini perkiraan kami."
+   ]
+  ]
+ }
+}
