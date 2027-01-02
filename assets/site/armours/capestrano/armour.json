@@ -1,0 +1,830 @@
+{
+ "id": "capestrano",
+ "nama": "Prajurit Capestrano",
+ "tahun": -550,
+ "tempat": "Capestrano, sekitar 550 SM",
+ "sub": "Abruzzo, Italia",
+ "peta": {
+  "w": "italia",
+  "x": "Prajurit dari patung batu Capestrano: topi selebar perisai, topeng, cakram dada, pedang, kapak, dan dua lembing."
+ },
+ "lambang": "capestrano guerriero abruzzo vestini piceni picene italia italy italic italik chieti topi hat petasos topeng mask cakram disc kapak axe lembing javelin patung statue",
+ "pembuka": "Ia meniru patung batu setinggi lebih dari dua meter. Topinya selebar 65 cm dan sampai sekarang masih diperdebatkan.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kain": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd2b8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_merah": {
+   "jenis": "polos",
+   "warna": "#8a3526",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_pucat": {
+   "jenis": "polos",
+   "warna": "#c9b38c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a3a28",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_celemek": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a07a4e",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka_celemek": {
+   "jenis": "ubin",
+   "peta": "apron.jpg",
+   "kasar": 0.85
+  },
+  "muka_kecil": {
+   "jenis": "ubin",
+   "peta": "plate.jpg",
+   "kasar": 0.85
+  },
+  "muka_jambul": {
+   "jenis": "ubin",
+   "peta": "crest.jpg",
+   "kasar": 0.85
+  },
+  "topi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a5835a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "topi_bawah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8c6c48",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_topi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5d3f29",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "topeng_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#cdb78c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "jambul_": {
+   "jenis": "polos",
+   "warna": "#7c2f22",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "damar": {
+   "jenis": "polos",
+   "warna": "#b5702a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a3a26",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "cawat",
+  "sandal",
+  "cakram",
+  "torque",
+  "sabuk",
+  "gelang",
+  "helm",
+  "pedang",
+  "lembing",
+  "kapak"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "cakram": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "gelang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "lembing": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sandal": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "torque": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.29
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat linen",
+   "petak": 0,
+   "teks": "Kain linen polos di pinggul.",
+   "kenapa": "Patungnya hampir telanjang di balik celemeknya. Kain ini tambahan kami demi kesopanan.",
+   "tombol": "Pakai cawat linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal bertali",
+   "petak": 1,
+   "teks": "Sandal kulit yang diikat tali di punggung kaki dan pergelangan.",
+   "kenapa": "Ada yang menduganya, tetapi belum terbukti. Tali sandalnya memang terpahat, jadi hanya itu yang kami buat.",
+   "tombol": "Pakai sandal bertali",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Cakram dada dan punggung",
+   "petak": 2,
+   "teks": "Dua cakram kecil yang ditahan banyak tali lewat bahu.",
+   "kenapa": "Cakram ini menutup tengah dada dan punggung saja. Mungkin juga tanda pangkat. Di cakram belakang ada sisa gambar hewan khayal.",
+   "tombol": "Pasang cakram dada dan punggung",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalung leher berbandul",
+   "petak": 3,
+   "teks": "Beberapa lingkar di leher dengan bandul persegi di depan.",
+   "kenapa": "Patung hanya memberi bentuknya. Perunggu adalah perkiraan kami.",
+   "tombol": "Pakai kalung leher berbandul",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk dan celemek meander",
+   "petak": 4,
+   "teks": "Sabuk berusuk dengan pelat segitiga di depan dan pelat kecil di belakang.",
+   "kenapa": "Itu meander, garis yang berbelok-belok. Sisa warna merahnya masih terlihat di patung.",
+   "tombol": "Pasang sabuk dan celemek meander",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang lengan",
+   "petak": 5,
+   "teks": "Satu gelang di lengan kanan dan dua di lengan kiri.",
+   "kenapa": "Kami mengikuti patungnya. Gelang kiri bawah punya bandul kecil, mungkin dari damar.",
+   "tombol": "Pakai gelang lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi lebar dan topeng",
+   "petak": 6,
+   "teks": "Topi 65 cm berjambul, dipakai bersama topeng pucat.",
+   "kenapa": "Cat putih di muka patung berhenti di dahi, seperti tepi topeng. Topeng kubur atau pelindung muka masih diperdebatkan.",
+   "tombol": "Pakai topi dan topeng",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang miring di dada",
+   "petak": 7,
+   "teks": "Pedang tipe Capestrano dengan ujung sarung seperti setengah bunga.",
+   "kenapa": "Begitulah letaknya di patung. Pedang seperti ini juga ditemukan di makam Abruzzo. Ukiran orang di gagangnya kami sederhanakan.",
+   "tombol": "Ambil pedang miring di dada",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dua lembing",
+   "petak": 8,
+   "teks": "Dua lembing bermata daun, 129 dan 136 cm di patungnya.",
+   "kenapa": "Terpahat di dua tiang penyangga di samping badan. Di sini ia memegangnya supaya mudah dilihat.",
+   "tombol": "Ambil dua lembing",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kapak pemimpin",
+   "petak": 9,
+   "teks": "Kapak bermata melebar di tangan kanan.",
+   "kenapa": "Keduanya mungkin. Moretti melihatnya sebagai tanda kuasa, sedangkan Cherici melihat senjata sungguhan.",
+   "tombol": "Ambil kapak pemimpin",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat linen",
+   "teks": "Kain linen polos di pinggul. Patungnya hampir telanjang di balik celemeknya. Kain ini tambahan kami demi kesopanan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sandal",
+   "nama": "Sandal bertali",
+   "teks": "Sandal kulit yang diikat tali di punggung kaki dan pergelangan. Ada yang menduganya, tetapi belum terbukti. Tali sandalnya memang terpahat, jadi hanya itu yang kami buat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sandal__"
+    ]
+   ]
+  },
+  {
+   "id": "cakram",
+   "nama": "Cakram dada dan punggung",
+   "teks": "Dua cakram kecil yang ditahan banyak tali lewat bahu. Cakram ini menutup tengah dada dan punggung saja. Mungkin juga tanda pangkat. Di cakram belakang ada sisa gambar hewan khayal.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cakram__"
+    ]
+   ]
+  },
+  {
+   "id": "torque",
+   "nama": "Kalung leher berbandul",
+   "teks": "Beberapa lingkar di leher dengan bandul persegi di depan. Patung hanya memberi bentuknya. Perunggu adalah perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^torque__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk dan celemek meander",
+   "teks": "Sabuk berusuk dengan pelat segitiga di depan dan pelat kecil di belakang. Itu meander, garis yang berbelok-belok. Sisa warna merahnya masih terlihat di patung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "gelang",
+   "nama": "Gelang lengan",
+   "teks": "Satu gelang di lengan kanan dan dua di lengan kiri. Kami mengikuti patungnya. Gelang kiri bawah punya bandul kecil, mungkin dari damar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^gelang__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang miring di dada",
+   "teks": "Pedang tipe Capestrano dengan ujung sarung seperti setengah bunga. Begitulah letaknya di patung. Pedang seperti ini juga ditemukan di makam Abruzzo. Ukiran orang di gagangnya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "lembing",
+   "nama": "Dua lembing",
+   "teks": "Dua lembing bermata daun, 129 dan 136 cm di patungnya. Terpahat di dua tiang penyangga di samping badan. Di sini ia memegangnya supaya mudah dilihat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lembing__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak pemimpin",
+   "teks": "Kapak bermata melebar di tangan kanan. Keduanya mungkin. Moretti melihatnya sebagai tanda kuasa, sedangkan Cherici melihat senjata sungguhan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul dari belakang ke depan",
+   "teks": "Pita bermeander dengan kipas berusuk di atasnya. Di patung hanya bagian bawahnya yang tersisa, jadi tingginya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng pucat",
+   "teks": "Topeng polos dengan lubang mata. Bahannya tidak diketahui, jadi kami memakai kulit berwarna pucat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran selebar perisai",
+   "teks": "Cakram datar selebar 65 cm. Di patung bagian ini dipahat dari batu tersendiri.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah bulat topi",
+   "teks": "Kubah bulat di tengah pinggiran. Kulit atau kempa adalah perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "capestrano_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat linen",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain linen polos di pinggul.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_sandal",
+   "kat": "pakaian",
+   "nama": "Sandal bertali",
+   "sebutan": "",
+   "jala": "^sandal__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit yang diikat tali di punggung kaki dan pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_cakram",
+   "kat": "zirah",
+   "nama": "Cakram dada dan punggung",
+   "sebutan": "",
+   "jala": "^cakram__",
+   "langkah": 3,
+   "bahan": "Perunggu, kulit",
+   "teks": "Dua cakram kecil yang ditahan banyak tali lewat bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_torque",
+   "kat": "pakaian",
+   "nama": "Kalung leher berbandul",
+   "sebutan": "",
+   "jala": "^torque__",
+   "langkah": 4,
+   "bahan": "Perunggu",
+   "teks": "Beberapa lingkar di leher dengan bandul persegi di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_sabuk",
+   "kat": "zirah",
+   "nama": "Sabuk dan celemek meander",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit",
+   "teks": "Sabuk berusuk dengan pelat segitiga di depan dan pelat kecil di belakang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_gelang",
+   "kat": "pakaian",
+   "nama": "Gelang lengan",
+   "sebutan": "",
+   "jala": "^gelang__",
+   "langkah": 6,
+   "bahan": "Kulit, perunggu, damar",
+   "teks": "Satu gelang di lengan kanan dan dua di lengan kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_helm",
+   "kat": "helm",
+   "nama": "Topi lebar dan topeng",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Kulit atau kempa",
+   "teks": "Topi 65 cm berjambul, dipakai bersama topeng pucat.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "capestrano_pedang",
+   "kat": "senjata",
+   "nama": "Pedang miring di dada",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, tulang, perunggu",
+   "teks": "Pedang tipe Capestrano dengan ujung sarung seperti setengah bunga.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "capestrano_lembing",
+   "kat": "senjata",
+   "nama": "Dua lembing",
+   "sebutan": "",
+   "jala": "^lembing__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Dua lembing bermata daun, 129 dan 136 cm di patungnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "capestrano_kapak",
+   "kat": "senjata",
+   "nama": "Kapak pemimpin",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Kapak bermata melebar di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Topi lebar dan topeng",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul dari belakang ke depan",
+   "teks": "Pita bermeander dengan kipas berusuk di atasnya. Di patung hanya bagian bawahnya yang tersisa, jadi tingginya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topeng pucat",
+   "teks": "Topeng polos dengan lubang mata. Bahannya tidak diketahui, jadi kami memakai kulit berwarna pucat.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pinggiran selebar perisai",
+   "teks": "Cakram datar selebar 65 cm. Di patung bagian ini dipahat dari batu tersendiri.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah bulat topi",
+   "teks": "Kubah bulat di tengah pinggiran. Kulit atau kempa adalah perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Cakram dada, topi sangat lebar, dan empat jenis senjata.",
+   "kenapa": "Bentuk hampir semua bagian terbukti dari patungnya. Bahan dan banyak warnanya perkiraan. Cawat linen adalah tambahan kami.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Topi 65 cm berjambul, dipakai bersama topeng pucat.",
+   "kenapa": "Cat putih di muka patung berhenti di dahi, seperti tepi topeng. Topeng kubur atau pelindung muka masih diperdebatkan.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Dua cakram kecil yang ditahan banyak tali lewat bahu.",
+   "kenapa": "Cakram ini menutup tengah dada dan punggung saja. Mungkin juga tanda pangkat. Di cakram belakang ada sisa gambar hewan khayal.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Patungnya tidak membawa perisai, kecuali bila topi lebarnya memang perisai.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sandal kulit yang diikat tali di punggung kaki dan pergelangan.",
+   "kenapa": "Ada yang menduganya, tetapi belum terbukti. Tali sandalnya memang terpahat, jadi hanya itu yang kami buat.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang tipe Capestrano dengan ujung sarung seperti setengah bunga.",
+   "kenapa": "Begitulah letaknya di patung. Pedang seperti ini juga ditemukan di makam Abruzzo. Ukiran orang di gagangnya kami sederhanakan.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Perlengkapan, tulisan, ukuran, dan perdebatan ahli.",
+   "judul": "Guerriero di Capestrano, Wikipedia Italia",
+   "url": "https://it.wikipedia.org/wiki/Guerriero_di_Capestrano"
+  },
+  {
+   "klaim": "Penemuan tahun 1934 dan pendapat soal topi.",
+   "judul": "Warrior of Capestrano, Backwanders",
+   "url": "https://www.backwanders.com/en/places/capestrano-70/warrior-of-capestrano/"
+  },
+  {
+   "klaim": "Ringkasan patung dan umurnya.",
+   "judul": "Warrior of Capestrano, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Warrior_of_Capestrano"
+  },
+  {
+   "klaim": "Foto depan: cakram, kalung, celemek, gelang.",
+   "judul": "Guerriero di Capestrano, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Guerriero_di_capestrano,_da_capestrano,_600-550_ac_ca._02.jpg"
+  },
+  {
+   "klaim": "Foto dekat pola dan warna merah.",
+   "judul": "Guerriero di Capestrano, Zanichelli",
+   "url": "https://online.scuola.zanichelli.it/artemondo-blog/2018/11/12/guerriero-capestrano/"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ia benar memakai topeng?",
+    [
+     0.027,
+     0.126,
+     0.078
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Cat putih di muka patung berhenti di dahi, seperti tepi topeng. Topeng kubur atau pelindung muka masih diperdebatkan."
+   ],
+   [
+    "cakram",
+    "Apakah cakram kecil ini cukup melindungi?",
+    [
+     0.025,
+     -0.292,
+     0.074
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Cakram ini menutup tengah dada dan punggung saja. Mungkin juga tanda pangkat. Di cakram belakang ada sisa gambar hewan khayal."
+   ],
+   [
+    "sabuk",
+    "Apa pola merah di tepinya?",
+    [
+     0.032,
+     -0.658,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Itu meander, garis yang berbelok-belok. Sisa warna merahnya masih terlihat di patung."
+   ],
+   [
+    "cawat",
+    "Apakah cawat ini ada di patung?",
+    [
+     0.051,
+     -0.738,
+     0.084
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Patungnya hampir telanjang di balik celemeknya. Kain ini tambahan kami demi kesopanan."
+   ]
+  ]
+ }
+}

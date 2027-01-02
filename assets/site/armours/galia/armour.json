@@ -1,0 +1,780 @@
+{
+ "id": "galia",
+ "nama": "Bangsawan Galia",
+ "tahun": -30,
+ "tempat": "Vachères, sekitar 50 sampai 1 SM",
+ "sub": "Vachères, Prancis selatan",
+ "peta": {
+  "w": "prancis",
+  "x": "Prajurit berada dari patung Vachères: baju rantai berlapis bahu, jubah wol, torque, pedang di kanan, dan perisai lonjong."
+ },
+ "lambang": "galia gaul gallic celtic keltik vacheres avignon calvet torque torc sagum baju rantai mail perisai lonjong oval shield augustus romawi roman auxilia prancis france provence",
+ "pembuka": "Ia meniru patung batu dari Provence. Kalungnya khas Galia, tetapi sebagian perlengkapannya sudah bergaya Romawi.",
+ "bahan": {
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4429",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6d6a4d",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#cdbf9c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8f3b2c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#868d98",
+   "dua": true
+  },
+  "kulit_tepi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4b2e",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sagum": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6d2f2a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_sagum": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#b98f49",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a5782f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#8a6234",
+   "logam": 0,
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "sabuk",
+  "pedang",
+  "torque",
+  "jubah",
+  "rambut",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "torque": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.46,
+   0.16
+  ],
+  [
+   8,
+   0.46,
+   0.16
+  ],
+  [
+   8.6,
+   0.46,
+   0.17
+  ],
+  [
+   9,
+   0.46,
+   0.17
+  ],
+  [
+   9.6,
+   0.56,
+   0.17
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol longgar",
+   "petak": 0,
+   "teks": "Celana panjang yang diikat di pergelangan kaki.",
+   "kenapa": "Tidak pasti, karena patungnya patah di lutut. Kami memilih celana karena orang Galia dikenal memakainya.",
+   "tombol": "Pakai celana wol longgar",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit Galia",
+   "petak": 1,
+   "teks": "Sepatu kulit tertutup setinggi mata kaki.",
+   "kenapa": "Kaki patung Vachères hilang, jadi sepatu ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit Galia",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik lengan panjang",
+   "petak": 2,
+   "teks": "Tunik wol yang keluar di bawah baju rantai dan di pergelangan.",
+   "kenapa": "Tunik mencegah cincin besi menggesek kulit. Di patung, lengan panjang dan ujung tuniknya terlihat.",
+   "tombol": "Pakai tunik lengan panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai berlapis bahu",
+   "petak": 3,
+   "teks": "Cincin besi kecil, dengan dua lidah tambahan di atas bahu.",
+   "kenapa": "Tebasan pedang sering datang dari atas. Lapisan kedua menahan pukulan di bahu dan dada atas.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk berpelat",
+   "petak": 4,
+   "teks": "Sabuk dengan pelat kecil dan ujung tali yang menjuntai.",
+   "kenapa": "Sabuk membagi berat baju rantai, sehingga tidak semuanya tergantung di bahu.",
+   "tombol": "Pakai sabuk berpelat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang panjang di kanan",
+   "petak": 5,
+   "teks": "Pedang bermata dua dalam sarung logam di pinggul kanan.",
+   "kenapa": "Patungnya memang begitu. Tangan kiri memegang perisai, jadi pedang di kanan tidak terhalang.",
+   "tombol": "Ambil pedang panjang di kanan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Torque Galia",
+   "petak": 6,
+   "teks": "Kalung tebal yang kedua ujungnya bertemu di depan.",
+   "kenapa": "Torque menandai orang berpangkat dan prajurit di dunia Kelt. Emasnya perkiraan, karena patungnya dari batu.",
+   "tombol": "Pakai torque Galia",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah sagum",
+   "petak": 7,
+   "teks": "Jubah wol yang dikancing bros bundar di bahu kanan.",
+   "kenapa": "Dengan begitu tangan kanan bebas bergerak. Jubahnya jatuh berlipat di dada dan menutup bahu kiri.",
+   "tombol": "Pakai jubah sagum",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rambut pendek berponi",
+   "petak": 8,
+   "teks": "Rambut pendek disisir ke dahi, tanpa janggut.",
+   "kenapa": "Patung ini berwajah halus dan berambut pendek. Gaya itu mirip mode Romawi pada masanya.",
+   "tombol": "Pasang rambut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai lonjong bos bundar",
+   "petak": 9,
+   "teks": "Perisai tinggi dari kayu, dengan bos besi bundar berpaku sepuluh.",
+   "kenapa": "Di patung, perisainya berdiri di lantai dan tangan kirinya bersandar di atasnya. Kami mengangkatnya supaya bentuknya terlihat.",
+   "tombol": "Ambil perisai lonjong bos bundar",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol longgar",
+   "teks": "Celana panjang yang diikat di pergelangan kaki. Tidak pasti, karena patungnya patah di lutut. Kami memilih celana karena orang Galia dikenal memakainya.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit Galia",
+   "teks": "Sepatu kulit tertutup setinggi mata kaki. Kaki patung Vachères hilang, jadi sepatu ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik lengan panjang",
+   "teks": "Tunik wol yang keluar di bawah baju rantai dan di pergelangan. Tunik mencegah cincin besi menggesek kulit. Di patung, lengan panjang dan ujung tuniknya terlihat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai berlapis bahu",
+   "teks": "Cincin besi kecil, dengan dua lidah tambahan di atas bahu. Tebasan pedang sering datang dari atas. Lapisan kedua menahan pukulan di bahu dan dada atas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berpelat",
+   "teks": "Sabuk dengan pelat kecil dan ujung tali yang menjuntai. Sabuk membagi berat baju rantai, sehingga tidak semuanya tergantung di bahu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang panjang di kanan",
+   "teks": "Pedang bermata dua dalam sarung logam di pinggul kanan. Patungnya memang begitu. Tangan kiri memegang perisai, jadi pedang di kanan tidak terhalang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "torque",
+   "nama": "Torque Galia",
+   "teks": "Kalung tebal yang kedua ujungnya bertemu di depan. Torque menandai orang berpangkat dan prajurit di dunia Kelt. Emasnya perkiraan, karena patungnya dari batu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^torque__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah sagum",
+   "teks": "Jubah wol yang dikancing bros bundar di bahu kanan. Dengan begitu tangan kanan bebas bergerak. Jubahnya jatuh berlipat di dada dan menutup bahu kiri.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut pendek berponi",
+   "teks": "Rambut pendek disisir ke dahi, tanpa janggut. Patung ini berwajah halus dan berambut pendek. Gaya itu mirip mode Romawi pada masanya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong bos bundar",
+   "teks": "Perisai tinggi dari kayu, dengan bos besi bundar berpaku sepuluh. Di patung, perisainya berdiri di lantai dan tangan kirinya bersandar di atasnya. Kami mengangkatnya supaya bentuknya terlihat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "galia_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol longgar",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana panjang yang diikat di pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit Galia",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit tertutup setinggi mata kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik lengan panjang",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik wol yang keluar di bawah baju rantai dan di pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai berlapis bahu",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Cincin besi kecil, dengan dua lidah tambahan di atas bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berpelat",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk dengan pelat kecil dan ujung tali yang menjuntai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang panjang di kanan",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, perunggu",
+   "teks": "Pedang bermata dua dalam sarung logam di pinggul kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "galia_torque",
+   "kat": "pakaian",
+   "nama": "Torque Galia",
+   "sebutan": "torque",
+   "jala": "^torque__",
+   "langkah": 7,
+   "bahan": "Emas",
+   "teks": "Kalung tebal yang kedua ujungnya bertemu di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah sagum",
+   "sebutan": "sagum",
+   "jala": "^jubah__",
+   "langkah": 8,
+   "bahan": "Wol, perunggu",
+   "teks": "Jubah wol yang dikancing bros bundar di bahu kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_rambut",
+   "kat": "pakaian",
+   "nama": "Rambut pendek berponi",
+   "sebutan": "",
+   "jala": "^rambut__",
+   "langkah": 9,
+   "bahan": "Rambut",
+   "teks": "Rambut pendek disisir ke dahi, tanpa janggut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galia_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong bos bundar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai tinggi dari kayu, dengan bos besi bundar berpaku sepuluh.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Baju rantai, jubah, pedang panjang, dan perisai setinggi dada.",
+   "kenapa": "Perlengkapannya terbukti dari patung Vachères. Warna, celana, dan sepatunya perkiraan, karena kaki patungnya hilang.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Tanpa helm.",
+   "kenapa": "Patung Vachères tidak memakai helm. Rambut pendeknya terlihat jelas.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Cincin besi kecil, dengan dua lidah tambahan di atas bahu.",
+   "kenapa": "Tebasan pedang sering datang dari atas. Lapisan kedua menahan pukulan di bahu dan dada atas.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai tinggi dari kayu, dengan bos besi bundar berpaku sepuluh.",
+   "kenapa": "Di patung, perisainya berdiri di lantai dan tangan kirinya bersandar di atasnya. Kami mengangkatnya supaya bentuknya terlihat.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu kulit tertutup setinggi mata kaki.",
+   "kenapa": "Kaki patung Vachères hilang, jadi sepatu ini perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang bermata dua dalam sarung logam di pinggul kanan.",
+   "kenapa": "Patungnya memang begitu. Tangan kiri memegang perisai, jadi pedang di kanan tidak terhalang.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Penemuan, umur, dan uraian patung.",
+   "judul": "Guerrier de Vachères, Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Guerrier_de_Vach%C3%A8res"
+  },
+  {
+   "klaim": "Koleksi museum di Avignon.",
+   "judul": "Institut Calvet, Avignon",
+   "url": "https://www.institutcalvet.fr/en/node/3609"
+  },
+  {
+   "klaim": "Baju rantai, perisai, dan harganya.",
+   "judul": "Who Were the Celts, A Collection of Unmitigated Pedantry, 2023",
+   "url": "https://acoup.blog/2023/05/12/collections-who-were-the-celts-and-how-did-they-some-of-them-fight/"
+  },
+  {
+   "klaim": "Arti torque di dunia Kelt dan Romawi.",
+   "judul": "Torc, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torc"
+  },
+  {
+   "klaim": "Foto patung dari depan.",
+   "judul": "Guerrier de Vachères, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_lapidaire_Avignon-Guerrier_de_Vach%C3%A8res.jpg"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "rantai",
+    "Kenapa bahunya dua lapis?",
+    [
+     0.054,
+     -0.38,
+     0.119
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tebasan pedang sering datang dari atas. Lapisan kedua menahan pukulan di bahu dan dada atas."
+   ],
+   [
+    "tunik",
+    "Kenapa memakai tunik di bawah besi?",
+    [
+     0.069,
+     -0.752,
+     0.108
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tunik mencegah cincin besi menggesek kulit. Di patung, lengan panjang dan ujung tuniknya terlihat."
+   ],
+   [
+    "sabuk",
+    "Apa guna sabuk di atas baju rantai?",
+    [
+     0.027,
+     -0.599,
+     0.114
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk membagi berat baju rantai, sehingga tidak semuanya tergantung di bahu."
+   ],
+   [
+    "torque",
+    "Apa arti kalung ini?",
+    [
+     0.034,
+     -0.159,
+     0.066
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Torque menandai orang berpangkat dan prajurit di dunia Kelt. Emasnya perkiraan, karena patungnya dari batu."
+   ]
+  ]
+ }
+}
