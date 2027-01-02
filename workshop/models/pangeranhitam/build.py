@@ -1,0 +1,33 @@
+# Edward dari Woodstock, "Pangeran Hitam", menurut patung makamnya di Katedral Canterbury (wafat 1376, patung sekitar sepuluh tahun sesudahnya)
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/europe/medieval.py').read(),'europe/medieval.py','exec'))
+Z=Zirah('pangeranhitam'); K=Z.K; AS=_as(Z); Z.isi_medan=True
+# lambang: kuartal Prancis kuno dan Inggris, dengan label perak. Dilukis di kotak badan x -.30..+.30, y -.84..-.12 (meter)
+X0,X1,Y0,Y1=-.30,.30,-.84,-.12; PX=2200; px=lambda x:(x-X0)*PX; py=lambda y:(Y1-y)*PX; im=Image.new('RGB',(int(px(X1)),int(py(Y0))),'#a01f28'); ym=-.480
+def perempat(lb=True):
+    prancis_kuno(im,(px(X0),py(Y1),px(0),py(ym)),.066*PX,geser_=.5); inggris(im,(px(0),py(-.282),px(X1),py(ym)),.108*PX,tengah=px(.080)); ImageDraw.Draw(im).rectangle((px(0),py(Y1),px(X1),py(-.282)),fill='#a01f28'); inggris(im,(px(X0),py(ym),px(0),py(-.716)),.128*PX,tengah=px(-.083)); ImageDraw.Draw(im).rectangle((px(X0),py(-.716),px(0),py(Y0)),fill='#a01f28'); prancis_kuno(im,(px(0),py(ym),px(X1),py(Y0)),.066*PX,geser_=.5)
+perempat(); label_perak(im,px(-.118),px(.118),py(-.246),.0125*PX,.021*PX); [ImageDraw.Draw(im).rectangle((px(a),py(b),px(c),py(d)),fill=w_) for a,c in((X0,-.146),(.146,X1)) for b,d,w_ in((Y1,ym,'#1f3a78' if a<0 else '#a01f28'),(ym,Y0,'#a01f28' if a<0 else '#1f3a78'))]; gbr=timbul_benang(im).resize((im.width*3//5,im.height*3//5),Image.LANCZOS).convert('RGB'); gbr2=Image.new('RGB',(gbr.width*2,gbr.height)); gbr2.paste(gbr,(0,0)); gbr2.paste(gbr,(gbr.width,0)); gbr2.save(AS+'jupon.jpg',quality=88); normal_jahit(AS+'jupon_n.png',gbr.width*2,gbr.height,gbr.width*.0265/.60)
+s=Image.new('RGB',(1400,1720),'#a01f28'); prancis_kuno(s,(0,0,700,800),165,geser_=.5); inggris(s,(700,0,1400,800),410,tengah=1010); inggris(s,(0,800,700,1600),[400,370,320],tengah=430); prancis_kuno(s,(700,800,1400,1720),165,geser_=.5); label_perak(s,150,1250,70,46,84); d=ImageDraw.Draw(s); d.line([(700,0),(700,1720)],fill='#3a2a1c',width=5); d.line([(0,800),(1400,800)],fill='#3a2a1c',width=5); simpan_cat(s,AS+'shield.jpg',aus=.3)
+Z.bahan('rantai','baja','besi_gelap','besi_tempa','kuningan','emas','linen','kulit_sabuk','tali_kulit','sol','papan','tepi_perisai','tali_pegangan','gagang','lubang','sarung_kulit',hose='wol_halus #3a2a30',berlapis='kapitan #cfc2a2',kulit_sepatu='kulit #2f211c',batu_merah='polos #8e1f2c',batu_biru='polos #28407c',mutiara='polos #e8e2d4',sepuh='logam_kilap #c89a46',kulit_sarung='kulit #7c2224',muka=dict(jenis='ubin',peta='shield.jpg',kasar=.58),jupon=dict(jenis='ubin',peta='jupon.jpg',normal='jupon_n.png',kuat=1.,warna='#ffffff',kasar=.94,logam=0,dua=True),tepi_jupon='pita #c9a04a')
+Z.celana('celana','hose',bawah=-1.545,prof=((-.72,.003),(-.95,.003),(-1.10,.0025),(-1.20,.0015),(-1.55,.0010)),lipat=.0012)
+Z.sepatu('sepatu','kulit_sepatu',tinggi=.050,lancip=.045)
+Z.baju('berlapis','berlapis',hem=-.740,lengan=ALL-.020,tebal=.0062,longgar=.001,lengan_prof=[(0,.002),(.25,.002),(.42,.001),(ALL,.000)],kibar=.010,lipat=.003,leher=-.108,ikat=-.590,n=7000)
+sabaton_lancip(Z,'kaki','baja',sepatu='sepatu')
+kaki(Z,'baja',y0=-.815,y_kaki=-1.560,sayap=.036,sayap_bentuk='bundar',lame_atas=0,miring=.012,lutut=.015); taji_=None
+Z.baju('rantai','rantai',hem=-.770,lengan=.110,tebal=.0042,longgar=.001,lengan_prof=[(0,.002),(.11,.002)],kibar=.012,lipat=.004,leher=-.116,ikat=-.590,n=9000)
+gelang(Z,'lengan','baja',-.030,.200,5,nu=25,nv=5,sudut=168.,uv=(1,1),rim='baja',paku_='besi_tempa',naik=.0050)
+gelang(Z,'lengan','baja',.300,.498,1,uv=(1,1),rim='baja',rr=.0017,cembung=.003)
+siku(Z,'lengan','baja',rim='baja',rr=.0019,lebar=27,sayap=40,naik_sayap=.010,kipas=False,uv=(1,1),paku_='besi_tempa')
+Z.tambah_medan(('lengan__',),badan=False)
+sarung_pelat(Z,'sarungtangan','sepuh',gaya='jari',manset=.060,kembang=.026,rim='sepuh',rr=.0020)
+Z.baju('jupon','jupon',hem=-.812,lengan=0,tebal=.0080,longgar=.004,kibar=.014,lipat=.0015,leher=-.150,ikat=-.580,cekik=.007,tepi='tepi_jupon',tepi_w=.006,tepi_di=('leher',),kerut=0,potong=LUBANG_LENGAN,hem_prof=lambda a:.022*np.exp(-((((a*22/(2*np.pi))%1)-.5)/.055)**2),n=17000)
+ikut_badan(Z,'jupon__jupon'); dua_muka_uv(Z,'jupon__jupon',(X0,X1,Y0,Y1)); ikut_badan(Z,'jupon__tepi_jupon')
+Z.sabuk('sabuk','kulit_sabuk',y=-.742,w=.0200,tebal=.0036,logam='sepuh',keping=17,jns_keping='bulat',ujung=0,besar=2.5,t0=np.pi); Z.cakram_sabuk('sabuk','sepuh',t=W(0),r=.026)
+H=Basinet(Z,[(0,.046),(30,.046),(44,.040),(50,.012),(58,-.050),(68,-.086),(82,-.098),(110,-.098),(145,-.088),(180,-.084)],Yb=.050,Yt=.232,condong=-.020)
+H.cangkang('baja'); H.aventail('rantai',rb=.190,jarak=.0135,n=12000,a0=46.,jumlah=18,paku_='kuningan',lubang=((0,-.012),(.056,.074))); H.mahkota('emas')
+LB=.80; lb=[(0,.0240),(.3,.0220),(.7,.0165),(.92,.0100),(1,.0004)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='sepuh',gelang=(.05,.18),nm='sarung'); Z.gantung(KP,g,sisi=1,logam='sepuh')
+T=Kaku(); pedang_tangan(T,'pedang',LB,lb,logam='baja',hias='sepuh',palang=.090,GP=.056,bong='cakram',br=.025)
+S=Kaku(); dl,bl,_s=perisai_lengkap(S,'segitiga',.50,.62,cekung=.045,atas=-.02,cekung_atas=.004,tegak=.014,paku_='besi_tempa')
+Z.ikut=dict(sepatu='kaki',betis='paha',sarung='sabuk')
+Z.selesai(['celana','berlapis','kaki','paha','rantai','lengan','jupon','sabuk','sarungtangan','helm','pedang','perisai'],'helm',kanan=dict(K=T,grup='pedang',nama='pedang',r=.0140,titik=(-.36,-.60,.25),poros=(-.20,1.,.42),mata=(0,-.4,1.)),perisai=dict(K=S,dalam=dl,belakang=bl,HZ=[0,0,-.050],r=.0098))

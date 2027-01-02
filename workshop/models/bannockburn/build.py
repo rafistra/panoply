@@ -1,0 +1,21 @@
+# Prajurit tombak Skotlandia, Bannockburn 1314: perlengkapan orang berharta sepuluh pound menurut aturan Robert I (1318), bentuk menurut Holkham Bible
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/europe/medieval.py').read(),'europe/medieval.py','exec'))
+Z=Zirah('bannockburn'); K=Z.K
+Z.bahan('rantai','besi','baja','besi_gelap','besi_tempa','linen','kulit_sabuk','tali_kulit','kulit_sarung','gagang','sol','kayu_tombak','kuningan',hose='wol_halus #6d4a33',kulit_sepatu='kulit #2c2220',tunik='wol #7d7f63',haqueton='kapitan #cbbb95',tepi_h='kulit #7a5a3c',tudung_kain='wol #8a3a30',tepi_tudung='pita #cdb98a')
+Z.celana('celana','hose',bawah=-1.545,prof=((-.72,.003),(-.95,.003),(-1.10,.0025),(-1.20,.0015),(-1.55,.0010)),lipat=.0016)
+Z.sepatu('sepatu','kulit_sepatu',tinggi=.046,lancip=.030)
+Z.baju('tunik','tunik',hem=-1.060,lengan=ALL-.012,tebal=.0042,longgar=.002,lengan_prof=[(0,.003),(.25,.003),(.42,.002),(ALL,.001)],kibar=.030,lipat=.016,nl=11,leher=-.112,ikat=-.600,n=22000,tambal='angkat')
+Z.baju('haqueton','haqueton',hem=-.955,lengan=ALL-.050,tebal=.0110,longgar=.003,lengan_prof=[(0,.004),(.22,.006),(.40,.004),(ALL,.001)],kibar=.022,lipat=.007,nl=10,leher=-.116,ikat=-.600,cekik=.009,belah=[('depan',-.72),('belakang',-.72)],tepi='tepi_h',tepi_w=.006,tepi_di=('hem','lengan'),n=26000,tambal='bagi')
+sembunyi_ketiak(Z,'tunik','haqueton')
+Z.sarung_tangan('sarungtangan','rantai',tebal=.0042,lengan=.065)
+Z.sabuk('sabuk','kulit_sabuk',y=-.604,w=.0160,logam='besi_tempa',ujung=.20)
+halus_dagu(Z); Z.tudung('tudung','tudung_kain',rb=.195,muka=((0,-.016),(.058,.074)),tebal=.0062,n=22000,lipat=.003,jarak=.0024,tepi='tepi_tudung',tepi_w=.0045)
+H=Basinet(Z,[(0,.050),(40,.048),(62,.036),(85,.006),(105,-.012),(140,-.026),(180,-.030)],AX=.1060,AF=.1250,AB=.1310,Yb=.054,Yt=.214,condong=-.014,masuk=.0,leher=.0); H.cangkang('besi',jns='besi')
+tt,yy=H.garis_tepi(0.,16,.009); P_=H.muka(tt,yy,H.teb); D_=np.stack([np.sin(tt),0*tt,np.cos(tt)],-1)
+for sg in(1,-1): paku(K,H.tahap('kubah',50,[0,.14,-.02])+'__besi_tempa',P_*[sg,1,1],D_*[sg,1,1],.0028,.0018)
+LB=.78; lb=[(0,.0240),(.3,.0220),(.7,.0165),(.92,.0100),(1,.0004)]
+KP=Kaku(); g=sarung_pedang(KP,LB,lb,logam='besi_tempa',gelang=(.05,.18),nm='pedang'); palang_pedang(KP,'pedang__besi_tempa',.012,L=.085,h=.0055,t=.0078); gagang_pedang(KP,'pedang__gagang',GP=.050); bonggol(KP,'pedang__besi_tempa',-.050,'cakram',r=.0230,t=.0110); Z.gantung(KP,g,sisi=1,lengan_=False,luar=8)
+T=Kaku(); tombak_lengkap(T,-1.245,1.78,.22,.0142,'tombak',bentuk=((0,.14,.26,.45,.80,1),(.0092,.0100,.0150,.0185,.0105,.0006)),besi='besi')
+pr=u_(np.array([-.10,1.,.04])); gk=np.array([-.17,-.38,.305]); mt=np.array([-1.,-.3,.35]); mt=u_(mt-pr*(pr@mt))
+Z.selesai(['celana','sepatu','tunik','haqueton','sarungtangan','sabuk','pedang','tudung','helm','tombak'],'helm',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0142,titik=gk.tolist(),poros=pr.tolist(),mata=mt.tolist(),dua_tangan=dict(r=.0142,nama='tombak_kiri',titik=(gk-pr*.28).tolist(),poros=pr.tolist())))

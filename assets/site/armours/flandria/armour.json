@@ -1,0 +1,748 @@
+{
+ "id": "flandria",
+ "nama": "Milisi kota Flandria",
+ "tahun": 1302,
+ "tempat": "Kortrijk, Flandria, 11 Juli 1302",
+ "sub": "Kortrijk, Flandria",
+ "peta": {
+  "w": "prancis",
+  "x": "Orang kota yang berdiri rapat bersama tetangganya dan mengalahkan ksatria berkuda dengan goedendag."
+ },
+ "lambang": "flandria flanders flemish vlaanderen kortrijk courtrai 1302 golden spurs taji emas goedendag milisi militia brugge bruges gent ghent peti courtrai chest oxford gada club belgia belgium prancis france",
+ "pembuka": "Ia bukan tentara bayaran atau bangsawan. Ia orang kota, mungkin penenun atau tukang, yang ikut pasukan kotanya.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7a3a2c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "berlapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#bda987",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "surkot": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#40606e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_g": {
+   "jenis": "polos",
+   "warna": "#9a764a",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "berlapis",
+  "rantai",
+  "surkot",
+  "sabuk",
+  "pisau",
+  "tudung",
+  "helm",
+  "goedendag"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "berlapis": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "goedendag": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pisau": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "surkot": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tudung": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.2
+  ],
+  [
+   9,
+   0.45,
+   0.2
+  ],
+  [
+   9.6,
+   0.45,
+   0.34
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kaus kaki wol",
+   "petak": 0,
+   "teks": "Kaus kaki panjang dari wol yang pas di kaki.",
+   "kenapa": "Warnanya perkiraan. Flandria terkenal karena wolnya, tetapi cat di ukiran peti sudah tidak ada.",
+   "tombol": "Pakai kaus kaki wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Di ukiran, tungkai para milisi terlihat tanpa pelat. Mereka berperang dengan berjalan kaki.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju berlapis",
+   "petak": 2,
+   "teks": "Baju tebal yang meredam pukulan di bawah rantai.",
+   "kenapa": "Karena tertutup. Rantai hampir selalu dipakai di atas lapisan empuk, jadi kami memasangnya.",
+   "tombol": "Pakai baju berlapis",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 3,
+   "teks": "Anyaman cincin besi berlengan panjang.",
+   "kenapa": "Harganya mahal. Kami memperagakan orang kota yang cukup berada. Yang lain hanya memakai baju berlapis.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju luar berlipit",
+   "petak": 4,
+   "teks": "Baju luar yang jatuh berlipit sampai ke lutut.",
+   "kenapa": "Lambang serikat kerja terlihat di bendera, bukan di baju orang biasa. Jadi kami membiarkannya polos.",
+   "tombol": "Pakai baju luar berlipit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 5,
+   "teks": "Sabuk bergesper yang menahan baju dan rantainya.",
+   "kenapa": "Sabuk membuat sebagian berat rantai bertumpu di pinggul, bukan hanya di bahu.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pisau sabuk",
+   "petak": 6,
+   "teks": "Pisau sehari-hari yang juga berguna dalam perkelahian.",
+   "kenapa": "Di ukiran ada pedang dan golok. Pisau kecil ini perkiraan kami, karena hampir semua orang membawanya.",
+   "tombol": "Ambil pisau sabuk",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tudung rantai",
+   "petak": 7,
+   "teks": "Menutup kepala, leher, dan bahu, dengan bukaan untuk wajah.",
+   "kenapa": "Ukiran memperlihatkan tudung, tetapi kain dan rantai sulit dibedakan. Rantai adalah tafsiran kami.",
+   "tombol": "Pasang tudung rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi besi bulat",
+   "petak": 8,
+   "teks": "Topi besi sederhana tanpa penutup muka.",
+   "kenapa": "Ia harus melihat dan mendengar barisannya. Di ukiran, hanya para ksatria yang memakai helm tertutup.",
+   "tombol": "Pasang topi besi bulat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Goedendag",
+   "petak": 9,
+   "teks": "Tongkat tebal yang melebar ke atas, dengan duri besi di ujungnya.",
+   "kenapa": "Secara harfiah \"selamat siang\", tetapi asal nama itu tidak jelas. Orang Flandria sendiri menyebutnya tongkat berduri.",
+   "tombol": "Ambil goedendag",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Kaus kaki wol",
+   "teks": "Kaus kaki panjang dari wol yang pas di kaki. Warnanya perkiraan. Flandria terkenal karena wolnya, tetapi cat di ukiran peti sudah tidak ada.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit setinggi mata kaki. Di ukiran, tungkai para milisi terlihat tanpa pelat. Mereka berperang dengan berjalan kaki.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "berlapis",
+   "nama": "Baju berlapis",
+   "teks": "Baju tebal yang meredam pukulan di bawah rantai. Karena tertutup. Rantai hampir selalu dipakai di atas lapisan empuk, jadi kami memasangnya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^berlapis__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Anyaman cincin besi berlengan panjang. Harganya mahal. Kami memperagakan orang kota yang cukup berada. Yang lain hanya memakai baju berlapis.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "surkot",
+   "nama": "Baju luar berlipit",
+   "teks": "Baju luar yang jatuh berlipit sampai ke lutut. Lambang serikat kerja terlihat di bendera, bukan di baju orang biasa. Jadi kami membiarkannya polos.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^surkot__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk bergesper yang menahan baju dan rantainya. Sabuk membuat sebagian berat rantai bertumpu di pinggul, bukan hanya di bahu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pisau",
+   "nama": "Pisau sabuk",
+   "teks": "Pisau sehari-hari yang juga berguna dalam perkelahian. Di ukiran ada pedang dan golok. Pisau kecil ini perkiraan kami, karena hampir semua orang membawanya.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pisau__"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung rantai",
+   "teks": "Menutup kepala, leher, dan bahu, dengan bukaan untuk wajah. Ukiran memperlihatkan tudung, tetapi kain dan rantai sulit dibedakan. Rantai adalah tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tudung__"
+    ]
+   ]
+  },
+  {
+   "id": "goedendag",
+   "nama": "Goedendag",
+   "teks": "Tongkat tebal yang melebar ke atas, dengan duri besi di ujungnya. Secara harfiah \"selamat siang\", tetapi asal nama itu tidak jelas. Orang Flandria sendiri menyebutnya tongkat berduri.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^goedendag__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Pita tepi",
+   "teks": "Pita besi berpaku yang memperkuat tepi topi. Bentuk pitanya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi besi",
+   "teks": "Mangkuk besi bulat yang dipakai di atas tudung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "flandria_celana",
+   "kat": "pakaian",
+   "nama": "Kaus kaki wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Kaus kaki panjang dari wol yang pas di kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_berlapis",
+   "kat": "pakaian",
+   "nama": "Baju berlapis",
+   "sebutan": "",
+   "jala": "^berlapis__",
+   "langkah": 3,
+   "bahan": "Linen, kapas atau wol",
+   "teks": "Baju tebal yang meredam pukulan di bawah rantai.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Cincin besi",
+   "teks": "Anyaman cincin besi berlengan panjang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_surkot",
+   "kat": "pakaian",
+   "nama": "Baju luar berlipit",
+   "sebutan": "",
+   "jala": "^surkot__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Baju luar yang jatuh berlipit sampai ke lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, besi",
+   "teks": "Sabuk bergesper yang menahan baju dan rantainya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_pisau",
+   "kat": "senjata",
+   "nama": "Pisau sabuk",
+   "sebutan": "",
+   "jala": "^pisau__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pisau sehari-hari yang juga berguna dalam perkelahian.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "flandria_tudung",
+   "kat": "zirah",
+   "nama": "Tudung rantai",
+   "sebutan": "",
+   "jala": "^tudung__",
+   "langkah": 8,
+   "bahan": "Cincin besi",
+   "teks": "Menutup kepala, leher, dan bahu, dengan bukaan untuk wajah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_helm",
+   "kat": "helm",
+   "nama": "Topi besi bulat",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Besi",
+   "teks": "Topi besi sederhana tanpa penutup muka.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "flandria_goedendag",
+   "kat": "senjata",
+   "nama": "Goedendag",
+   "sebutan": "goedendag",
+   "jala": "^goedendag__",
+   "langkah": 10,
+   "bahan": "Kayu, besi",
+   "teks": "Tongkat tebal yang melebar ke atas, dengan duri besi di ujungnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Topi besi bulat",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Pita tepi",
+   "teks": "Pita besi berpaku yang memperkuat tepi topi. Bentuk pitanya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Topi besi",
+   "teks": "Mangkuk besi bulat yang dipakai di atas tudung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Topi besi, rantai, baju luar berlipit, dan tongkat berduri.",
+   "kenapa": "Helm, baju, dan senjatanya terlihat di ukiran peti dari masa itu. Warnanya perkiraan.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Topi besi sederhana tanpa penutup muka.",
+   "kenapa": "Ia harus melihat dan mendengar barisannya. Di ukiran, hanya para ksatria yang memakai helm tertutup.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Anyaman cincin besi berlengan panjang.",
+   "kenapa": "Harganya mahal. Kami memperagakan orang kota yang cukup berada. Yang lain hanya memakai baju berlapis.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Goedendag dipegang dengan dua tangan, jadi ia tidak membawa perisai.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Di ukiran, tungkai para milisi terlihat tanpa pelat. Mereka berperang dengan berjalan kaki.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pisau sehari-hari yang juga berguna dalam perkelahian.",
+   "kenapa": "Di ukiran ada pedang dan golok. Pisau kecil ini perkiraan kami, karena hampir semua orang membawanya.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, nama, dan cara memakai goedendag.",
+   "judul": "Goedendag, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Goedendag"
+  },
+  {
+   "klaim": "Jalannya pertempuran dan taji emas.",
+   "judul": "Battle of the Golden Spurs, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs"
+  },
+  {
+   "klaim": "Umur, penemuan, dan isi ukiran peti.",
+   "judul": "Courtrai Chest, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Courtrai_Chest"
+  },
+  {
+   "klaim": "Foto ukiran barisan milisi.",
+   "judul": "Goedendag on chest of Kortrijk, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Goedendag_on_chest_of_Kortrijk.jpg"
+  },
+  {
+   "klaim": "Foto goedendag di museum Kortrijk.",
+   "judul": "Goedendags in het museum Kortrijk 1302, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Goedendags_in_het_museum_Kortrijk_1302_9-01-2010_14-20-13.JPG"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa wajahnya terbuka?",
+    [
+     0.027,
+     0.094,
+     0.097
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ia harus melihat dan mendengar barisannya. Di ukiran, hanya para ksatria yang memakai helm tertutup."
+   ],
+   [
+    "rantai",
+    "Apakah semua milisi memilikinya?",
+    [
+     0.047,
+     -0.509,
+     0.095
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak. Harganya mahal. Kami memperagakan orang kota yang cukup berada. Yang lain hanya memakai baju berlapis."
+   ],
+   [
+    "berlapis",
+    "Apakah bagian ini terlihat di ukiran?",
+    [
+     0.066,
+     -0.451,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak, karena tertutup. Rantai hampir selalu dipakai di atas lapisan empuk, jadi kami memasangnya."
+   ],
+   [
+    "surkot",
+    "Kenapa tidak ada lambangnya?",
+    [
+     0.05,
+     -0.698,
+     0.12
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Lambang serikat kerja terlihat di bendera, bukan di baju orang biasa. Jadi kami membiarkannya polos."
+   ]
+  ]
+ }
+}

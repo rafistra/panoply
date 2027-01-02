@@ -1,0 +1,852 @@
+{
+ "id": "churburg",
+ "nama": "Ksatria Churburg",
+ "tahun": 1380,
+ "tempat": "Sluderno, Tirol Selatan, sekitar 1380",
+ "sub": "Sluderno, Tirol Selatan, Italia",
+ "peta": {
+  "w": "italia",
+  "x": "Salah satu zirah pelat tertua yang masih tersimpan di kastel keluarganya, dengan helm bermoncong runcing."
+ },
+ "lambang": "churburg coira schluderns sluderno tirol tyrol italia italy matsch trapp bascinet basinet hounskull visor moncong breastplate kuningan brass 1360 1380 1390 milan milano",
+ "pembuka": "Zirah ini diberi nomor 13 di gudang senjata Churburg. Kain dan kulitnya sudah lama hilang, tetapi bajanya masih utuh.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "lubang": {
+   "jenis": "polos",
+   "warna": "#0b0a0a",
+   "logam": 0,
+   "kasar": 0.95
+  },
+  "sarung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d5c3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#40485a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "berlapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#c9b88f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#33241c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "pita_kuningan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c39a4c",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "berlapis",
+  "sepatu",
+  "paha",
+  "rantai",
+  "dada",
+  "lengan",
+  "sarungtangan",
+  "sarung",
+  "helm",
+  "pedang"
+ ],
+ "ikut": {
+  "sabuk": "sarung",
+  "betis": "paha"
+ },
+ "tunda": [],
+ "datang": {
+  "berlapis": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "dada": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "paha": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "atas_dekat": 0.34,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   9,
+   0.45,
+   0.16
+  ],
+  [
+   9.6,
+   0.45,
+   0.29
+  ],
+  [
+   10,
+   0.45,
+   0.29
+  ],
+  [
+   10.6,
+   0.54,
+   0.29
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kaus kaki wol",
+   "petak": 0,
+   "teks": "Kaus kaki panjang dari wol yang diikat di pinggang.",
+   "kenapa": "Yang tersimpan hanya logamnya. Bahan dan warna pakaian ini perkiraan kami.",
+   "tombol": "Pakai kaus kaki wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju berlapis",
+   "petak": 1,
+   "teks": "Baju tebal di bawah semua logam, tempat zirah diikatkan.",
+   "kenapa": "Beberapa helm di Churburg masih punya lapisan aslinya, dari wol atau kanvas berisi rambut sapi.",
+   "tombol": "Pakai baju berlapis",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 2,
+   "teks": "Sepatu kulit rendah dengan ujung runcing.",
+   "kenapa": "Kami tidak menemukan bukti sepatu baja untuk zirah nomor 13. Jadi kami memilih sepatu kulit biasa.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung kaki",
+   "petak": 3,
+   "teks": "Pelat untuk paha, lutut, dan betis seperti yang umum pada masa itu.",
+   "kenapa": "Kami tidak bisa memastikannya. Bentuknya mengikuti zirah lain dari zaman yang sama.",
+   "tombol": "Pasang pelindung kaki",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 4,
+   "teks": "Anyaman cincin besi yang menutup ketiak, perut bawah, dan punggung.",
+   "kenapa": "Zirah ini tidak punya pelat punggung. Rantailah yang melindungi bagian belakangnya.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelat dada berlempeng",
+   "petak": 5,
+   "teks": "Satu lempeng besar di tengah, diapit lempeng kecil yang dipaku ke tali kulit.",
+   "kenapa": "Rusuk itu menahan ujung senjata supaya tidak meluncur ke leher. Di punggung hanya ada tali kulit bersilang.",
+   "tombol": "Pasang pelat dada berlempeng",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan",
+   "petak": 6,
+   "teks": "Pelat lengan atas, siku bersayap, dan tabung untuk lengan bawah.",
+   "kenapa": "Sayap itu menutup lipatan siku, yang tidak bisa ditutup pelat kaku.",
+   "tombol": "Pasang pelindung lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan jam pasir",
+   "petak": 7,
+   "teks": "Ramping di pergelangan, lalu melebar seperti jam pasir.",
+   "kenapa": "Dengan bentuk ini tangan bebas berputar, dan pelat lengan bisa masuk di bawahnya.",
+   "tombol": "Pasang sarung tangan jam pasir",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk dan sarung pedang",
+   "petak": 8,
+   "teks": "Sabuk rendah di pinggul yang membawa sarung pedang.",
+   "kenapa": "Tidak ada yang tersimpan. Kami meniru sabuk rendah yang umum di patung makam zaman itu.",
+   "tombol": "Ambil sabuk dan sarung pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Basinet bermoncong",
+   "petak": 9,
+   "teks": "Helm runcing dengan penutup muka yang bisa diangkat dan tirai rantai sampai bahu.",
+   "kenapa": "Helm nomor 13 beratnya sekitar 5,7 kg bersama penutup muka dan tirai rantainya.",
+   "tombol": "Pasang basinet bermoncong",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang",
+   "petak": 10,
+   "teks": "Pedang satu tangan yang meruncing, untuk menusuk sela pelat.",
+   "kenapa": "Bentuknya perkiraan kami, mengikuti pedang akhir abad ke-14.",
+   "tombol": "Ambil pedang",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Kaus kaki wol",
+   "teks": "Kaus kaki panjang dari wol yang diikat di pinggang. Yang tersimpan hanya logamnya. Bahan dan warna pakaian ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "berlapis",
+   "nama": "Baju berlapis",
+   "teks": "Baju tebal di bawah semua logam, tempat zirah diikatkan. Beberapa helm di Churburg masih punya lapisan aslinya, dari wol atau kanvas berisi rambut sapi.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^berlapis__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah dengan ujung runcing. Kami tidak menemukan bukti sepatu baja untuk zirah nomor 13. Jadi kami memilih sepatu kulit biasa.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "paha",
+   "nama": "Pelindung kaki",
+   "teks": "Pelat untuk paha, lutut, dan betis seperti yang umum pada masa itu. Kami tidak bisa memastikannya. Bentuknya mengikuti zirah lain dari zaman yang sama.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^paha__"
+    ],
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Anyaman cincin besi yang menutup ketiak, perut bawah, dan punggung. Zirah ini tidak punya pelat punggung. Rantailah yang melindungi bagian belakangnya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "dada",
+   "nama": "Pelat dada berlempeng",
+   "teks": "Satu lempeng besar di tengah, diapit lempeng kecil yang dipaku ke tali kulit. Rusuk itu menahan ujung senjata supaya tidak meluncur ke leher. Di punggung hanya ada tali kulit bersilang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^dada__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan",
+   "teks": "Pelat lengan atas, siku bersayap, dan tabung untuk lengan bawah. Sayap itu menutup lipatan siku, yang tidak bisa ditutup pelat kaku.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan jam pasir",
+   "teks": "Ramping di pergelangan, lalu melebar seperti jam pasir. Dengan bentuk ini tangan bebas berputar, dan pelat lengan bisa masuk di bawahnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "sarung",
+   "nama": "Sabuk dan sarung pedang",
+   "teks": "Sabuk rendah di pinggul yang membawa sarung pedang. Tidak ada yang tersimpan. Kami meniru sabuk rendah yang umum di patung makam zaman itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sarung__"
+    ],
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Pedang satu tangan yang meruncing, untuk menusuk sela pelat. Bentuknya perkiraan kami, mengikuti pedang akhir abad ke-14.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Penutup muka",
+   "teks": "Berputar pada dua poros di pelipis. Celah matanya hanya sekitar 8 mm, dan tepinya berpita kuningan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Rantai lebar yang menutup leher sampai bahu, ditahan tali kulit dan deretan paku di tepi helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Helm baja",
+   "teks": "Satu lembar baja yang puncaknya tinggi dan condong ke belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "churburg_celana",
+   "kat": "pakaian",
+   "nama": "Kaus kaki wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Kaus kaki panjang dari wol yang diikat di pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_berlapis",
+   "kat": "pakaian",
+   "nama": "Baju berlapis",
+   "sebutan": "",
+   "jala": "^berlapis__",
+   "langkah": 2,
+   "bahan": "Linen, kapas",
+   "teks": "Baju tebal di bawah semua logam, tempat zirah diikatkan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah dengan ujung runcing.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_paha",
+   "kat": "zirah",
+   "nama": "Pelindung kaki",
+   "sebutan": "",
+   "jala": "^(paha|betis)__",
+   "langkah": 4,
+   "bahan": "Baja",
+   "teks": "Pelat untuk paha, lutut, dan betis seperti yang umum pada masa itu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Cincin besi",
+   "teks": "Anyaman cincin besi yang menutup ketiak, perut bawah, dan punggung.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_dada",
+   "kat": "zirah",
+   "nama": "Pelat dada berlempeng",
+   "sebutan": "",
+   "jala": "^dada__",
+   "langkah": 6,
+   "bahan": "Baja, kuningan, kulit",
+   "teks": "Satu lempeng besar di tengah, diapit lempeng kecil yang dipaku ke tali kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Baja, kuningan",
+   "teks": "Pelat lengan atas, siku bersayap, dan tabung untuk lengan bawah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan jam pasir",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 8,
+   "bahan": "Baja, kuningan, kulit",
+   "teks": "Ramping di pergelangan, lalu melebar seperti jam pasir.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_sarung",
+   "kat": "senjata",
+   "nama": "Sabuk dan sarung pedang",
+   "sebutan": "",
+   "jala": "^(sarung|sabuk)__",
+   "langkah": 9,
+   "bahan": "Kulit, kuningan",
+   "teks": "Sabuk rendah di pinggul yang membawa sarung pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "churburg_helm",
+   "kat": "helm",
+   "nama": "Basinet bermoncong",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Baja, kuningan, rantai",
+   "teks": "Helm runcing dengan penutup muka yang bisa diangkat dan tirai rantai sampai bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "churburg_pedang",
+   "kat": "senjata",
+   "nama": "Pedang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 11,
+   "bahan": "Baja, kulit",
+   "teks": "Pedang satu tangan yang meruncing, untuk menusuk sela pelat.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Basinet bermoncong",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Penutup muka",
+   "teks": "Berputar pada dua poros di pelipis. Celah matanya hanya sekitar 8 mm, dan tepinya berpita kuningan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Rantai lebar yang menutup leher sampai bahu, ditahan tali kulit dan deretan paku di tepi helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm baja",
+   "teks": "Satu lembar baja yang puncaknya tinggi dan condong ke belakang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Zirah pelat awal dengan pita kuningan di banyak tepi.",
+   "kenapa": "Helm, dada, lengan, dan sarung tangannya terbukti. Pelat kaki, pakaian, dan pedangnya tafsiran atau perkiraan.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm runcing dengan penutup muka yang bisa diangkat dan tirai rantai sampai bahu.",
+   "kenapa": "Helm nomor 13 beratnya sekitar 5,7 kg bersama penutup muka dan tirai rantainya.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Pelat lengan atas, siku bersayap, dan tabung untuk lengan bawah.",
+   "kenapa": "Sayap itu menutup lipatan siku, yang tidak bisa ditutup pelat kaku.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Perisai tidak termasuk zirah nomor 13. Saat pelat makin rapat, perisai juga makin jarang dipakai.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah dengan ujung runcing.",
+   "kenapa": "Kami tidak menemukan bukti sepatu baja untuk zirah nomor 13. Jadi kami memilih sepatu kulit biasa.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Sabuk rendah di pinggul yang membawa sarung pedang.",
+   "kenapa": "Tidak ada yang tersimpan. Kami meniru sabuk rendah yang umum di patung makam zaman itu.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto, berat, dan lapisan helm nomor 13.",
+   "judul": "The 14th Century Bascinet, myArmoury",
+   "url": "https://myarmoury.com/feature_spot_bascinet.html"
+  },
+  {
+   "klaim": "Susunan pelat dada dan tulisannya, lewat tiruan modern.",
+   "judul": "Churburg Breastplate, Iron Gate Armory",
+   "url": "https://irongatearmory.com/product/churburg-breastplate/"
+  },
+  {
+   "klaim": "Bentuk pelindung lengan, lewat tiruan modern.",
+   "judul": "Armour c. 1300-1400, Therion Arms",
+   "url": "https://www.therionarms.com/reenact/therionarms_c1300.html"
+  },
+  {
+   "klaim": "Sejarah kastel dan gudang senjatanya.",
+   "judul": "Castel Coira, suedtirolerland.it",
+   "url": "https://www.suedtirolerland.it/en/highlights/castles-mansions/coira-castle/"
+  },
+  {
+   "klaim": "Keluarga Matsch dan Trapp.",
+   "judul": "How the Grafs Trapp Acquired the Armour, Book and Sword",
+   "url": "https://bookandsword.com/?p=1365"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Seberat apa helmnya?",
+    [
+     0.031,
+     0.086,
+     0.11
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Helm nomor 13 beratnya sekitar 5,7 kg bersama penutup muka dan tirai rantainya."
+   ],
+   [
+    "lengan",
+    "Kenapa ada sayap di siku?",
+    [
+     0.238,
+     -0.508,
+     0.055
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sayap itu menutup lipatan siku, yang tidak bisa ditutup pelat kaku."
+   ],
+   [
+    "rantai",
+    "Kenapa masih perlu rantai?",
+    [
+     0.056,
+     -0.419,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah ini tidak punya pelat punggung. Rantailah yang melindungi bagian belakangnya."
+   ],
+   [
+    "dada",
+    "Untuk apa rusuk berbentuk V di atas?",
+    [
+     0.058,
+     -0.407,
+     0.143
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Rusuk itu menahan ujung senjata supaya tidak meluncur ke leher. Di punggung hanya ada tali kulit bersilang."
+   ]
+  ]
+ }
+}

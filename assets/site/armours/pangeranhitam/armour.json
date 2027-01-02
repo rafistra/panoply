@@ -1,0 +1,977 @@
+{
+ "id": "pangeranhitam",
+ "nama": "Edward, Pangeran Hitam",
+ "tahun": 1376,
+ "tempat": "Canterbury, Inggris, 1376",
+ "sub": "Canterbury, Inggris",
+ "peta": {
+  "w": "britania",
+  "x": "Putra sulung Raja Edward III, dengan zirah seperti di patung makamnya di Canterbury."
+ },
+ "lambang": "pangeran hitam black prince edward woodstock canterbury katedral cathedral makam tomb effigy jupon bascinet basinet poitiers crecy limoges inggris england lili fleur-de-lis singa lion 1376",
+ "pembuka": "Patung makamnya meniru zirah sungguhan sampai letak pakunya. Jupon, perisai, dan sarung tangannya yang asli juga masih ada.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "sarung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7d5c3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#3a2a30",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "berlapis": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#cfc2a2",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#2f211c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "batu_merah": {
+   "jenis": "polos",
+   "warna": "#8e1f2c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batu_biru": {
+   "jenis": "polos",
+   "warna": "#28407c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "mutiara": {
+   "jenis": "polos",
+   "warna": "#e8e2d4",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c89a46",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c2224",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.58
+  },
+  "jupon": {
+   "jenis": "ubin",
+   "peta": "jupon.jpg",
+   "normal": "jupon_n.png",
+   "kuat": 1.0,
+   "warna": "#ffffff",
+   "kasar": 0.94,
+   "logam": 0,
+   "dua": true
+  },
+  "tepi_jupon": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c9a04a",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "berlapis",
+  "kaki",
+  "paha",
+  "rantai",
+  "lengan",
+  "jupon",
+  "sabuk",
+  "sarungtangan",
+  "helm",
+  "pedang",
+  "perisai"
+ ],
+ "ikut": {
+  "sepatu": "kaki",
+  "betis": "paha",
+  "sarung": "sabuk"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "berlapis": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jupon": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "paha": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarung": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sarungtangan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   9,
+   0.45,
+   0.16
+  ],
+  [
+   9.6,
+   0.45,
+   0.28
+  ],
+  [
+   10,
+   0.45,
+   0.28
+  ],
+  [
+   10.6,
+   0.54,
+   0.28
+  ],
+  [
+   11,
+   0.54,
+   0.28
+  ],
+  [
+   11.6,
+   0.7,
+   0.28
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kaus kaki wol",
+   "petak": 0,
+   "teks": "Kaus kaki panjang dari wol, ketat sampai ke pinggang.",
+   "kenapa": "Kakinya tertutup baja seluruhnya. Bahan dan warna kainnya perkiraan kami.",
+   "tombol": "Pakai kaus kaki wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju berlapis",
+   "petak": 1,
+   "teks": "Baju tebal berisi kapas. Zirah diikatkan pada baju seperti ini.",
+   "kenapa": "Baja menahan mata pedang, tetapi pukulannya tetap terasa. Lapisan empuk meredamnya. Potongannya tafsiran kami.",
+   "tombol": "Pakai baju berlapis",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sepatu baja runcing",
+   "petak": 2,
+   "teks": "Bilah baja bertumpuk di atas sepatu kulit yang ujungnya runcing.",
+   "kenapa": "Itu mode sepatu zamannya, dan pembuat zirah ikut menirunya. Sepatu di patung makamnya bahkan lebih panjang.",
+   "tombol": "Pasang sepatu baja runcing",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung kaki",
+   "petak": 3,
+   "teks": "Pelat untuk paha, lutut, dan betis, dengan sayap kecil di lutut.",
+   "kenapa": "Betisnya ya, dengan dua pelat berengsel. Pahanya hanya dari depan dan samping, supaya ia bisa duduk di pelana.",
+   "tombol": "Pasang pelindung kaki",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 4,
+   "teks": "Anyaman cincin besi untuk celah yang tidak tertutup pelat.",
+   "kenapa": "Di patung hanya rantai di lehernya yang terlihat. Baju di bawah kain kami tafsirkan dari kebiasaan masa itu.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung lengan",
+   "petak": 5,
+   "teks": "Bilah di bahu, tabung untuk lengan, dan mangkuk bulat di siku.",
+   "kenapa": "Bisa. Bilah bahunya saling menumpuk, dan sikunya dipasang dengan paku yang bisa berputar.",
+   "tombol": "Pasang pelindung lengan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jupon berlambang",
+   "petak": 6,
+   "teks": "Baju luar berisi kapas dengan lambang Inggris dan Prancis.",
+   "kenapa": "Ayahnya menuntut takhta Prancis. Jupon aslinya berlengan pendek, tetapi di sini kami mengikuti patungnya yang tanpa lengan.",
+   "tombol": "Pakai jupon berlambang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk pinggul dan sarung pedang",
+   "petak": 7,
+   "teks": "Sabuk berkeping bundar yang duduk rendah, dengan sarung pedang merah.",
+   "kenapa": "Sarungnya masih ada di Canterbury, dari kulit merah berpaku emas. Gambar di keping sabuknya kami sederhanakan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sarung tangan kuningan",
+   "petak": 8,
+   "teks": "Sarung tangan logam dengan jari terpisah dan pergelangan melebar.",
+   "kenapa": "Yang asli memang kuningan bersepuh emas, dengan singa kecil di buku jari. Singa itu terlalu kecil untuk kami tiru.",
+   "tombol": "Pasang sarung tangan kuningan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Basinet bermahkota",
+   "petak": 9,
+   "teks": "Helm runcing dengan tirai rantai dan gelang emas berbatu.",
+   "kenapa": "Helm besar itu masih ada. Patung makamnya memakai helm ini, jadi kami mengikuti patungnya.",
+   "tombol": "Pasang basinet bermahkota",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang",
+   "petak": 10,
+   "teks": "Pedang satu tangan yang lurus dan meruncing.",
+   "kenapa": "Hilang. Ada cerita bahwa Oliver Cromwell mengambilnya, tetapi itu tidak terbukti. Bentuknya di sini perkiraan.",
+   "tombol": "Ambil pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai berlambang",
+   "petak": 11,
+   "teks": "Perisai kayu berlapis kulit dengan lili dan singa emas.",
+   "kenapa": "Itu tanda putra sulung. Lambang ayahnya sama, tetapi tanpa pita. Di perisai asli gambarnya timbul, di sini datar.",
+   "tombol": "Ambil perisai berlambang",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Kaus kaki wol",
+   "teks": "Kaus kaki panjang dari wol, ketat sampai ke pinggang. Kakinya tertutup baja seluruhnya. Bahan dan warna kainnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "berlapis",
+   "nama": "Baju berlapis",
+   "teks": "Baju tebal berisi kapas. Zirah diikatkan pada baju seperti ini. Baja menahan mata pedang, tetapi pukulannya tetap terasa. Lapisan empuk meredamnya. Potongannya tafsiran kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^berlapis__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Sepatu baja runcing",
+   "teks": "Bilah baja bertumpuk di atas sepatu kulit yang ujungnya runcing. Itu mode sepatu zamannya, dan pembuat zirah ikut menirunya. Sepatu di patung makamnya bahkan lebih panjang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kaki__"
+    ],
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "paha",
+   "nama": "Pelindung kaki",
+   "teks": "Pelat untuk paha, lutut, dan betis, dengan sayap kecil di lutut. Betisnya ya, dengan dua pelat berengsel. Pahanya hanya dari depan dan samping, supaya ia bisa duduk di pelana.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^paha__"
+    ],
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Anyaman cincin besi untuk celah yang tidak tertutup pelat. Di patung hanya rantai di lehernya yang terlihat. Baju di bawah kain kami tafsirkan dari kebiasaan masa itu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan",
+   "teks": "Bilah di bahu, tabung untuk lengan, dan mangkuk bulat di siku. Bisa. Bilah bahunya saling menumpuk, dan sikunya dipasang dengan paku yang bisa berputar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "jupon",
+   "nama": "Jupon berlambang",
+   "teks": "Baju luar berisi kapas dengan lambang Inggris dan Prancis. Ayahnya menuntut takhta Prancis. Jupon aslinya berlengan pendek, tetapi di sini kami mengikuti patungnya yang tanpa lengan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jupon__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pinggul dan sarung pedang",
+   "teks": "Sabuk berkeping bundar yang duduk rendah, dengan sarung pedang merah. Sarungnya masih ada di Canterbury, dari kulit merah berpaku emas. Gambar di keping sabuknya kami sederhanakan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ],
+    [
+     "^sarung__"
+    ]
+   ]
+  },
+  {
+   "id": "sarungtangan",
+   "nama": "Sarung tangan kuningan",
+   "teks": "Sarung tangan logam dengan jari terpisah dan pergelangan melebar. Yang asli memang kuningan bersepuh emas, dengan singa kecil di buku jari. Singa itu terlalu kecil untuk kami tiru.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sarungtangan__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Pedang satu tangan yang lurus dan meruncing. Hilang. Ada cerita bahwa Oliver Cromwell mengambilnya, tetapi itu tidak terbukti. Bentuknya di sini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai berlambang",
+   "teks": "Perisai kayu berlapis kulit dengan lili dan singa emas. Itu tanda putra sulung. Lambang ayahnya sama, tetapi tanpa pita. Di perisai asli gambarnya timbul, di sini datar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai",
+   "teks": "Menutup leher dan bahu. Tirai ini bisa dilepas: tali kulit dan deretan paku menahannya di tepi helm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_mahkota",
+   "nama": "Gelang emas",
+   "teks": "Gelang emas berdaun dan berbatu di dahi, tanda pangkatnya. Jumlah daun dan warna batunya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_mahkota(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Helm baja",
+   "teks": "Satu lembar baja yang runcing di atas, supaya pukulan meleset.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "pangeranhitam_celana",
+   "kat": "pakaian",
+   "nama": "Kaus kaki wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Kaus kaki panjang dari wol, ketat sampai ke pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_berlapis",
+   "kat": "pakaian",
+   "nama": "Baju berlapis",
+   "sebutan": "",
+   "jala": "^berlapis__",
+   "langkah": 2,
+   "bahan": "Linen, kapas",
+   "teks": "Baju tebal berisi kapas. Zirah diikatkan pada baju seperti ini.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_kaki",
+   "kat": "zirah",
+   "nama": "Sepatu baja runcing",
+   "sebutan": "",
+   "jala": "^(kaki|sepatu)__",
+   "langkah": 3,
+   "bahan": "Baja, kulit",
+   "teks": "Bilah baja bertumpuk di atas sepatu kulit yang ujungnya runcing.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_paha",
+   "kat": "zirah",
+   "nama": "Pelindung kaki",
+   "sebutan": "",
+   "jala": "^(paha|betis)__",
+   "langkah": 4,
+   "bahan": "Baja",
+   "teks": "Pelat untuk paha, lutut, dan betis, dengan sayap kecil di lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Cincin besi",
+   "teks": "Anyaman cincin besi untuk celah yang tidak tertutup pelat.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 6,
+   "bahan": "Baja",
+   "teks": "Bilah di bahu, tabung untuk lengan, dan mangkuk bulat di siku.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_jupon",
+   "kat": "pakaian",
+   "nama": "Jupon berlambang",
+   "sebutan": "",
+   "jala": "^jupon__",
+   "langkah": 7,
+   "bahan": "Beludru, kapas, benang emas",
+   "teks": "Baju luar berisi kapas dengan lambang Inggris dan Prancis.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_sabuk",
+   "kat": "senjata",
+   "nama": "Sabuk pinggul dan sarung pedang",
+   "sebutan": "",
+   "jala": "^(sabuk|sarung)__",
+   "langkah": 8,
+   "bahan": "Kulit, kuningan bersepuh",
+   "teks": "Sabuk berkeping bundar yang duduk rendah, dengan sarung pedang merah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "pangeranhitam_sarungtangan",
+   "kat": "zirah",
+   "nama": "Sarung tangan kuningan",
+   "sebutan": "",
+   "jala": "^sarungtangan__",
+   "langkah": 9,
+   "bahan": "Kuningan bersepuh, kulit",
+   "teks": "Sarung tangan logam dengan jari terpisah dan pergelangan melebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_helm",
+   "kat": "helm",
+   "nama": "Basinet bermahkota",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Baja, rantai, emas",
+   "teks": "Helm runcing dengan tirai rantai dan gelang emas berbatu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "pangeranhitam_pedang",
+   "kat": "senjata",
+   "nama": "Pedang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 11,
+   "bahan": "Baja, kuningan",
+   "teks": "Pedang satu tangan yang lurus dan meruncing.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "pangeranhitam_perisai",
+   "kat": "senjata",
+   "nama": "Perisai berlambang",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 12,
+   "bahan": "Kayu, kulit",
+   "teks": "Perisai kayu berlapis kulit dengan lili dan singa emas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Basinet bermahkota",
+   "teks": "Geser untuk melihat susunannya dari luar ke dalam."
+  },
+  {
+   "nama": "Tirai rantai",
+   "teks": "Menutup leher dan bahu. Tirai ini bisa dilepas: tali kulit dan deretan paku menahannya di tepi helm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Gelang emas",
+   "teks": "Gelang emas berdaun dan berbatu di dahi, tanda pangkatnya. Jumlah daun dan warna batunya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm baja",
+   "teks": "Satu lembar baja yang runcing di atas, supaya pukulan meleset.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam rambut",
+   "teks": "Bagian dalam rambut. Kami membuatnya supaya rambut ini tampak penuh dari semua sisi.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Zirah baja seorang pangeran di bawah kain berlambang.",
+   "kenapa": "Bentuknya terbukti dari patung makam dan benda asli. Lapis yang tersembunyi kami tafsirkan.",
+   "t": 12
+  },
+  "helm": {
+   "isi": "Helm runcing dengan tirai rantai dan gelang emas berbatu.",
+   "kenapa": "Helm besar itu masih ada. Patung makamnya memakai helm ini, jadi kami mengikuti patungnya.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Bilah di bahu, tabung untuk lengan, dan mangkuk bulat di siku.",
+   "kenapa": "Bisa. Bilah bahunya saling menumpuk, dan sikunya dipasang dengan paku yang bisa berputar.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Perisai kayu berlapis kulit dengan lili dan singa emas.",
+   "kenapa": "Itu tanda putra sulung. Lambang ayahnya sama, tetapi tanpa pita. Di perisai asli gambarnya timbul, di sini datar.",
+   "t": 12
+  },
+  "kaki": {
+   "isi": "Bilah baja bertumpuk di atas sepatu kulit yang ujungnya runcing.",
+   "kenapa": "Itu mode sepatu zamannya, dan pembuat zirah ikut menirunya. Sepatu di patung makamnya bahkan lebih panjang.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Sabuk berkeping bundar yang duduk rendah, dengan sarung pedang merah.",
+   "kenapa": "Sarungnya masih ada di Canterbury, dari kulit merah berpaku emas. Gambar di keping sabuknya kami sederhanakan.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Benda asli, lambang, dan surat wasiatnya.",
+   "judul": "Stanley, Historical Memorials of Canterbury",
+   "url": "https://archive.org/stream/historicalmemor00stanuoft/historicalmemor00stanuoft_djvu.txt"
+  },
+  {
+   "klaim": "Cara patung makam dibuat, dan asal julukannya.",
+   "judul": "Scientific study of the tomb of the Black Prince, Courtauld, 2021",
+   "url": "https://courtauld.ac.uk/wp-content/uploads/2021/10/Scientific-study-of-the-tomb-of-the-Black-Prince-sheds-light-on-royal-medieval-England.pdf"
+  },
+  {
+   "klaim": "Makam, pemakaman, dan wasiat.",
+   "judul": "Tomb of Edward, the Black Prince, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Edward,_the_Black_Prince"
+  },
+  {
+   "klaim": "Zirah Inggris abad ke-14.",
+   "judul": "Gardner, Armour in England, Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/44538/pg44538-images.html"
+  },
+  {
+   "klaim": "Foto jupon, perisai, dan sarung tangan.",
+   "judul": "Black Prince Heraldic Achievements, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_Prince_Heraldic_Achievements.JPG"
+  },
+  {
+   "klaim": "Foto patung makam.",
+   "judul": "Edward, the Black Prince, Canterbury, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Edward,_the_Black_Prince,_Canterbury_(2896092290)_(cropped).jpg"
+  }
+ ],
+ "tur": {
+  "t": 12,
+  "henti": [
+   [
+    "helm_kubah",
+    "Bukankah ia punya helm berjambul singa?",
+    [
+     0.031,
+     0.085,
+     0.111
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ya, helm besar itu masih ada. Patung makamnya memakai helm ini, jadi kami mengikuti patungnya."
+   ],
+   [
+    "lengan",
+    "Apakah lengannya masih bisa ditekuk?",
+    [
+     0.24,
+     -0.486,
+     0.049
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bisa. Bilah bahunya saling menumpuk, dan sikunya dipasang dengan paku yang bisa berputar."
+   ],
+   [
+    "rantai",
+    "Dari mana kita tahu ia memakainya?",
+    [
+     0.088,
+     -0.376,
+     0.101
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di patung hanya rantai di lehernya yang terlihat. Baju di bawah kain kami tafsirkan dari kebiasaan masa itu."
+   ],
+   [
+    "berlapis",
+    "Kenapa perlu baju setebal ini?",
+    [
+     0.068,
+     -0.405,
+     0.089
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Baja menahan mata pedang, tetapi pukulannya tetap terasa. Lapisan empuk meredamnya. Potongannya tafsiran kami."
+   ]
+  ]
+ }
+}
