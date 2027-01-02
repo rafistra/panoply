@@ -1,0 +1,859 @@
+{
+ "id": "galloglass",
+ "nama": "Galloglass Irlandia",
+ "tahun": 1521,
+ "tempat": "Irlandia, sekitar 1521",
+ "sub": "Irlandia",
+ "peta": {
+  "w": "britania",
+  "x": "Prajurit bayaran berbaju rantai panjang dengan kapak setinggi orang, barisan inti pasukan para penguasa Irlandia."
+ },
+ "lambang": "galloglass gallowglass gallóglach gallowglasses irlandia ireland irish skotlandia scotland hebrides kapak axe sparth baju rantai mail cotún aketon léine safron saffron dürer durer bascinet kern tentara bayaran mercenary",
+ "pembuka": "Sosok ini kami ambil dari gambar Albrecht Dürer tahun 1521 dan dari ukiran prajurit di sebuah makam di Roscommon.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "rantai_kuning": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#a98548",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "leine": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#c9a866",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "cotun": {
+   "jenis": "anyam",
+   "tekstur": "gambeson",
+   "ubin": 0.115,
+   "kuat": 1.1,
+   "warna": "#b9a47c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tepi_cotun": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4a30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_pisau": {
+   "jenis": "polos",
+   "warna": "#4b2f1d",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "leine",
+  "cotun",
+  "rantai",
+  "kerah",
+  "sabuk",
+  "helm",
+  "pisau",
+  "pedang",
+  "kapak"
+ ],
+ "ikut": {
+  "janggut": "kerah"
+ },
+ "tunda": [],
+ "datang": {
+  "cotun": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "kerah": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "leine": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pisau": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.26
+  ],
+  [
+   9,
+   0.45,
+   0.26
+  ],
+  [
+   9.6,
+   0.63,
+   0.57
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 0,
+   "teks": "Sepatu kulit rendah tanpa hak.",
+   "kenapa": "Di gambar Dürer para prajurit Irlandia memang berbetis telanjang. Orang yang paling kiri memakai sepatu kulit rendah seperti ini.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju linen berlipit",
+   "petak": 1,
+   "teks": "Baju panjang sampai bawah lutut, penuh lipit halus.",
+   "kenapa": "Baju linen Irlandia terkenal dicelup kuning safron. Di gambar Dürer warnanya lebih pucat, jadi kuning muda ini perkiraan kami.",
+   "tombol": "Pakai baju linen berlipit",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaket berlapis",
+   "petak": 2,
+   "teks": "Jaket tebal yang dijahit bergaris, disebut cotún.",
+   "kenapa": "Rantai menahan sayatan, tetapi pukulan tetap terasa. Lapisan kain tebal di bawahnya meredam pukulan itu.",
+   "tombol": "Pasang jaket berlapis",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai panjang",
+   "petak": 3,
+   "teks": "Baju dari ribuan cincin besi, sampai pertengahan paha.",
+   "kenapa": "Di Eropa banyak prajurit sudah memakai pelat baja. Di Irlandia baju rantai masih dipakai, seperti terlihat di makam Roscommon dan gambar Dürer.",
+   "tombol": "Pasang baju rantai panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kerah rantai bergerigi",
+   "petak": 4,
+   "teks": "Lapisan rantai kedua di leher dan bahu dengan tepi bergerigi.",
+   "kenapa": "Bentuk itu kami tiru dari gambar Dürer. Cincin kuningan di tepinya perkiraan kami, supaya polanya terlihat.",
+   "tombol": "Pasang kerah rantai bergerigi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk kulit lebar",
+   "petak": 5,
+   "teks": "Sabuk lebar tempat pedang dan pisau digantung.",
+   "kenapa": "Sabuk juga menahan sebagian berat baju rantai di pinggul, sehingga bahu tidak cepat lelah.",
+   "tombol": "Pakai sabuk kulit lebar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm runcing terbuka",
+   "petak": 6,
+   "teks": "Helm tinggi berpuncak runcing yang menutup telinga dan tengkuk.",
+   "kenapa": "Kami tidak menemukan helm yang pasti milik galloglass. Bentuknya dari ukiran makam dan gambar Dürer, ukurannya perkiraan.",
+   "tombol": "Pasang helm runcing terbuka",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pisau panjang",
+   "petak": 7,
+   "teks": "Pisau bergagang kayu yang disebut scian atau skean.",
+   "kenapa": "Saat lawan terlalu dekat untuk kapak. Sebuah laporan lama menyebut baju rantai, helm, dan pisau sebagai perlengkapan galloglass.",
+   "tombol": "Ambil pisau panjang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang bergagang cincin",
+   "petak": 8,
+   "teks": "Pedang dengan bonggol berbentuk cincin terbuka.",
+   "kenapa": "Cincin terbuka adalah ciri khas pedang Irlandia. Dürer menggambarnya jelas, pada pedang yang jauh lebih besar dari ini.",
+   "tombol": "Ambil pedang bergagang cincin",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kapak sparth",
+   "petak": 9,
+   "teks": "Kapak bermata panjang dengan tangkai sekitar 1,8 meter.",
+   "kenapa": "Laporan lama menyebut panjangnya sekitar enam kaki, kira-kira 1,8 meter, dan matanya mirip pisau tukang sepatu.",
+   "tombol": "Ambil kapak sparth",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah tanpa hak. Di gambar Dürer para prajurit Irlandia memang berbetis telanjang. Orang yang paling kiri memakai sepatu kulit rendah seperti ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "leine",
+   "nama": "Baju linen berlipit",
+   "teks": "Baju panjang sampai bawah lutut, penuh lipit halus. Baju linen Irlandia terkenal dicelup kuning safron. Di gambar Dürer warnanya lebih pucat, jadi kuning muda ini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^leine__"
+    ]
+   ]
+  },
+  {
+   "id": "cotun",
+   "nama": "Jaket berlapis",
+   "teks": "Jaket tebal yang dijahit bergaris, disebut cotún. Rantai menahan sayatan, tetapi pukulan tetap terasa. Lapisan kain tebal di bawahnya meredam pukulan itu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^cotun__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai panjang",
+   "teks": "Baju dari ribuan cincin besi, sampai pertengahan paha. Di Eropa banyak prajurit sudah memakai pelat baja. Di Irlandia baju rantai masih dipakai, seperti terlihat di makam Roscommon dan gambar Dürer.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "kerah",
+   "nama": "Kerah rantai bergerigi",
+   "teks": "Lapisan rantai kedua di leher dan bahu dengan tepi bergerigi. Bentuk itu kami tiru dari gambar Dürer. Cincin kuningan di tepinya perkiraan kami, supaya polanya terlihat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kerah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit lebar",
+   "teks": "Sabuk lebar tempat pedang dan pisau digantung. Sabuk juga menahan sebagian berat baju rantai di pinggul, sehingga bahu tidak cepat lelah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pisau",
+   "nama": "Pisau panjang",
+   "teks": "Pisau bergagang kayu yang disebut scian atau skean. Saat lawan terlalu dekat untuk kapak. Sebuah laporan lama menyebut baju rantai, helm, dan pisau sebagai perlengkapan galloglass.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pisau__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bergagang cincin",
+   "teks": "Pedang dengan bonggol berbentuk cincin terbuka. Cincin terbuka adalah ciri khas pedang Irlandia. Dürer menggambarnya jelas, pada pedang yang jauh lebih besar dari ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak sparth",
+   "teks": "Kapak bermata panjang dengan tangkai sekitar 1,8 meter. Laporan lama menyebut panjangnya sekitar enam kaki, kira-kira 1,8 meter, dan matanya mirip pisau tukang sepatu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Rusuk tengah",
+   "teks": "Garis timbul dari dahi ke puncak. Pukulan lebih mudah tergelincir di kedua sisinya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Deret paku",
+   "teks": "Paku kecil di sepanjang tepi untuk memasang lapisan dalam.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dinding",
+   "nama": "Sisi dan tengkuk",
+   "teks": "Sisi helm turun sampai rahang dan menutup telinga. Wajahnya dibiarkan terbuka.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dinding(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah runcing",
+   "teks": "Puncaknya runcing dan sedikit ke belakang, seperti prajurit di makam Roscommon.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "galloglass_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah tanpa hak.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_leine",
+   "kat": "pakaian",
+   "nama": "Baju linen berlipit",
+   "sebutan": "",
+   "jala": "^leine__",
+   "langkah": 2,
+   "bahan": "Linen",
+   "teks": "Baju panjang sampai bawah lutut, penuh lipit halus.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_cotun",
+   "kat": "zirah",
+   "nama": "Jaket berlapis",
+   "sebutan": "",
+   "jala": "^cotun__",
+   "langkah": 3,
+   "bahan": "Linen dan isian, kulit",
+   "teks": "Jaket tebal yang dijahit bergaris, disebut cotún.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai panjang",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Cincin besi",
+   "teks": "Baju dari ribuan cincin besi, sampai pertengahan paha.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_kerah",
+   "kat": "zirah",
+   "nama": "Kerah rantai bergerigi",
+   "sebutan": "",
+   "jala": "^kerah__",
+   "langkah": 5,
+   "bahan": "Cincin besi, kuningan",
+   "teks": "Lapisan rantai kedua di leher dan bahu dengan tepi bergerigi.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit lebar",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, besi",
+   "teks": "Sabuk lebar tempat pedang dan pisau digantung.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_helm",
+   "kat": "helm",
+   "nama": "Helm runcing terbuka",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Baja",
+   "teks": "Helm tinggi berpuncak runcing yang menutup telinga dan tengkuk.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "galloglass_pisau",
+   "kat": "senjata",
+   "nama": "Pisau panjang",
+   "sebutan": "",
+   "jala": "^pisau__",
+   "langkah": 8,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pisau bergagang kayu yang disebut scian atau skean.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "galloglass_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bergagang cincin",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 9,
+   "bahan": "Baja, kulit",
+   "teks": "Pedang dengan bonggol berbentuk cincin terbuka.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "galloglass_kapak",
+   "kat": "senjata",
+   "nama": "Kapak sparth",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 10,
+   "bahan": "Baja, kayu",
+   "teks": "Kapak bermata panjang dengan tangkai sekitar 1,8 meter.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Rusuk tengah",
+   "teks": "Garis timbul dari dahi ke puncak. Pukulan lebih mudah tergelincir di kedua sisinya.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Deret paku",
+   "teks": "Paku kecil di sepanjang tepi untuk memasang lapisan dalam.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sisi dan tengkuk",
+   "teks": "Sisi helm turun sampai rahang dan menutup telinga. Wajahnya dibiarkan terbuka.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah runcing",
+   "teks": "Puncaknya runcing dan sedikit ke belakang, seperti prajurit di makam Roscommon.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit Irlandia berbaju rantai dengan kapak bertangkai panjang.",
+   "kenapa": "Ia bertahan di tempat saat prajurit ringan mundur. Karena itu ia memakai pelindung berat dan kapak besar.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm tinggi berpuncak runcing yang menutup telinga dan tengkuk.",
+   "kenapa": "Kami tidak menemukan helm yang pasti milik galloglass. Bentuknya dari ukiran makam dan gambar Dürer, ukurannya perkiraan.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baju dari ribuan cincin besi, sampai pertengahan paha.",
+   "kenapa": "Di Eropa banyak prajurit sudah memakai pelat baja. Di Irlandia baju rantai masih dipakai, seperti terlihat di makam Roscommon dan gambar Dürer.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Kapaknya harus dipegang dua tangan, jadi tidak ada tangan yang bebas untuk perisai. Baju rantai dan jaket tebal menggantikannya.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah tanpa hak.",
+   "kenapa": "Di gambar Dürer para prajurit Irlandia memang berbetis telanjang. Orang yang paling kiri memakai sepatu kulit rendah seperti ini.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pisau bergagang kayu yang disebut scian atau skean.",
+   "kenapa": "Saat lawan terlalu dekat untuk kapak. Sebuah laporan lama menyebut baju rantai, helm, dan pisau sebagai perlengkapan galloglass.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Gambar prajurit dan petani Irlandia tahun 1521.",
+   "judul": "A. Dürer, Irish soldiers, Kupferstichkabinett Berlin, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Durer-Irish-16thC.jpg"
+  },
+  {
+   "klaim": "Keraguan tentang asal gambar Dürer.",
+   "judul": "Gallowglass, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galloglass"
+  },
+  {
+   "klaim": "Delapan galloglass di makam Roscommon.",
+   "judul": "Roscommon Friary, Megalithic Ireland",
+   "url": "https://megalithicireland.com/Roscommon%20Friary.html"
+  },
+  {
+   "klaim": "Asal nama, perlengkapan, dan regu tiga orang.",
+   "judul": "A history of Ireland in 100 objects: Galloglass gravestone, The Irish Times",
+   "url": "https://www.irishtimes.com/culture/art-and-design/a-history-of-ireland-in-100-objects-1.474794"
+  },
+  {
+   "klaim": "Mas kawin 1259, kapak enam kaki, dan Knockdoe.",
+   "judul": "Gallowglass: The Scottish Mercenaries Who Shaped Irish History, Medievalists.net",
+   "url": "https://www.medievalists.net/2026/11/gallowglass-the-scottish-mercenaries-who-shaped-irish-history/"
+  },
+  {
+   "klaim": "Bonggol cincin pada pedang Irlandia.",
+   "judul": "Arming Your Gaelic Warrior, Arms & Armor",
+   "url": "https://arms-n-armor.com/blogs/news/arming-your-gaelic-warrior"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ada helm seperti ini yang selamat?",
+    [
+     0.029,
+     0.124,
+     0.047
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kami tidak menemukan helm yang pasti milik galloglass. Bentuknya dari ukiran makam dan gambar Dürer, ukurannya perkiraan."
+   ],
+   [
+    "rantai",
+    "Bukankah baju rantai sudah kuno saat itu?",
+    [
+     0.036,
+     -0.507,
+     0.113
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di Eropa banyak prajurit sudah memakai pelat baja. Di Irlandia baju rantai masih dipakai, seperti terlihat di makam Roscommon dan gambar Dürer."
+   ],
+   [
+    "cotun",
+    "Untuk apa jaket setebal itu?",
+    [
+     0.043,
+     -0.667,
+     0.105
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Rantai menahan sayatan, tetapi pukulan tetap terasa. Lapisan kain tebal di bawahnya meredam pukulan itu."
+   ],
+   [
+    "leine",
+    "Kenapa warnanya kuning?",
+    [
+     0.05,
+     -0.909,
+     0.113
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Baju linen Irlandia terkenal dicelup kuning safron. Di gambar Dürer warnanya lebih pucat, jadi kuning muda ini perkiraan kami."
+   ]
+  ]
+ }
+}

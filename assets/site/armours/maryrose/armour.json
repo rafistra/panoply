@@ -1,0 +1,1007 @@
+{
+ "id": "maryrose",
+ "nama": "Pemanah kapal Mary Rose",
+ "tahun": 1545,
+ "tempat": "Portsmouth, Inggris, 1545",
+ "sub": "Inggris",
+ "peta": {
+  "w": "britania",
+  "x": "Pemanah di kapal perang Raja Henry VIII. Hampir semua barangnya kami tiru dari benda yang tenggelam bersama kapalnya."
+ },
+ "lambang": "mary rose pemanah archer longbow busur panjang yew henry viii tudor inggris england portsmouth solent kapal karam shipwreck bracer jerkin rompi kulit ballock dagger belati topi rajut 1545",
+ "pembuka": "Ia tidak memakai zirah logam. Busur, rompi kulit, belati, dan topinya mengikuti benda asli dari bangkai kapal Mary Rose.",
+ "bahan": {
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "linen_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dec9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_busur": {
+   "jenis": "polos",
+   "warna": "#d8c8a4",
+   "logam": 0,
+   "kasar": 0.8
+  },
+  "bulu_panah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.3,
+   "warna": "#d9d4c6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_panah": {
+   "jenis": "polos",
+   "warna": "#a5824f",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tanduk": {
+   "jenis": "polos",
+   "warna": "#5b4226",
+   "logam": 0,
+   "kasar": 0.42
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "hose": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#3d4a5c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "hose_kaki": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#3d4a5c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "madder": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a13a2c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "jerkin": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4e2c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_jerkin": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4f3019",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "celah_gelap": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8f3226",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kayu_yew": {
+   "jenis": "polos",
+   "warna": "#8a5530",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gubal": {
+   "jenis": "polos",
+   "warna": "#d9bd86",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "boxwood": {
+   "jenis": "polos",
+   "warna": "#b58a4c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rajut": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#4b3323",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kantong": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a6238",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_cakram": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#83552f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bracer": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5c3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "timah": {
+   "jenis": "polos",
+   "warna": "#b9b6ae",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "kemeja",
+  "baju",
+  "jerkin",
+  "sabuk",
+  "helm",
+  "bracer",
+  "panah",
+  "belati",
+  "pedang",
+  "anak",
+  "busur"
+ ],
+ "ikut": {
+  "janggut": "kemeja"
+ },
+ "tunda": [],
+ "datang": {
+  "anak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "baju": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "bracer": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "busur": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "jerkin": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kemeja": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "panah": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.2
+  ],
+  [
+   12,
+   0.45,
+   0.2
+  ],
+  [
+   12.6,
+   0.47,
+   0.46
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol ketat",
+   "petak": 0,
+   "teks": "Celana wol ketat sampai pergelangan kaki.",
+   "kenapa": "Di kapal hanya tersisa potongan kain wol. Bentuk dan warna celana ini perkiraan kami dari pakaian zaman itu.",
+   "tombol": "Pakai celana wol ketat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit rendah bersol rata.",
+   "kenapa": "Sekitar 425 sepatu dan bot. Semuanya tanpa hak. Beberapa orang kaya punya bot sampai paha.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kemeja linen",
+   "petak": 2,
+   "teks": "Kemeja putih tipis di bawah baju wol.",
+   "kenapa": "Linen tidak bertahan di dasar laut. Kami tahu kemeja seperti ini umum pada zaman Tudor, tetapi tidak satu pun tersisa di kapal.",
+   "tombol": "Pakai kemeja linen",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju wol merah",
+   "petak": 3,
+   "teks": "Baju wol berlengan yang dicelup merah dengan akar tanaman.",
+   "kenapa": "Sepotong kain wol menempel pada sebuah rompi kulit di kapal. Kulit itu melindungi warnanya selama lebih dari 400 tahun.",
+   "tombol": "Pakai baju wol merah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Rompi kulit bersayat",
+   "petak": 4,
+   "teks": "Rompi tanpa lengan dengan rok pendek dan sayatan hias kecil.",
+   "kenapa": "Sayatan itu hiasan. Sebagian dari 46 rompi kulit di kapal memang disayat agar tampak bergaya. Letaknya di sini perkiraan kami.",
+   "tombol": "Pakai rompi kulit bersayat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk kulit dan gesper",
+   "petak": 5,
+   "teks": "Sabuk tempat pedang, belati, dan anak panah digantung.",
+   "kenapa": "Kantong anak panah di belakang kanan, belati di depan, dan pedang di kiri, supaya tangan kanan mudah meraih anak panah.",
+   "tombol": "Pakai sabuk kulit dan gesper",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi rajut",
+   "petak": 6,
+   "teks": "Topi wol rajut yang bulat dengan pinggiran sempit.",
+   "kenapa": "Seragam belum dibagikan, jadi tiap orang memakai miliknya sendiri. Topi rajut seperti ini ditemukan beberapa buah.",
+   "tombol": "Pakai topi rajut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pergelangan kulit",
+   "petak": 7,
+   "teks": "Keping kulit di sisi dalam lengan kiri, diikat dua tali.",
+   "kenapa": "Saat dilepas, tali busur menyambar lengan kiri. Keping ini menahannya. Di kapal ditemukan 24 buah, sebagian dicap hiasan.",
+   "tombol": "Pasang pelindung pergelangan kulit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kantong anak panah",
+   "petak": 8,
+   "teks": "Cakram kulit berlubang menahan 24 anak panah agar tidak berdesakan.",
+   "kenapa": "Cakram itu menjaga bulunya tidak rusak dan mudah diambil satu per satu. Cakramnya asli ditemukan, bentuk kantongnya tafsiran kami.",
+   "tombol": "Ambil kantong anak panah",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Belati ballock",
+   "petak": 9,
+   "teks": "Belati bergagang kayu dengan dua bulatan di pangkalnya.",
+   "kenapa": "Bentuknya memang meniru tubuh laki-laki, dan orang Tudor menganggapnya biasa. Ada 65 belati seperti ini di kapal, untuk kerja dan berkelahi.",
+   "tombol": "Ambil belati ballock",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang samping",
+   "petak": 10,
+   "teks": "Pedang lurus dalam sarung kulit di pinggul kiri.",
+   "kenapa": "Seorang pemanah di kapal ditemukan bersama pedang bersarung hias. Bentuk gagang di sini perkiraan kami.",
+   "tombol": "Ambil pedang samping",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Anak panah perang",
+   "petak": 11,
+   "teks": "Anak panah sepanjang 78 cm dengan mata besi kecil berkait.",
+   "kenapa": "Daftar perlengkapan kapal menyebut 9.600 anak panah. Lebih dari 2.300 ditemukan masih utuh, kebanyakan dari kayu poplar.",
+   "tombol": "Ambil anak panah perang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Busur panjang yew",
+   "petak": 12,
+   "teks": "Busur dari satu batang kayu yew sepanjang 1,98 meter.",
+   "kenapa": "Para ahli memperkirakan sekitar 50 kilogram atau lebih. Karena itu anak laki-laki mulai berlatih sejak umur tujuh tahun.",
+   "tombol": "Ambil busur panjang yew",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol ketat",
+   "teks": "Celana wol ketat sampai pergelangan kaki. Di kapal hanya tersisa potongan kain wol. Bentuk dan warna celana ini perkiraan kami dari pakaian zaman itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah bersol rata. Sekitar 425 sepatu dan bot. Semuanya tanpa hak. Beberapa orang kaya punya bot sampai paha.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kemeja",
+   "nama": "Kemeja linen",
+   "teks": "Kemeja putih tipis di bawah baju wol. Linen tidak bertahan di dasar laut. Kami tahu kemeja seperti ini umum pada zaman Tudor, tetapi tidak satu pun tersisa di kapal.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kemeja__"
+    ]
+   ]
+  },
+  {
+   "id": "baju",
+   "nama": "Baju wol merah",
+   "teks": "Baju wol berlengan yang dicelup merah dengan akar tanaman. Sepotong kain wol menempel pada sebuah rompi kulit di kapal. Kulit itu melindungi warnanya selama lebih dari 400 tahun.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^baju__"
+    ]
+   ]
+  },
+  {
+   "id": "jerkin",
+   "nama": "Rompi kulit bersayat",
+   "teks": "Rompi tanpa lengan dengan rok pendek dan sayatan hias kecil. Sayatan itu hiasan. Sebagian dari 46 rompi kulit di kapal memang disayat agar tampak bergaya. Letaknya di sini perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jerkin__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit dan gesper",
+   "teks": "Sabuk tempat pedang, belati, dan anak panah digantung. Kantong anak panah di belakang kanan, belati di depan, dan pedang di kiri, supaya tangan kanan mudah meraih anak panah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "bracer",
+   "nama": "Pelindung pergelangan kulit",
+   "teks": "Keping kulit di sisi dalam lengan kiri, diikat dua tali. Saat dilepas, tali busur menyambar lengan kiri. Keping ini menahannya. Di kapal ditemukan 24 buah, sebagian dicap hiasan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bracer__"
+    ]
+   ]
+  },
+  {
+   "id": "panah",
+   "nama": "Kantong anak panah",
+   "teks": "Cakram kulit berlubang menahan 24 anak panah agar tidak berdesakan. Cakram itu menjaga bulunya tidak rusak dan mudah diambil satu per satu. Cakramnya asli ditemukan, bentuk kantongnya tafsiran kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panah__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati ballock",
+   "teks": "Belati bergagang kayu dengan dua bulatan di pangkalnya. Bentuknya memang meniru tubuh laki-laki, dan orang Tudor menganggapnya biasa. Ada 65 belati seperti ini di kapal, untuk kerja dan berkelahi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang samping",
+   "teks": "Pedang lurus dalam sarung kulit di pinggul kiri. Seorang pemanah di kapal ditemukan bersama pedang bersarung hias. Bentuk gagang di sini perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "anak",
+   "nama": "Anak panah perang",
+   "teks": "Anak panah sepanjang 78 cm dengan mata besi kecil berkait. Daftar perlengkapan kapal menyebut 9.600 anak panah. Lebih dari 2.300 ditemukan masih utuh, kebanyakan dari kayu poplar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^anak__"
+    ]
+   ]
+  },
+  {
+   "id": "busur",
+   "nama": "Busur panjang yew",
+   "teks": "Busur dari satu batang kayu yew sepanjang 1,98 meter. Para ahli memperkirakan sekitar 50 kilogram atau lebih. Karena itu anak laki-laki mulai berlatih sejak umur tujuh tahun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^busur__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran topi",
+   "teks": "Pinggiran sempit dari rajutan yang sama. Lebarnya di sini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah topi rajut",
+   "teks": "Wol dirajut melingkar, lalu dipadatkan dengan air supaya hangat dan tahan hujan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "maryrose_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol ketat",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol ketat sampai pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah bersol rata.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_kemeja",
+   "kat": "pakaian",
+   "nama": "Kemeja linen",
+   "sebutan": "",
+   "jala": "^kemeja__",
+   "langkah": 3,
+   "bahan": "Linen",
+   "teks": "Kemeja putih tipis di bawah baju wol.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_baju",
+   "kat": "pakaian",
+   "nama": "Baju wol merah",
+   "sebutan": "",
+   "jala": "^baju__",
+   "langkah": 4,
+   "bahan": "Wol celup madder",
+   "teks": "Baju wol berlengan yang dicelup merah dengan akar tanaman.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_jerkin",
+   "kat": "pakaian",
+   "nama": "Rompi kulit bersayat",
+   "sebutan": "",
+   "jala": "^jerkin__",
+   "langkah": 5,
+   "bahan": "Kulit",
+   "teks": "Rompi tanpa lengan dengan rok pendek dan sayatan hias kecil.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit dan gesper",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, kuningan",
+   "teks": "Sabuk tempat pedang, belati, dan anak panah digantung.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_helm",
+   "kat": "pakaian",
+   "nama": "Topi rajut",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Wol",
+   "teks": "Topi wol rajut yang bulat dengan pinggiran sempit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_bracer",
+   "kat": "zirah",
+   "nama": "Pelindung pergelangan kulit",
+   "sebutan": "",
+   "jala": "^bracer__",
+   "langkah": 8,
+   "bahan": "Kulit",
+   "teks": "Keping kulit di sisi dalam lengan kiri, diikat dua tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "maryrose_panah",
+   "kat": "senjata",
+   "nama": "Kantong anak panah",
+   "sebutan": "",
+   "jala": "^panah__",
+   "langkah": 9,
+   "bahan": "Kulit, kayu poplar, bulu",
+   "teks": "Cakram kulit berlubang menahan 24 anak panah agar tidak berdesakan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "maryrose_belati",
+   "kat": "senjata",
+   "nama": "Belati ballock",
+   "sebutan": "",
+   "jala": "^belati__",
+   "langkah": 10,
+   "bahan": "Kayu boxwood, baja, kulit",
+   "teks": "Belati bergagang kayu dengan dua bulatan di pangkalnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "maryrose_pedang",
+   "kat": "senjata",
+   "nama": "Pedang samping",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 11,
+   "bahan": "Baja, kulit",
+   "teks": "Pedang lurus dalam sarung kulit di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "maryrose_anak",
+   "kat": "senjata",
+   "nama": "Anak panah perang",
+   "sebutan": "",
+   "jala": "^anak__",
+   "langkah": 12,
+   "bahan": "Poplar, bulu, besi",
+   "teks": "Anak panah sepanjang 78 cm dengan mata besi kecil berkait.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "maryrose_busur",
+   "kat": "senjata",
+   "nama": "Busur panjang yew",
+   "sebutan": "",
+   "jala": "^busur__",
+   "langkah": 13,
+   "bahan": "Kayu yew, tanduk, rami",
+   "teks": "Busur dari satu batang kayu yew sepanjang 1,98 meter.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pinggiran topi",
+   "teks": "Pinggiran sempit dari rajutan yang sama. Lebarnya di sini perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah topi rajut",
+   "teks": "Wol dirajut melingkar, lalu dipadatkan dengan air supaya hangat dan tahan hujan.",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pemanah kapal dengan busur setinggi lebih dari orang.",
+   "kenapa": "Ia harus bebas menarik busur berat dan bergerak di geladak yang sempit. Rompi kulit cukup untuk itu, zirah baja akan menghalangi.",
+   "t": 13
+  },
+  "helm": {
+   "isi": "Topi wol rajut yang bulat dengan pinggiran sempit.",
+   "kenapa": "Seragam belum dibagikan, jadi tiap orang memakai miliknya sendiri. Topi rajut seperti ini ditemukan beberapa buah.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Keping kulit di sisi dalam lengan kiri, diikat dua tali.",
+   "kenapa": "Saat dilepas, tali busur menyambar lengan kiri. Keping ini menahannya. Di kapal ditemukan 24 buah, sebagian dicap hiasan.",
+   "t": 8
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Busur panjang ditarik dengan dua tangan. Para pemanah di geladak berlindung di balik papan di sisi kapal.",
+   "t": 13
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah bersol rata.",
+   "kenapa": "Sekitar 425 sepatu dan bot. Semuanya tanpa hak. Beberapa orang kaya punya bot sampai paha.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Cakram kulit berlubang menahan 24 anak panah agar tidak berdesakan.",
+   "kenapa": "Cakram itu menjaga bulunya tidak rusak dan mudah diambil satu per satu. Cakramnya asli ditemukan, bentuk kantongnya tafsiran kami.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Kerangka pemanah, busur, dan pedangnya.",
+   "judul": "The Archer Royal, Mary Rose Trust",
+   "url": "https://maryrose.org/meet-the-crew/the-archer-royal/"
+  },
+  {
+   "klaim": "Ukuran busur dan anak panah.",
+   "judul": "Longbows and Arrows, Mary Rose Trust",
+   "url": "https://maryrose.org/discover/collections/the-weaponry-of-the-mary-rose/longbows-and-arrows/"
+  },
+  {
+   "klaim": "Ikatan anak panah dengan cakram kulit.",
+   "judul": "Arrow bundle 81A0116, Mary Rose Trust",
+   "url": "https://maryrose.org/artefacts/arrow-bundle/"
+  },
+  {
+   "klaim": "Rompi kulit dari kapal.",
+   "judul": "Leather jerkin 81A2592, Mary Rose Trust",
+   "url": "https://maryrose.org/artefacts/leather-jerkin/"
+  },
+  {
+   "klaim": "Pakaian, topi, sepatu, dan warna merah.",
+   "judul": "Style and society on the Mary Rose, Mary Rose Trust",
+   "url": "https://maryrose.org/style-and-society-on-the-mary-rose/"
+  },
+  {
+   "klaim": "Belati dengan gagang kayu.",
+   "judul": "Ballock dagger 78A0124, Mary Rose Trust",
+   "url": "https://maryrose.org/artefacts/ballock-dagger/"
+  },
+  {
+   "klaim": "Pelindung pergelangan bercap.",
+   "judul": "Wrist guard 82A1524, Mary Rose Trust",
+   "url": "https://maryrose.org/artefacts/wrist-guard/"
+  },
+  {
+   "klaim": "Cincin baju rantai yang ditemukan di kapal.",
+   "judul": "Links of Tudor Chain Mail Analyzed, Archaeology Magazine",
+   "url": "https://archaeology.org/news/2020/04/28/200429-england-chain-mail/"
+  },
+  {
+   "klaim": "Hari tenggelam dan jumlah korban.",
+   "judul": "Mary Rose, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary_Rose"
+  }
+ ],
+ "tur": {
+  "t": 13,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah semua awak memakai topi yang sama?",
+    [
+     0.031,
+     0.122,
+     0.17
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Tidak. Seragam belum dibagikan, jadi tiap orang memakai miliknya sendiri. Topi rajut seperti ini ditemukan beberapa buah."
+   ],
+   [
+    "bracer",
+    "Untuk apa keping kulit ini?",
+    [
+     0.288,
+     -0.649,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Saat dilepas, tali busur menyambar lengan kiri. Keping ini menahannya. Di kapal ditemukan 24 buah, sebagian dicap hiasan."
+   ],
+   [
+    "kemeja",
+    "Kenapa kemeja ini disebut perkiraan?",
+    [
+     0.054,
+     -0.485,
+     0.087
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Linen tidak bertahan di dasar laut. Kami tahu kemeja seperti ini umum pada zaman Tudor, tetapi tidak satu pun tersisa di kapal."
+   ],
+   [
+    "baju",
+    "Kenapa merahnya masih diketahui?",
+    [
+     0.044,
+     -0.482,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sepotong kain wol menempel pada sebuah rompi kulit di kapal. Kulit itu melindungi warnanya selama lebih dari 400 tahun."
+   ]
+  ]
+ }
+}

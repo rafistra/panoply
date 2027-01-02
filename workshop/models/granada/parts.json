@@ -1,0 +1,323 @@
+{
+ "id": "granada",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d0a545",
+   "logam": 1,
+   "kasar": 0.25
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_putih": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dec9",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "marlota": {
+   "jenis": "ubin",
+   "peta": "marlota.jpg",
+   "kasar": 0.92
+  },
+  "galon": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8f8a3c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "imama": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d8ccb2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "qamis": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d2c8b2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7e3c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a8562a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tahali": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8c2a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.3,
+   "warna": "#c99a45",
+   "logam": 1,
+   "kasar": 0.36,
+   "dua": true
+  },
+  "email_hijau": {
+   "jenis": "polos",
+   "warna": "#1f6b45",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "email_merah": {
+   "jenis": "polos",
+   "warna": "#8c2620",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "email_putih": {
+   "jenis": "polos",
+   "warna": "#e8e4d6",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "email_biru": {
+   "jenis": "polos",
+   "warna": "#2a4a7a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "adarga": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a3323",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "adarga_tepi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#51241a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sulam": {
+   "jenis": "polos",
+   "warna": "#c9a25a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rumbai": {
+   "jenis": "polos",
+   "warna": "#8c2a22",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sarung_m": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5a2a20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "qamis",
+  "rantai",
+  "marlota",
+  "sabuk",
+  "imama",
+  "helm",
+  "jineta",
+  "perisai"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "janggut": "imama"
+ },
+ "grup": [
+  "celana",
+  "helm",
+  "imama",
+  "janggut",
+  "jineta",
+  "marlota",
+  "perisai",
+  "qamis",
+  "rantai",
+  "sabuk",
+  "sepatu"
+ ],
+ "tahap": [
+  "enamel",
+  "rusuk",
+  "pelipis",
+  "bola",
+  "dinding",
+  "kubah",
+  "tali",
+  "dalam"
+ ],
+ "jala": [
+  "celana__linen_putih",
+  "imama__imama",
+  "janggut__rambut",
+  "janggut__rambut_kepala",
+  "jineta__baja",
+  "jineta__email_hijau",
+  "jineta__email_merah",
+  "jineta__email_putih",
+  "jineta__emas",
+  "jineta__gading",
+  "jineta__sarung_m",
+  "jineta__sulam",
+  "jineta__tahali",
+  "kabuto_bola__emas_helm",
+  "kabuto_dalam__linen",
+  "kabuto_dinding__emas_helm",
+  "kabuto_enamel__email_biru",
+  "kabuto_enamel__email_hijau",
+  "kabuto_enamel__email_merah",
+  "kabuto_enamel__email_putih",
+  "kabuto_enamel__emas_helm",
+  "kabuto_kubah__emas_helm",
+  "kabuto_pelipis__email_hijau",
+  "kabuto_pelipis__email_merah",
+  "kabuto_pelipis__email_putih",
+  "kabuto_pelipis__emas_helm",
+  "kabuto_rusuk__emas_helm",
+  "kabuto_tali__tali_kulit",
+  "marlota__emas",
+  "marlota__galon",
+  "marlota__marlota",
+  "perisai__adarga",
+  "perisai__adarga_tepi",
+  "perisai__emas",
+  "perisai__rumbai",
+  "perisai__sulam",
+  "perisai__tali_pegangan",
+  "qamis__qamis",
+  "rantai__rantai",
+  "sabuk__emas",
+  "sabuk__tahali",
+  "sepatu__sepatu_kulit",
+  "sepatu__sol",
+  "sepatu__tepi_kulit"
+ ],
+ "siaga": 8.0
+}
