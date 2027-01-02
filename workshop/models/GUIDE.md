@@ -158,3 +158,18 @@ Pelajaran: periksa langkah pertama dari belakang, karena kulit mudah menembus ce
 - Fungsi yang mengubah bentuk bagian lentur harus mengubah `Z.kunci` juga. Kalau tidak, bobot lama dari simpanan terpakai lagi dan jumlah titiknya tidak cocok.
 - Nama tahap helm di `data.py` (`tahap=dict(...)`) harus sama dengan nama di `H.tahap(...)`. `eastern/text.py` melaporkan tahap yang belum punya teks.
 - Latar `greece` dan `aegean` dibuat dengan `workshop/models/maps/greek_backgrounds.py`.
+
+## Zirah Romawi: alat tambahan di `roman/`
+
+60 zirah dari Villanova sampai Honorius memakai alat `eastern/` dan `greek/` ditambah `workshop/models/roman/kit.py`, yang menjalankan berkas lain di folder itu. Cara membangun, memotret, dan menyusun teksnya sama dengan bagian Eropa Timur. Legiuner tahun 125 lebih lama dan tidak memakai alat ini.
+
+- `cuirass.py`: `segmentata`, `hamata`, `bahu_ganda`, `squamata`, `pektoral`, `cingulum`, `caligae`, `focale`, `tunika`, `mantel`, `medali`, `manica_kain`, `manica_logam`, `galerus`.
+- `helmets.py`: `helm_montefortino`, `helm_coolus`, `helm_galea`, `helm_bubungan`, jambul, bulu, dan karangan daun. `masks.py` untuk helm bertopeng, `gladiators.py` untuk helm gladiator dan `ocrea_tinggi`.
+- `weapons.py`: `gladius`, `pugio`, `pilum`, `hasta`, `trisula`, `sica`, `jala_gladiator`. `standards.py`: `tiang`, `vexillum`, `elang`, `naga`, `cornu`, `kulit_hewan`.
+- `late.py`: Romawi akhir, misalnya `bulatan`, `sabuk_permata`, `bros_bahu`, `kalung_batang`. `relief.py`: gambar timbul.
+- Perisai: `scutum`, `lonjong_datar`, atau `bundar_`, lalu `perisai_siap`. Pegangannya mendatar di balik umbo, kecuali `datar=False`.
+- Benda bergambar atau bertulisan di tangan perlu `mata=(1,0,0)` di `kanan=` supaya mukanya menghadap depan dan tulisannya tidak terbalik.
+- Nama grup di `siaga_sesudah` pada `Z.selesai` harus lebih awal daripada semua benda yang digenggam. Kalau tidak, tangan tetap terbuka.
+- `motif_kain(..., halus=40)` untuk corak di kain yang banyak lipatannya.
+- Batas 260.000 segitiga cepat habis oleh jambul, rantai, dan relief. Kalau bangun gagal, catatannya menampilkan jala terbesar.
+- Latar `italy`, `arena`, `frontier`, dan `syria` dibuat dengan `workshop/models/maps/roman_backgrounds.py`.

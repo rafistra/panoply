@@ -140,9 +140,10 @@ def _pteruges_bahu(s,nm,bahan,s0=.030,s1=.110,n=9,sudut=100.,isi=.88,naik=.0030,
     """lidah-lidah pendek di atas lengan atas"""
     U=np.minimum(s.B,s.L); KL=s._licin(U,naik); f,_=s.jalan_lengan(); nb_=7; q=np.linspace(-1,1,3)
     for i in range(n):
-        a=W(-sudut)+2*W(sudut)*(i+.5)/n; da=W(sudut)/n*isi; P_=[]
+        a=W(-sudut)+2*W(sudut)*(i+.5)/n; da=W(sudut)/n*isi; P_=[]; rk=0.
         for v in np.linspace(0,1,nb_):
-            x=s0+(s1-s0)*v; c=f(x); t=u_(f(x,1)); u=u_(np.array([.25,1.,0])-t*(t@np.array([.25,1.,0]))); w=np.cross(t,u); b=a+da*q; d=np.cos(b)[:,None]*u+np.sin(b)[:,None]*w; r=radius(KL.F,s.lo,s.h,np.broadcast_to(c,d.shape),d,.20); P_.append(c+d*(np.maximum(r.max(),r)*.5+r*.5+kembang*v**1.4)[:,None])
+            x=s0+(s1-s0)*v; c=f(x); t=u_(f(x,1)); u=u_(np.array([.25,1.,0])-t*(t@np.array([.25,1.,0]))); w=np.cross(t,u); b=a+da*q; d=np.cos(b)[:,None]*u+np.sin(b)[:,None]*w; r=radius(KL.F,s.lo,s.h,np.broadcast_to(c,d.shape),d,.20); rk=max(rk,float(r.max())); P_.append(c+d*(np.maximum(r.max(),r)*.5+r*.5+kembang*v**1.4)[:,None])
+        if rk>getattr(s,'batas_lengan',9.): continue      # lidah yang jatuh di dada, bukan di lengan
         P_=np.stack(P_,1); ct=f((s0+s1)/2)
         for bh,o,tb,S in [(bahan,0.,teb,P_)]+([(tepi,teb,.0008,P_[:,-2:])] if tepi else []):
             K2=Kaku(); from scipy.interpolate import RegularGridInterpolator as RG; v_=np.linspace(0,1,S.shape[1]); g=RG((q,v_),S,bounds_error=False,fill_value=None); K2.lembar('x',lambda a_,b_:g(np.stack(np.broadcast_arrays(np.asarray(a_,float),np.asarray(b_,float)),-1)),q,v_,o,tb,lambda Q,ct=ct:Q-ct); m=K2.hasil()['x']; m=tuple(m[:3])+(np.zeros((len(m[0]),2)),)
@@ -357,7 +358,7 @@ def linotoraks(Z,nm='zirah',bahan='linen_putih',tepi='biru',ikat='tali_kulit',y0
 def otot_perunggu(Z,nm='zirah',bahan='perunggu_terang',y0=-.600,ptera='kulit',panjang=.150,n=24,lapis=2,bahu=True,ptera_bahu=True,turun=.055,tepi_ptera=None,k=1.,y_leher=-.245,lidah=None):
     """zirah berotot dua lembar dengan rumbai pinggul dan bahu"""
     if ptera: Z.pteruges(nm,ptera,y0=y0-.010,panjang=panjang,n=n,lapis=lapis,tepi=tepi_ptera)
-    Z.zirah_dada(nm,bahan,y0=y0,y_leher=y_leher,y_ketiak=-.395,ruang=.007,relief=otot(k),kembang=.016,tepi=.0030,nu=97,nv=81,bawah=lambda t:-turun*np.clip(np.cos(t),0,1)**3); Z.tambah_medan((nm+'__',))
+    Z.zirah_dada(nm,bahan,y0=y0,y_leher=y_leher,y_ketiak=-.395,ruang=.007,relief=otot(k),kembang=.016,tepi=.0030,nu=getattr(Z,'otot_nu',97),nv=getattr(Z,'otot_nv',81),bawah=lambda t:-turun*np.clip(np.cos(t),0,1)**3); Z.tambah_medan((nm+'__',))
     if ptera and ptera_bahu: Z.pteruges_bahu(nm,ptera,tepi=tepi_ptera)
     if bahu: Z._lidah_bahu(nm,bahan,x=.092,lebar=.030,y0=-.275,a0=24,a1=150,teb=.0016,kaku=.6,gulung=bahan,bentuk=lidah or(lambda e:1-.25*np.sin(e*np.pi)))
     return Z
@@ -400,10 +401,10 @@ def _tali_penuh(s,nm,bahan,A,S1,S2,w=.0090,teb=.0026,off=.0012,kendur=.010,n=57,
     if hias:
         for z,H_ in((1,G[n:]),(-1,G[:n][::-1])): hias((RG((np.linspace(0,1,n),us),H_),lu,off+teb),z)
 Zirah.tali_penuh=_tali_penuh
-def _telamon(s,KP,g,bahan='tali_kulit',sisi=1,y=-.600,w=.0085,bahu=-.095,teb=.0026,sb=None,nm_tali=None,hias=None,**k):
+def _telamon(s,KP,g,bahan='tali_kulit',sisi=1,y=-.600,w=.0085,bahu=-.095,teb=.0026,sb=None,nm_tali=None,hias=None,off=.0012,**k):
     """menggantung sarung pedang pada tali yang menyeberang dada dari bahu kanan (sisi=1: pedang di pinggul kiri)"""
     K0=s.K; lama=(getattr(s,'Sb',None),getattr(s,'ys',None),getattr(s,'sabuk_teb',None),getattr(s,'luar',None)); s.K=Kaku(); s.sabuk('x',bahan,y=y,w=.008,ujung=0); s.K=K0; nm=next(iter(KP.hasil())).split('__')[0]; R,T=s.gantung(KP,g,sisi=sisi,tali=bahan,tali_w=min(w*.8,.0085),**k); A=sorted([(float(np.arctan2(p[0]*1.,p[2]-s.CZ)),p) for p in [(R@np.asarray(t,float)+T)*[sisi,1,1] for t in g]],key=lambda a:abs(a[0])); S=[s.Sb(a,0.,.0) for a,_ in(A[0],A[-1])]; b=bahu*sisi
-    s.tali_penuh(nm_tali or nm,bahan,[b,-.180,-.015],S[0],S[1],w=w,teb=teb,hias=hias)
+    s.tali_penuh(nm_tali or nm,bahan,[b,-.180,-.015],S[0],S[1],w=w,teb=teb,hias=hias,off=off)
     if lama[0]: s.Sb,s.ys,s.sabuk_teb,s.luar=lama
 Zirah.telamon=_telamon
 
@@ -460,10 +461,10 @@ def _potong_bidang(s,grup,P0,N_):      # memotong bagian yang mengikuti tulang b
     if q and q[0] in grup: v=np.asarray(MANEKIN['manekin'][0]); s.W['_badan']=(q[0],q[1]&(((v-np.asarray(P0,float))@np.asarray(N_,float))<-.006))
     s.kunci=hashlib.sha1((s.kunci+repr(('potong3',grup,list(map(float,P0)),list(map(float,N_))))).encode()).hexdigest(); return s
 Zirah.potong_bidang=_potong_bidang
-def rambut_panjang(Z,warna='rambut_kepala',y0=-.045,y1=-.275,n=30,sisi=82,nm='rambut',r=.0062,pusat=180,naik=.004,hulu=.070):      # untaian rambut panjang yang keluar dari bawah helm ke bahu dan punggung
+def rambut_panjang(Z,warna='rambut_kepala',y0=-.045,y1=-.275,n=30,sisi=82,nm='rambut',r=.0062,pusat=180,naik=.004,hulu=.070,awal=1.):      # untaian rambut panjang yang keluar dari bawah helm ke bahu dan punggung
     F_=np.minimum(Z.B,.2); rg=np.random.default_rng(7); sm=Kaku()
     for i in range(n):
-        t0=W(pusat-sisi+2*sisi*(i+.5)/n+rg.normal(0,1.)); L=y1*(1-.20*abs((i+.5)/n-.5)*2)*rg.uniform(.94,1.04); y=np.linspace(y0,L,22); q=(y0-y)/(y0-y1); t=t0+.035*np.sin(q*9+i*1.7)*q; d=np.stack([np.sin(t),0*t,np.cos(t)],1); c=np.stack([0*t,y,0*t-.010],1); R=radius(F_,Z.lo,Z.h,c,d,.16); R=np.maximum(np.where(R<.03,hulu,R),hulu); R=np.minimum.accumulate(R[::-1])[::-1] if False else np.maximum(N.gaussian_filter1d(R,1.6,mode='nearest'),R-.001); w=np.interp(q,[0,.1,.8,1],[1,1,.8,.15]); p=c+d*(R+naik+r*.55+.0016*np.cos(q*22+i))[:,None]; sm.pipa(f'{nm}__{warna}',p,r*w,ns=6)
+        t0=W(pusat-sisi+2*sisi*(i+.5)/n+rg.normal(0,1.)); L=y1*(1-.20*abs((i+.5)/n-.5)*2)*rg.uniform(.94,1.04); y=np.linspace(y0,L,22); q=(y0-y)/(y0-y1); t=t0+.035*np.sin(q*9+i*1.7)*q; d=np.stack([np.sin(t),0*t,np.cos(t)],1); c=np.stack([0*t,y,0*t-.010],1); R=radius(F_,Z.lo,Z.h,c,d,.16); R=np.maximum(np.where(R<.03,hulu,R),hulu); R=np.minimum.accumulate(R[::-1])[::-1] if False else np.maximum(N.gaussian_filter1d(R,1.6,mode='nearest'),R-.001); w=np.interp(q,[0,.1 if awal==1. else .3,.8,1],[awal,1,.8,.15]); p=c+d*(R+naik+r*.55+.0016*np.cos(q*22+i))[:,None]; sm.pipa(f'{nm}__{warna}',p,r*w,ns=6)
     for n_,m in sm.hasil().items(): Z.K.tambah(n_,m)
     return Z
 def meander(f,dasar='#e6dec9',garis_='#2b2a2a',n=8,h=96,bingkai=True,kotak=None):      # gambar pita meander berulang, dipakai lewat pita_badan(uv=..)
@@ -605,7 +606,15 @@ def roset_tali(K,nm,bahan,bahan2=None,r=.013,jarak=.040,mulai=.06,sampai=.97):  
 def simpan_gigi(f,atas='#26211f',bawah='#e4dbc6',n=8,garis_=None,tajam=.86):      # pita bergigi segitiga
     im=kanvas(96*n,128,bawah); [poli(im,[(i/n,0),((i+1)/n,0),((i+.5)/n,tajam)],atas) for i in range(n)]; poli(im,[(0,0),(1,0),(1,.06),(0,.06)],atas); garis_ and garis(im,[(0,.97),(1,.97)],garis_,4); simpan_cat(im,f,aus=.15)
 
+def _motif_ubin(m,skala):
+    V=np.asarray(m[0]); F_=np.asarray(m[2]); n_=np.cross(V[F_[:,1]]-V[F_[:,0]],V[F_[:,2]]-V[F_[:,0]]); ax=np.argmax(np.abs(n_)*[1.,.45,1.],1); idx=[];F2=[];uv=[];o=0
+    for k,(a,b) in enumerate(((2,1),(0,2),(0,1))):
+        f=F_[ax==k]
+        if not len(f): continue
+        u,iv=np.unique(f,return_inverse=True); idx.append(u); F2.append(iv.reshape(-1,3)+o); o+=len(u); uv.append(np.stack([V[u,a],-V[u,b]],1)/skala)
+    idx=np.concatenate(idx); return (V[idx],np.asarray(m[1])[idx],np.vstack(F2),np.vstack(uv),np.asarray(m[4])[idx] if len(m)>4 else None),idx
 def _motif_kain(s,nm_bahan,skala=.27):      # gambar ubin pada kain lentur: tiap segitiga memakai proyeksi dari sumbu terdekat
+    if nm_bahan not in s.J and nm_bahan in s.K.Z: m=s.K.hasil()[nm_bahan]; s.K.Z[nm_bahan]=[_motif_ubin(m,skala)[0]]; return s
     for D in(s.J,):
         m=D[nm_bahan]; V=np.asarray(m[0]); F_=np.asarray(m[2]); n_=np.cross(V[F_[:,1]]-V[F_[:,0]],V[F_[:,2]]-V[F_[:,0]]); ax=np.argmax(np.abs(n_)*[1.,.45,1.],1); idx=[];F2=[];uv=[];o=0
         for k,(a,b) in enumerate(((2,1),(0,2),(0,1))):

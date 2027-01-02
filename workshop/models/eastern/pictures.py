@@ -6,7 +6,7 @@ A=Path(__file__).resolve().parents[3]; F=Path(sys.argv[1]); B=lambda n:Image.ope
 def potong(i): return i.crop(i.getchannel('A').point(lambda a:255*(a>10)).getbbox())
 def tinggi(i,h): return i.resize((max(1,round(i.width*h/i.height)),h),Image.LANCZOS)
 for z in sys.argv[2:]:
-    b=B(z+'_badan'); b=potong(b.crop((0,round(b.height/2-(.56+.47)*b.height/2.60),b.width,b.height)));      # tombak panjang dipotong sekitar 2,2 m dari lantai
+    b=B(z+'_badan'); b=potong(b if z in('draconarius','flavinus') else b.crop((0,round(b.height/2-(.56+.47)*b.height/2.60),b.width,b.height)));      # tombak panjang dipotong sekitar 2,2 m dari lantai
     tinggi(b,934).save(A/f'assets/images/figure_{z}.webp',quality=88,method=6); tinggi(b,1000).save(A/f'assets/site/images/figure_{z}.webp',quality=88,method=6)
     B(z+'_dada').resize((420,420),Image.LANCZOS).save(A/f'assets/site/images/head_{z}.webp',quality=88,method=6)
     # kepala: dari puncak helm sampai pangkal leher

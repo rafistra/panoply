@@ -169,7 +169,7 @@ def ekspor(id_,jala_,bobot_={},helm_tahap={},gerak=[],benda={},manekin=True,bata
     glb=struct.pack('<III',0x46546C67,2,28+len(js)+len(bb))+struct.pack('<II',len(js),0x4E4F534A)+js+struct.pack('<II',len(bb),0x004E4942)+bytes(bb); d=f'{AKAR}/page/armours/{id_}'; os.makedirs(d,exist_ok=True)
     G=[[{**k,'pose':qpose(k['pose'])} for k in jl] for jl in gerak]
     json.dump({'glb':base64.b64encode(glb).decode(),'mata':[round(float(x),4) for x in info['mata']],'alas':round(float(info['lantai'])-.007,4),'helm':{'skala':1,'geser':[0,0,0]},'gerak':G,'benda':benda}|tambahan,open(d+'/model.json','w'))
-    print('EKSPOR',id_,'segitiga',nt,'dari batas',batas,'| glb KB',len(glb)//1024); assert nt<=batas,'terlalu banyak segitiga'
+    print('EKSPOR',id_,'segitiga',nt,'dari batas',batas,'| glb KB',len(glb)//1024); nt<=batas or print('terbesar',sorted([(len(m[2]),n) for n,m in M.items()],reverse=True)[:14]) if 'M' in dir() else 0; assert nt<=batas,'terlalu banyak segitiga'
 # ---------------- pemeriksaan ----------------
 def titik_permukaan(V,F,h=.004): Pq=np.asarray(V)[F]; A=np.linalg.norm(np.cross(Pq[:,1]-Pq[:,0],Pq[:,2]-Pq[:,0]),axis=1)/2; n=np.maximum(1,(A/h**2).astype(int)); i=np.repeat(np.arange(len(F)),n); r=np.random.default_rng(0).random((len(i),2)); k=r.sum(1)>1; r[k]=1-r[k]; return Pq[i,0]+r[:,:1]*(Pq[i,1]-Pq[i,0])+r[:,1:]*(Pq[i,2]-Pq[i,0])
 def pose_pada(jalur,t):        # pose (matriks) pada langkah t, sama dengan yang dihitung situs
