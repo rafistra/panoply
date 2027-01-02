@@ -1,0 +1,17 @@
+# Peniup cornu menurut Tiang Trajanus: kulit beruang di kepala, baju rantai berumbai, cornu Pompeii, perisai bundar kecil
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('cornicen'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','kuningan','tulang_gagang','gelap','rantai','bulu_beruang','rambut_kepala',tulang='tulang_gagang #d8cbaa',wol_tunik='wol_halus #a24a36',wol_celana='wol_halus #6e5038',rumbai='linen #b39a68',muka='kulit #7c2c24',kayu_palang='kayu #7a5434')
+Z.brakae('celana','wol_celana',bawah=-1.185)
+Z.caligae(naik=.080,silang=6)
+Z.tunika(hem=-.965,lengan=.240)
+gig=lambda X,Y,Z_:(-.872+.016*np.abs(np.sin(np.arctan2(X,Z_+.01)*17))*1.-Y-.0).astype(F4)
+Z.hamata('rantai',hem=-.885,lengan=.170,potong=gig); Z.helaian('rantai','rumbai',-.855,.058,n=150,r=.0036,ruang=.003,lapis=1,acak=.10,seed=5)
+KP=Kaku(); g=gladius(KP,'pompeii',sarung='kulit_sarung',logam='kuningan'); Z.telamon(KP,g,w=.0105,sisi=1)
+Z.rambut(janggut=False,nm='rambut',tebal=.0060)
+H=Helm(Z,AX=.0960,AF=.1130,AB=.1160,Yb=.030,Yt=.140,pang=2.1,profil=PROFIL_BULAT,rim=lambda t:-.050*ss((q_(t)-70)/40)); kulit_hewan(Z,H,'beruang',nm='kulit',lepas=True,panjang=-.600,bahu=.170)
+T=Kaku(); cornu(T,'terompet',R=.56,a0=-243,a1=45,palang='kayu_palang',kenop='perunggu',corong=.058) 
+S=Kaku(); SP=bundar_(.30,.0); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai')
+Z.ikut=dict(rambut='tunik')
+Z.selesai(['celana','sepatu','tunik','rantai','pedang','kulit','terompet','perisai'],'kulit',kanan=dict(K=T,grup='terompet',nama='cornu',r=.0150,titik=(-.30,-.36,.20),poros=(-.04,.74,-.67),mata=(1.,0,0)),perisai=qp)

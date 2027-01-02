@@ -1,0 +1,951 @@
+{
+ "id": "thorsberg",
+ "nama": "Prajurit rawa Thorsberg",
+ "tahun": 220,
+ "tempat": "Jermanik Utara, sekitar tahun 220 M",
+ "sub": "Jermanik Utara, di luar Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Pemimpin prajurit Jermanik dengan helm bertopeng perak. Semua perlengkapannya meniru temuan dari satu rawa di Jerman utara."
+ },
+ "lambang": "thorsberg thorsbjerg süderbrarup schleswig gottorf jermanik germanic rawa bog topeng mask perak silver rune runes engelhardt celana trousers cakram disc mars perisai shield",
+ "pembuka": "Sekitar tahun 220 M, orang menenggelamkan perlengkapan satu pasukan di rawa sebagai persembahan. Airnya menjaga celana, tunik, dan helm perak sampai sekarang.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "perak_topeng": {
+   "jenis": "polos",
+   "warna": "#c6c8c6",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "bilah_emas": {
+   "jenis": "polos",
+   "warna": "#cdb075",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "rantai_kuning": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#b08a48",
+   "dua": true
+  },
+  "kain_gelap": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2c2623",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6f4030",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#97402f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wajik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7e3427",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tenun_gelap": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#2c3a55",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "tenun_terang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c9a55a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#33472f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "umbai_kuning": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#cfa63f",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "umbai_hitam": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#26221f",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3d27",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "selempang_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6d4028",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.75
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "selempang",
+  "medali",
+  "jubah",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "medali": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.45,
+   0.2
+  ],
+  [
+   9,
+   0.45,
+   0.2
+  ],
+  [
+   9.6,
+   0.45,
+   0.78
+  ],
+  [
+   10,
+   0.45,
+   0.78
+  ],
+  [
+   10.6,
+   0.66,
+   0.78
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana berkaki Thorsberg",
+   "petak": 0,
+   "teks": "Celana wol ketat yang menyatu dengan kaus kaki.",
+   "kenapa": "Celana ini panjangnya 118 cm dan pinggangnya 102 cm. Jadi pemiliknya orang yang kekar dan cukup tinggi.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu kulit Thorsberg",
+   "petak": 1,
+   "teks": "Sepatu dari satu potong kulit dengan paku kecil berlapis perak.",
+   "kenapa": "Paku di tumit itu mungkin menahan tali taji. Jadi pemiliknya mungkin penunggang kuda.",
+   "tombol": "Pakai sepatu kulit Thorsberg",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik wol Thorsberg",
+   "petak": 2,
+   "teks": "Tunik berlengan panjang dengan pita tenun di pergelangan.",
+   "kenapa": "Di pita lengannya ditemukan pewarna merah dan biru. Warna badan tunik di sini perkiraan, karena air rawa mengubah warna kain.",
+   "tombol": "Pakai tunik wol Thorsberg",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Baju rantai bertepi perunggu",
+   "petak": 3,
+   "teks": "Cincin besi dengan tepi cincin perunggu di lengan dan kelim.",
+   "kenapa": "Ada sisa lima atau enam baju rantai, tetapi semuanya tergulung dan berkarat. Panjang dan potongannya di sini tafsiran.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Selempang pedang kulit",
+   "petak": 4,
+   "teks": "Tali kulit dari bahu kanan untuk menggantung pedang.",
+   "kenapa": "Ujung tali masuk ke pengait di bagian depan sarung. Pengait seperti itu banyak ditemukan, tetapi letak talinya tafsiran.",
+   "tombol": "Pakai selempang pedang kulit",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Cakram dada bersepuh emas",
+   "petak": 5,
+   "teks": "Dua cakram 13,2 cm dengan gambar Mars, wajah, dan hewan.",
+   "kenapa": "Gambarnya campuran Romawi dan Jermanik. Cap lumba-lumba yang sama menunjukkan bahwa keduanya dibuat di satu bengkel.",
+   "tombol": "Pasang cakram dada bersepuh emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah berumbai kuning hitam",
+   "petak": 6,
+   "teks": "Kain wol 132 kali 104 cm dengan pita dan rumbai di tepinya.",
+   "kenapa": "Salah satu jubah dari rawa masih tampak kehijauan, dengan rumbai kuning dan hitam. Hijau tua di sini tafsiran kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm topeng Thorsberg",
+   "petak": 7,
+   "teks": "Topeng perak terbuka di mata dan hidung, dengan topi dari bilah emas.",
+   "kenapa": "Wajah perak tertutup biasa untuk helm Romawi. Di sini bagian mata dan hidung terbuka, jadi pemakainya bisa melihat dan bernapas lebih mudah.",
+   "tombol": "Pasang helm topeng Thorsberg",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang bergagang kayu Jermanik",
+   "petak": 8,
+   "teks": "Pedang lurus dengan gagang kayu dan pengait sarung bersepuh emas.",
+   "kenapa": "Prajurit utara sering memakai bilah buatan Romawi dengan gagang setempat. Bilah di rawa ini habis berkarat, jadi ukurannya dari rawa Nydam.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak kayu abu",
+   "petak": 9,
+   "teks": "Tombak 2,4 meter dengan paku perunggu kecil di tengah.",
+   "kenapa": "Paku itu mungkin menandai titik seimbang, tempat tangan memegang. Mata besinya perkiraan, karena yang asli sudah larut.",
+   "tombol": "Ambil tombak kayu abu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai papan bulat",
+   "petak": 10,
+   "teks": "Perisai rata 97 cm dari papan, dengan tepi dan benjolan perunggu.",
+   "kenapa": "Sumber kami tidak menyebut sisa cat, jadi kayunya kami biarkan polos. Bentuk dan benjolannya meniru perisai asli di museum Gottorf.",
+   "tombol": "Ambil perisai papan bulat",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana berkaki Thorsberg",
+   "teks": "Celana wol ketat yang menyatu dengan kaus kaki. Celana ini panjangnya 118 cm dan pinggangnya 102 cm. Jadi pemiliknya orang yang kekar dan cukup tinggi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit Thorsberg",
+   "teks": "Sepatu dari satu potong kulit dengan paku kecil berlapis perak. Paku di tumit itu mungkin menahan tali taji. Jadi pemiliknya mungkin penunggang kuda.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol Thorsberg",
+   "teks": "Tunik berlengan panjang dengan pita tenun di pergelangan. Di pita lengannya ditemukan pewarna merah dan biru. Warna badan tunik di sini perkiraan, karena air rawa mengubah warna kain.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai bertepi perunggu",
+   "teks": "Cincin besi dengan tepi cincin perunggu di lengan dan kelim. Ada sisa lima atau enam baju rantai, tetapi semuanya tergulung dan berkarat. Panjang dan potongannya di sini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Selempang pedang kulit",
+   "teks": "Tali kulit dari bahu kanan untuk menggantung pedang. Ujung tali masuk ke pengait di bagian depan sarung. Pengait seperti itu banyak ditemukan, tetapi letak talinya tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "medali",
+   "nama": "Cakram dada bersepuh emas",
+   "teks": "Dua cakram 13,2 cm dengan gambar Mars, wajah, dan hewan. Gambarnya campuran Romawi dan Jermanik. Cap lumba-lumba yang sama menunjukkan bahwa keduanya dibuat di satu bengkel.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^medali__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah berumbai kuning hitam",
+   "teks": "Kain wol 132 kali 104 cm dengan pita dan rumbai di tepinya. Salah satu jubah dari rawa masih tampak kehijauan, dengan rumbai kuning dan hitam. Hijau tua di sini tafsiran kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bergagang kayu Jermanik",
+   "teks": "Pedang lurus dengan gagang kayu dan pengait sarung bersepuh emas. Prajurit utara sering memakai bilah buatan Romawi dengan gagang setempat. Bilah di rawa ini habis berkarat, jadi ukurannya dari rawa Nydam.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak kayu abu",
+   "teks": "Tombak 2,4 meter dengan paku perunggu kecil di tengah. Paku itu mungkin menandai titik seimbang, tempat tangan memegang. Mata besinya perkiraan, karena yang asli sudah larut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai papan bulat",
+   "teks": "Perisai rata 97 cm dari papan, dengan tepi dan benjolan perunggu. Sumber kami tidak menyebut sisa cat, jadi kayunya kami biarkan polos. Bentuk dan benjolannya meniru perisai asli di museum Gottorf.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng perak terbuka",
+   "teks": "Perak dengan lapisan perunggu di dalam dan lembar emas di luar. Lubangnya satu, lebar di mata dan sempit di hidung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Pita rambut emas",
+   "teks": "Gulungan miring seperti rambut yang disisir, dipisah kawat manik. Di tepinya ada barisan kecil kepala burung, hiasan khas utara.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi bilah perak",
+   "teks": "Bilah perak tipis bersepuh emas dari pelipis ke belakang. Susunannya diperbaiki ahli pada tahun 2015. Alas gelap di bawahnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "thorsberg_celana",
+   "kat": "pakaian",
+   "nama": "Celana berkaki Thorsberg",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol ketat yang menyatu dengan kaus kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit Thorsberg",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu dari satu potong kulit dengan paku kecil berlapis perak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol Thorsberg",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan panjang dengan pita tenun di pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai bertepi perunggu",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi, perunggu",
+   "teks": "Cincin besi dengan tepi cincin perunggu di lengan dan kelim.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_selempang",
+   "kat": "pakaian",
+   "nama": "Selempang pedang kulit",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Tali kulit dari bahu kanan untuk menggantung pedang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_medali",
+   "kat": "zirah",
+   "nama": "Cakram dada bersepuh emas",
+   "sebutan": "",
+   "jala": "^medali__",
+   "langkah": 6,
+   "bahan": "Perunggu, perak, emas",
+   "teks": "Dua cakram 13,2 cm dengan gambar Mars, wajah, dan hewan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah berumbai kuning hitam",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 7,
+   "bahan": "Wol, perunggu",
+   "teks": "Kain wol 132 kali 104 cm dengan pita dan rumbai di tepinya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_helm",
+   "kat": "helm",
+   "nama": "Helm topeng Thorsberg",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Perak, perunggu, emas",
+   "teks": "Topeng perak terbuka di mata dan hidung, dengan topi dari bilah emas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "thorsberg_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bergagang kayu Jermanik",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 9,
+   "bahan": "Besi, kayu, perak, perunggu",
+   "teks": "Pedang lurus dengan gagang kayu dan pengait sarung bersepuh emas.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "thorsberg_tombak",
+   "kat": "senjata",
+   "nama": "Tombak kayu abu",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu abu",
+   "teks": "Tombak 2,4 meter dengan paku perunggu kecil di tengah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "thorsberg_perisai",
+   "kat": "senjata",
+   "nama": "Perisai papan bulat",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu alder, perunggu",
+   "teks": "Perisai rata 97 cm dari papan, dengan tepi dan benjolan perunggu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Topeng perak terbuka",
+   "teks": "Perak dengan lapisan perunggu di dalam dan lembar emas di luar. Lubangnya satu, lebar di mata dan sempit di hidung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita rambut emas",
+   "teks": "Gulungan miring seperti rambut yang disisir, dipisah kawat manik. Di tepinya ada barisan kecil kepala burung, hiasan khas utara.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi bilah perak",
+   "teks": "Bilah perak tipis bersepuh emas dari pelipis ke belakang. Susunannya diperbaiki ahli pada tahun 2015. Alas gelap di bawahnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Topeng perak, cakram emas, dan celana wol dari dasar rawa.",
+   "kenapa": "Pemimpin Jermanik suka memakai benda bergaya Romawi sebagai tanda kedudukan. Mereka mengubahnya menurut selera sendiri.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Topeng perak terbuka di mata dan hidung, dengan topi dari bilah emas.",
+   "kenapa": "Wajah perak tertutup biasa untuk helm Romawi. Di sini bagian mata dan hidung terbuka, jadi pemakainya bisa melihat dan bernapas lebih mudah.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Dua cakram 13,2 cm dengan gambar Mars, wajah, dan hewan.",
+   "kenapa": "Gambarnya campuran Romawi dan Jermanik. Cap lumba-lumba yang sama menunjukkan bahwa keduanya dibuat di satu bengkel.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Perisai rata 97 cm dari papan, dengan tepi dan benjolan perunggu.",
+   "kenapa": "Sumber kami tidak menyebut sisa cat, jadi kayunya kami biarkan polos. Bentuk dan benjolannya meniru perisai asli di museum Gottorf.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu dari satu potong kulit dengan paku kecil berlapis perak.",
+   "kenapa": "Paku di tumit itu mungkin menahan tali taji. Jadi pemiliknya mungkin penunggang kuda.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lurus dengan gagang kayu dan pengait sarung bersepuh emas.",
+   "kenapa": "Prajurit utara sering memakai bilah buatan Romawi dengan gagang setempat. Bilah di rawa ini habis berkarat, jadi ukurannya dari rawa Nydam.",
+   "t": 9
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran celana, tunik, jubah, baju rantai, tombak, dan perisai.",
+   "judul": "C. Engelhardt, Denmark in the Early Iron Age, 1866",
+   "url": "https://archive.org/download/denmarkinearlyir00engeuoft/denmarkinearlyir00engeuoft_djvu.txt"
+  },
+  {
+   "klaim": "Umur persembahan, cakram, helm, dan pengait sarung.",
+   "judul": "C. von Carnap-Bornheim 2025, AmS-Skrifter 29",
+   "url": "https://websok.uis.no/index.php/AmS-Skrifter/article/download/976/517/3639"
+  },
+  {
+   "klaim": "Foto topeng perak di museum.",
+   "judul": "Wikimedia Commons, Thorsberg Moor Reitermaske",
+   "url": "https://commons.wikimedia.org/wiki/File:Thorsberg_Moor_Reitermaske.jpg"
+  },
+  {
+   "klaim": "Foto perisai kayu di museum.",
+   "judul": "Wikimedia Commons, Thorsberg Shields",
+   "url": "https://commons.wikimedia.org/wiki/File:Thorsberg_Shields.jpg"
+  },
+  {
+   "klaim": "Potongan celana dan nomor museumnya.",
+   "judul": "Wijnhoven, Moskvin and Moskvina, The Thorsberg trousers",
+   "url": "https://www.sketchfab.com/3d-models/the-thorsberg-trousers-3d-reconstruction-ba4e5bc40d0b459fb79662c15c4e6fe7"
+  },
+  {
+   "klaim": "Kain dan potongan tunik.",
+   "judul": "Wijnhoven, Moskvin and Moskvina, The Thorsberg tunic",
+   "url": "https://zenodo.org/records/10349711"
+  },
+  {
+   "klaim": "Pola dan warna pita di lengan tunik.",
+   "judul": "S. Odstrčilová 2022, Archaeological Textiles Review 64",
+   "url": "https://tidsskrift.dk/atr/article/download/166610/207707/371034"
+  },
+  {
+   "klaim": "Tulisan rune di ujung sarung pedang.",
+   "judul": "Thorsberg chape, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thorsberg_chape"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa topengnya berlubang besar?",
+    [
+     0.032,
+     0.09,
+     0.095
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Wajah perak tertutup biasa untuk helm Romawi. Di sini bagian mata dan hidung terbuka, jadi pemakainya bisa melihat dan bernapas lebih mudah."
+   ],
+   [
+    "medali",
+    "Siapa yang membuatnya?",
+    [
+     0.011,
+     -0.291,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Gambarnya campuran Romawi dan Jermanik. Cap lumba-lumba yang sama menunjukkan bahwa keduanya dibuat di satu bengkel."
+   ],
+   [
+    "rantai",
+    "Apakah baju rantainya masih utuh?",
+    [
+     0.066,
+     -0.479,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ada sisa lima atau enam baju rantai, tetapi semuanya tergulung dan berkarat. Panjang dan potongannya di sini tafsiran."
+   ],
+   [
+    "tunik",
+    "Apa warna aslinya?",
+    [
+     0.039,
+     -0.723,
+     0.11
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di pita lengannya ditemukan pewarna merah dan biru. Warna badan tunik di sini perkiraan, karena air rawa mengubah warna kain."
+   ]
+  ]
+ }
+}

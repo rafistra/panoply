@@ -1,0 +1,944 @@
+{
+ "id": "alesia",
+ "nama": "Legiuner Caesar di Alesia",
+ "tahun": -52,
+ "tempat": "Alesia, Galia, 52 SM",
+ "sub": "Republik Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Legiuner yang mengepung Vercingetorix, dengan helm perunggu sederhana, baju rantai, dan sandal berpaku besi."
+ },
+ "lambang": "alesia alise sainte reine caesar julius caesar vercingetorix galia gaul gallic war perang galia legiuner legionary buggenum coolus montefortino caligae hobnail paku sandal pugio belati pilum gladius scutum siege pengepungan republik republic romawi roman",
+ "pembuka": "Di parit pengepungan Alesia ditemukan ujung pilum, tonjolan perisai, dan paku sandal. Bagian lain kami ambil dari benda dan relief yang semasa atau sedikit lebih tua.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "kuningan_tua": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#a98545",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#96432f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "surai": {
+   "jenis": "polos",
+   "warna": "#3a2a20",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.65
+  },
+  "rusuk_krem": {
+   "jenis": "polos",
+   "warna": "#cdbb90",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_rantai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4630",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "sabuk",
+  "helm",
+  "pedang",
+  "belati",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rantai2": "rantai",
+  "rantai3": "rantai"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "rantai2": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "rantai3": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "atas_dekat": 0.38,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   5,
+   0.45,
+   0.16
+  ],
+  [
+   5.6,
+   0.45,
+   0.33
+  ],
+  [
+   8,
+   0.45,
+   0.33
+  ],
+  [
+   8.6,
+   0.45,
+   0.37
+  ],
+  [
+   9,
+   0.45,
+   0.37
+  ],
+  [
+   9.6,
+   0.48,
+   0.37
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam polos di bawah tunik.",
+   "kenapa": "Temuan yang kami pakai semuanya dari besi. Cawat ini perkiraan kami.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal militer berpaku",
+   "petak": 1,
+   "teks": "Sandal kulit bertali dengan paku besi besar di solnya.",
+   "kenapa": "Kepalanya kerucut, lebarnya sampai 2,6 cm. Di sisi dalamnya ada pola salib dan empat bintil. Bentuk kulitnya perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik merah bata",
+   "petak": 2,
+   "teks": "Tunik berlengan pendek yang muncul di bawah baju rantai.",
+   "kenapa": "Tidak ada bukti yang kami temukan untuk seragam satu warna. Merah bata adalah perkiraan.",
+   "tombol": "Pakai tunik merah bata",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju rantai Romawi",
+   "petak": 3,
+   "teks": "Baju cincin besi sampai tengah paha dengan lapisan di bahu.",
+   "kenapa": "Dua lapisan bahu datang dari punggung dan dikunci pengait di dada. Bentuk pengaitnya perkiraan kami.",
+   "tombol": "Pasang baju rantai Romawi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk kulit cokelat",
+   "petak": 4,
+   "teks": "Sabuk polos di atas rantai untuk pedang dan belati.",
+   "kenapa": "Sabuk berpelat logam lebih dikenal dari masa sesudahnya. Kami memilih bentuk polos sebagai perkiraan.",
+   "tombol": "Pakai sabuk kulit cokelat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm perunggu Buggenum",
+   "petak": 5,
+   "teks": "Helm polos berkenop dengan pelindung tengkuk yang melebar.",
+   "kenapa": "Kami tidak menemukan laporan helm utuh dari Alesia. Jenis Buggenum kami pilih karena dikaitkan dengan masa Caesar.",
+   "tombol": "Pasang helm perunggu Buggenum",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang legiuner",
+   "petak": 6,
+   "teks": "Pedang runcing sekitar 74 cm di pinggul kanan, dalam sarung bergelang.",
+   "kenapa": "Bentuk sarungnya mengikuti pedang yang ditemukan di Sungai Ljubljanica, Slovenia, yang berasal dari sekitar 50 sampai 30 SM.",
+   "tombol": "Ambil pedang legiuner",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Belati Romawi",
+   "petak": 7,
+   "teks": "Belati berbilah bentuk daun di pinggul kiri.",
+   "kenapa": "Belati sudah dipakai di masa Republik, tetapi contoh dari Alesia tidak sempat kami periksa. Ukurannya perkiraan.",
+   "tombol": "Ambil belati Romawi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Dua pilum",
+   "petak": 8,
+   "teks": "Satu lembing berat dan satu yang ringan di tangan kanan.",
+   "kenapa": "Ujung pilum dari galian tahun 1860-an ada di museum Saint-Germain-en-Laye. Panjang pilum ini perkiraan kami.",
+   "tombol": "Ambil dua pilum",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai lonjong merah tua",
+   "petak": 9,
+   "teks": "Perisai cembung setinggi 120 cm dengan tonjolan besi bundar di tengah.",
+   "kenapa": "Tonjolan besi ada di antara temuannya, walau bisa saja milik orang Galia. Bentuk perisainya dari relief di Louvre.",
+   "tombol": "Ambil perisai lonjong merah tua",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam polos di bawah tunik. Temuan yang kami pakai semuanya dari besi. Cawat ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer berpaku",
+   "teks": "Sandal kulit bertali dengan paku besi besar di solnya. Kepalanya kerucut, lebarnya sampai 2,6 cm. Di sisi dalamnya ada pola salib dan empat bintil. Bentuk kulitnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah bata",
+   "teks": "Tunik berlengan pendek yang muncul di bawah baju rantai. Tidak ada bukti yang kami temukan untuk seragam satu warna. Merah bata adalah perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai Romawi",
+   "teks": "Baju cincin besi sampai tengah paha dengan lapisan di bahu. Dua lapisan bahu datang dari punggung dan dikunci pengait di dada. Bentuk pengaitnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ],
+    [
+     "^rantai2__"
+    ],
+    [
+     "^rantai3__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit cokelat",
+   "teks": "Sabuk polos di atas rantai untuk pedang dan belati. Sabuk berpelat logam lebih dikenal dari masa sesudahnya. Kami memilih bentuk polos sebagai perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang legiuner",
+   "teks": "Pedang runcing sekitar 74 cm di pinggul kanan, dalam sarung bergelang. Bentuk sarungnya mengikuti pedang yang ditemukan di Sungai Ljubljanica, Slovenia, yang berasal dari sekitar 50 sampai 30 SM.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati Romawi",
+   "teks": "Belati berbilah bentuk daun di pinggul kiri. Belati sudah dipakai di masa Republik, tetapi contoh dari Alesia tidak sempat kami periksa. Ukurannya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Dua pilum",
+   "teks": "Satu lembing berat dan satu yang ringan di tangan kanan. Ujung pilum dari galian tahun 1860-an ada di museum Saint-Germain-en-Laye. Panjang pilum ini perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong merah tua",
+   "teks": "Perisai cembung setinggi 120 cm dengan tonjolan besi bundar di tengah. Tonjolan besi ada di antara temuannya, walau bisa saja milik orang Galia. Bentuk perisainya dari relief di Louvre.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Ekor rambut kuda",
+   "teks": "Seikat rambut kuda pendek dari kenop sampai tengkuk. Bentuk dan warnanya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop berongga",
+   "teks": "Kenop di puncak dengan rongga untuk jambul. Ini ciri yang membedakan jenis Buggenum dari helm yang lebih tua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelat pipi berengsel",
+   "teks": "Dua pelat yang diikat di bawah dagu. Bentuknya kami tafsirkan dari relief dan helm yang lebih tua.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Tepi belakang hampir datar dan lebih lebar daripada pada helm Montefortino lama. Ukurannya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah halus",
+   "teks": "Kubah perunggu sederhana, hampir tanpa hiasan, seperti biasanya jenis Buggenum.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "alesia_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam polos di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer berpaku",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit, besi",
+   "teks": "Sandal kulit bertali dengan paku besi besar di solnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah bata",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek yang muncul di bawah baju rantai.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai Romawi",
+   "sebutan": "lorica hamata",
+   "jala": "^(rantai|rantai2|rantai3)__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Baju cincin besi sampai tengah paha dengan lapisan di bahu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit cokelat",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk polos di atas rantai untuk pedang dan belati.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_helm",
+   "kat": "helm",
+   "nama": "Helm perunggu Buggenum",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Perunggu, rambut kuda",
+   "teks": "Helm polos berkenop dengan pelindung tengkuk yang melebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "alesia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang legiuner",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kuningan",
+   "teks": "Pedang runcing sekitar 74 cm di pinggul kanan, dalam sarung bergelang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "alesia_belati",
+   "kat": "senjata",
+   "nama": "Belati Romawi",
+   "sebutan": "pugio",
+   "jala": "^belati__",
+   "langkah": 8,
+   "bahan": "Besi, kulit",
+   "teks": "Belati berbilah bentuk daun di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "alesia_tombak",
+   "kat": "senjata",
+   "nama": "Dua pilum",
+   "sebutan": "pilum",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Satu lembing berat dan satu yang ringan di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "alesia_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong merah tua",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, linen, kulit, besi",
+   "teks": "Perisai cembung setinggi 120 cm dengan tonjolan besi bundar di tengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Ekor rambut kuda",
+   "teks": "Seikat rambut kuda pendek dari kenop sampai tengkuk. Bentuk dan warnanya perkiraan kami.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kenop berongga",
+   "teks": "Kenop di puncak dengan rongga untuk jambul. Ini ciri yang membedakan jenis Buggenum dari helm yang lebih tua.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelat pipi berengsel",
+   "teks": "Dua pelat yang diikat di bawah dagu. Bentuknya kami tafsirkan dari relief dan helm yang lebih tua.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Tepi belakang hampir datar dan lebih lebar daripada pada helm Montefortino lama. Ukurannya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah halus",
+   "teks": "Kubah perunggu sederhana, hampir tanpa hiasan, seperti biasanya jenis Buggenum.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit yang mengepung satu kota sambil dikepung juga.",
+   "kenapa": "Caesar membangun dua garis benteng. Satu menghadap Alesia, satu lagi menghadap pasukan Galia yang datang menolong.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm polos berkenop dengan pelindung tengkuk yang melebar.",
+   "kenapa": "Kami tidak menemukan laporan helm utuh dari Alesia. Jenis Buggenum kami pilih karena dikaitkan dengan masa Caesar.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Baju cincin besi sampai tengah paha dengan lapisan di bahu.",
+   "kenapa": "Dua lapisan bahu datang dari punggung dan dikunci pengait di dada. Bentuk pengaitnya perkiraan kami.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai cembung setinggi 120 cm dengan tonjolan besi bundar di tengah.",
+   "kenapa": "Tonjolan besi ada di antara temuannya, walau bisa saja milik orang Galia. Bentuk perisainya dari relief di Louvre.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sandal kulit bertali dengan paku besi besar di solnya.",
+   "kenapa": "Kepalanya kerucut, lebarnya sampai 2,6 cm. Di sisi dalamnya ada pola salib dan empat bintil. Bentuk kulitnya perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang runcing sekitar 74 cm di pinggul kanan, dalam sarung bergelang.",
+   "kenapa": "Bentuk sarungnya mengikuti pedang yang ditemukan di Sungai Ljubljanica, Slovenia, yang berasal dari sekitar 50 sampai 30 SM.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Koleksi temuan dari Alesia.",
+   "judul": "Musée d’Archéologie nationale, Saint-Germain-en-Laye",
+   "url": "https://musee-archeologienationale.fr/en/node/1592"
+  },
+  {
+   "klaim": "Daftar senjata dari parit Alesia.",
+   "judul": "Musée d’Archéologie nationale 2020, press kit",
+   "url": "https://www.arretetonchar.fr/wp-content/uploads/2024/10/StGermainLaye-MAN-78-Dossier-presse-Napoleon-III-Alesia-Rome-2020.pdf"
+  },
+  {
+   "klaim": "Kisah pengepungan oleh Caesar sendiri.",
+   "judul": "Caesar, Gallic War 7",
+   "url": "https://www.gutenberg.org/ebooks/10657.txt.utf-8"
+  },
+  {
+   "klaim": "Perlengkapan legiuner dan temuan yang tercampur.",
+   "judul": "Éditions de la Sorbonne",
+   "url": "https://books.openedition.org/psorbonne/22565?lang=en"
+  },
+  {
+   "klaim": "Empat jenis paku sandal dari Alesia.",
+   "judul": "B. Laharnar 2010",
+   "url": "https://a-r-m-e-s.org/wp-content/uploads/2023/08/17-379-393-Laharnar.pdf"
+  },
+  {
+   "klaim": "Ukuran paku sandal dan perkemahan Hermeskeil.",
+   "judul": "Johannes Gutenberg University Mainz",
+   "url": "https://press.uni-mainz.de/roman-military-camp-dating-back-to-the-conquest-of-gaul-throws-light-on-a-part-of-world-history/"
+  },
+  {
+   "klaim": "Bentuk dan cara kerja paku sandal.",
+   "judul": "Uxellodunum, Fontaine de Loulié",
+   "url": "https://www.uxellodunum.com/reacutesumeacute---recherches-reacutecentes-agrave-la-fontaine-de-loulieacute.html"
+  },
+  {
+   "klaim": "Foto prajurit di relief Louvre.",
+   "judul": "Louvre Ma 975, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Altar_Domitius_Ahenobarbus_Louvre_n3.jpg"
+  },
+  {
+   "klaim": "Rancangan awal baju rantai Romawi.",
+   "judul": "Recycling and repair on the Roman frontier, Antiquity",
+   "url": "https://www.cambridge.org/core/product/2C901AE3F014C020B338E7D9EAA6CA20/core-reader"
+  },
+  {
+   "klaim": "Ciri helm Buggenum.",
+   "judul": "Roman Military Equipment: Buggenum helmets",
+   "url": "https://romancoins.info/MilitaryEquipment-Helmet-buggenum.html"
+  },
+  {
+   "klaim": "Pedang dari Sungai Ljubljanica.",
+   "judul": "J. Istenič 2000, Arheološki vestnik 51",
+   "url": "https://ojs.zrc-sazu.si/av/article/download/8238/7612/22602"
+  },
+  {
+   "klaim": "Belati Romawi masa Republik.",
+   "judul": "Roman Military Equipment: The pugio",
+   "url": "https://romancoins.info/MilitaryEquipment-pugio.html"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah helm ini dari Alesia?",
+    [
+     0.032,
+     0.117,
+     0.09
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kami tidak menemukan laporan helm utuh dari Alesia. Jenis Buggenum kami pilih karena dikaitkan dengan masa Caesar."
+   ],
+   [
+    "rantai",
+    "Bagaimana bahunya dikunci?",
+    [
+     0.059,
+     -0.557,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Dua lapisan bahu datang dari punggung dan dikunci pengait di dada. Bentuk pengaitnya perkiraan kami."
+   ],
+   [
+    "cawat",
+    "Apakah kain seperti ini ditemukan di Alesia?",
+    [
+     0.062,
+     -0.63,
+     0.082
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Temuan yang kami pakai semuanya dari besi. Cawat ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Apakah tentara Caesar berseragam merah?",
+    [
+     0.054,
+     -0.53,
+     0.089
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tidak ada bukti yang kami temukan untuk seragam satu warna. Merah bata adalah perkiraan."
+   ]
+  ]
+ }
+}

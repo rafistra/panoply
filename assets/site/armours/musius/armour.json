@@ -1,0 +1,750 @@
+{
+ "id": "musius",
+ "nama": "Gnaeus Musius, pembawa elang",
+ "tahun": 30,
+ "tempat": "Mainz, tepi Sungai Rhein, sekitar 30 M",
+ "sub": "Mainz, Jerman",
+ "peta": {
+  "w": "romawi",
+  "x": "Prajurit berumur 32 tahun yang dipercaya membawa elang, lambang paling berharga milik legiunnya."
+ },
+ "lambang": "musius gnaeus aquilifer aquila elang eagle panji standard legio xiiii gemina legiun 14 mainz mogontiacum phalerae medali medals torques perisai lonjong oval shield nisan tombstone roma rome romawi roman",
+ "pembuka": "Batu nisannya di Mainz masih hampir utuh. Hampir semua yang Anda lihat di sini terpahat di batu itu.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#17130f",
+   "logam": 0,
+   "kasar": 0.95
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a24a36",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#83502f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#cdbd96",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#c9b98e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3022",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "medali",
+  "sabuk",
+  "pedang",
+  "panji",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "tunik"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "medali": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "panji": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.59,
+   0.26
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "kenapa": "Kain dalamnya tertutup, jadi tidak terpahat. Kami menambahkannya sebagai perkiraan.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal militer",
+   "petak": 1,
+   "teks": "Sandal bertali yang melilit di atas mata kaki.",
+   "kenapa": "Di nisannya jari kakinya tampak di antara tali sandal. Talinya melilit tiga kali di atas mata kaki.",
+   "tombol": "Pakai sandal militer",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik merah bata",
+   "petak": 2,
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah.",
+   "kenapa": "Batunya tidak lagi berwarna. Merah bata pilihan kami, karena warna tunik tentara Romawi tidak pasti.",
+   "tombol": "Pakai tunik merah bata",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jaket kulit berumbai",
+   "petak": 3,
+   "teks": "Jaket kulit dengan bahu berlipat dan strip berumbai di lengan dan paha.",
+   "kenapa": "Pinggirannya dipahat bergelombang. Lindenschmit membacanya sebagai baju rantai, tetapi bisa juga rumbai panjang.",
+   "tombol": "Pasang jaket kulit berumbai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jaring sembilan medali",
+   "petak": 4,
+   "teks": "Sembilan medali bundar dan dua kalung torques pada tali kulit.",
+   "kenapa": "Medali seperti ini hadiah atas keberanian. Medali Musius polos, hanya lingkaran dengan tombol di tengah.",
+   "tombol": "Pasang jaring sembilan medali",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk dengan empat tali",
+   "petak": 5,
+   "teks": "Sabuk berpelat persegi. Ujungnya terbelah menjadi empat tali.",
+   "kenapa": "Ujung sabuk yang panjang dilipat ke bawah lewat pinggang. Tiap tali diberi pemberat logam kecil.",
+   "tombol": "Pakai sabuk dengan empat tali",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang di pinggul kanan",
+   "petak": 6,
+   "teks": "Pedang pendek dengan pangkal gagang bulat.",
+   "kenapa": "Banyak prajurit legiun membawanya di sisi kanan. Di nisan hanya gagangnya terlihat, jadi panjangnya perkiraan.",
+   "tombol": "Ambil pedang di pinggul kanan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Panji elang legiun",
+   "petak": 7,
+   "teks": "Elang dengan sayap terangkat di atas kilat, pada tongkat setinggi orang.",
+   "kenapa": "Ujung bawah tongkat ditancapkan ke tanah. Kait itu mungkin dipakai untuk mencabutnya lagi.",
+   "tombol": "Ambil panji elang legiun",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai lonjong berkilat",
+   "petak": 8,
+   "teks": "Perisai lonjong dengan gambar kilat yang keluar dari tengahnya.",
+   "kenapa": "Kilat adalah senjata Jupiter, dewa tertinggi Romawi. Gambarnya terpahat di nisan, warnanya perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam sederhana di bawah tunik. Kain dalamnya tertutup, jadi tidak terpahat. Kami menambahkannya sebagai perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer",
+   "teks": "Sandal bertali yang melilit di atas mata kaki. Di nisannya jari kakinya tampak di antara tali sandal. Talinya melilit tiga kali di atas mata kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah bata",
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah. Batunya tidak lagi berwarna. Merah bata pilihan kami, karena warna tunik tentara Romawi tidak pasti.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Jaket kulit berumbai",
+   "teks": "Jaket kulit dengan bahu berlipat dan strip berumbai di lengan dan paha. Pinggirannya dipahat bergelombang. Lindenschmit membacanya sebagai baju rantai, tetapi bisa juga rumbai panjang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "medali",
+   "nama": "Jaring sembilan medali",
+   "teks": "Sembilan medali bundar dan dua kalung torques pada tali kulit. Medali seperti ini hadiah atas keberanian. Medali Musius polos, hanya lingkaran dengan tombol di tengah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^medali__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk dengan empat tali",
+   "teks": "Sabuk berpelat persegi. Ujungnya terbelah menjadi empat tali. Ujung sabuk yang panjang dilipat ke bawah lewat pinggang. Tiap tali diberi pemberat logam kecil.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang di pinggul kanan",
+   "teks": "Pedang pendek dengan pangkal gagang bulat. Banyak prajurit legiun membawanya di sisi kanan. Di nisan hanya gagangnya terlihat, jadi panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "panji",
+   "nama": "Panji elang legiun",
+   "teks": "Elang dengan sayap terangkat di atas kilat, pada tongkat setinggi orang. Ujung bawah tongkat ditancapkan ke tanah. Kait itu mungkin dipakai untuk mencabutnya lagi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panji__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong berkilat",
+   "teks": "Perisai lonjong dengan gambar kilat yang keluar dari tengahnya. Kilat adalah senjata Jupiter, dewa tertinggi Romawi. Gambarnya terpahat di nisan, warnanya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "musius_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer",
+   "sebutan": "caligae",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal bertali yang melilit di atas mata kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah bata",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_zirah",
+   "kat": "zirah",
+   "nama": "Jaket kulit berumbai",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Kulit, wol",
+   "teks": "Jaket kulit dengan bahu berlipat dan strip berumbai di lengan dan paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_medali",
+   "kat": "zirah",
+   "nama": "Jaring sembilan medali",
+   "sebutan": "phalerae",
+   "jala": "^medali__",
+   "langkah": 5,
+   "bahan": "Perak, perunggu, kulit",
+   "teks": "Sembilan medali bundar dan dua kalung torques pada tali kulit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk dengan empat tali",
+   "sebutan": "cingulum",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, kuningan",
+   "teks": "Sabuk berpelat persegi. Ujungnya terbelah menjadi empat tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "musius_pedang",
+   "kat": "senjata",
+   "nama": "Pedang di pinggul kanan",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang pendek dengan pangkal gagang bulat.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "musius_panji",
+   "kat": "senjata",
+   "nama": "Panji elang legiun",
+   "sebutan": "aquila",
+   "jala": "^panji__",
+   "langkah": 8,
+   "bahan": "Logam berlapis emas, kayu",
+   "teks": "Elang dengan sayap terangkat di atas kilat, pada tongkat setinggi orang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "musius_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong berkilat",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, logam",
+   "teks": "Perisai lonjong dengan gambar kilat yang keluar dari tengahnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pembawa elang legiun ke-14 dengan sembilan medali.",
+   "kenapa": "Ia berdiri tegak di nisannya dengan elang di tangan kanan dan perisai di sisi kiri.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Tanpa helm.",
+   "kenapa": "Di nisannya ia tidak memakai helm. Wajah dan rambut pendeknya sengaja diperlihatkan.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Sembilan medali bundar dan dua kalung torques pada tali kulit.",
+   "kenapa": "Medali seperti ini hadiah atas keberanian. Medali Musius polos, hanya lingkaran dengan tombol di tengah.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai lonjong dengan gambar kilat yang keluar dari tengahnya.",
+   "kenapa": "Kilat adalah senjata Jupiter, dewa tertinggi Romawi. Gambarnya terpahat di nisan, warnanya perkiraan kami.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sandal bertali yang melilit di atas mata kaki.",
+   "kenapa": "Di nisannya jari kakinya tampak di antara tali sandal. Talinya melilit tiga kali di atas mata kaki.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang pendek dengan pangkal gagang bulat.",
+   "kenapa": "Banyak prajurit legiun membawanya di sisi kanan. Di nisan hanya gagangnya terlihat, jadi panjangnya perkiraan.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Tulisan, tanggal, dan tempat nisannya.",
+   "judul": "Tombstone of Gn. Musius, Livius.org",
+   "url": "https://www.livius.org/pictures/germany/mainz-mogontiacum/mainz-museum-pieces/mainz-tombstone-of-gn-musius-standard-bearer-of-xiiii-gemina/"
+  },
+  {
+   "klaim": "Uraian tiap bagian relief di nisan.",
+   "judul": "L. Lindenschmit 1882, Tracht und Bewaffnung des römischen Heeres",
+   "url": "https://archive.org/details/trachtundbewaff00lindgoog"
+  },
+  {
+   "klaim": "Masa tugas legiun ke-14 di Mainz.",
+   "judul": "Legio XIIII Gemina, Livius.org",
+   "url": "https://www.livius.org/articles/legion/legio-xiiii-gemina/"
+  },
+  {
+   "klaim": "Elang emas, tongkat berujung paku, dan pasukan Crassus.",
+   "judul": "Cassius Dio 40.18",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/40*.html"
+  },
+  {
+   "klaim": "Bahan dan ukuran elang legiun.",
+   "judul": "Signa Militaria, Smith’s Dictionary 1875",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Signa_Militaria.html"
+  },
+  {
+   "klaim": "Pembawa elang yang melompat ke laut di Britania.",
+   "judul": "Caesar, Gallic War 4.25",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/4*.html"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "medali",
+    "Kenapa ada sembilan medali?",
+    [
+     0.027,
+     -0.409,
+     0.127
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Medali seperti ini hadiah atas keberanian. Medali Musius polos, hanya lingkaran dengan tombol di tengah."
+   ],
+   [
+    "zirah",
+    "Apakah ada baju rantai di bawahnya?",
+    [
+     0.053,
+     -0.536,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pinggirannya dipahat bergelombang. Lindenschmit membacanya sebagai baju rantai, tetapi bisa juga rumbai panjang."
+   ],
+   [
+    "cawat",
+    "Apakah bagian ini ada di nisannya?",
+    [
+     0.046,
+     -0.629,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain dalamnya tertutup, jadi tidak terpahat. Kami menambahkannya sebagai perkiraan."
+   ],
+   [
+    "tunik",
+    "Dari mana warna merah ini?",
+    [
+     0.027,
+     -0.625,
+     0.097
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Batunya tidak lagi berwarna. Merah bata pilihan kami, karena warna tunik tentara Romawi tidak pasti."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+# Prajurit Konstantinus di Jembatan Milvius tahun 312: helm berbubungan Intercisa 1, tunik berbundaran tenun, perisai bertanda
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('konstantinus'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','kuningan','tulang_gagang','gelap','perak',wol_celana='wol #6b5440',wol_tunik='linen #e3dbc6',tenun='wol_halus #33486b',krem='linen #d9cba6',kulit_sepatu='kulit #5c3c26',bulu_merah='rambut #7c2a24',muka=dict(jenis='ubin',peta='shield.jpg',kasar=.6))
+Z.celana('celana','wol_celana',gombrong=.0)
+Z.sepatu_tali('sepatu','kulit_sepatu',tinggi=.115)
+Z.tunika(hem=-1.120,lengan=.50,lengan_prof=[(0,.008),(.20,.014),(.38,.009),(.50,.003)],tepi='tenun',tepi_w=.030,tepi_di=('lengan',))
+Z.bulatan('tunik__wol_tunik','tenun','krem',bahu=.072,bawah=.062,yb=-.985)
+Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=.0250,logam='perunggu_terang',ujung=.16)
+H=helm_bubungan(Z,'besi_tempa',pita='besi',Yt=.172,pipi=PIPI_LEBAR,bubung=.008,pipi_p=.128,paku_='perak',w=.0185); bulu=H.jambul_sikat('bulu_merah',tinggi=.066,lebar=.0100,f0=.18,ekor=.0,alas='besi',dudukan=.006,n=800,r=.0017,nm='jambul')
+for sg in(1,-1): a=np.linspace(0,2*np.pi,25)[:-1]; H.garis_kubah('besi_gelap',sg*W(24)+.13*np.cos(a),.26+.055*np.sin(a)*(1-.3*np.cos(a)),.0007,tutup=True,nm='kubah')
+KP=Kaku(); g=gladius(KP,'spatha_lebar',sarung='kulit_sarung',logam='perunggu',LB=.72,hias=False); Z.telamon(KP,g,w=.0170)
+T=Kaku(); b=hasta(T,L=2.20,mata=.24)
+c=Cat(.70,1.00,'#7e2620',px=900); w_='#e9e2cf'; [c.garis([(-sg*.155,-.235),(sg*.155,.235)],w_,.040) for sg in(1,-1)]; a=np.linspace(np.pi/2,-np.pi/2,21); c.garis([(0,-.325),(0,.325)]+[(.085*np.cos(x)+.0,.245+.080*np.sin(x)) for x in a],w_,.040); c.simpan(AS(Z)+'shield.jpg')
+S=Kaku(); SP=scutum(.68,.97,.050,'lonjong',p=2.1); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai'); umbo(S,SP,'besi_tempa',r=.068,h=.066,flens=.022)
+Z.selesai(['celana','sepatu','tunik','sabuk','helm','pedang','tombak','perisai'],'pedang',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0125,titik=(-.40,-.52,.215),lantai=b),perisai=qp)

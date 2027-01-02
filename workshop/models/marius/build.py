@@ -1,0 +1,18 @@
+# Legiuner masa Marius menurut relief Louvre Ma 975 dan Plutarkhos: baju rantai berpelapis bahu, Montefortino akhir, pilum berpasak kayu
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('marius'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','rantai',wol_tunik='wol_halus #ded3ba',surai='rambut #2e231d',muka=dict(jenis='ubin',peta='shield.jpg',kasar=.65),rusuk_krem='polos #cdbb90',pasak='kayu #dcc490',tepi_rantai='kulit #6a4630')
+Z.cawat('cawat','linen_cawat',sabuk=None,turun=-.80)
+Z.caligae(naik=.050,silang=4)
+Z.tunika(hem=-1.005,lengan=.19)
+Z.hamata('rantai',hem=-.915,lengan=.016); Z.bahu_ganda('rantai',bentuk='lidah',y0=-.335,x0=.034,x1=.130,kait='perunggu_terang')
+Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=.0200,logam='perunggu_terang',ujung=.12)
+H=helm_montefortino(Z,'perunggu_terang',Yt=.214,leher=.040); H.dahi_volut('perunggu_terang',f=.050,naik=.085,t=80); ekor_puncak(H,'surai',L=.44,n=250,r=.0021,angkat=.070,pangkal=.022,sebar=.024,jatuh=1.)
+KP=Kaku(); g=pendek_sarung(KP,LB=.52); Z.gantung(KP,g,sisi=-1,pit=(72,80),yaw=(-8,0),zz=(-.01,.03,.06))
+T=Kaku(); pilum(T,jenis='pipih',L=1.95,besi_L=.55,x=-.0130,r=.0125); pilum(T,jenis='soket',L=1.72,besi_L=.38,x=.0125,z=.002,r=.0108)
+Zb=max(float(m[0][:,1].max()) for n,m in T.hasil().items() if 'kayu' in n)
+T.pipa('tombak__pasak',np.array([[-.0130,Zb-.028,-.020],[-.0130,Zb-.028,.020]]),.0048,ns=12)
+c=Cat(.72,1.20,'#d8c9a2'); b=lambda v:np.clip(1-np.abs(v)**2.9,0,1)**(1/2.9); c.bingkai(.016,.034,'#7a2b26',b); c.simpan(AS(Z)+'shield.jpg')
+S=Kaku(); SP=scutum(.65,1.20,.12,'lonjong',p=2.9); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai',genggam=.040); spina(S,SP,'rusuk_krem',w0=.010,w1=.050,L1=.15,h1=.048,pelat='besi_tempa',pw=.062,ph=.040)
+Z.selesai(['cawat','sepatu','tunik','rantai','sabuk','helm','pedang','tombak','perisai'],'pedang',kanan=dict(K=T,grup='tombak',nama='pilum',r=.0200,titik=(-.40,-.52,.215),lantai=-1.08),perisai=qp)

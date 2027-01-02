@@ -1,0 +1,142 @@
+{
+ "id": "augustus",
+ "bahan": {
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "gading_pucat": {
+   "jenis": "polos",
+   "warna": "#ddd3bd",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#9c2f28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a8322b",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "lidah_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a3a30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lidah_biru": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#35507f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rumbai_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#3f5f95",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "relief_merah": {
+   "jenis": "polos",
+   "warna": "#a13a2e",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "relief_biru": {
+   "jenis": "polos",
+   "warna": "#3c5c92",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "relief_rusa": {
+   "jenis": "polos",
+   "warna": "#8f5a38",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_tongkat": {
+   "jenis": "polos",
+   "warna": "#4a2f20",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "cawat",
+  "tunik",
+  "zirah",
+  "jubah",
+  "tongkat"
+ ],
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ikut": {
+  "zirah_2": "zirah",
+  "rambut": "cawat"
+ },
+ "grup": [
+  "cawat",
+  "jubah",
+  "rambut",
+  "tongkat",
+  "tunik",
+  "zirah",
+  "zirah_2"
+ ],
+ "tahap": [],
+ "jala": [
+  "cawat__linen_cawat",
+  "jubah__wol_jubah",
+  "rambut__rambut_kepala",
+  "tongkat__kayu_tongkat",
+  "tunik__wol_tunik",
+  "zirah_2__gading_pucat",
+  "zirah__gading_pucat",
+  "zirah__lidah_biru",
+  "zirah__lidah_merah",
+  "zirah__relief_biru",
+  "zirah__relief_merah",
+  "zirah__relief_rusa",
+  "zirah__rumbai_biru"
+ ],
+ "siaga": 4.0
+}

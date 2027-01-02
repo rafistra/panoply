@@ -1,0 +1,21 @@
+# Legiuner Varus tahun 9 M: zirah lempeng tertua dari Kalkriese, helm Hagenau, pedang Mainz, perisai bersisi lengkung
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('kalkriese'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','kuningan','tulang_gagang','perunggu_timah',wol_tunik='wol_halus #983a2c',wol_leher='wol_halus #d8caa8',muka=dict(jenis='ubin',peta='shield.jpg',kasar=.55),rusuk_kayu='kayu #8a6a42')
+Z.cawat('cawat','linen_cawat',sabuk=None,turun=-.80)
+Z.caligae(naik=.085,silang=6)
+Z.tunika(hem=-1.01,lengan=.24)
+Z.focale('tunik','wol_leher')
+Z.segmentata('zirah','besi_terang','kuningan','tali_kulit',n=7,jenis='kalkriese')
+Z.cingulum('sabuk','kulit_sabuk','perunggu_timah',y=-.655,n=18,tali=4,panjang=.25,bandul='daun')
+KD=Kaku(); pugio(KD,rangka=True); Z.pasang_pugio(KD,t=62)
+KP=Kaku(); g=gladius(KP,'mainz',sarung='kulit_sarung',logam='kuningan'); Z.gantung(KP,g,sisi=-1,pit=(74,82),yaw=(-8,0),zz=(-.01,.03,.06))
+H=helm_coolus(Z,'perunggu_terang',leher=.078)
+T=Kaku(); b=pilum(T,jenis='pipih',L=2.10,besi_L=.70,r=.0150)
+c=Cat(.72,1.05,'#8a2a22')
+for sx in(1,-1):
+    for sy in(1,-1): an=np.degrees(np.arctan2(sy*.34,sx*.20)); c.petir((sx*.085,sy*.13),an,.24,'#d8b24a',lebar=.026); c.sayap((sx*.030,sy*.165),'#d8b24a',L=.17,arah=sx,atas=sy,n=4)
+c.simpan(AS(Z)+'shield.jpg')
+S=Kaku(); SP=scutum(.60,1.05,.14,'persegi',w=lambda v:1-.27*np.abs(v)**2.2); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai',tepi='kuningan',genggam=.046); spina(S,SP,'rusuk_kayu',w0=.007,w1=.010,h1=.008); umbo(S,SP,'perunggu_terang',r=.062,h=.060,kotak=(.100,.120))
+Z.selesai(['cawat','sepatu','tunik','zirah','sabuk','belati','pedang','helm','tombak','perisai'],'pedang',kanan=dict(K=T,grup='tombak',nama='pilum',r=.0150,titik=(-.40,-.52,.215),lantai=b),perisai=qp)

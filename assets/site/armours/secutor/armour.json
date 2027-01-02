@@ -1,0 +1,679 @@
+{
+ "id": "secutor",
+ "nama": "Gladiator secutor",
+ "tahun": 200,
+ "tempat": "Kekaisaran Romawi, sekitar 200 M",
+ "sub": "Kekaisaran Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Pengejar gladiator berjaring. Helmnya licin seperti kepala ikan, dengan dua lubang mata kecil."
+ },
+ "lambang": "secutor pengejar chaser contraretiarius gladiator astyanax commodus nennig arles pompeii napoli naples helm licin ikan smooth fish helmet scutum gladius manica arena romawi roman mosaik mosaic",
+ "pembuka": "Helmnya mengikuti helm asli dari Pompeii. Warna dan cara memakai perlengkapannya dari mosaik di Jerman dan Madrid.",
+ "bahan": {
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "kain_bantal": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d9caa4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kain_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#dcc88e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3324",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sabuk_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a9772f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "cokelat_tua": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#4a2e1e",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#34465c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kain_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#8d99a4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "cawat",
+  "bantalan",
+  "betis",
+  "lengan",
+  "helm",
+  "pedang",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "bantalan": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "atas_dekat": 0.36,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.31
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat kuning berbunga",
+   "petak": 0,
+   "teks": "Kain kuning pucat dengan bunga kecil gelap, di bawah sabuk lebar.",
+   "kenapa": "Bunga itu terlihat pada mosaik Nennig di Jerman. Seniman menggambar sampai ke hiasan kain gladiatornya.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Balutan kaki bertali silang",
+   "petak": 1,
+   "teks": "Kain tebal di kaki kiri, diikat tali yang bersilang.",
+   "kenapa": "Kaki kiri maju ke depan dan paling mudah terkena trisula. Kaki kanan berada lebih jauh di belakang.",
+   "tombol": "Pakai balutan kaki bertali silang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung kering pendek polos",
+   "petak": 2,
+   "teks": "Satu pelindung pendek tanpa hiasan di kaki kiri.",
+   "kenapa": "Ada pelindung gladiator sepanjang 32 cm dari abad ke-2 M di Berlin. Panjangnya kami pakai di sini.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung lengan berjumbai",
+   "petak": 3,
+   "teks": "Gulungan linen biru keabu-abuan dengan ujung tali yang menjumbai.",
+   "kenapa": "Jumbai itu ujung tali kulit pengikat gulungan linen. Pada mosaik Nennig terlihat jelas.",
+   "tombol": "Pasang pelindung lengan berjumbai",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm secutor",
+   "petak": 4,
+   "teks": "Helm licin tertutup dengan sirip rendah dan dua lubang mata.",
+   "kenapa": "Pandangannya sempit, pendengarannya berkurang, dan udaranya pengap. Secutor harus menang sebelum kehabisan tenaga.",
+   "tombol": "Pasang helm secutor",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang gladiator",
+   "petak": 5,
+   "teks": "Pedang pendek lurus bermata dua di tangan kanan.",
+   "kenapa": "Pedang pendek cocok untuk bertarung dekat di balik perisai. Patung kecil di Arles membawanya juga.",
+   "tombol": "Ambil pedang gladiator",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai kuning bersudut hitam",
+   "petak": 6,
+   "teks": "Perisai melengkung warna kuning dengan persegi merah di tengah.",
+   "kenapa": "Warnanya dari mosaik Nennig. Ukurannya perkiraan, dengan bantuan perisai tentara dari Dura-Europos.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat kuning berbunga",
+   "teks": "Kain kuning pucat dengan bunga kecil gelap, di bawah sabuk lebar. Bunga itu terlihat pada mosaik Nennig di Jerman. Seniman menggambar sampai ke hiasan kain gladiatornya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "bantalan",
+   "nama": "Balutan kaki bertali silang",
+   "teks": "Kain tebal di kaki kiri, diikat tali yang bersilang. Kaki kiri maju ke depan dan paling mudah terkena trisula. Kaki kanan berada lebih jauh di belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bantalan__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung kering pendek polos",
+   "teks": "Satu pelindung pendek tanpa hiasan di kaki kiri. Ada pelindung gladiator sepanjang 32 cm dari abad ke-2 M di Berlin. Panjangnya kami pakai di sini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan berjumbai",
+   "teks": "Gulungan linen biru keabu-abuan dengan ujung tali yang menjumbai. Jumbai itu ujung tali kulit pengikat gulungan linen. Pada mosaik Nennig terlihat jelas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang gladiator",
+   "teks": "Pedang pendek lurus bermata dua di tangan kanan. Pedang pendek cocok untuk bertarung dekat di balik perisai. Patung kecil di Arles membawanya juga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai kuning bersudut hitam",
+   "teks": "Perisai melengkung warna kuning dengan persegi merah di tengah. Warnanya dari mosaik Nennig. Ukurannya perkiraan, dengan bantuan perisai tentara dari Dura-Europos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Sirip helm",
+   "teks": "Sirip rendah dan polos dari dahi sampai tengkuk. Bentuknya yang bulat membuat jaring mudah meluncur.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Muka berlubang dua",
+   "teks": "Dua lempeng yang bertemu di tengah wajah, masing-masing dengan satu lubang mata sekitar 3 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Lempeng pendek yang melebar di belakang leher.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah licin",
+   "teks": "Kubah bulat tanpa hiasan dan tanpa pinggiran. Ukurannya kami perkirakan dari foto.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "secutor_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat kuning berbunga",
+   "sebutan": "subligaculum",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen, kulit",
+   "teks": "Kain kuning pucat dengan bunga kecil gelap, di bawah sabuk lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "secutor_bantalan",
+   "kat": "pakaian",
+   "nama": "Balutan kaki bertali silang",
+   "sebutan": "",
+   "jala": "^bantalan__",
+   "langkah": 2,
+   "bahan": "Kain, tali",
+   "teks": "Kain tebal di kaki kiri, diikat tali yang bersilang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "secutor_betis",
+   "kat": "zirah",
+   "nama": "Pelindung kering pendek polos",
+   "sebutan": "ocrea",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Perunggu",
+   "teks": "Satu pelindung pendek tanpa hiasan di kaki kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "secutor_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan berjumbai",
+   "sebutan": "manica",
+   "jala": "^lengan__",
+   "langkah": 4,
+   "bahan": "Linen, tali kulit",
+   "teks": "Gulungan linen biru keabu-abuan dengan ujung tali yang menjumbai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "secutor_helm",
+   "kat": "helm",
+   "nama": "Helm secutor",
+   "sebutan": "galea",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu",
+   "teks": "Helm licin tertutup dengan sirip rendah dan dua lubang mata.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "secutor_pedang",
+   "kat": "senjata",
+   "nama": "Pedang gladiator",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, kayu",
+   "teks": "Pedang pendek lurus bermata dua di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "secutor_perisai",
+   "kat": "senjata",
+   "nama": "Perisai kuning bersudut hitam",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 7,
+   "bahan": "Kayu, kulit",
+   "teks": "Perisai melengkung warna kuning dengan persegi merah di tengah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Sirip helm",
+   "teks": "Sirip rendah dan polos dari dahi sampai tengkuk. Bentuknya yang bulat membuat jaring mudah meluncur.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Muka berlubang dua",
+   "teks": "Dua lempeng yang bertemu di tengah wajah, masing-masing dengan satu lubang mata sekitar 3 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Lempeng pendek yang melebar di belakang leher.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah licin",
+   "teks": "Kubah bulat tanpa hiasan dan tanpa pinggiran. Ukurannya kami perkirakan dari foto.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Gladiator berperisai besar yang khusus melawan retiarius.",
+   "kenapa": "Seluruh perlengkapannya dipilih untuk menghadapi jaring dan trisula.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Helm licin tertutup dengan sirip rendah dan dua lubang mata.",
+   "kenapa": "Pandangannya sempit, pendengarannya berkurang, dan udaranya pengap. Secutor harus menang sebelum kehabisan tenaga.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Gulungan linen biru keabu-abuan dengan ujung tali yang menjumbai.",
+   "kenapa": "Jumbai itu ujung tali kulit pengikat gulungan linen. Pada mosaik Nennig terlihat jelas.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai melengkung warna kuning dengan persegi merah di tengah.",
+   "kenapa": "Warnanya dari mosaik Nennig. Ukurannya perkiraan, dengan bantuan perisai tentara dari Dura-Europos.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Satu pelindung pendek tanpa hiasan di kaki kiri.",
+   "kenapa": "Ada pelindung gladiator sepanjang 32 cm dari abad ke-2 M di Berlin. Panjangnya kami pakai di sini.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang pendek lurus bermata dua di tangan kanan.",
+   "kenapa": "Pedang pendek cocok untuk bertarung dekat di balik perisai. Patung kecil di Arles membawanya juga.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto dan kartu museum helm secutor.",
+   "judul": "Pompeii in Pictures, VIII.7.16",
+   "url": "https://pompeiiinpictures.eu/R8/8%2007%2016%20p7.htm"
+  },
+  {
+   "klaim": "Mosaik Astyanax dan Kalendio di Madrid.",
+   "judul": "Museo Arqueológico Nacional, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/gladiator-mosaic/hgEfaF45lh1KfA"
+  },
+  {
+   "klaim": "Gambar mosaik Madrid dari dekat.",
+   "judul": "Encyclopaedia Romana, Retiarius",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/retiarius.html"
+  },
+  {
+   "klaim": "Perlengkapan secutor dan mosaik Nennig.",
+   "judul": "Encyclopaedia Romana, Secutor",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/secutor.html"
+  },
+  {
+   "klaim": "Helm secutor dan patung perunggu di Arles.",
+   "judul": "Encyclopaedia Romana, Secutor helmet",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/secutorhelmet.html"
+  },
+  {
+   "klaim": "Panjang pelindung tulang kering di Berlin.",
+   "judul": "Antikensammlung Berlin, Misc. 11884",
+   "url": "https://smb.museum-digital.de/object/12700"
+  },
+  {
+   "klaim": "Ukuran perisai tentara dari Dura-Europos.",
+   "judul": "ISAW, New York University, Shield (Scutum)",
+   "url": "https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/shield"
+  },
+  {
+   "klaim": "Commodus sebagai secutor.",
+   "judul": "Cassius Dio 73",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/73*.html"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Bagaimana rasanya memakai helm ini?",
+    [
+     0.032,
+     0.124,
+     0.092
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Pandangannya sempit, pendengarannya berkurang, dan udaranya pengap. Secutor harus menang sebelum kehabisan tenaga."
+   ],
+   [
+    "lengan",
+    "Untuk apa jumbainya?",
+    [
+     -0.229,
+     -0.552,
+     0.039
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Jumbai itu ujung tali kulit pengikat gulungan linen. Pada mosaik Nennig terlihat jelas."
+   ],
+   [
+    "cawat",
+    "Dari mana motif bunganya?",
+    [
+     0.029,
+     -0.648,
+     0.096
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bunga itu terlihat pada mosaik Nennig di Jerman. Seniman menggambar sampai ke hiasan kain gladiatornya."
+   ],
+   [
+    "bantalan",
+    "Kenapa kaki kanannya terbuka?",
+    [
+     0.199,
+     -1.232,
+     0.007
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kaki kiri maju ke depan dan paling mudah terkena trisula. Kaki kanan berada lebih jauh di belakang."
+   ]
+  ]
+ }
+}

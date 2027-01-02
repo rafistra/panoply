@@ -1,0 +1,747 @@
+{
+ "id": "hoplomachus",
+ "nama": "Gladiator hoplomachus",
+ "tahun": 70,
+ "tempat": "Pompeii, sekitar 70 M",
+ "sub": "Pompeii, Italia",
+ "peta": {
+  "w": "romawi",
+  "x": "Gladiator bergaya prajurit Yunani dengan tombak, belati, dan perisai perunggu kecil berhias perak."
+ },
+ "lambang": "hoplomachus oplomachus gladiator pompeii napoli naples perisai bundar perunggu perak round bronze silver shield medusa tombak spear hasta belati dagger ocrea greaves arena yunani greek hoplite romawi roman",
+ "pembuka": "Perisai bundarnya asli, dari barak gladiator Pompeii. Mosaik dan relief menunjukkan cara memegang perisai, tombak, dan belati sekaligus.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "kain_bantal": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#c6bda8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3324",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perunggu_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#6b4c2a",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "bulu_bata": {
+   "jenis": "polos",
+   "warna": "#9c4630",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "cawat",
+  "bantalan",
+  "betis",
+  "lengan",
+  "helm",
+  "belati",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "bantalan": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "atas_dekat": 0.47,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.42
+  ],
+  [
+   6,
+   0.45,
+   0.42
+  ],
+  [
+   6.6,
+   0.45,
+   0.58
+  ],
+  [
+   7,
+   0.45,
+   0.58
+  ],
+  [
+   7.6,
+   0.56,
+   0.58
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat putih dan sabuk",
+   "petak": 0,
+   "teks": "Kain yang dilipat ke depan, ditahan sabuk polos yang lebar.",
+   "kenapa": "Lipatannya mengikuti relief makam dari Chieti, Italia. Warna putih kusam adalah perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Balutan paha berjahit",
+   "petak": 1,
+   "teks": "Kain tebal di kedua kaki, dari mata kaki sampai atas paha.",
+   "kenapa": "Perisainya hanya selebar 35 cm. Kakinya harus dilindungi kain tebal dan perunggu.",
+   "tombol": "Pakai balutan paha berjahit",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung kaki bertopeng",
+   "petak": 2,
+   "teks": "Sepasang pelindung tinggi dengan wajah timbul dan busur di lutut.",
+   "kenapa": "Wajah-wajah itu topeng pesta Bacchus, dewa anggur, termasuk Silenus, temannya yang tua.",
+   "tombol": "Pasang pelindung kaki bertopeng",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung lengan kain",
+   "petak": 3,
+   "teks": "Gulungan kain yang diikat melingkar di lengan kanan.",
+   "kenapa": "Kain digulung melingkari lengan, lalu ditahan tali. Ikatannya terlihat jelas pada relief Chieti.",
+   "tombol": "Pasang pelindung lengan kain",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm berjambul polos",
+   "petak": 4,
+   "teks": "Helm berpinggiran datar dengan jambul tinggi tanpa hiasan.",
+   "kenapa": "Bentuknya hampir sama, tetapi jambulnya tanpa kepala grifin. Menganggap helm ini milik hoplomachus adalah tafsiran.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Belati bergagang tulang",
+   "petak": 5,
+   "teks": "Belati bermata dua yang dipegang tangan kiri di balik perisai.",
+   "kenapa": "Dengan begitu belatinya siap kalau tombak terlepas. Mosaik Zliten menunjukkan bilahnya muncul di atas perisai.",
+   "tombol": "Ambil belati bergagang tulang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak gladiator",
+   "petak": 6,
+   "teks": "Tombak sekitar 2,2 meter di tangan kanan.",
+   "kenapa": "Tombak ini untuk menusuk sambil menjaga jarak. Panjangnya perkiraan dari mosaik.",
+   "tombol": "Ambil tombak gladiator",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai bundar berhias perak",
+   "petak": 7,
+   "teks": "Perisai selebar 35 cm dengan dua lingkaran daun dan wajah Medusa.",
+   "kenapa": "Medusa, makhluk dongeng yang tatapannya mengubah orang menjadi batu. Wajahnya sering dipasang untuk menakuti lawan.",
+   "tombol": "Ambil perisai bundar berhias perak",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat putih dan sabuk",
+   "teks": "Kain yang dilipat ke depan, ditahan sabuk polos yang lebar. Lipatannya mengikuti relief makam dari Chieti, Italia. Warna putih kusam adalah perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "bantalan",
+   "nama": "Balutan paha berjahit",
+   "teks": "Kain tebal di kedua kaki, dari mata kaki sampai atas paha. Perisainya hanya selebar 35 cm. Kakinya harus dilindungi kain tebal dan perunggu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bantalan__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung kaki bertopeng",
+   "teks": "Sepasang pelindung tinggi dengan wajah timbul dan busur di lutut. Wajah-wajah itu topeng pesta Bacchus, dewa anggur, termasuk Silenus, temannya yang tua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan kain",
+   "teks": "Gulungan kain yang diikat melingkar di lengan kanan. Kain digulung melingkari lengan, lalu ditahan tali. Ikatannya terlihat jelas pada relief Chieti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati bergagang tulang",
+   "teks": "Belati bermata dua yang dipegang tangan kiri di balik perisai. Dengan begitu belatinya siap kalau tombak terlepas. Mosaik Zliten menunjukkan bilahnya muncul di atas perisai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak gladiator",
+   "teks": "Tombak sekitar 2,2 meter di tangan kanan. Tombak ini untuk menusuk sambil menjaga jarak. Panjangnya perkiraan dari mosaik.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar berhias perak",
+   "teks": "Perisai selebar 35 cm dengan dua lingkaran daun dan wajah Medusa. Medusa, makhluk dongeng yang tatapannya mengubah orang menjadi batu. Wajahnya sering dipasang untuk menakuti lawan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul polos",
+   "teks": "Lempeng perunggu tinggi yang tegak di depan dan melengkung turun ke tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Bulu di soket",
+   "teks": "Di sisi helm ada soket untuk bulu. Patung perunggu di Berlin memperlihatkan helm penuh bulu. Warnanya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran datar",
+   "teks": "Pinggiran lurus di sekeliling kepala yang menahan pukulan dari atas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Pelindung muka berkisi",
+   "teks": "Dua bundaran berlubang di depan mata dan dua lempeng polos yang bertemu di dagu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubah halus dengan busur timbul dari dahi ke pelipis. Ukurannya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "hoplomachus_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat putih dan sabuk",
+   "sebutan": "subligaculum",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen, kulit",
+   "teks": "Kain yang dilipat ke depan, ditahan sabuk polos yang lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hoplomachus_bantalan",
+   "kat": "pakaian",
+   "nama": "Balutan paha berjahit",
+   "sebutan": "",
+   "jala": "^bantalan__",
+   "langkah": 2,
+   "bahan": "Kain berjahit",
+   "teks": "Kain tebal di kedua kaki, dari mata kaki sampai atas paha.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hoplomachus_betis",
+   "kat": "zirah",
+   "nama": "Pelindung kaki bertopeng",
+   "sebutan": "ocreae",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Perunggu",
+   "teks": "Sepasang pelindung tinggi dengan wajah timbul dan busur di lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hoplomachus_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan kain",
+   "sebutan": "manica",
+   "jala": "^lengan__",
+   "langkah": 4,
+   "bahan": "Linen, tali kulit",
+   "teks": "Gulungan kain yang diikat melingkar di lengan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hoplomachus_helm",
+   "kat": "helm",
+   "nama": "Helm berjambul polos",
+   "sebutan": "galea",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu, bulu",
+   "teks": "Helm berpinggiran datar dengan jambul tinggi tanpa hiasan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hoplomachus_belati",
+   "kat": "senjata",
+   "nama": "Belati bergagang tulang",
+   "sebutan": "pugio",
+   "jala": "^belati__",
+   "langkah": 6,
+   "bahan": "Besi, tulang",
+   "teks": "Belati bermata dua yang dipegang tangan kiri di balik perisai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "hoplomachus_tombak",
+   "kat": "senjata",
+   "nama": "Tombak gladiator",
+   "sebutan": "hasta",
+   "jala": "^tombak__",
+   "langkah": 7,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak sekitar 2,2 meter di tangan kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "hoplomachus_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar berhias perak",
+   "sebutan": "parmula",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Perunggu, perak, tembaga",
+   "teks": "Perisai selebar 35 cm dengan dua lingkaran daun dan wajah Medusa.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul polos",
+   "teks": "Lempeng perunggu tinggi yang tegak di depan dan melengkung turun ke tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bulu di soket",
+   "teks": "Di sisi helm ada soket untuk bulu. Patung perunggu di Berlin memperlihatkan helm penuh bulu. Warnanya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pinggiran datar",
+   "teks": "Pinggiran lurus di sekeliling kepala yang menahan pukulan dari atas.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung muka berkisi",
+   "teks": "Dua bundaran berlubang di depan mata dan dua lempeng polos yang bertemu di dagu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubah halus dengan busur timbul dari dahi ke pelipis. Ukurannya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Gladiator bertombak dengan perisai bundar kecil.",
+   "kenapa": "Tombaknya menahan lawan dari jauh. Kalau tombak itu lepas, ia masih punya belati di tangan kiri.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Helm berpinggiran datar dengan jambul tinggi tanpa hiasan.",
+   "kenapa": "Bentuknya hampir sama, tetapi jambulnya tanpa kepala grifin. Menganggap helm ini milik hoplomachus adalah tafsiran.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Gulungan kain yang diikat melingkar di lengan kanan.",
+   "kenapa": "Kain digulung melingkari lengan, lalu ditahan tali. Ikatannya terlihat jelas pada relief Chieti.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai selebar 35 cm dengan dua lingkaran daun dan wajah Medusa.",
+   "kenapa": "Medusa, makhluk dongeng yang tatapannya mengubah orang menjadi batu. Wajahnya sering dipasang untuk menakuti lawan.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Sepasang pelindung tinggi dengan wajah timbul dan busur di lutut.",
+   "kenapa": "Wajah-wajah itu topeng pesta Bacchus, dewa anggur, termasuk Silenus, temannya yang tua.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Belati bermata dua yang dipegang tangan kiri di balik perisai.",
+   "kenapa": "Dengan begitu belatinya siap kalau tombak terlepas. Mosaik Zliten menunjukkan bilahnya muncul di atas perisai.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto perisai, helm, pelindung kaki, dan belati dari barak Pompeii.",
+   "judul": "Pompeii in Pictures, VIII.7.16",
+   "url": "https://pompeiiinpictures.eu/R8/8%2007%2016%20p7.htm"
+  },
+  {
+   "klaim": "Ukuran cetakan perisai bundar.",
+   "judul": "Penn Museum, MS3657",
+   "url": "https://collections.penn.museum/collections/object/238208"
+  },
+  {
+   "klaim": "Perlengkapan hoplomachus dan mosaik Zliten.",
+   "judul": "Encyclopaedia Romana, Hoplomachus",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/hoplomachus.html"
+  },
+  {
+   "klaim": "Foto relief hoplomachus dari Chieti.",
+   "judul": "Timothevs, Recognising Gladiators: Hoplomachus",
+   "url": "https://timothevs.blogspot.com/2016/09/recognising-gladiators-hoplomachus_29.html"
+  },
+  {
+   "klaim": "Patung perunggu hoplomachus di Berlin.",
+   "judul": "Antikensammlung Berlin, 1958.4",
+   "url": "https://smb.museum-digital.de/object/8624"
+  },
+  {
+   "klaim": "Barak gladiator Pompeii dan cap NER.",
+   "judul": "Encyclopaedia Romana, Quadriporticus",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/quad.html"
+  },
+  {
+   "klaim": "Tinggi helm grifin di Louvre.",
+   "judul": "Heritage Key, Louvre Br 1108",
+   "url": "https://heritage-key.com/?p=3936"
+  },
+  {
+   "klaim": "Jenis gladiator, pelatih, dan latihan.",
+   "judul": "Livius.org, Gladiator",
+   "url": "https://livius.org/articles/concept/gladiator"
+  },
+  {
+   "klaim": "Nisan pelatih Hyacintus.",
+   "judul": "Epigraphic Database Heidelberg, HD019901",
+   "url": "https://edh.ub.uni-heidelberg.de/edh/inschrift/HD019901"
+  },
+  {
+   "klaim": "Penelitian makanan gladiator di Efesos.",
+   "judul": "S. Lösch et al. 2014, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4198250"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apa bedanya dengan helm thraex?",
+    [
+     0.032,
+     0.123,
+     0.09
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Bentuknya hampir sama, tetapi jambulnya tanpa kepala grifin. Menganggap helm ini milik hoplomachus adalah tafsiran."
+   ],
+   [
+    "lengan",
+    "Bagaimana cara mengikatnya?",
+    [
+     -0.24,
+     -0.545,
+     0.044
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain digulung melingkari lengan, lalu ditahan tali. Ikatannya terlihat jelas pada relief Chieti."
+   ],
+   [
+    "cawat",
+    "Dari mana bentuk lipatannya?",
+    [
+     0.036,
+     -0.634,
+     0.097
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Lipatannya mengikuti relief makam dari Chieti, Italia. Warna putih kusam adalah perkiraan kami."
+   ],
+   [
+    "bantalan",
+    "Kenapa kakinya begitu tertutup?",
+    [
+     0.165,
+     -1.183,
+     0.026
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Perisainya hanya selebar 35 cm. Kakinya harus dilindungi kain tebal dan perunggu."
+   ]
+  ]
+ }
+}

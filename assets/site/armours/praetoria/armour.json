@@ -1,0 +1,858 @@
+{
+ "id": "praetoria",
+ "nama": "Garda Praetoria",
+ "tahun": 51,
+ "tempat": "Roma, sekitar 51 M",
+ "sub": "Roma, Italia",
+ "peta": {
+  "w": "romawi",
+  "x": "Pengawal kaisar di Roma seperti pada relief marmer dari gapura kemenangan Claudius."
+ },
+ "lambang": "praetoria praetorian praetorianus garda pengawal kaisar guard emperor claudius roma rome louvre relief gapura arch medusa gorgon zirah berotot muscled cuirass helm attika attic helmet jambul crest perisai lonjong oval shield kilat lightning scutum romawi roman",
+ "pembuka": "Pahatan ini sangat indah, tetapi tidak semuanya asli. Kepala ketiga prajurit di depan adalah buatan zaman modern.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#ece6d6",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_leher": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a5342a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a2f20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#d9caa4",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#cdbb8c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "polos",
+   "warna": "#9c2a20",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.5
+  },
+  "sarung_perak": {
+   "jenis": "polos",
+   "warna": "#bcb8ac",
+   "logam": 1,
+   "kasar": 0.3
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "pedang",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.38,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.33
+  ],
+  [
+   7,
+   0.45,
+   0.33
+  ],
+  [
+   7.6,
+   0.45,
+   0.58
+  ],
+  [
+   8,
+   0.45,
+   0.58
+  ],
+  [
+   8.6,
+   0.5,
+   0.58
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "kenapa": "Tunik menutupinya, jadi tidak terlihat. Bentuknya perkiraan kami.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu calceus",
+   "petak": 1,
+   "teks": "Sepatu kulit tertutup dengan ikatan di pergelangan kaki.",
+   "kenapa": "Di relief mereka memakai calceus, sepatu tertutup untuk acara resmi. Sandal berpaku lebih umum di medan perang.",
+   "tombol": "Pakai sepatu calceus",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik putih bersih",
+   "petak": 2,
+   "teks": "Tunik wol putih yang hanya tampak di lengan dan kelim.",
+   "kenapa": "Warna di marmer sudah hilang. Peneliti di Penn Museum menduga pengawal memakai wol putih yang sering dicuci.",
+   "tombol": "Pakai tunik putih bersih",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah berkepala Medusa",
+   "petak": 3,
+   "teks": "Zirah berbentuk otot dengan dua tingkat strip berumbai.",
+   "kenapa": "Itu Medusa dari mitos Yunani. Tatapannya mengubah orang menjadi batu, jadi wajahnya dipasang untuk menakuti musuh.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk tinggi di dada",
+   "petak": 4,
+   "teks": "Sabuk sempit di bawah dada dengan dua lingkaran tali.",
+   "kenapa": "Begitulah sabuknya dipahat. Dua prajurit lain di relief yang sama memakai sabuk biasa di pinggang.",
+   "tombol": "Pakai sabuk tinggi di dada",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang praetoria bersarung",
+   "petak": 5,
+   "teks": "Pedang pendek bersarung hias di pinggul kanan.",
+   "kenapa": "Pedang hanya jelas pada prajurit di sebelah kanan. Kami memberikan pedang serupa kepada prajurit tengah ini.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm praetoria berjambul",
+   "petak": 6,
+   "teks": "Helm bergaya Attika dengan jambul bulu dan hiasan kalajengking.",
+   "kenapa": "Kalajengking dikenal sebagai lambang praetoria. Ada yang menghubungkannya dengan zodiak Kaisar Tiberius.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak praetoria",
+   "petak": 7,
+   "teks": "Tombak lurus dengan mata kecil berbentuk daun.",
+   "kenapa": "Tangannya mengepal, tetapi bendanya tidak ada lagi. Dua prajurit di belakangnya memegang tombak, jadi kami memilih tombak.",
+   "tombol": "Ambil tombak praetoria",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai lonjong praetoria",
+   "petak": 8,
+   "teks": "Perisai lonjong bertepi pilin dengan kilat bersayap.",
+   "kenapa": "Gambarnya terpahat di marmer, warnanya tidak. Merah dan emas mengikuti usulan peneliti di Penn Museum.",
+   "tombol": "Ambil perisai lonjong praetoria",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam sederhana di bawah tunik. Tunik menutupinya, jadi tidak terlihat. Bentuknya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu calceus",
+   "teks": "Sepatu kulit tertutup dengan ikatan di pergelangan kaki. Di relief mereka memakai calceus, sepatu tertutup untuk acara resmi. Sandal berpaku lebih umum di medan perang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik putih bersih",
+   "teks": "Tunik wol putih yang hanya tampak di lengan dan kelim. Warna di marmer sudah hilang. Peneliti di Penn Museum menduga pengawal memakai wol putih yang sering dicuci.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah berkepala Medusa",
+   "teks": "Zirah berbentuk otot dengan dua tingkat strip berumbai. Itu Medusa dari mitos Yunani. Tatapannya mengubah orang menjadi batu, jadi wajahnya dipasang untuk menakuti musuh.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk tinggi di dada",
+   "teks": "Sabuk sempit di bawah dada dengan dua lingkaran tali. Begitulah sabuknya dipahat. Dua prajurit lain di relief yang sama memakai sabuk biasa di pinggang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang praetoria bersarung",
+   "teks": "Pedang pendek bersarung hias di pinggul kanan. Pedang hanya jelas pada prajurit di sebelah kanan. Kami memberikan pedang serupa kepada prajurit tengah ini.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak praetoria",
+   "teks": "Tombak lurus dengan mata kecil berbentuk daun. Tangannya mengepal, tetapi bendanya tidak ada lagi. Dua prajurit di belakangnya memegang tombak, jadi kami memilih tombak.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong praetoria",
+   "teks": "Perisai lonjong bertepi pilin dengan kilat bersayap. Gambarnya terpahat di marmer, warnanya tidak. Merah dan emas mengikuti usulan peneliti di Penn Museum.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul kipas",
+   "teks": "Rumpun bulu yang memancar seperti kipas dari dahi sampai tengkuk. Warna merahnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Kalajengking dan sulur",
+   "teks": "Hiasan sulur dan kalajengking pada kubah. Museum Louvre mencatatnya pada helm prajurit di belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pelindung dahi",
+   "teks": "Pelat seperti mahkota yang meruncing di tengah dahi. Tepinya dihias deretan butir.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat sempit yang melengkung sampai ke dagu. Telinganya dibiarkan terbuka.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Sirip pendek di belakang leher. Helm perang legiun memiliki sirip yang jauh lebih lebar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah Attika",
+   "teks": "Kubah bulat yang pas di kepala. Bahan perunggu berlapis emas adalah perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "praetoria_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu calceus",
+   "sebutan": "calceus",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit tertutup dengan ikatan di pergelangan kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik putih bersih",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik wol putih yang hanya tampak di lengan dan kelim.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_zirah",
+   "kat": "zirah",
+   "nama": "Zirah berkepala Medusa",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Perunggu, kulit, wol",
+   "teks": "Zirah berbentuk otot dengan dua tingkat strip berumbai.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk tinggi di dada",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk sempit di bawah dada dengan dua lingkaran tali.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_pedang",
+   "kat": "senjata",
+   "nama": "Pedang praetoria bersarung",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, perak",
+   "teks": "Pedang pendek bersarung hias di pinggul kanan.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "praetoria_helm",
+   "kat": "helm",
+   "nama": "Helm praetoria berjambul",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu berlapis emas",
+   "teks": "Helm bergaya Attika dengan jambul bulu dan hiasan kalajengking.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "praetoria_tombak",
+   "kat": "senjata",
+   "nama": "Tombak praetoria",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak lurus dengan mata kecil berbentuk daun.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "praetoria_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong praetoria",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, emas",
+   "teks": "Perisai lonjong bertepi pilin dengan kilat bersayap.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul kipas",
+   "teks": "Rumpun bulu yang memancar seperti kipas dari dahi sampai tengkuk. Warna merahnya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kalajengking dan sulur",
+   "teks": "Hiasan sulur dan kalajengking pada kubah. Museum Louvre mencatatnya pada helm prajurit di belakang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung dahi",
+   "teks": "Pelat seperti mahkota yang meruncing di tengah dahi. Tepinya dihias deretan butir.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat sempit yang melengkung sampai ke dagu. Telinganya dibiarkan terbuka.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Sirip pendek di belakang leher. Helm perang legiun memiliki sirip yang jauh lebih lebar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah Attika",
+   "teks": "Kubah bulat yang pas di kepala. Bahan perunggu berlapis emas adalah perkiraan kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Pengawal kaisar dalam pakaian semegah relief marmernya.",
+   "kenapa": "Kami meniru prajurit di tengah relief. Helmnya kami ambil dari prajurit di belakangnya, yang kepalanya masih kuno.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm bergaya Attika dengan jambul bulu dan hiasan kalajengking.",
+   "kenapa": "Kalajengking dikenal sebagai lambang praetoria. Ada yang menghubungkannya dengan zodiak Kaisar Tiberius.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Zirah berbentuk otot dengan dua tingkat strip berumbai.",
+   "kenapa": "Itu Medusa dari mitos Yunani. Tatapannya mengubah orang menjadi batu, jadi wajahnya dipasang untuk menakuti musuh.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai lonjong bertepi pilin dengan kilat bersayap.",
+   "kenapa": "Gambarnya terpahat di marmer, warnanya tidak. Merah dan emas mengikuti usulan peneliti di Penn Museum.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sepatu kulit tertutup dengan ikatan di pergelangan kaki.",
+   "kenapa": "Di relief mereka memakai calceus, sepatu tertutup untuk acara resmi. Sandal berpaku lebih umum di medan perang.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang pendek bersarung hias di pinggul kanan.",
+   "kenapa": "Pedang hanya jelas pada prajurit di sebelah kanan. Kami memberikan pedang serupa kepada prajurit tengah ini.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, tanggal, hiasan, dan bagian yang hilang.",
+   "judul": "Les soldats prétoriens, LL 398, Musée du Louvre",
+   "url": "https://collections.louvre.fr/ark:/53355/cl010302825"
+  },
+  {
+   "klaim": "Gapura kemenangan untuk Claudius.",
+   "judul": "Cassius Dio 60.22",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/60*.html"
+  },
+  {
+   "klaim": "Kepala modern dan pendapat tentang helm Attika.",
+   "judul": "Praetorians Relief, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Praetorians_Relief"
+  },
+  {
+   "klaim": "Foto dekat relief.",
+   "judul": "Relief des Prétoriens, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:MBALyon2018_-_Expo_Claude_-_Relief_Pretoriens_-_cropped_foreground.jpg"
+  },
+  {
+   "klaim": "Pakaian dan warna perisai praetoria.",
+   "judul": "Outfitting the Imperial Guard, Penn Museum",
+   "url": "https://www.penn.museum/sites/expedition/outfitting-the-imperial-guard/"
+  },
+  {
+   "klaim": "Claudius dijadikan kaisar.",
+   "judul": "Suetonius, Claudius 10",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
+  },
+  {
+   "klaim": "Caratacus di Roma.",
+   "judul": "Tacitus, Annals 12.36-37",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12A*.html"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ada kalajengking?",
+    [
+     0.032,
+     0.114,
+     0.09
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kalajengking dikenal sebagai lambang praetoria. Ada yang menghubungkannya dengan zodiak Kaisar Tiberius."
+   ],
+   [
+    "zirah",
+    "Kenapa ada wajah di dadanya?",
+    [
+     0.033,
+     -0.44,
+     0.107
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Itu Medusa dari mitos Yunani. Tatapannya mengubah orang menjadi batu, jadi wajahnya dipasang untuk menakuti musuh."
+   ],
+   [
+    "cawat",
+    "Apakah terlihat di relief?",
+    [
+     0.046,
+     -0.629,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tunik menutupinya, jadi tidak terlihat. Bentuknya perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Kenapa tuniknya putih?",
+    [
+     0.064,
+     -0.444,
+     0.095
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna di marmer sudah hilang. Peneliti di Penn Museum menduga pengawal memakai wol putih yang sering dicuci."
+   ]
+  ]
+ }
+}

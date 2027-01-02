@@ -1,0 +1,701 @@
+{
+ "id": "villanova",
+ "nama": "Prajurit Villanova",
+ "tahun": -750,
+ "tempat": "Veii, Italia tengah, sekitar 750 SM",
+ "sub": "Veii, dekat Roma",
+ "peta": {
+  "w": "romawi",
+  "x": "Pemimpin perang dari Veii, leluhur orang Etruska, dengan helm perunggu yang jambulnya menjulang runcing."
+ },
+ "lambang": "villanova villanovan veii veio etruska etruscan quattro fontanili aa1 villa giulia zaman besi iron age helm berjambul crested helmet perisai bundar perunggu round bronze shield italia italy kuno ancient",
+ "pembuka": "Semua senjatanya mengikuti satu makam di Veii, tetangga Roma. Abu pemiliknya disimpan dalam guci perunggu yang ditutup helmnya sendiri.",
+ "bahan": {
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5e3d26",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#ddd0b2",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "garis_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#7f3a28",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6f3326",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_biru": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#474a7c",
+   "kasar": 0.85,
+   "dua": true
+  }
+ },
+ "urut": [
+  "tunik",
+  "sepatu",
+  "sabuk",
+  "pedang",
+  "jubah",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "atas_dekat": 0.45,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   5,
+   0.45,
+   0.16
+  ],
+  [
+   5.6,
+   0.45,
+   0.4
+  ],
+  [
+   7,
+   0.45,
+   0.4
+  ],
+  [
+   7.6,
+   0.57,
+   0.4
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik wol bertepi merah",
+   "petak": 0,
+   "teks": "Tunik berlengan pendek sampai tengah paha.",
+   "kenapa": "Di Verucchio, sebuah makam abad ke-8 SM menyimpan tunik dan mantel wol. Warna dan potongan tunik ini perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit bertali",
+   "petak": 1,
+   "teks": "Sepatu kulit sederhana yang diikat di depan.",
+   "kenapa": "Di makam ini tidak ada sisa sepatu. Bentuk sederhana ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit bertali",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Ikat pinggang pedang",
+   "petak": 2,
+   "teks": "Ikat pinggang kulit yang menahan tunik dan sarung pedang.",
+   "kenapa": "Sarungnya selamat, tetapi talinya sudah hancur. Kami memasangnya di ikat pinggang sebagai perkiraan.",
+   "tombol": "Pakai ikat pinggang pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang bersarung perunggu",
+   "petak": 3,
+   "teks": "Pedang besi bergagang tulang dan gading, dalam sarung perunggu yang meruncing.",
+   "kenapa": "Gading datang dari jauh, jadi pedang ini barang mewah. Bentuknya dari makam ini, tetapi panjangnya perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mantel merah bertepi biru",
+   "petak": 4,
+   "teks": "Mantel wol halus, disemat dengan peniti perunggu berbentuk ular.",
+   "kenapa": "Dua mantel cokelat merah bertepi biru dan ungu selamat di Verucchio. Peniti seperti ini ada di makam Veii yang kami ikuti.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm Villanova",
+   "petak": 5,
+   "teks": "Helm berkubah runcing dengan pelat jambul dari dahi sampai tengkuk.",
+   "kenapa": "Dua lembar perunggu ditempa, tepinya dilipat jadi satu, lalu dipaku. Helm serupa di London beratnya 1,23 kilogram.",
+   "tombol": "Pasang helm Villanova",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak bermata perunggu",
+   "petak": 6,
+   "teks": "Tombak dengan mata berbentuk daun dan ujung bawah berlapis perunggu.",
+   "kenapa": "Ujung bawah menjaga kayu dan bisa ditancapkan ke tanah. Kedua logamnya dari makam ini, panjang tombaknya perkiraan.",
+   "tombol": "Ambil tombak bermata perunggu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai perunggu Villanova",
+   "petak": 7,
+   "teks": "Perisai bundar selebar 69,5 cm dengan lingkaran, titik, dan tonjolan.",
+   "kenapa": "Para ahli berbeda pendapat. Perisai perangnya mungkin dari kulit dan kayu, sedangkan yang perunggu menjadi tanda pangkat.",
+   "tombol": "Ambil perisai perunggu Villanova",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik wol bertepi merah",
+   "teks": "Tunik berlengan pendek sampai tengah paha. Di Verucchio, sebuah makam abad ke-8 SM menyimpan tunik dan mantel wol. Warna dan potongan tunik ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit bertali",
+   "teks": "Sepatu kulit sederhana yang diikat di depan. Di makam ini tidak ada sisa sepatu. Bentuk sederhana ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Ikat pinggang pedang",
+   "teks": "Ikat pinggang kulit yang menahan tunik dan sarung pedang. Sarungnya selamat, tetapi talinya sudah hancur. Kami memasangnya di ikat pinggang sebagai perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bersarung perunggu",
+   "teks": "Pedang besi bergagang tulang dan gading, dalam sarung perunggu yang meruncing. Gading datang dari jauh, jadi pedang ini barang mewah. Bentuknya dari makam ini, tetapi panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Mantel merah bertepi biru",
+   "teks": "Mantel wol halus, disemat dengan peniti perunggu berbentuk ular. Dua mantel cokelat merah bertepi biru dan ungu selamat di Verucchio. Peniti seperti ini ada di makam Veii yang kami ikuti.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak bermata perunggu",
+   "teks": "Tombak dengan mata berbentuk daun dan ujung bawah berlapis perunggu. Ujung bawah menjaga kayu dan bisa ditancapkan ke tanah. Kedua logamnya dari makam ini, panjang tombaknya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai perunggu Villanova",
+   "teks": "Perisai bundar selebar 69,5 cm dengan lingkaran, titik, dan tonjolan. Para ahli berbeda pendapat. Perisai perangnya mungkin dari kulit dan kayu, sedangkan yang perunggu menjadi tanda pangkat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul pelat",
+   "teks": "Pelat perunggu tipis yang melengkung ke satu ujung runcing. Garis dan deret titik mengikuti tepinya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Paku panjang",
+   "teks": "Tiga paku menonjol di depan dan tiga di belakang. Di Eropa Tengah paku ini menyatukan helm, di Italia hanya menjadi hiasan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah berhias burung",
+   "teks": "Garis, titik, dan perahu dengan kepala burung air di kedua ujungnya. Gambar seperti ini sering ditafsirkan sebagai perahu matahari.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "villanova_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol bertepi merah",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek sampai tengah paha.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "villanova_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit bertali",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit sederhana yang diikat di depan.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "villanova_sabuk",
+   "kat": "pakaian",
+   "nama": "Ikat pinggang pedang",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Kulit, perunggu",
+   "teks": "Ikat pinggang kulit yang menahan tunik dan sarung pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "villanova_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bersarung perunggu",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 4,
+   "bahan": "Besi, tulang, gading, perunggu",
+   "teks": "Pedang besi bergagang tulang dan gading, dalam sarung perunggu yang meruncing.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "villanova_jubah",
+   "kat": "pakaian",
+   "nama": "Mantel merah bertepi biru",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 5,
+   "bahan": "Wol, peniti perunggu",
+   "teks": "Mantel wol halus, disemat dengan peniti perunggu berbentuk ular.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "villanova_helm",
+   "kat": "helm",
+   "nama": "Helm Villanova",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Perunggu",
+   "teks": "Helm berkubah runcing dengan pelat jambul dari dahi sampai tengkuk.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "villanova_tombak",
+   "kat": "senjata",
+   "nama": "Tombak bermata perunggu",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 7,
+   "bahan": "Perunggu, kayu",
+   "teks": "Tombak dengan mata berbentuk daun dan ujung bawah berlapis perunggu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "villanova_perisai",
+   "kat": "senjata",
+   "nama": "Perisai perunggu Villanova",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Perunggu",
+   "teks": "Perisai bundar selebar 69,5 cm dengan lingkaran, titik, dan tonjolan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul pelat",
+   "teks": "Pelat perunggu tipis yang melengkung ke satu ujung runcing. Garis dan deret titik mengikuti tepinya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Paku panjang",
+   "teks": "Tiga paku menonjol di depan dan tiga di belakang. Di Eropa Tengah paku ini menyatukan helm, di Italia hanya menjadi hiasan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah berhias burung",
+   "teks": "Garis, titik, dan perahu dengan kepala burung air di kedua ujungnya. Gambar seperti ini sering ditafsirkan sebagai perahu matahari.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit dengan helm runcing dan perisai perunggu bundar.",
+   "kenapa": "Perunggu yang berkilau menunjukkan bahwa ia orang penting. Kebanyakan makam prajurit di sana hanya berisi satu atau dua senjata.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Helm berkubah runcing dengan pelat jambul dari dahi sampai tengkuk.",
+   "kenapa": "Dua lembar perunggu ditempa, tepinya dilipat jadi satu, lalu dipaku. Helm serupa di London beratnya 1,23 kilogram.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Tunik berlengan pendek sampai tengah paha.",
+   "kenapa": "Di Verucchio, sebuah makam abad ke-8 SM menyimpan tunik dan mantel wol. Warna dan potongan tunik ini perkiraan kami.",
+   "t": 1
+  },
+  "perisai": {
+   "isi": "Perisai bundar selebar 69,5 cm dengan lingkaran, titik, dan tonjolan.",
+   "kenapa": "Para ahli berbeda pendapat. Perisai perangnya mungkin dari kulit dan kayu, sedangkan yang perunggu menjadi tanda pangkat.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Sepatu kulit sederhana yang diikat di depan.",
+   "kenapa": "Di makam ini tidak ada sisa sepatu. Bentuk sederhana ini perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang besi bergagang tulang dan gading, dalam sarung perunggu yang meruncing.",
+   "kenapa": "Gading datang dari jauh, jadi pedang ini barang mewah. Bentuknya dari makam ini, tetapi panjangnya perkiraan.",
+   "t": 4
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Isi dan gambar makam AA1 di Veii.",
+   "judul": "A. De Santis 2005, Da capi guerrieri a principi",
+   "url": "https://studietruschi.org/wp-content/uploads/2023/07/ATTISE23_49_DE_SANTIS.pdf"
+  },
+  {
+   "klaim": "Makam prajurit di Veii dan umurnya.",
+   "judul": "A. J. Nijboer 2018, Diversity in death",
+   "url": "https://crustumerium.eu/wp-content/uploads/2024/01/Nijboer-2018a-107-127.pdf"
+  },
+  {
+   "klaim": "Mantel, tunik, dan takhta dari Verucchio.",
+   "judul": "Bryn Mawr Classical Review 2005.04.60",
+   "url": "https://bmcr.brynmawr.edu/?p=24404"
+  },
+  {
+   "klaim": "Ukuran, berat, dan cara membuat helm berjambul.",
+   "judul": "Bronze crested helmet 1968,0627.1, British Museum",
+   "url": "https://artsandculture.google.com/asset/bronze-crested-helmet/qgFae4k0t9Q91g"
+  },
+  {
+   "klaim": "Ukuran perisai perunggu dari Veii.",
+   "judul": "Round shield 13535, Nationalmuseet, Copenhagen",
+   "url": "https://samlinger.natmus.dk/as/object/12854"
+  },
+  {
+   "klaim": "Mantel setengah lingkaran dari Verucchio.",
+   "judul": "TH Köln, Textiles from Verucchio",
+   "url": "https://www.th-koeln.de/mam/downloads/deutsch/hochschule/fakultaeten/kulturwissenschaften/f02_cics_fp_taf_03_verucchio_150810_sta.pdf"
+  },
+  {
+   "klaim": "Perdebatan tentang guna perisai perunggu.",
+   "judul": "I. Strøm 2000, Proceedings of the Danish Institute at Athens III",
+   "url": "https://tidsskrift.dk/pdia/article/download/17389/15317/40108"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Bagaimana helm ini dibuat?",
+    [
+     0.031,
+     0.118,
+     0.088
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Dua lembar perunggu ditempa, tepinya dilipat jadi satu, lalu dipaku. Helm serupa di London beratnya 1,23 kilogram."
+   ],
+   [
+    "tunik",
+    "Apakah pakaian dari masa itu ada yang selamat?",
+    [
+     0.032,
+     -0.705,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di Verucchio, sebuah makam abad ke-8 SM menyimpan tunik dan mantel wol. Warna dan potongan tunik ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Apakah pakaian dari masa itu ada yang selamat?",
+    [
+     0.032,
+     -0.705,
+     0.1
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di Verucchio, sebuah makam abad ke-8 SM menyimpan tunik dan mantel wol. Warna dan potongan tunik ini perkiraan kami."
+   ],
+   [
+    "sabuk",
+    "Bagaimana pedangnya digantung?",
+    [
+     0.035,
+     -0.6,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sarungnya selamat, tetapi talinya sudah hancur. Kami memasangnya di ikat pinggang sebagai perkiraan."
+   ]
+  ]
+ }
+}

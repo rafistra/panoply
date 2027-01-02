@@ -1,0 +1,686 @@
+{
+ "id": "stilicho",
+ "nama": "Jenderal Stilicho",
+ "tahun": 400,
+ "tempat": "Italia, sekitar tahun 400",
+ "sub": "Italia",
+ "peta": {
+  "w": "romawi",
+  "x": "Panglima tertinggi Romawi Barat dalam pakaian resmi, seperti pada ukiran gading di Monza."
+ },
+ "lambang": "stilicho stiliko jenderal general magister militum vandal monza diptych gading ivory serena eucherius honorius mantel chlamys bros brooch crossbow tunik tunic tombak spear perisai shield roma rome romawi roman akhir late",
+ "pembuka": "Dua papan gading di Katedral Monza menggambarkan seorang panglima, istrinya, dan anaknya. Kebanyakan ahli mengenalinya sebagai Stilicho.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kain_pola": {
+   "jenis": "ubin",
+   "peta": "tunic.jpg",
+   "kasar": 0.9
+  },
+  "mantel_pola": {
+   "jenis": "ubin",
+   "peta": "cloak.jpg",
+   "kasar": 0.92
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#4f3a2c",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e3a28",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tenun": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#5d2340",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c2b26",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_cat": {
+   "jenis": "polos",
+   "warna": "#c79b4a",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "pedang",
+  "jubah",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "tunik"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.23
+  ],
+  [
+   7,
+   0.45,
+   0.23
+  ],
+  [
+   7.6,
+   0.5,
+   0.23
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana panglima",
+   "petak": 0,
+   "teks": "Celana ketat polos yang masuk ke sepatu.",
+   "kenapa": "Pada masa ini celana sudah menjadi bagian pakaian resmi panglima. Warnanya tidak diketahui.",
+   "tombol": "Pakai celana panglima",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu lunak berujung lancip",
+   "petak": 1,
+   "teks": "Sepatu tertutup yang lunak dengan ujung lancip.",
+   "kenapa": "Sepatu lunak ini cocok untuk istana. Bentuknya terlihat di ukiran, warnanya perkiraan.",
+   "tombol": "Pakai sepatu lunak berujung lancip",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik berpola lingkaran",
+   "petak": 2,
+   "teks": "Tunik berlengan panjang yang seluruhnya berpola lingkaran dan spiral.",
+   "kenapa": "Pemahatnya mengukir setiap lingkaran di gading. Catnya tidak tersisa, jadi warnanya perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk pangkat bermotif",
+   "petak": 3,
+   "teks": "Sabuk di pinggang dan sabuk pedang kedua yang longgar.",
+   "kenapa": "Sabuk atas mengikat tunik. Sabuk kedua miring ke pinggul kiri dan menahan pedangnya.",
+   "tombol": "Pakai sabuk pangkat bermotif",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang jenderal",
+   "petak": 4,
+   "teks": "Pedang dalam sarung di sisi kiri, dengan kepala gagang bundar.",
+   "kenapa": "Ujungnya tertutup perisai di ukiran. Kami memakai panjang yang umum untuk pedang Romawi akhir.",
+   "tombol": "Ambil pedang jenderal",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mantel panglima berpola",
+   "petak": 5,
+   "teks": "Mantel panjang berpola roset, dikancing bros di bahu kanan.",
+   "kenapa": "Bros berbentuk busur silang ini tanda pegawai dan perwira. Yang emas untuk pangkat tertinggi.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak jenderal",
+   "petak": 6,
+   "teks": "Tombak sekitar 185 cm di tangan kanan yang terangkat.",
+   "kenapa": "Tombaknya berdiri tegak di lantai. Di sini tombak itu lebih berupa tanda pemimpin tentara.",
+   "tombol": "Ambil tombak jenderal",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai berpotret kaisar",
+   "petak": 7,
+   "teks": "Perisai lonjong berpola sisik dengan dua potret kecil.",
+   "kenapa": "Potret kaisar menunjukkan kepada siapa sang jenderal setia. Warna perisainya perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana panglima",
+   "teks": "Celana ketat polos yang masuk ke sepatu. Pada masa ini celana sudah menjadi bagian pakaian resmi panglima. Warnanya tidak diketahui.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu lunak berujung lancip",
+   "teks": "Sepatu tertutup yang lunak dengan ujung lancip. Sepatu lunak ini cocok untuk istana. Bentuknya terlihat di ukiran, warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik berpola lingkaran",
+   "teks": "Tunik berlengan panjang yang seluruhnya berpola lingkaran dan spiral. Pemahatnya mengukir setiap lingkaran di gading. Catnya tidak tersisa, jadi warnanya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pangkat bermotif",
+   "teks": "Sabuk di pinggang dan sabuk pedang kedua yang longgar. Sabuk atas mengikat tunik. Sabuk kedua miring ke pinggul kiri dan menahan pedangnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang jenderal",
+   "teks": "Pedang dalam sarung di sisi kiri, dengan kepala gagang bundar. Ujungnya tertutup perisai di ukiran. Kami memakai panjang yang umum untuk pedang Romawi akhir.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Mantel panglima berpola",
+   "teks": "Mantel panjang berpola roset, dikancing bros di bahu kanan. Bros berbentuk busur silang ini tanda pegawai dan perwira. Yang emas untuk pangkat tertinggi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak jenderal",
+   "teks": "Tombak sekitar 185 cm di tangan kanan yang terangkat. Tombaknya berdiri tegak di lantai. Di sini tombak itu lebih berupa tanda pemimpin tentara.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai berpotret kaisar",
+   "teks": "Perisai lonjong berpola sisik dengan dua potret kecil. Potret kaisar menunjukkan kepada siapa sang jenderal setia. Warna perisainya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "stilicho_celana",
+   "kat": "pakaian",
+   "nama": "Celana panglima",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana ketat polos yang masuk ke sepatu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stilicho_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu lunak berujung lancip",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu tertutup yang lunak dengan ujung lancip.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stilicho_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik berpola lingkaran",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Sutra atau wol",
+   "teks": "Tunik berlengan panjang yang seluruhnya berpola lingkaran dan spiral.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stilicho_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk pangkat bermotif",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit dan emas",
+   "teks": "Sabuk di pinggang dan sabuk pedang kedua yang longgar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stilicho_pedang",
+   "kat": "senjata",
+   "nama": "Pedang jenderal",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 5,
+   "bahan": "Besi, kayu, emas",
+   "teks": "Pedang dalam sarung di sisi kiri, dengan kepala gagang bundar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "stilicho_jubah",
+   "kat": "pakaian",
+   "nama": "Mantel panglima berpola",
+   "sebutan": "chlamys",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Sutra atau wol, emas",
+   "teks": "Mantel panjang berpola roset, dikancing bros di bahu kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "stilicho_tombak",
+   "kat": "senjata",
+   "nama": "Tombak jenderal",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 7,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak sekitar 185 cm di tangan kanan yang terangkat.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "stilicho_perisai",
+   "kat": "senjata",
+   "nama": "Perisai berpotret kaisar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Kayu, kulit, logam",
+   "teks": "Perisai lonjong berpola sisik dengan dua potret kecil.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Seorang jenderal tanpa zirah.",
+   "kenapa": "Di istana, pangkatnya terlihat dari mantel, bros emas, dan sabuknya. Tombak, pedang, dan perisai menunjukkan bahwa ia tentara.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Tanpa helm.",
+   "kenapa": "Di ukirannya kepala sang jenderal terbuka. Rambutnya pendek dan berponi.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Tunik berlengan panjang yang seluruhnya berpola lingkaran dan spiral.",
+   "kenapa": "Pemahatnya mengukir setiap lingkaran di gading. Catnya tidak tersisa, jadi warnanya perkiraan kami.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Perisai lonjong berpola sisik dengan dua potret kecil.",
+   "kenapa": "Potret kaisar menunjukkan kepada siapa sang jenderal setia. Warna perisainya perkiraan kami.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Sepatu tertutup yang lunak dengan ujung lancip.",
+   "kenapa": "Sepatu lunak ini cocok untuk istana. Bentuknya terlihat di ukiran, warnanya perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang dalam sarung di sisi kiri, dengan kepala gagang bundar.",
+   "kenapa": "Ujungnya tertutup perisai di ukiran. Kami memakai panjang yang umum untuk pedang Romawi akhir.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Bentuk pakaian, senjata, dan perisai di ukiran.",
+   "judul": "Photo of the diptych, Monza Cathedral, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Stilico_diptych.jpg"
+  },
+  {
+   "klaim": "Siapa yang digambarkan di kedua papan.",
+   "judul": "A. Cameron 2016, Journal of Roman Archaeology 29",
+   "url": "https://journalofromanarchaeology.com/wp-content/uploads/2020/03/JRA29_28_Cameron_v4-1.pdf"
+  },
+  {
+   "klaim": "Pengenalannya masih diperdebatkan.",
+   "judul": "Bryn Mawr Classical Review 2010.02.60",
+   "url": "https://bmcr.brynmawr.edu/2010/2010.02.60/"
+  },
+  {
+   "klaim": "Pakaian panglima, bros, dan potret di perisai.",
+   "judul": "C. Shaw 2016, University of Birmingham",
+   "url": "https://etheses.bham.ac.uk/id/eprint/6953/5/Shaw16PhD.pdf"
+  },
+  {
+   "klaim": "Tinggi papan gadingnya.",
+   "judul": "D. Ronc, M. C. Bertolini, Il dittico di Anicio Probo",
+   "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=32851"
+  },
+  {
+   "klaim": "Keluarga dan riwayat Stilicho.",
+   "judul": "Wikipedia, Stilicho",
+   "url": "https://en.wikipedia.org/wiki/Stilicho"
+  },
+  {
+   "klaim": "Hari terakhir Stilicho di Ravenna.",
+   "judul": "Zosimus, New History 5.34",
+   "url": "https://www.tertullian.org/fathers/zosimus05_book5.htm"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "tunik",
+    "Bagaimana kita tahu polanya?",
+    [
+     0.055,
+     -0.746,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pemahatnya mengukir setiap lingkaran di gading. Catnya tidak tersisa, jadi warnanya perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Bagaimana kita tahu polanya?",
+    [
+     0.055,
+     -0.746,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Pemahatnya mengukir setiap lingkaran di gading. Catnya tidak tersisa, jadi warnanya perkiraan kami."
+   ],
+   [
+    "sabuk",
+    "Kenapa sabuknya dua?",
+    [
+     0.034,
+     -0.585,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk atas mengikat tunik. Sabuk kedua miring ke pinggul kiri dan menahan pedangnya."
+   ],
+   [
+    "jubah",
+    "Apa yang istimewa dari brosnya?",
+    [
+     0.227,
+     -0.645,
+     -0.078
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Bros berbentuk busur silang ini tanda pegawai dan perwira. Yang emas untuk pangkat tertinggi."
+   ]
+  ]
+ }
+}

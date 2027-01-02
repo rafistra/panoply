@@ -1,0 +1,915 @@
+{
+ "id": "parthia",
+ "nama": "Katafrak Parthia",
+ "tahun": -53,
+ "tempat": "Carrhae, Turki selatan, 53 SM",
+ "sub": "Kekaisaran Parthia",
+ "peta": {
+  "w": "romawi",
+  "x": "Penunggang kuda Parthia yang terbungkus besi, seperti yang mengejutkan tentara Romawi di Carrhae. Di sini ia berdiri tanpa kudanya."
+ },
+ "lambang": "parthia parthian katafrak cataphract carrhae crassus surena kontos tombak lance besi iron zirah armour nisa khalchayan iran persia kavaleri cavalry harran",
+ "pembuka": "Plutarkhos menceritakan kilau baja orang Parthia di Carrhae. Bentuk zirahnya kami ambil dari dua patung tanah liat abad ke-1 SM dari Asia Tengah.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#94452f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jaket": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2c3c5e",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_krem": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#d5c39c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4630",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4a30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "besi_putih": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#c3c5c6",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "sarung_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e2620",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_mentah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "jaket",
+  "kaki",
+  "zirah",
+  "leher",
+  "lengan",
+  "sabuk",
+  "helm",
+  "pedang",
+  "tombak"
+ ],
+ "ikut": {
+  "janggut": "jaket"
+ },
+ "tunda": [],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jaket": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "janggut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kaki": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "leher": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.27
+  ],
+  [
+   10,
+   0.45,
+   0.27
+  ],
+  [
+   10.6,
+   0.5,
+   1.98
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana lebar Parthia",
+   "petak": 0,
+   "teks": "Celana wol lebar yang masuk ke pelindung kaki.",
+   "kenapa": "Patung perunggu bangsawan Parthia dari Shami memakai celana lebar seperti ini. Warnanya perkiraan kami.",
+   "tombol": "Pakai celana lebar Parthia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bot kulit lunak",
+   "petak": 1,
+   "teks": "Sepatu bot pendek dari kulit lunak tanpa hak.",
+   "kenapa": "Orang Parthia berkuda tanpa sanggurdi, jadi pelana dan lutut menahan tubuhnya. Bentuk sepatu ini perkiraan.",
+   "tombol": "Pakai bot kulit lunak",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Jaket berkuda Parthia",
+   "petak": 2,
+   "teks": "Jaket berlengan panjang yang menyilang di dada.",
+   "kenapa": "Kain tebal menahan gesekan dan pukulan. Potongannya mengikuti patung Shami, dan warnanya perkiraan kami.",
+   "tombol": "Pakai jaket berkuda Parthia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung kaki bergelang",
+   "petak": 3,
+   "teks": "Gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "kenapa": "Bentuk ini dikenal dari coretan dinding di Dura-Europos yang sekitar 300 tahun lebih muda. Jadi untuk Carrhae ini tafsiran.",
+   "tombol": "Pasang pelindung kaki bergelang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah pelat bersusun",
+   "petak": 4,
+   "teks": "Baris pelat besi persegi yang diikat tali kulit, sampai ke paha.",
+   "kenapa": "Plutarkhos menulis tentang kulit mentah dan baja. Susunan pelatnya meniru patung dari Khalchayan.",
+   "tombol": "Pasang zirah pelat bersusun",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung leher corong",
+   "petak": 5,
+   "teks": "Kerah besi yang melebar ke atas seperti mangkuk.",
+   "kenapa": "Leher adalah celah berbahaya di antara helm dan zirah. Di patung aslinya kerah ini lebih besar, kami kecilkan sedikit.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung lengan Asia Tengah",
+   "petak": 6,
+   "teks": "Sekitar 15 gelang besi di tiap lengan, dari bahu ke pergelangan.",
+   "kenapa": "Gelangnya saling menumpuk dan hanya diikat tali kulit di dalam, jadi bisa bergeser seperti badan udang.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk berkeping bundar",
+   "petak": 7,
+   "teks": "Sabuk kulit di atas zirah, tempat pedang digantung.",
+   "kenapa": "Sabuk ini tidak menyalin temuan tertentu. Bentuk dan hiasannya perkiraan kami.",
+   "tombol": "Pakai sabuk berkeping bundar",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm dari Nisa",
+   "petak": 8,
+   "teks": "Helm bulat bersirip dengan pelindung pipi panjang bergambar petir.",
+   "kenapa": "Di Nisa, kota lama raja Parthia, seniman bekerja dengan gaya Yunani. Helm di kepala tanah liat itu dicat putih, mungkin berarti besi.",
+   "tombol": "Pasang helm dari Nisa",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang panjang Parthia",
+   "petak": 9,
+   "teks": "Pedang lurus panjang di pinggul kiri.",
+   "kenapa": "Pedang dipakai dari atas kuda, setelah tombak patah atau terlalu panjang untuk jarak dekat. Ukurannya perkiraan.",
+   "tombol": "Ambil pedang panjang Parthia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak berat Parthia",
+   "petak": 10,
+   "teks": "Tombak panjang dengan mata besi besar, di sini 3,6 meter.",
+   "kenapa": "Plutarkhos menulis bahwa tombak ini kadang menembus dua orang sekaligus. Panjang di sini perkiraan.",
+   "tombol": "Ambil tombak berat Parthia",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana lebar Parthia",
+   "teks": "Celana wol lebar yang masuk ke pelindung kaki. Patung perunggu bangsawan Parthia dari Shami memakai celana lebar seperti ini. Warnanya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Bot kulit lunak",
+   "teks": "Sepatu bot pendek dari kulit lunak tanpa hak. Orang Parthia berkuda tanpa sanggurdi, jadi pelana dan lutut menahan tubuhnya. Bentuk sepatu ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "jaket",
+   "nama": "Jaket berkuda Parthia",
+   "teks": "Jaket berlengan panjang yang menyilang di dada. Kain tebal menahan gesekan dan pukulan. Potongannya mengikuti patung Shami, dan warnanya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jaket__"
+    ]
+   ]
+  },
+  {
+   "id": "kaki",
+   "nama": "Pelindung kaki bergelang",
+   "teks": "Gelang besi bertumpuk dari pergelangan kaki sampai paha. Bentuk ini dikenal dari coretan dinding di Dura-Europos yang sekitar 300 tahun lebih muda. Jadi untuk Carrhae ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kaki__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah pelat bersusun",
+   "teks": "Baris pelat besi persegi yang diikat tali kulit, sampai ke paha. Plutarkhos menulis tentang kulit mentah dan baja. Susunan pelatnya meniru patung dari Khalchayan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "leher",
+   "nama": "Pelindung leher corong",
+   "teks": "Kerah besi yang melebar ke atas seperti mangkuk. Leher adalah celah berbahaya di antara helm dan zirah. Di patung aslinya kerah ini lebih besar, kami kecilkan sedikit.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^leher__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan Asia Tengah",
+   "teks": "Sekitar 15 gelang besi di tiap lengan, dari bahu ke pergelangan. Gelangnya saling menumpuk dan hanya diikat tali kulit di dalam, jadi bisa bergeser seperti badan udang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berkeping bundar",
+   "teks": "Sabuk kulit di atas zirah, tempat pedang digantung. Sabuk ini tidak menyalin temuan tertentu. Bentuk dan hiasannya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang panjang Parthia",
+   "teks": "Pedang lurus panjang di pinggul kiri. Pedang dipakai dari atas kuda, setelah tombak patah atau terlalu panjang untuk jarak dekat. Ukurannya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak berat Parthia",
+   "teks": "Tombak panjang dengan mata besi besar, di sini 3,6 meter. Plutarkhos menulis bahwa tombak ini kadang menembus dua orang sekaligus. Panjang di sini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Sirip di puncak",
+   "teks": "Rusuk tebal dari depan ke belakang di puncak helm. Pada patung tingginya sampai 5 cm, dan patung itu lebih besar daripada manusia.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi bergambar petir",
+   "teks": "Keping panjang sampai dekat dagu dengan petir bersayap, lambang dewa Zeus. Tali pengikatnya merah terang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran miring",
+   "teks": "Pinggiran helm miring ke bawah. Di patung sebagian besar sudah patah, jadi lebarnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah besi",
+   "teks": "Kubah bulat dengan garis timbul menyudut di dahi, seperti pada kepala tanah liat dari Nisa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "parthia_celana",
+   "kat": "pakaian",
+   "nama": "Celana lebar Parthia",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol lebar yang masuk ke pelindung kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_sepatu",
+   "kat": "pakaian",
+   "nama": "Bot kulit lunak",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot pendek dari kulit lunak tanpa hak.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_jaket",
+   "kat": "pakaian",
+   "nama": "Jaket berkuda Parthia",
+   "sebutan": "",
+   "jala": "^jaket__",
+   "langkah": 3,
+   "bahan": "Wol tebal",
+   "teks": "Jaket berlengan panjang yang menyilang di dada.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_kaki",
+   "kat": "zirah",
+   "nama": "Pelindung kaki bergelang",
+   "sebutan": "",
+   "jala": "^kaki__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_zirah",
+   "kat": "zirah",
+   "nama": "Zirah pelat bersusun",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Besi, kulit mentah",
+   "teks": "Baris pelat besi persegi yang diikat tali kulit, sampai ke paha.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_leher",
+   "kat": "zirah",
+   "nama": "Pelindung leher corong",
+   "sebutan": "",
+   "jala": "^leher__",
+   "langkah": 6,
+   "bahan": "Besi",
+   "teks": "Kerah besi yang melebar ke atas seperti mangkuk.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan Asia Tengah",
+   "sebutan": "",
+   "jala": "^lengan__",
+   "langkah": 7,
+   "bahan": "Besi, kulit",
+   "teks": "Sekitar 15 gelang besi di tiap lengan, dari bahu ke pergelangan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berkeping bundar",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 8,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit di atas zirah, tempat pedang digantung.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_helm",
+   "kat": "helm",
+   "nama": "Helm dari Nisa",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Besi, tali kulit merah",
+   "teks": "Helm bulat bersirip dengan pelindung pipi panjang bergambar petir.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "parthia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang panjang Parthia",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 10,
+   "bahan": "Besi, kulit",
+   "teks": "Pedang lurus panjang di pinggul kiri.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "parthia_tombak",
+   "kat": "senjata",
+   "nama": "Tombak berat Parthia",
+   "sebutan": "kontos",
+   "jala": "^tombak__",
+   "langkah": 11,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak panjang dengan mata besi besar, di sini 3,6 meter.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Sirip di puncak",
+   "teks": "Rusuk tebal dari depan ke belakang di puncak helm. Pada patung tingginya sampai 5 cm, dan patung itu lebih besar daripada manusia.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi bergambar petir",
+   "teks": "Keping panjang sampai dekat dagu dengan petir bersayap, lambang dewa Zeus. Tali pengikatnya merah terang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pinggiran miring",
+   "teks": "Pinggiran helm miring ke bawah. Di patung sebagian besar sudah patah, jadi lebarnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah besi",
+   "teks": "Kubah bulat dengan garis timbul menyudut di dahi, seperti pada kepala tanah liat dari Nisa.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang kuda berat dengan besi dari kepala sampai kaki.",
+   "kenapa": "Ia menekan musuh supaya tetap berkumpul rapat. Lalu pemanah berkuda menghujani mereka dengan panah.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm bulat bersirip dengan pelindung pipi panjang bergambar petir.",
+   "kenapa": "Di Nisa, kota lama raja Parthia, seniman bekerja dengan gaya Yunani. Helm di kepala tanah liat itu dicat putih, mungkin berarti besi.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Sekitar 15 gelang besi di tiap lengan, dari bahu ke pergelangan.",
+   "kenapa": "Gelangnya saling menumpuk dan hanya diikat tali kulit di dalam, jadi bisa bergeser seperti badan udang.",
+   "t": 7
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Tombaknya dipegang dua tangan saat berkuda, dan tubuhnya sudah tertutup besi. Ia tidak membawa perisai.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Gelang besi bertumpuk dari pergelangan kaki sampai paha.",
+   "kenapa": "Bentuk ini dikenal dari coretan dinding di Dura-Europos yang sekitar 300 tahun lebih muda. Jadi untuk Carrhae ini tafsiran.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang lurus panjang di pinggul kiri.",
+   "kenapa": "Pedang dipakai dari atas kuda, setelah tombak patah atau terlalu panjang untuk jarak dekat. Ukurannya perkiraan.",
+   "t": 10
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Helm, zirah, dan baja berkilau di Carrhae.",
+   "judul": "Plutarch, Crassus 24, trans. B. Perrin",
+   "url": "https://lexundria.com/plut_crass/24/prr"
+  },
+  {
+   "klaim": "Unta, pelindung dada, dan orang Galia.",
+   "judul": "Plutarch, Crassus 25, trans. B. Perrin",
+   "url": "https://lexundria.com/plut_crass/25/prr"
+  },
+  {
+   "klaim": "Kekuatan tombak Parthia.",
+   "judul": "Plutarch, Crassus 27, trans. B. Perrin",
+   "url": "https://lexundria.com/plut_crass/27/prr"
+  },
+  {
+   "klaim": "Foto patung Khalchayan dan zirah rampasannya.",
+   "judul": "Khalchayan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khalchayan"
+  },
+  {
+   "klaim": "Ukuran, warna, dan helm kepala dari Nisa.",
+   "judul": "Nisa helmeted warrior, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nisa_helmeted_warrior"
+  },
+  {
+   "klaim": "Pakaian bangsawan Parthia.",
+   "judul": "Shami statue, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shami_statue"
+  },
+  {
+   "klaim": "Coretan Dura-Europos dan jenis zirah Iran.",
+   "judul": "R. S. Wójcikowski 2013, Anabasis 4",
+   "url": "https://journals.ur.edu.pl/anabasis/article/download/10230/9319/19554"
+  },
+  {
+   "klaim": "Tombak, pedang, dan cara berkuda Parthia.",
+   "judul": "M. J. Olbrycht, Anabasis 14-15",
+   "url": "https://journals.ur.edu.pl/anabasis/article/download/12303/11191/27860"
+  },
+  {
+   "klaim": "Zirah yang disembunyikan dan bunyi genderang.",
+   "judul": "Plutarch, Crassus 23, trans. B. Perrin",
+   "url": "https://lexundria.com/plut_crass/23/prr"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa helmnya tampak seperti helm Yunani?",
+    [
+     0.028,
+     0.092,
+     0.103
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di Nisa, kota lama raja Parthia, seniman bekerja dengan gaya Yunani. Helm di kepala tanah liat itu dicat putih, mungkin berarti besi."
+   ],
+   [
+    "lengan",
+    "Bagaimana lengannya bisa ditekuk?",
+    [
+     0.247,
+     -0.517,
+     0.039
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Gelangnya saling menumpuk dan hanya diikat tali kulit di dalam, jadi bisa bergeser seperti badan udang."
+   ],
+   [
+    "zirah",
+    "Terbuat dari apa pelindung dadanya?",
+    [
+     0.027,
+     -0.505,
+     0.098
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Plutarkhos menulis tentang kulit mentah dan baja. Susunan pelatnya meniru patung dari Khalchayan."
+   ],
+   [
+    "jaket",
+    "Kenapa ada jaket di bawah besi?",
+    [
+     0.062,
+     -0.672,
+     0.088
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain tebal menahan gesekan dan pukulan. Potongannya mengikuti patung Shami, dan warnanya perkiraan kami."
+   ]
+  ]
+ }
+}

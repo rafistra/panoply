@@ -1,0 +1,30 @@
+# Bangsawan Galia menurut patung Vachères: tunik berlengan terbelah, baju rantai berlapis bahu bertingkat, torc, sabuk bertombol, mantel
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('vacheres'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','kuningan','tulang_gagang','gelap','rantai','rambut_kepala',wol_tunik='wol_halus #8c3b2c',kulit_sepatu='kulit #5c3c26',tepi_rantai='kulit #7a5a3a',kotak=dict(jenis='ubin',peta='cloak.jpg',kasar=.95),muka='kulit #7a3a2a',benang='linen #d8c8a0',torc='perunggu_terang #c79b45')
+kotak_kain(Z,'cloak.jpg','#5a4330',[(0,.50,'#4c3726'),(.47,.05,'#6d5440')],n=3)
+Z.sepatu_tali('sepatu','kulit_sepatu',tinggi=.085)
+Z.tunika(hem=-1.120,lengan=.50,lengan_prof=[(0,.005),(.20,.007),(.38,.005),(.50,.003)],hem_prof=None) if False else Z.tunika(hem=-1.130,lengan=.50,lengan_prof=[(0,.005),(.20,.007),(.38,.005),(.50,.003)])
+Z.hamata('rantai',hem=-1.010,lengan=.060)
+Z.bahu_ganda('rantai',bentuk='tangga',tepi=None,y0=-.430,x0=.030,x1=.130)
+F=Z.muka_badan(1)
+for sg in(1,-1):      # tepi kulit di garis pelindung bahu bertangga
+    G0=[(.030,-.205),(.030,-.430),(.080,-.430),(.080,-.335),(.130,-.335),(.130,-.215)]; Pg=np.concatenate([np.stack([np.linspace(a[0],b[0],max(4,int(np.hypot(b[0]-a[0],b[1]-a[1])/.006))),np.linspace(a[1],b[1],max(4,int(np.hypot(b[0]-a[0],b[1]-a[1])/.006)))],1)[:-1] for a,b in zip(G0[:-1],G0[1:])]+[np.array([G0[-1]])]); C=F(Pg[:,0]*sg,Pg[:,1],.0040); C[:,2]=N.gaussian_filter1d(N.maximum_filter1d(C[:,2],5,mode='nearest'),1.5,mode='nearest'); K.pipa('rantai2__tepi_rantai',C,.0040,ns=7)
+for sg in(1,-1):
+    for x,y,r in((.055,-.400,.0125),(.105,-.305,.0070)): p=F(np.array([sg*x]),np.array([y]),.0105)[0]; K.bola('rantai2__perunggu_terang',p,r,(1,1,.55),3)
+kalung_batang(Z,'kalung','torc',y=-.150,r=.0105,condong=.028,celah=5.,pilin=0.,kenop=.0150)
+W_s=.0240; Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=W_s,ujung=0)
+for v in(-.72,-.24,.24,.72): p=np.array([Z.Sb(a,v,Z.sabuk_teb+.0004) for a in np.linspace(-np.pi,np.pi,85)[:-1]]); p=p.reshape(-1,3); n_=u_(p*[1,0,1]-[0,0,Z.CZ]); paku(K,'sabuk__perunggu_terang',p,n_,.0040,.0026)
+[K.pipa('sabuk__kulit_sabuk',np.array([Z.Sb(a,v,Z.sabuk_teb+.0006) for a in np.linspace(-np.pi,np.pi,97)[:-1]]).reshape(-1,3),.0016,True,ns=5) for v in(-.97,.97)]
+p=np.asarray(Z.Sb(W(-22),0.,Z.sabuk_teb+.002)).reshape(3); K.pipa('sabuk__perunggu',p+np.array([[x,y,.002] for x,y in((-.007,-.029),(.007,-.029),(.009,0),(.007,.029),(-.007,.029),(-.009,0))]),.0030,True,ns=7)
+Z.celemek('sabuk','kulit_sabuk',y0=-.618,y1=-.845,t0=-22,lebar=lambda v:.0125-.007*v,tebal=.0030,ruang=.004,lipat=0.,nu=9,nv=21,medan=False)
+mantel(Z,bahan='kotak',y1=-1.16,geser=-58,lebar=52,bros='perunggu_terang',jenis='bundar',ruang=.018,lipat=.018); Z.motif_kain('jubah__kotak',skala=.55,halus=40)
+KP=Kaku(); LB=.60; g=sarung_pedang(KP,LB,[(0,.0250),(.7,.0240),(.95,.0200),(1,.0100)],kulit='kulit_sarung',logam='perunggu',gelang=(.05,.10),ujung=.040,nm='pedang',gelang_h=.007); gagang_sarung(KP,'pedang__kayu_gagang',GP=0.057); palang_pedang(KP,'pedang__kayu_gagang',.014,L=.030,h=.0100,t=.0130,turun=.004); bonggol(KP,'pedang__kayu_gagang',-.052,'bola',r=.0200); Z.gantung(KP,g,sisi=-1,pit=(74,82),yaw=(-8,0),zz=(-.03,.01,.04))
+T=Kaku(); b=hasta(T,L=2.20,mata=.25)
+S=Kaku(); SP=scutum(.55,1.03,.03,'lonjong',p=2.5); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai'); umbo(S,SP,'besi_tempa',r=.045,h=.014,flens=.055,paku_=0); zf=titik_muka(SP)
+e=np.linspace(-.066,.066,21); S.pipa('perisai__besi_tempa',zf(0*e,e,.016),.020*np.sqrt(np.clip(1-(e/.067)**2,0,1))+.0008,ns=16)
+for i in range(8): a=i*np.pi/4; S.bola('perisai__besi_tempa',zf(.076*np.sin(a),.076*np.cos(a),.0030),.0125,(1,1,.45),2)
+Z.rambut(janggut=False,nm='rambut',tebal=.0080)
+Z.ikut=dict(rambut='tunik')
+Z.selesai(['sepatu','tunik','rantai','kalung','sabuk','jubah','pedang','tombak','perisai'],'pedang',kanan=dict(K=T,grup='tombak',nama='tombak',r=.0125,titik=(-.40,-.52,.215),lantai=b),perisai=qp)

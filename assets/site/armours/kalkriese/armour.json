@@ -1,0 +1,898 @@
+{
+ "id": "kalkriese",
+ "nama": "Legiuner dari Kalkriese",
+ "tahun": 9,
+ "tempat": "Kalkriese, Jerman utara, 9 M",
+ "sub": "Kalkriese, Jerman utara",
+ "peta": {
+  "w": "romawi",
+  "x": "Prajurit legiun dengan zirah lempeng besi tertua yang pernah ditemukan hampir utuh."
+ },
+ "lambang": "kalkriese varus teutoburg arminius legiuner legionary legion lorica segmentata zirah lempeng plate armour hagenau helm helmet pilum gladius mainz scutum perisai shield jerman germany germania augustus 9 m roma rome romawi roman",
+ "pembuka": "Pada 2018, arkeolog di Kalkriese mengangkat sebongkah tanah seberat setengah ton. Di dalamnya ada zirah besi seorang prajurit Romawi.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "perunggu_timah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.2,
+   "warna": "#bdb7a2",
+   "logam": 1,
+   "kasar": 0.28,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#983a2c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_leher": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d8caa8",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  },
+  "rusuk_kayu": {
+   "jenis": "polos",
+   "warna": "#8a6a42",
+   "logam": 0,
+   "kasar": 0.6
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "belati",
+  "pedang",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.45,
+   0.24
+  ],
+  [
+   8,
+   0.45,
+   0.24
+  ],
+  [
+   8.6,
+   0.45,
+   0.52
+  ],
+  [
+   9,
+   0.45,
+   0.52
+  ],
+  [
+   9.6,
+   0.5,
+   0.52
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "kenapa": "Kain hampir tidak pernah bertahan di tanah Kalkriese. Bentuk cawat ini perkiraan kami.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal militer",
+   "petak": 1,
+   "teks": "Sandal kulit bertali dengan paku besi di solnya.",
+   "kenapa": "Paku besi membuat sol lebih awet dan tidak mudah selip. Bentuk sandal ini mengikuti sandal legiun pada umumnya.",
+   "tombol": "Pakai sandal militer",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tunik wol merah",
+   "petak": 2,
+   "teks": "Tunik lebar berlengan sampai siku, di atas lutut.",
+   "kenapa": "Warna tunik legiun tidak diketahui dengan pasti. Kami memilih merah, seperti pada gambar buatan museum Kalkriese.",
+   "tombol": "Pakai tunik wol merah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah lempeng Kalkriese",
+   "petak": 3,
+   "teks": "Sekitar 30 lempeng besi dengan tepi kuningan, diikat dengan tali kulit dan gesper.",
+   "kenapa": "Mutunya justru tinggi dan pembuatannya rumit. Belakangan, pandai besi Romawi membuatnya lebih sederhana.",
+   "tombol": "Pasang zirah lempeng Kalkriese",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk tentara bertali",
+   "petak": 4,
+   "teks": "Sabuk berpelat kuningan dengan empat tali berpaku di depan.",
+   "kenapa": "Sabuk menahan belati dan ikut menopang zirah. Bentuk dan jumlah talinya di sini perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Belati legiuner",
+   "petak": 5,
+   "teks": "Belati bersarung besi di pinggul kiri.",
+   "kenapa": "Sinar X memperlihatkan sarung belati Romawi di dalam salah satu blok tanah. Bentuk di sini perkiraan kami.",
+   "tombol": "Ambil belati legiuner",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang tipe Mainz",
+   "petak": 6,
+   "teks": "Pedang pendek berujung panjang dan runcing, di pinggul kanan.",
+   "kenapa": "Bilahnya sedikit ramping di tengah dan ujungnya segitiga panjang. Contoh terkenalnya ditemukan di Sungai Rhein dekat Mainz.",
+   "tombol": "Ambil pedang tipe Mainz",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm tipe Hagenau",
+   "petak": 7,
+   "teks": "Helm perunggu bulat dengan kenop di puncak dan pelindung tengkuk lebar.",
+   "kenapa": "Helm ini pilihan kami. Jenis ini dipakai legiun pada awal abad ke-1, menggantikan helm yang lebih tua dengan pelindung tengkuk sempit.",
+   "tombol": "Pasang helm tipe Hagenau",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak lempar legiun",
+   "petak": 8,
+   "teks": "Tombak sekitar 2,1 meter dengan batang besi panjang dan ujung kecil.",
+   "kenapa": "Setelah ujungnya menembus perisai, batang panjang itu bisa terus masuk sampai mengenai orang di baliknya.",
+   "tombol": "Ambil tombak lempar legiun",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai lonjong terpotong",
+   "petak": 9,
+   "teks": "Perisai melengkung dengan sisi membulat, atas dan bawahnya lurus.",
+   "kenapa": "Gambar di perisai ini perkiraan kami. Dari Kalkriese ada sisa perisai kayu lapis, tetapi gambarnya tidak kita ketahui.",
+   "tombol": "Ambil perisai lonjong terpotong",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam sederhana di bawah tunik. Kain hampir tidak pernah bertahan di tanah Kalkriese. Bentuk cawat ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer",
+   "teks": "Sandal kulit bertali dengan paku besi di solnya. Paku besi membuat sol lebih awet dan tidak mudah selip. Bentuk sandal ini mengikuti sandal legiun pada umumnya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol merah",
+   "teks": "Tunik lebar berlengan sampai siku, di atas lutut. Warna tunik legiun tidak diketahui dengan pasti. Kami memilih merah, seperti pada gambar buatan museum Kalkriese.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah lempeng Kalkriese",
+   "teks": "Sekitar 30 lempeng besi dengan tepi kuningan, diikat dengan tali kulit dan gesper. Mutunya justru tinggi dan pembuatannya rumit. Belakangan, pandai besi Romawi membuatnya lebih sederhana.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk tentara bertali",
+   "teks": "Sabuk berpelat kuningan dengan empat tali berpaku di depan. Sabuk menahan belati dan ikut menopang zirah. Bentuk dan jumlah talinya di sini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati legiuner",
+   "teks": "Belati bersarung besi di pinggul kiri. Sinar X memperlihatkan sarung belati Romawi di dalam salah satu blok tanah. Bentuk di sini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang tipe Mainz",
+   "teks": "Pedang pendek berujung panjang dan runcing, di pinggul kanan. Bilahnya sedikit ramping di tengah dan ujungnya segitiga panjang. Contoh terkenalnya ditemukan di Sungai Rhein dekat Mainz.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak lempar legiun",
+   "teks": "Tombak sekitar 2,1 meter dengan batang besi panjang dan ujung kecil. Setelah ujungnya menembus perisai, batang panjang itu bisa terus masuk sampai mengenai orang di baliknya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong terpotong",
+   "teks": "Perisai melengkung dengan sisi membulat, atas dan bawahnya lurus. Gambar di perisai ini perkiraan kami. Dari Kalkriese ada sisa perisai kayu lapis, tetapi gambarnya tidak kita ketahui.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop puncak",
+   "teks": "Kenop bulat kecil tempat memasang jambul. Di sini jambulnya tidak dipasang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Palang dahi",
+   "teks": "Bilah perunggu melintang di atas dahi untuk menahan tebasan dari atas.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel dengan lekuk untuk mata dan mulut, diikat di bawah dagu. Bentuknya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat mendatar yang lebar. Inilah beda utama helm ini dari helm yang lebih tua.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah perunggu",
+   "teks": "Kubah bulat dari perunggu. Ukurannya dekat dengan helm yang ditemukan di Sungai Lippe dekat Olfen.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "kalkriese_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer",
+   "sebutan": "caligae",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit bertali dengan paku besi di solnya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol merah",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik lebar berlengan sampai siku, di atas lutut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_zirah",
+   "kat": "zirah",
+   "nama": "Zirah lempeng Kalkriese",
+   "sebutan": "lorica segmentata",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Besi, kuningan, kulit",
+   "teks": "Sekitar 30 lempeng besi dengan tepi kuningan, diikat dengan tali kulit dan gesper.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk tentara bertali",
+   "sebutan": "cingulum",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, kuningan",
+   "teks": "Sabuk berpelat kuningan dengan empat tali berpaku di depan.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_belati",
+   "kat": "senjata",
+   "nama": "Belati legiuner",
+   "sebutan": "pugio",
+   "jala": "^belati__",
+   "langkah": 6,
+   "bahan": "Besi, kayu",
+   "teks": "Belati bersarung besi di pinggul kiri.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "kalkriese_pedang",
+   "kat": "senjata",
+   "nama": "Pedang tipe Mainz",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, tulang, kuningan",
+   "teks": "Pedang pendek berujung panjang dan runcing, di pinggul kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "kalkriese_helm",
+   "kat": "helm",
+   "nama": "Helm tipe Hagenau",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Perunggu",
+   "teks": "Helm perunggu bulat dengan kenop di puncak dan pelindung tengkuk lebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "kalkriese_tombak",
+   "kat": "senjata",
+   "nama": "Tombak lempar legiun",
+   "sebutan": "pilum",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak sekitar 2,1 meter dengan batang besi panjang dan ujung kecil.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "kalkriese_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong terpotong",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu lapis, kulit, perunggu",
+   "teks": "Perisai melengkung dengan sisi membulat, atas dan bawahnya lurus.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kenop puncak",
+   "teks": "Kenop bulat kecil tempat memasang jambul. Di sini jambulnya tidak dipasang.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Palang dahi",
+   "teks": "Bilah perunggu melintang di atas dahi untuk menahan tebasan dari atas.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua pelat berengsel dengan lekuk untuk mata dan mulut, diikat di bawah dagu. Bentuknya perkiraan kami.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Pelat mendatar yang lebar. Inilah beda utama helm ini dari helm yang lebih tua.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah perunggu",
+   "teks": "Kubah bulat dari perunggu. Ukurannya dekat dengan helm yang ditemukan di Sungai Lippe dekat Olfen.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Seorang legiuner dengan zirah lempeng model awal.",
+   "kenapa": "Zirahnya mirip rompi: bahu tertutup besi, tetapi lengan atas dibiarkan terbuka.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm perunggu bulat dengan kenop di puncak dan pelindung tengkuk lebar.",
+   "kenapa": "Helm ini pilihan kami. Jenis ini dipakai legiun pada awal abad ke-1, menggantikan helm yang lebih tua dengan pelindung tengkuk sempit.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Sekitar 30 lempeng besi dengan tepi kuningan, diikat dengan tali kulit dan gesper.",
+   "kenapa": "Mutunya justru tinggi dan pembuatannya rumit. Belakangan, pandai besi Romawi membuatnya lebih sederhana.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai melengkung dengan sisi membulat, atas dan bawahnya lurus.",
+   "kenapa": "Gambar di perisai ini perkiraan kami. Dari Kalkriese ada sisa perisai kayu lapis, tetapi gambarnya tidak kita ketahui.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sandal kulit bertali dengan paku besi di solnya.",
+   "kenapa": "Paku besi membuat sol lebih awet dan tidak mudah selip. Bentuk sandal ini mengikuti sandal legiun pada umumnya.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Belati bersarung besi di pinggul kiri.",
+   "kenapa": "Sinar X memperlihatkan sarung belati Romawi di dalam salah satu blok tanah. Bentuk di sini perkiraan kami.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Temuan zirah: jumlah lempeng, bentuk, berat, dan pemindaian.",
+   "judul": "Museum und Park Kalkriese, 25.9.2020",
+   "url": "https://www.kalkriese-varusschlacht.de/fileadmin/user_upload/varusschlacht/0_allgemein/images/Archaeologie/Presse/2020-09-25_PI_Schienenpanzer_Kalkriese.pdf"
+  },
+  {
+   "klaim": "Gesper dan bentuk bahu zirah tipe Kalkriese.",
+   "judul": "M. C. Bishop, The Kalkriese type",
+   "url": "https://loricasegmentata.info/the-kalkriese-type"
+  },
+  {
+   "klaim": "Tepi kuningan, lapisan timah dan perak, dan pemugarannya.",
+   "judul": "The Past, Roman body armour undergoes analysis",
+   "url": "https://the-past.com/news/roman-body-armour-undergoes-analysis/"
+  },
+  {
+   "klaim": "Umur temuan dan perdebatan tentang lokasi pertempuran.",
+   "judul": "Deutsches Bergbau-Museum Bochum, idw 2026",
+   "url": "https://idw-online.de/en/news865236"
+  },
+  {
+   "klaim": "Ukuran helm Olfen dan pergantian ke tipe Hagenau.",
+   "judul": "Helm Olfen, LWL-Römermuseum Haltern",
+   "url": "https://westfalen.museum-digital.de/object/2151"
+  },
+  {
+   "klaim": "Gambar zirah saat dipakai, dibuat bersama museum.",
+   "judul": "Museumsblog Kalkriese, 26.8.2021",
+   "url": "https://www.kalkriese-varusschlacht.de/fileadmin/user_upload/varusschlacht/0_aktuelles/museumsblog/Archiv_Museumsblog_2016_-_2021/71_Der_Kalkrieser_Schienenpanzer-eine_Illustration_-_26.08.2021.pdf"
+  },
+  {
+   "klaim": "Sarung belati dan tombak lempar di dalam blok tanah.",
+   "judul": "The Past, Uncovering Kalkriese",
+   "url": "https://the-past.com/news/uncovering-kalkriese/"
+  },
+  {
+   "klaim": "Ukuran dan bentuk pedang dari Mainz.",
+   "judul": "Mainz Gladius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mainz_Gladius"
+  },
+  {
+   "klaim": "Kekalahan Varus dan hujan di hutan.",
+   "judul": "Cassius Dio 56.19-22",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/56*.html"
+  },
+  {
+   "klaim": "Panjang dan cara kerja tombak lempar.",
+   "judul": "Imperium Romanum, Pilum",
+   "url": "https://imperiumromanum.pl/en/roman-army/equipment-of-roman-legionary/pilum/"
+  },
+  {
+   "klaim": "Ukuran perisai Fayum dan penelitian perisai Kalkriese.",
+   "judul": "S. Manning, How Heavy Was the Shield from the Fayum?",
+   "url": "https://www.bookandsword.com/2023/08/12/how-heavy-was-the-shield-from-the-fayum/"
+  },
+  {
+   "klaim": "Penguburan tulang tiga legiun.",
+   "judul": "Tacitus, Annals 1.60-62",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1D*.html"
+  },
+  {
+   "klaim": "Ukuran pelat dada, engsel, dan bilah zirah.",
+   "judul": "M. C. Bishop 2002, Lorica Segmentata I",
+   "url": "https://lorseg.mcbishop.co.uk/wp-content/uploads/2020/09/Bishop2002.pdf"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah helm ini dari Kalkriese?",
+    [
+     0.032,
+     0.108,
+     0.09
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Helm ini pilihan kami. Jenis ini dipakai legiun pada awal abad ke-1, menggantikan helm yang lebih tua dengan pelindung tengkuk sempit."
+   ],
+   [
+    "zirah",
+    "Apakah zirah awal ini lebih buruk?",
+    [
+     0.068,
+     -0.369,
+     0.111
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Mutunya justru tinggi dan pembuatannya rumit. Belakangan, pandai besi Romawi membuatnya lebih sederhana."
+   ],
+   [
+    "cawat",
+    "Apakah kain dalamnya ditemukan?",
+    [
+     0.062,
+     -0.63,
+     0.082
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kain hampir tidak pernah bertahan di tanah Kalkriese. Bentuk cawat ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Apakah semua legiuner memakai merah?",
+    [
+     0.063,
+     -0.46,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna tunik legiun tidak diketahui dengan pasti. Kami memilih merah, seperti pada gambar buatan museum Kalkriese."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+# Hastatus Republik menurut Polybios VI.23: pelindung dada persegi, helm Montefortino berbulu tiga, dua pilum, scutum lonjong
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('hastatus'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu',wol_tunik='wol_halus #ddd2b8',bulu_ungu='polos #4a2748',muka='kulit #7e2c24',rusuk_krem='polos #d8c9a4')
+Z.cawat('cawat','linen_cawat',sabuk=None,turun=-.80)
+Z.sandal(naik=.036,silang=3)
+Z.tunika(hem=-1.03,lengan=.19)
+Z.pelindung_kaki('betis','perunggu_terang',y0=-1.050,y1=-1.475,sudut=112,lebih=.0055,relief=lambda a,x:.0035*np.exp(-((a*.06)/.006)**2)*ss((x-.07)/.03)+.006*np.exp(-(((x-.045)/.040)**2+((a*.06)/.045)**2)),tali='tali_kulit',n_tali=2); Z.satu_kaki(('betis__',),-1)
+Z.pektoral('zirah','perunggu_terang','kulit')
+Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=.0200,logam='perunggu',ujung=.12)
+H=helm_montefortino(Z,'perunggu_terang',Yt=.216,leher=.038); H.bulu_tegak('bulu_ungu',3,tinggi=.44)
+H.tahap('hias',17,(0,.02,.12)); a=np.linspace(-np.pi,np.pi,181)[:-1]; [H.garis_kubah('perunggu',a,0*a+f,.0008,tutup=True,nm='hias') for f in(.095,.115)]; H.garis_kubah('perunggu',a,0*a+.055,.0026*(1+.30*np.sin(a*64)),tutup=True,nm='hias')
+KP=Kaku(); g=pendek_sarung(KP); Z.gantung(KP,g,sisi=-1,pit=(72,80),yaw=(-8,0),zz=(-.01,.03,.06))
+T=Kaku(); pilum(T,jenis='pipih',L=1.85,besi_L=.46,x=-.0130,r=.0125); b=pilum(T,jenis='soket',L=1.72,besi_L=.38,x=.0125,z=.002,r=.0108)
+S=Kaku(); SP=scutum(.65,1.20,.12,'lonjong',p=2.9); qp=perisai_siap(S,SP,muka='muka',dalam='kayu_perisai',genggam=.040); tepi_logam(S,SP,'besi_tempa',rv=.62); spina(S,SP,'rusuk_krem',pelat='besi_tempa',pw=.070,ph=.120,w0=.010,w1=.034)
+Z.selesai(['cawat','sepatu','tunik','betis','zirah','sabuk','helm','pedang','tombak','perisai'],'pedang',kanan=dict(K=T,grup='tombak',nama='pilum',r=.0200,titik=(-.40,-.52,.215),lantai=-1.08),perisai=qp)

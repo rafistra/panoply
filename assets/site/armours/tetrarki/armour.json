@@ -1,0 +1,635 @@
+{
+ "id": "tetrarki",
+ "nama": "Kaisar empat serangkai",
+ "tahun": 300,
+ "tempat": "Kekaisaran Romawi, sekitar tahun 300",
+ "sub": "Kekaisaran Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Satu dari empat kaisar yang memerintah bersama, seperti pada patung batu ungu di Venesia."
+ },
+ "lambang": "tetrarki tetrarchy tetrarch tetrarchs kaisar emperor diocletianus diocletian maximianus galerius constantius venesia venice san marco porfiri porphyry ungu purple topi pannonia pannonian cap elang eagle pedang sword permata jewel gem roma rome romawi roman akhir late",
+ "pembuka": "Di sudut gereja San Marco di Venesia berdiri empat kaisar dari batu ungu yang saling berpelukan. Pakaian sosok ini mengikuti patung itu.",
+ "bahan": {
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "batu_merah": {
+   "jenis": "polos",
+   "warna": "#8e1f24",
+   "logam": 0,
+   "kasar": 0.22
+  },
+  "batu_hijau": {
+   "jenis": "polos",
+   "warna": "#1f6b4a",
+   "logam": 0,
+   "kasar": 0.22
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e2dac6",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#e0d6bf",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#5b2456",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_kaisar": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2536",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "bulu_cokelat": {
+   "jenis": "anyam",
+   "tekstur": "fur",
+   "ubin": 0.1,
+   "kuat": 1.2,
+   "warna": "#47321f",
+   "kasar": 1.0,
+   "dua": true
+  },
+  "emas_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c99b45",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "jubah",
+  "helm",
+  "pedang"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   5,
+   0.45,
+   0.16
+  ],
+  [
+   5.6,
+   0.45,
+   0.2
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu berpermata",
+   "petak": 0,
+   "teks": "Sepatu rendah bertali silang dengan batu hias.",
+   "kenapa": "Penulis Eutropius menyebut Diocletianus sebagai kaisar pertama yang memasang permata di sepatunya. Warna kulitnya perkiraan.",
+   "tombol": "Pakai sepatu berpermata",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik putih berlengan panjang",
+   "petak": 1,
+   "teks": "Tunik dengan lengan sempit yang penuh kerut.",
+   "kenapa": "Lengan yang panjang dan sempit terdorong ke atas di lengan bawah. Bentuk itu terlihat di patung. Warnanya tidak diketahui.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah berotot kaisar",
+   "petak": 2,
+   "teks": "Zirah berbentuk dada dan perut, dengan strip kulit di bahu dan pinggul.",
+   "kenapa": "Patungnya dari batu, jadi bahan zirahnya tidak diketahui. Perunggu berlapis emas adalah perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk berbatu hias",
+   "petak": 3,
+   "teks": "Sabuk selebar sekitar 6 cm dengan batu persegi dan bulat, di bawah dada.",
+   "kenapa": "Permata menjadi tanda baru kekuasaan kaisar pada masa ini. Warna batunya perkiraan kami.",
+   "tombol": "Pakai sabuk berbatu hias",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah kaisar ungu",
+   "petak": 4,
+   "teks": "Jubah ungu dikancing di bahu kanan, sampai tengah betis.",
+   "kenapa": "Menurut Eutropius, jubah ungu sudah lama menjadi tanda kaisar. Patungnya sendiri dari batu ungu.",
+   "tombol": "Pakai jubah kaisar ungu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi Pannonia",
+   "petak": 5,
+   "teks": "Topi bundar beratap datar, tinggi sekitar 10 cm.",
+   "kenapa": "Para prajurit. Menurut penulis Vegetius, mereka memakainya setiap hari supaya helm tidak terasa berat saat perang.",
+   "tombol": "Pasang topi Pannonia",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang berkepala elang",
+   "petak": 6,
+   "teks": "Pedang dengan gagang kepala elang dan sarung penuh batu hias.",
+   "kenapa": "Pedang sehias ini mungkin untuk upacara. Keempat kaisar di patung memegang gagang elang yang sama dengan tangan kiri.",
+   "tombol": "Ambil pedang berkepala elang",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu berpermata",
+   "teks": "Sepatu rendah bertali silang dengan batu hias. Penulis Eutropius menyebut Diocletianus sebagai kaisar pertama yang memasang permata di sepatunya. Warna kulitnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik putih berlengan panjang",
+   "teks": "Tunik dengan lengan sempit yang penuh kerut. Lengan yang panjang dan sempit terdorong ke atas di lengan bawah. Bentuk itu terlihat di patung. Warnanya tidak diketahui.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah berotot kaisar",
+   "teks": "Zirah berbentuk dada dan perut, dengan strip kulit di bahu dan pinggul. Patungnya dari batu, jadi bahan zirahnya tidak diketahui. Perunggu berlapis emas adalah perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berbatu hias",
+   "teks": "Sabuk selebar sekitar 6 cm dengan batu persegi dan bulat, di bawah dada. Permata menjadi tanda baru kekuasaan kaisar pada masa ini. Warna batunya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah kaisar ungu",
+   "teks": "Jubah ungu dikancing di bahu kanan, sampai tengah betis. Menurut Eutropius, jubah ungu sudah lama menjadi tanda kaisar. Patungnya sendiri dari batu ungu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang berkepala elang",
+   "teks": "Pedang dengan gagang kepala elang dan sarung penuh batu hias. Pedang sehias ini mungkin untuk upacara. Keempat kaisar di patung memegang gagang elang yang sama dengan tangan kiri.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tepi",
+   "nama": "Garis tepi topi",
+   "teks": "Garis timbul tipis di tepi bawah topi, seperti di patungnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tepi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi beratap datar",
+   "teks": "Silinder pendek yang sedikit melebar ke atas. Ukurannya kami hitung dari foto patung, dan warna cokelat bulunya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "tetrarki_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu berpermata",
+   "sebutan": "campagi",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit, batu hias",
+   "teks": "Sepatu rendah bertali silang dengan batu hias.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik putih berlengan panjang",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol atau linen",
+   "teks": "Tunik dengan lengan sempit yang penuh kerut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_zirah",
+   "kat": "zirah",
+   "nama": "Zirah berotot kaisar",
+   "sebutan": "lorica",
+   "jala": "^zirah__",
+   "langkah": 3,
+   "bahan": "Perunggu, kulit",
+   "teks": "Zirah berbentuk dada dan perut, dengan strip kulit di bahu dan pinggul.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berbatu hias",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit, emas, batu hias",
+   "teks": "Sabuk selebar sekitar 6 cm dengan batu persegi dan bulat, di bawah dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah kaisar ungu",
+   "sebutan": "paludamentum",
+   "jala": "^jubah__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Jubah ungu dikancing di bahu kanan, sampai tengah betis.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_helm",
+   "kat": "helm",
+   "nama": "Topi Pannonia",
+   "sebutan": "pilleus pannonicus",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Kulit atau bulu",
+   "teks": "Topi bundar beratap datar, tinggi sekitar 10 cm.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "tetrarki_pedang",
+   "kat": "senjata",
+   "nama": "Pedang berkepala elang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, emas, batu hias",
+   "teks": "Pedang dengan gagang kepala elang dan sarung penuh batu hias.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Garis tepi topi",
+   "teks": "Garis timbul tipis di tepi bawah topi, seperti di patungnya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi beratap datar",
+   "teks": "Silinder pendek yang sedikit melebar ke atas. Ukurannya kami hitung dari foto patung, dan warna cokelat bulunya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Seorang kaisar dengan topi prajurit dan permata.",
+   "kenapa": "Topinya sama dengan topi prajurit biasa, tetapi sabuk, pedang, dan sepatunya penuh batu hias.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Topi bundar beratap datar, tinggi sekitar 10 cm.",
+   "kenapa": "Para prajurit. Menurut penulis Vegetius, mereka memakainya setiap hari supaya helm tidak terasa berat saat perang.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Zirah berbentuk dada dan perut, dengan strip kulit di bahu dan pinggul.",
+   "kenapa": "Patungnya dari batu, jadi bahan zirahnya tidak diketahui. Perunggu berlapis emas adalah perkiraan kami.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Patungnya tidak membawa perisai. Tangan kirinya memegang pedang, tangan kanannya memeluk kaisar lain.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Sepatu rendah bertali silang dengan batu hias.",
+   "kenapa": "Penulis Eutropius menyebut Diocletianus sebagai kaisar pertama yang memasang permata di sepatunya. Warna kulitnya perkiraan.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang dengan gagang kepala elang dan sarung penuh batu hias.",
+   "kenapa": "Pedang sehias ini mungkin untuk upacara. Keempat kaisar di patung memegang gagang elang yang sama dengan tangan kiri.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, pakaian, lubang di topi, dan foto patung.",
+   "judul": "M. Bergmann, LSA-4, Last Statues of Antiquity, Oxford",
+   "url": "http://laststatues.classics.ox.ac.uk/database/detail.php?record=LSA-4"
+  },
+  {
+   "klaim": "Pasangan kedua dan tumit dari Istanbul.",
+   "judul": "M. Bergmann, LSA-439, Last Statues of Antiquity, Oxford",
+   "url": "http://laststatues.classics.ox.ac.uk/database/detail.php?record=LSA-439"
+  },
+  {
+   "klaim": "Gagang elang, strip bahu, dan sabuk.",
+   "judul": "C. Shaw 2016, University of Birmingham",
+   "url": "https://etheses.bham.ac.uk/id/eprint/6953/5/Shaw16PhD.pdf"
+  },
+  {
+   "klaim": "Permata Diocletianus dan jubah ungu kaisar.",
+   "judul": "Eutropius, Breviarium 9.26",
+   "url": "https://www.tertullian.org/fathers/eutropius_breviarium_2_text.htm"
+  },
+  {
+   "klaim": "Topi kulit Pannonia pada prajurit.",
+   "judul": "Vegetius, De re militari 1.20",
+   "url": "https://www.thelatinlibrary.com/vegetius1.html"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Siapa yang biasa memakai topi ini?",
+    [
+     0.033,
+     0.136,
+     0.118
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Para prajurit. Menurut penulis Vegetius, mereka memakainya setiap hari supaya helm tidak terasa berat saat perang."
+   ],
+   [
+    "zirah",
+    "Apakah logam zirahnya diketahui?",
+    [
+     0.035,
+     -0.65,
+     0.132
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Patungnya dari batu, jadi bahan zirahnya tidak diketahui. Perunggu berlapis emas adalah perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Kenapa lengannya berkerut?",
+    [
+     0.035,
+     -0.689,
+     0.098
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Lengan yang panjang dan sempit terdorong ke atas di lengan bawah. Bentuk itu terlihat di patung. Warnanya tidak diketahui."
+   ],
+   [
+    "sabuk",
+    "Kenapa sabuknya penuh batu?",
+    [
+     0.029,
+     -0.49,
+     0.119
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Permata menjadi tanda baru kekuasaan kaisar pada masa ini. Warna batunya perkiraan kami."
+   ]
+  ]
+ }
+}

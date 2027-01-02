@@ -1,0 +1,744 @@
+{
+ "id": "honorius",
+ "nama": "Kaisar Honorius",
+ "tahun": 406,
+ "tempat": "Italia, tahun 406",
+ "sub": "Italia",
+ "peta": {
+  "w": "romawi",
+  "x": "Kaisar Romawi Barat dalam zirah kemenangan, seperti pada ukiran gading untuk konsul Probus."
+ },
+ "lambang": "honorius kaisar emperor probus diptych gading ivory aosta labarum chi-rho kristen christian viktoria victory bola dunia globe orb diadem mutiara pearl zirah berotot muscled cuirass ravenna ayam chicken roma rome romawi roman akhir late",
+ "pembuka": "Di Aosta, Italia, tersimpan dua papan gading dari tahun 406. Keduanya menggambarkan Kaisar Honorius, lengkap dengan tulisan di panjinya.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "emas_benang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.02,
+   "kuat": 0.9,
+   "warna": "#c69a45",
+   "kasar": 0.6,
+   "dua": true
+  },
+  "mutiara": {
+   "jenis": "polos",
+   "warna": "#ece6d8",
+   "logam": 0,
+   "kasar": 0.22
+  },
+  "batu_hijau": {
+   "jenis": "polos",
+   "warna": "#1f6b4a",
+   "logam": 0,
+   "kasar": 0.22
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e6dfcd",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#e2d9c4",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#5b2456",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kain_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7a2340",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_kaisar": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2536",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "emas_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c99b45",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "kain_vexillum": {
+   "jenis": "ubin",
+   "peta": "labarum.jpg",
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "tunik",
+  "bot",
+  "zirah",
+  "sabuk",
+  "jubah",
+  "helm",
+  "pedang",
+  "tongkat",
+  "panji"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "bot": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "panji": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tongkat": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   5.02,
+   6.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.49,
+   0.16
+  ],
+  [
+   8,
+   0.49,
+   0.16
+  ],
+  [
+   8.6,
+   0.6,
+   0.28
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik pendek kaisar",
+   "petak": 0,
+   "teks": "Tunik pendek yang hanya terlihat sedikit di atas lutut.",
+   "kenapa": "Kaisar dengan zirah berotot digambar dengan cara lama, tanpa celana. Gaya ini mengikuti patung kaisar sebelumnya.",
+   "tombol": "Pakai tunik pendek kaisar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sepatu kepala singa",
+   "petak": 1,
+   "teks": "Sepatu setinggi betis bawah dengan jari kaki terbuka.",
+   "kenapa": "Di setiap sepatu ada kepala singa kecil dengan cakar yang menggantung. Warnanya perkiraan kami.",
+   "tombol": "Pakai sepatu kepala singa",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah berotot Honorius",
+   "petak": 2,
+   "teks": "Zirah berbentuk dada dan perut dengan kepala Gorgon kecil di dada.",
+   "kenapa": "Itu Gorgon, makhluk dalam dongeng Yunani. Wajahnya dipasang di zirah untuk menakuti musuh dan melindungi pemakainya.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Ikat pinggang bersimpul",
+   "petak": 3,
+   "teks": "Kain sempit di atas zirah, disimpul di tengah.",
+   "kenapa": "Ini simpul Hercules, dua lengkung yang saling mengait. Bentuknya terlihat jelas di ukiran.",
+   "tombol": "Pakai ikat pinggang bersimpul",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah ungu Honorius",
+   "petak": 4,
+   "teks": "Jubah di bahu kiri yang turun sampai betis.",
+   "kenapa": "Gadingnya tidak berwarna lagi. Kami memilih ungu karena warna itu tanda kaisar Romawi.",
+   "tombol": "Pakai jubah ungu Honorius",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Diadem mutiara",
+   "petak": 5,
+   "teks": "Dua baris mutiara dengan permata besar di dahi.",
+   "kenapa": "Untaian mutiara dari diademnya. Ini salah satu gambar paling awal dari kaisar dengan hiasan gantung seperti itu.",
+   "tombol": "Pasang diadem mutiara",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang Honorius",
+   "petak": 6,
+   "teks": "Pedang di pinggul kiri, pada selempang berukir sulur.",
+   "kenapa": "Di ukiran, bola dunia menutupi sebagian pedangnya. Panjangnya perkiraan kami.",
+   "tombol": "Ambil pedang Honorius",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bola dunia dan Viktoria",
+   "petak": 7,
+   "teks": "Bola di tangan kiri dengan dewi kemenangan bersayap di atasnya.",
+   "kenapa": "Bola itu dunia yang dikuasai kaisar. Viktoria mengulurkan karangan daun, hadiah bagi pemenang.",
+   "tombol": "Ambil bola dunia dan Viktoria",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Panji labarum",
+   "petak": 8,
+   "teks": "Kain bertulisan di tiang setinggi orang, dengan tanda chi-rho di puncak.",
+   "kenapa": "Kaisar Konstantinus memakainya sekitar seratus tahun sebelumnya. Warna kain di sini perkiraan kami.",
+   "tombol": "Ambil panji labarum",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik pendek kaisar",
+   "teks": "Tunik pendek yang hanya terlihat sedikit di atas lutut. Kaisar dengan zirah berotot digambar dengan cara lama, tanpa celana. Gaya ini mengikuti patung kaisar sebelumnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "bot",
+   "nama": "Sepatu kepala singa",
+   "teks": "Sepatu setinggi betis bawah dengan jari kaki terbuka. Di setiap sepatu ada kepala singa kecil dengan cakar yang menggantung. Warnanya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^bot__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah berotot Honorius",
+   "teks": "Zirah berbentuk dada dan perut dengan kepala Gorgon kecil di dada. Itu Gorgon, makhluk dalam dongeng Yunani. Wajahnya dipasang di zirah untuk menakuti musuh dan melindungi pemakainya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Ikat pinggang bersimpul",
+   "teks": "Kain sempit di atas zirah, disimpul di tengah. Ini simpul Hercules, dua lengkung yang saling mengait. Bentuknya terlihat jelas di ukiran.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah ungu Honorius",
+   "teks": "Jubah di bahu kiri yang turun sampai betis. Gadingnya tidak berwarna lagi. Kami memilih ungu karena warna itu tanda kaisar Romawi.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang Honorius",
+   "teks": "Pedang di pinggul kiri, pada selempang berukir sulur. Di ukiran, bola dunia menutupi sebagian pedangnya. Panjangnya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tongkat",
+   "nama": "Bola dunia dan Viktoria",
+   "teks": "Bola di tangan kiri dengan dewi kemenangan bersayap di atasnya. Bola itu dunia yang dikuasai kaisar. Viktoria mengulurkan karangan daun, hadiah bagi pemenang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tongkat__"
+    ]
+   ]
+  },
+  {
+   "id": "panji",
+   "nama": "Panji labarum",
+   "teks": "Kain bertulisan di tiang setinggi orang, dengan tanda chi-rho di puncak. Kaisar Konstantinus memakainya sekitar seratus tahun sebelumnya. Warna kain di sini perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^panji__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Permata dan untaian mutiara",
+   "teks": "Permata besar di tengah dahi dan untaian mutiara yang menggantung di kedua pipi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Dua baris mutiara",
+   "teks": "Lingkaran mutiara yang mengitari kepala di atas poni. Warnanya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "honorius_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik pendek kaisar",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Linen atau wol",
+   "teks": "Tunik pendek yang hanya terlihat sedikit di atas lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_bot",
+   "kat": "pakaian",
+   "nama": "Sepatu kepala singa",
+   "sebutan": "",
+   "jala": "^bot__",
+   "langkah": 2,
+   "bahan": "Kulit dan emas",
+   "teks": "Sepatu setinggi betis bawah dengan jari kaki terbuka.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_zirah",
+   "kat": "zirah",
+   "nama": "Zirah berotot Honorius",
+   "sebutan": "lorica",
+   "jala": "^zirah__",
+   "langkah": 3,
+   "bahan": "Logam, kulit, kain",
+   "teks": "Zirah berbentuk dada dan perut dengan kepala Gorgon kecil di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_sabuk",
+   "kat": "pakaian",
+   "nama": "Ikat pinggang bersimpul",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kain",
+   "teks": "Kain sempit di atas zirah, disimpul di tengah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah ungu Honorius",
+   "sebutan": "paludamentum",
+   "jala": "^jubah__",
+   "langkah": 5,
+   "bahan": "Wol atau sutra",
+   "teks": "Jubah di bahu kiri yang turun sampai betis.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_helm",
+   "kat": "helm",
+   "nama": "Diadem mutiara",
+   "sebutan": "diadem",
+   "jala": "helm",
+   "langkah": 6,
+   "bahan": "Emas, mutiara, permata",
+   "teks": "Dua baris mutiara dengan permata besar di dahi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "honorius_pedang",
+   "kat": "senjata",
+   "nama": "Pedang Honorius",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, emas",
+   "teks": "Pedang di pinggul kiri, pada selempang berukir sulur.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "honorius_tongkat",
+   "kat": "senjata",
+   "nama": "Bola dunia dan Viktoria",
+   "sebutan": "",
+   "jala": "^tongkat__",
+   "langkah": 8,
+   "bahan": "Emas",
+   "teks": "Bola di tangan kiri dengan dewi kemenangan bersayap di atasnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "honorius_panji",
+   "kat": "senjata",
+   "nama": "Panji labarum",
+   "sebutan": "labarum",
+   "jala": "^panji__",
+   "langkah": 9,
+   "bahan": "Kain, emas, kayu",
+   "teks": "Kain bertulisan di tiang setinggi orang, dengan tanda chi-rho di puncak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Permata dan untaian mutiara",
+   "teks": "Permata besar di tengah dahi dan untaian mutiara yang menggantung di kedua pipi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dua baris mutiara",
+   "teks": "Lingkaran mutiara yang mengitari kepala di atas poni. Warnanya perkiraan kami.",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Seorang kaisar yang digambarkan sebagai pemenang.",
+   "kenapa": "Zirah, panji, dan Viktoria di tangannya semua berbicara tentang kemenangan. Ini gambar resmi, belum tentu pakaian perangnya.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Dua baris mutiara dengan permata besar di dahi.",
+   "kenapa": "Untaian mutiara dari diademnya. Ini salah satu gambar paling awal dari kaisar dengan hiasan gantung seperti itu.",
+   "t": 6
+  },
+  "badan": {
+   "isi": "Zirah berbentuk dada dan perut dengan kepala Gorgon kecil di dada.",
+   "kenapa": "Itu Gorgon, makhluk dalam dongeng Yunani. Wajahnya dipasang di zirah untuk menakuti musuh dan melindungi pemakainya.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Di papan ini kedua tangannya penuh. Perisainya digambar di papan yang satu lagi.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sepatu setinggi betis bawah dengan jari kaki terbuka.",
+   "kenapa": "Di setiap sepatu ada kepala singa kecil dengan cakar yang menggantung. Warnanya perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang di pinggul kiri, pada selempang berukir sulur.",
+   "kenapa": "Di ukiran, bola dunia menutupi sebagian pedangnya. Panjangnya perkiraan kami.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Bahan, museum, pecahan, dan pemugaran.",
+   "judul": "Il restauro del dittico di Anicio Probo, Valle d’Aosta",
+   "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=32307"
+  },
+  {
+   "klaim": "Ukuran, pakaian, dan tulisan di gading.",
+   "judul": "M. C. Ronc, M. Bertolini, Il dittico di Anicio Probo",
+   "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=32851"
+  },
+  {
+   "klaim": "Bentuk semua bagian di kedua papan.",
+   "judul": "Photo of the diptych, Aosta, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Diptych_of_Honorius.jpg"
+  },
+  {
+   "klaim": "Diadem bergantung mutiara dan sepatu kepala singa.",
+   "judul": "C. Shaw 2016, University of Birmingham",
+   "url": "https://etheses.bham.ac.uk/id/eprint/6953/5/Shaw16PhD.pdf"
+  },
+  {
+   "klaim": "Kisah Honorius dan ayamnya.",
+   "judul": "Procopius, History of the Wars 3.2.25-26",
+   "url": "https://www.gutenberg.org/cache/epub/16765/pg16765.txt"
+  },
+  {
+   "klaim": "Honorius menjadi kaisar pada umur sepuluh tahun.",
+   "judul": "History of Information, The Oldest Surviving Consular Diptych",
+   "url": "https://historyofinformation.com/detail.php?id=1312"
+  },
+  {
+   "klaim": "Panji labarum Kaisar Konstantinus.",
+   "judul": "Eusebius, Life of Constantine 1.28-31",
+   "url": "https://www.newadvent.org/fathers/25021.htm"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apa yang menggantung di telinganya?",
+    [
+     0.03,
+     0.062,
+     0.101
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Untaian mutiara dari diademnya. Ini salah satu gambar paling awal dari kaisar dengan hiasan gantung seperti itu."
+   ],
+   [
+    "zirah",
+    "Siapa wajah di dadanya?",
+    [
+     0.029,
+     -0.493,
+     0.105
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Itu Gorgon, makhluk dalam dongeng Yunani. Wajahnya dipasang di zirah untuk menakuti musuh dan melindungi pemakainya."
+   ],
+   [
+    "tunik",
+    "Kenapa lututnya terbuka?",
+    [
+     0.028,
+     -0.747,
+     0.105
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kaisar dengan zirah berotot digambar dengan cara lama, tanpa celana. Gaya ini mengikuti patung kaisar sebelumnya."
+   ],
+   [
+    "sabuk",
+    "Simpul apa ini?",
+    [
+     0.02,
+     -0.568,
+     0.123
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ini simpul Hercules, dua lengkung yang saling mengait. Bentuknya terlihat jelas di ukiran."
+   ]
+  ]
+ }
+}

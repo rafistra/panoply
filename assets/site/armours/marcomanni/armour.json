@@ -1,0 +1,919 @@
+{
+ "id": "marcomanni",
+ "nama": "Legiuner Perang Marcomanni",
+ "tahun": 175,
+ "tempat": "Perbatasan Donau, sekitar 175 M",
+ "sub": "Kekaisaran Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Legiuner Kaisar Marcus Aurelius di perbatasan Donau, dengan zirah bilah tipe terakhir dan helm berusuk silang."
+ },
+ "lambang": "marcomanni marcomannic legiuner legionary marcus aurelius donau danube quadi iazyges newstead lorica segmentata zirah bilah niedermörmter niedermormter scutum ring pommel pedang cincin romawi roman",
+ "pembuka": "Zirah ini digabungkan dari temuan di beberapa benteng. Keping terpenting berasal dari sebuah sumur di Newstead, Skotlandia. Helmnya mengikuti helm asli di Bonn.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7e2f28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6b4e36",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_leher": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d8caa8",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_bot": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3f2a1c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sarung_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a2c22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  },
+  "perunggu_timah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.2,
+   "warna": "#bdb7a2",
+   "logam": 1,
+   "kasar": 0.28,
+   "dua": true
+  }
+ },
+ "urut": [
+  "sepatu",
+  "celana",
+  "tunik",
+  "leher",
+  "zirah",
+  "sabuk",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "leher": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.25
+  ],
+  [
+   8,
+   0.45,
+   0.25
+  ],
+  [
+   8.6,
+   0.45,
+   0.48
+  ],
+  [
+   9,
+   0.45,
+   0.48
+  ],
+  [
+   9.6,
+   0.5,
+   0.48
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu bot pendek bertali",
+   "petak": 0,
+   "teks": "Sepatu bot pendek tertutup dengan sol berpaku.",
+   "kenapa": "Sandal berpaku mulai ditinggalkan. Kapan tepatnya belum jelas, jadi bentuk bot ini perkiraan kami.",
+   "tombol": "Pakai sepatu bot pendek bertali",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Celana pendek wol",
+   "petak": 1,
+   "teks": "Celana wol ketat sampai bawah lutut.",
+   "kenapa": "Di perbatasan yang dingin, celana masuk akal. Potongan dan warnanya perkiraan kami.",
+   "tombol": "Pakai celana pendek wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol merah tua",
+   "petak": 2,
+   "teks": "Tunik berlengan panjang sampai atas lutut.",
+   "kenapa": "Sejak akhir abad ke-2, batu nisan prajurit mulai memperlihatkan lengan panjang. Warna merahnya perkiraan.",
+   "tombol": "Pakai tunik wol merah tua",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Syal leher wol",
+   "petak": 3,
+   "teks": "Kain yang dililit di bawah kerah besi.",
+   "kenapa": "Syal mencegah tepi besi menggesek leher. Syal untuk prajurit ini perkiraan kami.",
+   "tombol": "Pakai syal leher wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Zirah bilah Newstead",
+   "petak": 4,
+   "teks": "Bilah besi bertumpuk di badan dan bahu, digantung pada tali kulit.",
+   "kenapa": "Keping aslinya banyak, tetapi belum ada satu zirah utuh. Susunan ini mengikuti kajian M. C. Bishop.",
+   "tombol": "Pasang zirah bilah Newstead",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk berlempeng perunggu",
+   "petak": 5,
+   "teks": "Sabuk kulit yang menahan dua bilah terbawah.",
+   "kenapa": "Dua bilah paling bawah tidak punya kunci. Sabuk inilah yang menjaganya tetap rapat.",
+   "tombol": "Pakai sabuk berlempeng perunggu",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm tipe Niedermörmter",
+   "petak": 6,
+   "teks": "Helm dengan rusuk silang, pelindung dahi menonjol, dan pelindung tengkuk lebar.",
+   "kenapa": "Namanya tertulis dengan titik di pelindung dahi: Lucius Sollionius Super, prajurit Legio XXX Ulpia Victrix.",
+   "tombol": "Pasang helm tipe Niedermörmter",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang bergagang cincin",
+   "petak": 7,
+   "teks": "Pedang pendek dengan cincin besi di ujung gagang.",
+   "kenapa": "Panjangnya 69 cm, mengikuti pedang di British Museum yang kabarnya ditemukan di Pevensey, Inggris.",
+   "tombol": "Ambil pedang bergagang cincin",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak legiuner",
+   "petak": 8,
+   "teks": "Tombak sekitar 2,1 meter di tangan kanan.",
+   "kenapa": "Batu nisan legiuner yang lebih muda sering memperlihatkan tombak biasa. Panjang tombak ini perkiraan.",
+   "tombol": "Ambil tombak legiuner",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai melengkung petir",
+   "petak": 9,
+   "teks": "Perisai persegi melengkung, tinggi 102 cm, bergambar petir.",
+   "kenapa": "Ukurannya dari perisai Dura-Europos yang lebih muda sekitar 80 tahun. Gambar petirnya pilihan kami.",
+   "tombol": "Ambil perisai melengkung petir",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu bot pendek bertali",
+   "teks": "Sepatu bot pendek tertutup dengan sol berpaku. Sandal berpaku mulai ditinggalkan. Kapan tepatnya belum jelas, jadi bentuk bot ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana pendek wol",
+   "teks": "Celana wol ketat sampai bawah lutut. Di perbatasan yang dingin, celana masuk akal. Potongan dan warnanya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol merah tua",
+   "teks": "Tunik berlengan panjang sampai atas lutut. Sejak akhir abad ke-2, batu nisan prajurit mulai memperlihatkan lengan panjang. Warna merahnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "leher",
+   "nama": "Syal leher wol",
+   "teks": "Kain yang dililit di bawah kerah besi. Syal mencegah tepi besi menggesek leher. Syal untuk prajurit ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^leher__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah bilah Newstead",
+   "teks": "Bilah besi bertumpuk di badan dan bahu, digantung pada tali kulit. Keping aslinya banyak, tetapi belum ada satu zirah utuh. Susunan ini mengikuti kajian M. C. Bishop.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berlempeng perunggu",
+   "teks": "Sabuk kulit yang menahan dua bilah terbawah. Dua bilah paling bawah tidak punya kunci. Sabuk inilah yang menjaganya tetap rapat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bergagang cincin",
+   "teks": "Pedang pendek dengan cincin besi di ujung gagang. Panjangnya 69 cm, mengikuti pedang di British Museum yang kabarnya ditemukan di Pevensey, Inggris.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak legiuner",
+   "teks": "Tombak sekitar 2,1 meter di tangan kanan. Batu nisan legiuner yang lebih muda sering memperlihatkan tombak biasa. Panjang tombak ini perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai melengkung petir",
+   "teks": "Perisai persegi melengkung, tinggi 102 cm, bergambar petir. Ukurannya dari perisai Dura-Europos yang lebih muda sekitar 80 tahun. Gambar petirnya pilihan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop bertingkat",
+   "teks": "Kenop kecil bertingkat di titik temu rusuk. Bentuknya jelas pada helm di Bonn.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pelindung dahi bertulisan",
+   "teks": "Bilah tebal yang menonjol untuk menahan tebasan dari atas. Pada helm asli, nama pemiliknya ditulis di sini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua keping perunggu lebar. Pada foto helm asli bagian ini tidak ada, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_telinga",
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_telinga(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Lempeng lebar yang turun sampai bahu. Ini jauh lebih besar daripada helm legiuner yang lebih tua.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Rusuk silang",
+   "teks": "Dua rusuk timbul bersilang di atas kubah. Rusuk ini ditempa dari kubahnya sendiri, bukan ditempelkan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah perunggu",
+   "teks": "Kubah bulat dengan garis bermanik seperti alis di dahi. Ukurannya kami hitung dari foto.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "marcomanni_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu bot pendek bertali",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sepatu bot pendek tertutup dengan sol berpaku.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_celana",
+   "kat": "pakaian",
+   "nama": "Celana pendek wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Celana wol ketat sampai bawah lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol merah tua",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan panjang sampai atas lutut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_leher",
+   "kat": "pakaian",
+   "nama": "Syal leher wol",
+   "sebutan": "",
+   "jala": "^leher__",
+   "langkah": 4,
+   "bahan": "Wol",
+   "teks": "Kain yang dililit di bawah kerah besi.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_zirah",
+   "kat": "zirah",
+   "nama": "Zirah bilah Newstead",
+   "sebutan": "lorica segmentata",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Besi, kuningan, kulit",
+   "teks": "Bilah besi bertumpuk di badan dan bahu, digantung pada tali kulit.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berlempeng perunggu",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit yang menahan dua bilah terbawah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_helm",
+   "kat": "helm",
+   "nama": "Helm tipe Niedermörmter",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu",
+   "teks": "Helm dengan rusuk silang, pelindung dahi menonjol, dan pelindung tengkuk lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "marcomanni_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bergagang cincin",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang pendek dengan cincin besi di ujung gagang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "marcomanni_tombak",
+   "kat": "senjata",
+   "nama": "Tombak legiuner",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak sekitar 2,1 meter di tangan kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "marcomanni_perisai",
+   "kat": "senjata",
+   "nama": "Perisai melengkung petir",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, kulit, besi, kuningan",
+   "teks": "Perisai persegi melengkung, tinggi 102 cm, bergambar petir.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kenop bertingkat",
+   "teks": "Kenop kecil bertingkat di titik temu rusuk. Bentuknya jelas pada helm di Bonn.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung dahi bertulisan",
+   "teks": "Bilah tebal yang menonjol untuk menahan tebasan dari atas. Pada helm asli, nama pemiliknya ditulis di sini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua keping perunggu lebar. Pada foto helm asli bagian ini tidak ada, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Lempeng lebar yang turun sampai bahu. Ini jauh lebih besar daripada helm legiuner yang lebih tua.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Rusuk silang",
+   "teks": "Dua rusuk timbul bersilang di atas kubah. Rusuk ini ditempa dari kubahnya sendiri, bukan ditempelkan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah perunggu",
+   "teks": "Kubah bulat dengan garis bermanik seperti alis di dahi. Ukurannya kami hitung dari foto.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Legiuner dengan zirah bilah besi dan perisai melengkung.",
+   "kenapa": "Ia menghadapi penunggang dan prajurit kaki dari seberang Donau. Helm barunya menutup kepala dan leher lebih rapat.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm dengan rusuk silang, pelindung dahi menonjol, dan pelindung tengkuk lebar.",
+   "kenapa": "Namanya tertulis dengan titik di pelindung dahi: Lucius Sollionius Super, prajurit Legio XXX Ulpia Victrix.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Bilah besi bertumpuk di badan dan bahu, digantung pada tali kulit.",
+   "kenapa": "Keping aslinya banyak, tetapi belum ada satu zirah utuh. Susunan ini mengikuti kajian M. C. Bishop.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai persegi melengkung, tinggi 102 cm, bergambar petir.",
+   "kenapa": "Ukurannya dari perisai Dura-Europos yang lebih muda sekitar 80 tahun. Gambar petirnya pilihan kami.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sepatu bot pendek tertutup dengan sol berpaku.",
+   "kenapa": "Sandal berpaku mulai ditinggalkan. Kapan tepatnya belum jelas, jadi bentuk bot ini perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Pedang pendek dengan cincin besi di ujung gagang.",
+   "kenapa": "Panjangnya 69 cm, mengikuti pedang di British Museum yang kabarnya ditemukan di Pevensey, Inggris.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Keping, ukuran, dan kunci zirah Newstead.",
+   "judul": "M. C. Bishop 2002, Lorica Segmentata I",
+   "url": "https://lorseg.mcbishop.co.uk/wp-content/uploads/2020/09/Bishop2002.pdf"
+  },
+  {
+   "klaim": "Foto helm di Bonn.",
+   "judul": "Livius.org, Helmet of a soldier of XXX Ulpia Victrix",
+   "url": "https://www.livius.org/pictures/germany/bonn-bonna/bonn-helmet-of-a-soldier-of-xxx-ulpia-victrix/"
+  },
+  {
+   "klaim": "Nama pemilik helm dan legiunnya.",
+   "judul": "Livius.org, Legio XXX Ulpia Victrix",
+   "url": "https://www.livius.org/articles/legion/legio-xxx-ulpia-victrix/"
+  },
+  {
+   "klaim": "Tipe dan umur helm Niedermörmter.",
+   "judul": "Imperial helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Imperial_helmet"
+  },
+  {
+   "klaim": "Pakaian dan senjata di batu nisan prajurit.",
+   "judul": "J. C. Coulston 1987, Third Century Tombstones",
+   "url": "https://a-r-m-e-s.org/wp-content/uploads/2023/08/141-156-Coulston.pdf"
+  },
+  {
+   "klaim": "Ukuran pedang bergagang cincin.",
+   "judul": "British Museum 2004,0301.1, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/sword-and-scabbard-end/kgE0PtJ7pc_6ew"
+  },
+  {
+   "klaim": "Ukuran perisai melengkung dari Dura-Europos.",
+   "judul": "Excavations at Dura-Europos, Sixth Season 1936",
+   "url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/154785340"
+  },
+  {
+   "klaim": "Cerita hujan yang menyelamatkan pasukan.",
+   "judul": "Livius.org, Cassius Dio on the Rain Miracle",
+   "url": "https://www.livius.org/sources/content/cassius-dio/dio-on-the-rain-miracle/"
+  },
+  {
+   "klaim": "Pertempuran di Donau yang membeku.",
+   "judul": "Cassius Dio, epitome of book 72",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72*.html"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Siapa pemilik helm aslinya?",
+    [
+     0.027,
+     0.103,
+     0.098
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Namanya tertulis dengan titik di pelindung dahi: Lucius Sollionius Super, prajurit Legio XXX Ulpia Victrix."
+   ],
+   [
+    "zirah",
+    "Apakah susunannya sudah pasti?",
+    [
+     0.026,
+     -0.393,
+     0.109
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Keping aslinya banyak, tetapi belum ada satu zirah utuh. Susunan ini mengikuti kajian M. C. Bishop."
+   ],
+   [
+    "tunik",
+    "Kenapa lengannya panjang?",
+    [
+     0.052,
+     -0.636,
+     0.099
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sejak akhir abad ke-2, batu nisan prajurit mulai memperlihatkan lengan panjang. Warna merahnya perkiraan."
+   ],
+   [
+    "leher",
+    "Untuk apa syal itu?",
+    [
+     0.035,
+     -0.156,
+     0.047
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Syal mencegah tepi besi menggesek leher. Syal untuk prajurit ini perkiraan kami."
+   ]
+  ]
+ }
+}

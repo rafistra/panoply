@@ -1,0 +1,887 @@
+{
+ "id": "hastatus",
+ "nama": "Hastatus, baris pertama legiun",
+ "tahun": -200,
+ "tempat": "Roma dan Italia, sekitar 200 SM",
+ "sub": "Republik Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Prajurit baris pertama dengan pelat perunggu di dada, tiga bulu tinggi di helm, dan dua lembing berat bernama pilum."
+ },
+ "lambang": "hastatus hastati pectorale pectoral kardiophylax pelat dada chest plate heart protector montefortino bulu ungu purple feathers pilum pila scutum gladius hispaniensis pedang spanyol spanish sword polybios polybius legiun legion republik republic romawi roman",
+ "pembuka": "Polybios menulis daftar perlengkapan hastatus satu per satu. Kami mengikuti daftar itu dan mengisi bentuknya dengan temuan senjata asli.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#ddd2b8",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bulu_ungu": {
+   "jenis": "polos",
+   "warna": "#4a2748",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7e2c24",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rusuk_krem": {
+   "jenis": "polos",
+   "warna": "#d8c9a4",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "gading": {
+   "jenis": "polos",
+   "warna": "#ddd0b2",
+   "logam": 0,
+   "kasar": 0.45
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "betis",
+  "zirah",
+  "sabuk",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.78,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.73
+  ],
+  [
+   9,
+   0.45,
+   0.73
+  ],
+  [
+   9.6,
+   0.48,
+   0.73
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam polos di bawah tunik.",
+   "kenapa": "Daftar Polybios hanya berisi senjata dan pelindung. Cawat ini perkiraan kami.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal kulit",
+   "petak": 1,
+   "teks": "Sandal kulit bertali sampai pergelangan kaki.",
+   "kenapa": "Polybios tidak menyebut alas kaki, dan sandal dari masa ini tidak kami temukan. Bentuknya perkiraan.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol polos",
+   "petak": 2,
+   "teks": "Tunik putih gading berlengan pendek sampai tepat di atas lutut.",
+   "kenapa": "Warna tunik prajurit Romawi pada masa ini tidak diketahui. Wol tanpa celup adalah pilihan yang paling sederhana.",
+   "tombol": "Pakai tunik wol polos",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Satu pelindung tulang kering",
+   "petak": 3,
+   "teks": "Lembaran perunggu di kaki kanan, dari atas mata kaki sampai lutut.",
+   "kenapa": "Vegetius menulis bahwa prajurit berperisai zaman dulu melindungi kaki kanan. Banyak peneliti dan pemeraga memilih kaki kiri.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung dada persegi",
+   "petak": 4,
+   "teks": "Pelat 23 x 23 cm di dada dan punggung, disambung pita perunggu.",
+   "kenapa": "Contoh Romawi dari masa ini belum ada. Ukurannya dari Polybios, sambungannya dari zirah Italia yang lebih tua.",
+   "tombol": "Pasang pelindung dada persegi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk pedang polos",
+   "petak": 5,
+   "teks": "Sabuk kulit cokelat di pinggang untuk menggantung pedang.",
+   "kenapa": "Polybios hanya menulis bahwa pedang tergantung di paha kanan. Bentuk sabuknya perkiraan kami.",
+   "tombol": "Pakai sabuk pedang polos",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm dengan tiga bulu",
+   "petak": 6,
+   "teks": "Helm perunggu berkenop dengan tiga bulu ungu yang berdiri tegak.",
+   "kenapa": "Polybios menyebut tiga bulu ungu atau hitam setinggi satu kubit, sekitar 46 cm. Warnanya kami pilih ungu.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang Spanyol",
+   "petak": 7,
+   "teks": "Pedang lurus bermata dua, sekitar 68 cm, tergantung di kanan.",
+   "kenapa": "Orang Romawi sendiri menyebutnya begitu. Pedang ini runcing untuk menusuk dan tajam di kedua sisi.",
+   "tombol": "Ambil pedang Spanyol",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dua pilum",
+   "petak": 8,
+   "teks": "Satu lembing berat dan satu yang ringan, dipegang di tangan kanan.",
+   "kenapa": "Setelah menembus perisai, besi yang panjang dan tipis bisa terus sampai ke orang di belakangnya.",
+   "tombol": "Ambil dua pilum",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai lonjong merah tua",
+   "petak": 9,
+   "teks": "Perisai lengkung setinggi sekitar 120 cm dengan rusuk tegak di tengah.",
+   "kenapa": "Dua lapis kayu dilem, lalu dilapisi kain dan kulit anak sapi. Tepi atas dan bawahnya diberi besi. Warnanya perkiraan.",
+   "tombol": "Ambil perisai lonjong merah tua",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam polos di bawah tunik. Daftar Polybios hanya berisi senjata dan pelindung. Cawat ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit bertali sampai pergelangan kaki. Polybios tidak menyebut alas kaki, dan sandal dari masa ini tidak kami temukan. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol polos",
+   "teks": "Tunik putih gading berlengan pendek sampai tepat di atas lutut. Warna tunik prajurit Romawi pada masa ini tidak diketahui. Wol tanpa celup adalah pilihan yang paling sederhana.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Satu pelindung tulang kering",
+   "teks": "Lembaran perunggu di kaki kanan, dari atas mata kaki sampai lutut. Vegetius menulis bahwa prajurit berperisai zaman dulu melindungi kaki kanan. Banyak peneliti dan pemeraga memilih kaki kiri.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Pelindung dada persegi",
+   "teks": "Pelat 23 x 23 cm di dada dan punggung, disambung pita perunggu. Contoh Romawi dari masa ini belum ada. Ukurannya dari Polybios, sambungannya dari zirah Italia yang lebih tua.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pedang polos",
+   "teks": "Sabuk kulit cokelat di pinggang untuk menggantung pedang. Polybios hanya menulis bahwa pedang tergantung di paha kanan. Bentuk sabuknya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang Spanyol",
+   "teks": "Pedang lurus bermata dua, sekitar 68 cm, tergantung di kanan. Orang Romawi sendiri menyebutnya begitu. Pedang ini runcing untuk menusuk dan tajam di kedua sisi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Dua pilum",
+   "teks": "Satu lembing berat dan satu yang ringan, dipegang di tangan kanan. Setelah menembus perisai, besi yang panjang dan tipis bisa terus sampai ke orang di belakangnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong merah tua",
+   "teks": "Perisai lengkung setinggi sekitar 120 cm dengan rusuk tegak di tengah. Dua lapis kayu dilem, lalu dilapisi kain dan kulit anak sapi. Tepi atas dan bawahnya diberi besi. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Tiga bulu tegak",
+   "teks": "Bulu ungu atau hitam setinggi sekitar 46 cm. Menurut Polybios, bulu ini membuat prajurit tampak gagah dan jauh lebih tinggi.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop jambul",
+   "teks": "Kenop di puncak, menyatu dengan kubah, tempat bulu dipasang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Tepi berpilin",
+   "teks": "Pita berpola tali dan garis tipis di tepi bawah, seperti pada banyak helm jenis ini.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi berengsel",
+   "teks": "Dua pelat perunggu dengan lekuk untuk mata dan mulut, diikat di bawah dagu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk miring",
+   "teks": "Tepi belakang yang menonjol sekitar 4 cm. Ukurannya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah Montefortino",
+   "teks": "Kubah perunggu dari jenis Montefortino, helm yang umum di Romawi masa Republik. Polybios hanya menulis helm perunggu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "hastatus_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam polos di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit bertali sampai pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol polos",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik putih gading berlengan pendek sampai tepat di atas lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_betis",
+   "kat": "zirah",
+   "nama": "Satu pelindung tulang kering",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 4,
+   "bahan": "Perunggu, kulit",
+   "teks": "Lembaran perunggu di kaki kanan, dari atas mata kaki sampai lutut.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_zirah",
+   "kat": "zirah",
+   "nama": "Pelindung dada persegi",
+   "sebutan": "pectorale",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Perunggu, kulit",
+   "teks": "Pelat 23 x 23 cm di dada dan punggung, disambung pita perunggu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk pedang polos",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, besi",
+   "teks": "Sabuk kulit cokelat di pinggang untuk menggantung pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_helm",
+   "kat": "helm",
+   "nama": "Helm dengan tiga bulu",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu, bulu burung",
+   "teks": "Helm perunggu berkenop dengan tiga bulu ungu yang berdiri tegak.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "hastatus_pedang",
+   "kat": "senjata",
+   "nama": "Pedang Spanyol",
+   "sebutan": "gladius hispaniensis",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang lurus bermata dua, sekitar 68 cm, tergantung di kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "hastatus_tombak",
+   "kat": "senjata",
+   "nama": "Dua pilum",
+   "sebutan": "pilum",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Satu lembing berat dan satu yang ringan, dipegang di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "hastatus_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong merah tua",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, linen, kulit, besi",
+   "teks": "Perisai lengkung setinggi sekitar 120 cm dengan rusuk tegak di tengah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Tiga bulu tegak",
+   "teks": "Bulu ungu atau hitam setinggi sekitar 46 cm. Menurut Polybios, bulu ini membuat prajurit tampak gagah dan jauh lebih tinggi.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kenop jambul",
+   "teks": "Kenop di puncak, menyatu dengan kubah, tempat bulu dipasang.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tepi berpilin",
+   "teks": "Pita berpola tali dan garis tipis di tepi bawah, seperti pada banyak helm jenis ini.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung pipi berengsel",
+   "teks": "Dua pelat perunggu dengan lekuk untuk mata dan mulut, diikat di bawah dagu.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk miring",
+   "teks": "Tepi belakang yang menonjol sekitar 4 cm. Ukurannya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Kubah Montefortino",
+   "teks": "Kubah perunggu dari jenis Montefortino, helm yang umum di Romawi masa Republik. Polybios hanya menulis helm perunggu.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit yang pertama kali berhadapan dengan musuh.",
+   "kenapa": "Hastatus adalah orang muda di barisan depan. Ia melempar pilum, lalu maju dengan pedang dan perisai besar.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm perunggu berkenop dengan tiga bulu ungu yang berdiri tegak.",
+   "kenapa": "Polybios menyebut tiga bulu ungu atau hitam setinggi satu kubit, sekitar 46 cm. Warnanya kami pilih ungu.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Pelat 23 x 23 cm di dada dan punggung, disambung pita perunggu.",
+   "kenapa": "Contoh Romawi dari masa ini belum ada. Ukurannya dari Polybios, sambungannya dari zirah Italia yang lebih tua.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai lengkung setinggi sekitar 120 cm dengan rusuk tegak di tengah.",
+   "kenapa": "Dua lapis kayu dilem, lalu dilapisi kain dan kulit anak sapi. Tepi atas dan bawahnya diberi besi. Warnanya perkiraan.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Lembaran perunggu di kaki kanan, dari atas mata kaki sampai lutut.",
+   "kenapa": "Vegetius menulis bahwa prajurit berperisai zaman dulu melindungi kaki kanan. Banyak peneliti dan pemeraga memilih kaki kiri.",
+   "t": 4
+  },
+  "senjata": {
+   "isi": "Pedang lurus bermata dua, sekitar 68 cm, tergantung di kanan.",
+   "kenapa": "Orang Romawi sendiri menyebutnya begitu. Pedang ini runcing untuk menusuk dan tajam di kedua sisi.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Daftar lengkap perlengkapan hastatus.",
+   "judul": "Polybius 6.23",
+   "url": "https://www.gutenberg.org/files/44125/44125-h/44125-h.htm"
+  },
+  {
+   "klaim": "Pilum asli dari Šmihel dan ukurannya.",
+   "judul": "J. Horvat 2002, Arheološki vestnik 53",
+   "url": "https://ojs.zrc-sazu.si/av/article/download/8409/7755/22926"
+  },
+  {
+   "klaim": "Ketakutan pada pedang Spanyol.",
+   "judul": "Livy 31.34",
+   "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_31"
+  },
+  {
+   "klaim": "Perdebatan tentang pelindung dada persegi.",
+   "judul": "B. Devereaux 2026, Reconstructing the Roman Pectoral",
+   "url": "https://acoup.blog/2026/04/03/collections-reconstructing-the-roman-pectoral/"
+  },
+  {
+   "klaim": "Pelindung di kaki kanan.",
+   "judul": "Vegetius 1.20",
+   "url": "https://www.thelatinlibrary.com/vegetius1.html"
+  },
+  {
+   "klaim": "Pendapat modern tentang satu pelindung di kaki kiri.",
+   "judul": "Legio XX Handbook, Greaves",
+   "url": "https://www.larp.com/legioxx/greaves.html"
+  },
+  {
+   "klaim": "Bentuk helm Montefortino.",
+   "judul": "Roman Military Equipment: Montefortino helmets",
+   "url": "https://romancoins.info/MilitaryEquipment-Helmet-montefortino.html"
+  },
+  {
+   "klaim": "Ukuran pedang Romawi masa Republik.",
+   "judul": "Niemyski 2024, Novensia 32",
+   "url": "https://novensia.uw.edu.pl/wp-content/uploads/sites/51/2024/12/07.Novenisa-32_Niemyski.pdf"
+  },
+  {
+   "klaim": "Perisai kayu dari Harit di Mesir.",
+   "judul": "S. Manning 2023, How Heavy Was the Shield from the Fayum?",
+   "url": "https://www.bookandsword.com/2023/08/12/how-heavy-was-the-shield-from-the-fayum/"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Seberapa tinggi bulunya?",
+    [
+     0.031,
+     0.056,
+     0.113
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Polybios menyebut tiga bulu ungu atau hitam setinggi satu kubit, sekitar 46 cm. Warnanya kami pilih ungu."
+   ],
+   [
+    "zirah",
+    "Apakah pelat ini pernah ditemukan?",
+    [
+     0.033,
+     -0.287,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Contoh Romawi dari masa ini belum ada. Ukurannya dari Polybios, sambungannya dari zirah Italia yang lebih tua."
+   ],
+   [
+    "cawat",
+    "Apakah pakaian dalamnya diketahui?",
+    [
+     0.062,
+     -0.63,
+     0.082
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Daftar Polybios hanya berisi senjata dan pelindung. Cawat ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Kenapa tuniknya tidak merah?",
+    [
+     0.036,
+     -0.561,
+     0.097
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna tunik prajurit Romawi pada masa ini tidak diketahui. Wol tanpa celup adalah pilihan yang paling sederhana."
+   ]
+  ]
+ }
+}

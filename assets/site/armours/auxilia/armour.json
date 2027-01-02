@@ -1,0 +1,834 @@
+{
+ "id": "auxilia",
+ "nama": "Prajurit infanteri auxilia",
+ "tahun": 105,
+ "tempat": "Perang Dacia, sekitar tahun 105",
+ "sub": "Dacia dan Roma",
+ "peta": {
+  "w": "romawi",
+  "x": "Prajurit pembantu tentara Romawi dengan baju rantai bertepi gerigi dan perisai lonjong, seperti di Tiang Trajanus."
+ },
+ "lambang": "auxilia auxiliary pasukan pembantu infanteri infantry trajan trajanus tiang column dacia rantai mail hamata perisai lonjong oval shield clipeus focale diploma romawi roman",
+ "pembuka": "Auxilia adalah pasukan Romawi yang banyak diisi orang dari provinsi, biasanya bukan warga Roma. Di Tiang Trajanus merekalah yang paling sering bertempur.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#cfc09a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7d4632",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_leher": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a5452f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "leher",
+  "pedang",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "leher": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.25
+  ],
+  [
+   7,
+   0.45,
+   0.25
+  ],
+  [
+   7.6,
+   0.45,
+   0.48
+  ],
+  [
+   8,
+   0.45,
+   0.48
+  ],
+  [
+   8.6,
+   0.56,
+   0.48
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana selutut",
+   "petak": 0,
+   "teks": "Celana ketat yang berakhir tepat di bawah lutut.",
+   "kenapa": "Di tiang ini para auxilia memakai celana pendek. Di daerah dingin pakaian itu memang berguna.",
+   "tombol": "Pakai celana selutut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sandal militer",
+   "petak": 1,
+   "teks": "Sandal kulit bertali dengan sol berpaku.",
+   "kenapa": "Sandal tentara Romawi terbuka di depan. Di relief jari kakinya memang dipahat.",
+   "tombol": "Pakai sandal militer",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik wol krem",
+   "petak": 2,
+   "teks": "Tunik berlengan pendek yang tepinya menyembul di bawah rantai.",
+   "kenapa": "Tiangnya dulu dicat, tetapi catnya sudah hilang. Warna krem ini perkiraan kami.",
+   "tombol": "Pakai tunik wol krem",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju rantai bertepi gerigi",
+   "petak": 3,
+   "teks": "Baju dari ribuan cincin besi, dengan tepi berbentuk deretan segitiga.",
+   "kenapa": "Cincin dari benteng Newstead di Skotlandia lebarnya sekitar 6 mm. Tiap cincin terhubung dengan empat cincin lain.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Syal leher bersimpul",
+   "petak": 4,
+   "teks": "Kain kecil yang dililit di leher dan disimpul di depan.",
+   "kenapa": "Kemungkinan supaya leher tidak lecet oleh rantai dan tali helm. Syalnya terlihat jelas di Tiang Trajanus.",
+   "tombol": "Pakai syal leher bersimpul",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang dengan tali bahu",
+   "petak": 5,
+   "teks": "Pedang pendek di pinggul kanan, digantung pada tali dari bahu kiri.",
+   "kenapa": "Kami memakai ukuran pedang dari Newstead. Bilahnya sekitar 50 cm panjang dan 5 cm lebar.",
+   "tombol": "Ambil pedang dengan tali bahu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm auxilia",
+   "petak": 6,
+   "teks": "Helm bulat dengan pet pendek di dahi dan gelang kecil di puncak.",
+   "kenapa": "Pemahat mengecilkan pelindung pipi supaya wajah terlihat. Helm kami diberi pelindung pipi yang lebih lebar.",
+   "tombol": "Pasang helm auxilia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak auxilia",
+   "petak": 7,
+   "teks": "Tombak sepanjang 2,1 m untuk menusuk.",
+   "kenapa": "Tangkainya jarang dipahat. Sering hanya ada tangan kosong yang seolah menggenggamnya, jadi panjangnya perkiraan kami.",
+   "tombol": "Ambil tombak auxilia",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Perisai lonjong",
+   "petak": 8,
+   "teks": "Perisai datar dengan gambar karangan daun dan bulan sabit.",
+   "kenapa": "Peneliti meragukannya, karena gambar yang sama muncul pada pasukan berbeda. Warna hijaunya perkiraan kami.",
+   "tombol": "Ambil perisai lonjong",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana selutut",
+   "teks": "Celana ketat yang berakhir tepat di bawah lutut. Di tiang ini para auxilia memakai celana pendek. Di daerah dingin pakaian itu memang berguna.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer",
+   "teks": "Sandal kulit bertali dengan sol berpaku. Sandal tentara Romawi terbuka di depan. Di relief jari kakinya memang dipahat.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol krem",
+   "teks": "Tunik berlengan pendek yang tepinya menyembul di bawah rantai. Tiangnya dulu dicat, tetapi catnya sudah hilang. Warna krem ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai bertepi gerigi",
+   "teks": "Baju dari ribuan cincin besi, dengan tepi berbentuk deretan segitiga. Cincin dari benteng Newstead di Skotlandia lebarnya sekitar 6 mm. Tiap cincin terhubung dengan empat cincin lain.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "leher",
+   "nama": "Syal leher bersimpul",
+   "teks": "Kain kecil yang dililit di leher dan disimpul di depan. Kemungkinan supaya leher tidak lecet oleh rantai dan tali helm. Syalnya terlihat jelas di Tiang Trajanus.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^leher__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang dengan tali bahu",
+   "teks": "Pedang pendek di pinggul kanan, digantung pada tali dari bahu kiri. Kami memakai ukuran pedang dari Newstead. Bilahnya sekitar 50 cm panjang dan 5 cm lebar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak auxilia",
+   "teks": "Tombak sepanjang 2,1 m untuk menusuk. Tangkainya jarang dipahat. Sering hanya ada tangan kosong yang seolah menggenggamnya, jadi panjangnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai lonjong",
+   "teks": "Perisai datar dengan gambar karangan daun dan bulan sabit. Peneliti meragukannya, karena gambar yang sama muncul pada pasukan berbeda. Warna hijaunya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Gelang puncak",
+   "teks": "Gelang kecil di atas helm, sangat jelas pada prajurit di Tiang Trajanus. Kegunaannya tidak pasti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dan pet",
+   "teks": "Pita tebal di sekeliling tepi menjadi pet pendek di atas dahi. Pita seperti itu juga ada pada helm asli.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi auxilia",
+   "teks": "Dua keping lengkung yang diikat di bawah dagu. Ukurannya perkiraan, karena di relief sengaja dibuat kecil.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_telinga",
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_telinga(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Tepi miring sekitar 4 cm. Helm besi polos dari Newstead punya tepi yang hampir sama lebar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah auxilia",
+   "teks": "Kubah bulat rendah tanpa hiasan. Perunggu dipilih sebagai perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "auxilia_celana",
+   "kat": "pakaian",
+   "nama": "Celana selutut",
+   "sebutan": "bracae",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana ketat yang berakhir tepat di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer",
+   "sebutan": "caligae",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit bertali dengan sol berpaku.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol krem",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek yang tepinya menyembul di bawah rantai.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai bertepi gerigi",
+   "sebutan": "lorica hamata",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi",
+   "teks": "Baju dari ribuan cincin besi, dengan tepi berbentuk deretan segitiga.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_leher",
+   "kat": "pakaian",
+   "nama": "Syal leher bersimpul",
+   "sebutan": "focale",
+   "jala": "^leher__",
+   "langkah": 5,
+   "bahan": "Wol",
+   "teks": "Kain kecil yang dililit di leher dan disimpul di depan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_pedang",
+   "kat": "senjata",
+   "nama": "Pedang dengan tali bahu",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang pendek di pinggul kanan, digantung pada tali dari bahu kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "auxilia_helm",
+   "kat": "helm",
+   "nama": "Helm auxilia",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu",
+   "teks": "Helm bulat dengan pet pendek di dahi dan gelang kecil di puncak.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "auxilia_tombak",
+   "kat": "senjata",
+   "nama": "Tombak auxilia",
+   "sebutan": "hasta",
+   "jala": "^tombak__",
+   "langkah": 8,
+   "bahan": "Kayu, besi",
+   "teks": "Tombak sepanjang 2,1 m untuk menusuk.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "auxilia_perisai",
+   "kat": "senjata",
+   "nama": "Perisai lonjong",
+   "sebutan": "clipeus",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, perunggu",
+   "teks": "Perisai datar dengan gambar karangan daun dan bulan sabit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Gelang puncak",
+   "teks": "Gelang kecil di atas helm, sangat jelas pada prajurit di Tiang Trajanus. Kegunaannya tidak pasti.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dan pet",
+   "teks": "Pita tebal di sekeliling tepi menjadi pet pendek di atas dahi. Pita seperti itu juga ada pada helm asli.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi auxilia",
+   "teks": "Dua keping lengkung yang diikat di bawah dagu. Ukurannya perkiraan, karena di relief sengaja dibuat kecil.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Tepi miring sekitar 4 cm. Helm besi polos dari Newstead punya tepi yang hampir sama lebar.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah auxilia",
+   "teks": "Kubah bulat rendah tanpa hiasan. Perunggu dipilih sebagai perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Infanteri auxilia dengan tombak dan perisai lonjong.",
+   "kenapa": "Pemahat memberi auxilia baju rantai dan legiuner zirah pelat supaya penonton mudah membedakannya. Aslinya lebih campur.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm bulat dengan pet pendek di dahi dan gelang kecil di puncak.",
+   "kenapa": "Pemahat mengecilkan pelindung pipi supaya wajah terlihat. Helm kami diberi pelindung pipi yang lebih lebar.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baju dari ribuan cincin besi, dengan tepi berbentuk deretan segitiga.",
+   "kenapa": "Cincin dari benteng Newstead di Skotlandia lebarnya sekitar 6 mm. Tiap cincin terhubung dengan empat cincin lain.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai datar dengan gambar karangan daun dan bulan sabit.",
+   "kenapa": "Peneliti meragukannya, karena gambar yang sama muncul pada pasukan berbeda. Warna hijaunya perkiraan kami.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sandal kulit bertali dengan sol berpaku.",
+   "kenapa": "Sandal tentara Romawi terbuka di depan. Di relief jari kakinya memang dipahat.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang pendek di pinggul kanan, digantung pada tali dari bahu kiri.",
+   "kenapa": "Kami memakai ukuran pedang dari Newstead. Bilahnya sekitar 50 cm panjang dan 5 cm lebar.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pakaian, senjata, dan jumlah auxilia di tiang.",
+   "judul": "The Human Figure Types, University of St Andrews",
+   "url": "https://arts.st-andrews.ac.uk/trajans-column/the-project/the-human-figure-types/"
+  },
+  {
+   "klaim": "Foto relief: perisai, syal, dan helm.",
+   "judul": "C. Cichorius, Tafel XLIV, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:044_Conrad_Cichorius,_Die_Reliefs_der_Traianssäule,_Tafel_XLIV.jpg"
+  },
+  {
+   "klaim": "Foto relief: tepi gerigi, celana, dan tali bahu.",
+   "judul": "C. Cichorius, Tafel LI, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:051_Conrad_Cichorius,_Die_Reliefs_der_Traianssäule,_Tafel_LI.jpg"
+  },
+  {
+   "klaim": "Cara membaca perlengkapan di tiang.",
+   "judul": "J. Coulston, The Value of Trajan’s Column",
+   "url": "https://a-r-m-e-s.org/wp-content/uploads/2023/09/476-031-044-Coulston.pdf"
+  },
+  {
+   "klaim": "Cincin baju rantai dari Newstead.",
+   "judul": "J. Curle, A Roman Frontier Post, hlm. 161",
+   "url": "https://curlesnewstead.org.uk/161.htm"
+  },
+  {
+   "klaim": "Ukuran pedang dari Newstead.",
+   "judul": "J. Curle, A Roman Frontier Post, hlm. 183",
+   "url": "https://curlesnewstead.org.uk/183.htm"
+  },
+  {
+   "klaim": "Helm besi polos dari Newstead.",
+   "judul": "J. Curle, A Roman Frontier Post, hlm. 164",
+   "url": "https://curlesnewstead.org.uk/164.htm"
+  },
+  {
+   "klaim": "Pita dahi dan palang pada helm asli.",
+   "judul": "J. Curle, A Roman Frontier Post, hlm. 165",
+   "url": "https://curlesnewstead.org.uk/165.htm"
+  },
+  {
+   "klaim": "Ukuran dan bahan perisai dari Doncaster.",
+   "judul": "Danum shield, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Danum_shield"
+  },
+  {
+   "klaim": "Diploma tahun 103 dari Malpas.",
+   "judul": "RIB 2401.1, Roman Inscriptions of Britain",
+   "url": "https://romaninscriptionsofbritain.org/inscriptions/2401.1"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa wajahnya begitu terbuka?",
+    [
+     0.032,
+     0.107,
+     0.091
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Pemahat mengecilkan pelindung pipi supaya wajah terlihat. Helm kami diberi pelindung pipi yang lebih lebar."
+   ],
+   [
+    "rantai",
+    "Sebesar apa cincinnya?",
+    [
+     0.079,
+     -0.466,
+     0.098
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Cincin dari benteng Newstead di Skotlandia lebarnya sekitar 6 mm. Tiap cincin terhubung dengan empat cincin lain."
+   ],
+   [
+    "tunik",
+    "Apakah warnanya diketahui?",
+    [
+     0.076,
+     -0.502,
+     0.087
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tiangnya dulu dicat, tetapi catnya sudah hilang. Warna krem ini perkiraan kami."
+   ],
+   [
+    "leher",
+    "Untuk apa syal di bawah zirah?",
+    [
+     0.039,
+     -0.156,
+     0.052
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kemungkinan supaya leher tidak lecet oleh rantai dan tali helm. Syalnya terlihat jelas di Tiang Trajanus."
+   ]
+  ]
+ }
+}

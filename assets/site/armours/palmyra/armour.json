@@ -1,0 +1,752 @@
+{
+ "id": "palmyra",
+ "nama": "Prajurit Palmyra",
+ "tahun": 40,
+ "tempat": "Palmyra, Suriah, sekitar tahun 40 M",
+ "sub": "Palmyra, Suriah",
+ "peta": {
+  "w": "romawi",
+  "x": "Prajurit dari kota kafilah di gurun Suriah. Zirah, pedang, dan jubahnya disalin dari pahatan dewa bersenjata yang kini ada di Louvre."
+ },
+ "lambang": "palmyra palmyrene tadmor suriah syria baalshamin aglibol malakbel dewa gods louvre lamel lamellar kafilah caravan pedang sword gurun desert relief",
+ "pembuka": "Di Palmyra, dewa pun berpakaian perang. Satu pahatan dari masa itu memperlihatkan zirah, simpul kain, dan gagang pedangnya dengan sangat teliti.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "bilah_perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08a4c",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "gulung_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c5234",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "linen_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3ba",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#9c452f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6c2a44",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ece5d2",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#96302a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#e3d9bf",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "selendang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7c2320",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_ikat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#e4dabf",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a452c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sarung_merah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e2620",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "jubah",
+  "helm",
+  "pedang",
+  "tombak"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.58
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana lipit Palmyra",
+   "petak": 0,
+   "teks": "Celana longgar dengan lipatan bersusun di bawah lutut.",
+   "kenapa": "Pada masa itu orang Romawi menganggap celana sebagai pakaian orang asing. Di Palmyra, mode Parthia dari timur sudah biasa.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bot rendah kulit lunak",
+   "petak": 1,
+   "teks": "Bot rendah dari kulit lunak.",
+   "kenapa": "Bagian bawah pahatan itu patah, jadi kaki para dewa hilang. Bentuk sepatu ini perkiraan kami.",
+   "tombol": "Pakai bot rendah kulit lunak",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik berlengan kerut",
+   "petak": 2,
+   "teks": "Tunik berlengan panjang yang berkerut rapat sampai pergelangan.",
+   "kenapa": "Itu kain. Lengannya dibuat panjang dan sempit, lalu didorong ke atas sehingga berkerut banyak.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Zirah bilah Palmyra",
+   "petak": 3,
+   "teks": "Baris bilah kecil tegak, dengan dua lapis rumbai di bawah.",
+   "kenapa": "Batu tidak bisa menunjukkan logamnya. Bentuk bilah dan hiasannya jelas di pahatan, tetapi warna perunggu di sini perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kain pinggang bersimpul",
+   "petak": 4,
+   "teks": "Kain yang dililit dua kali, dengan simpul besar di depan.",
+   "kenapa": "Simpul seperti ini biasa pada gambar panglima Yunani dan Romawi. Jadi kain ini mungkin tanda kedudukan.",
+   "tombol": "Pakai kain pinggang bersimpul",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah berpeniti bundar",
+   "petak": 5,
+   "teks": "Jubah yang dijepit di bahu kanan dan jatuh dalam lipatan di dada.",
+   "kenapa": "Dengan cara itu lengan kanan bebas memakai senjata. Jubahnya jelas di pahatan, warnanya perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita rambut Parthia",
+   "petak": 6,
+   "teks": "Pita di sekeliling rambut dengan dua ujung berumbai di belakang.",
+   "kenapa": "Di Parthia pita seperti ini dipakai raja, dan di pahatan ini dipakai dewa. Untuk prajurit, ini tafsiran kami.",
+   "tombol": "Pakai pita rambut Parthia",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang Palmyra",
+   "petak": 7,
+   "teks": "Pedang lebar dengan kepala gagang dari beberapa bola.",
+   "kenapa": "Katalog museum sering menyebutnya gaya Romawi. Kepala gagang berbola empat dan dua gelang di sarungnya kami salin dari pahatan.",
+   "tombol": "Ambil pedang Palmyra",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak Palmyra",
+   "petak": 8,
+   "teks": "Tombak bermata daun di tangan kanan.",
+   "kenapa": "Lengan kanan semua dewa di sana sudah patah. Para ahli menduga mereka memegang tombak atau tongkat.",
+   "tombol": "Ambil tombak Palmyra",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana lipit Palmyra",
+   "teks": "Celana longgar dengan lipatan bersusun di bawah lutut. Pada masa itu orang Romawi menganggap celana sebagai pakaian orang asing. Di Palmyra, mode Parthia dari timur sudah biasa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Bot rendah kulit lunak",
+   "teks": "Bot rendah dari kulit lunak. Bagian bawah pahatan itu patah, jadi kaki para dewa hilang. Bentuk sepatu ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik berlengan kerut",
+   "teks": "Tunik berlengan panjang yang berkerut rapat sampai pergelangan. Itu kain. Lengannya dibuat panjang dan sempit, lalu didorong ke atas sehingga berkerut banyak.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah bilah Palmyra",
+   "teks": "Baris bilah kecil tegak, dengan dua lapis rumbai di bawah. Batu tidak bisa menunjukkan logamnya. Bentuk bilah dan hiasannya jelas di pahatan, tetapi warna perunggu di sini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Kain pinggang bersimpul",
+   "teks": "Kain yang dililit dua kali, dengan simpul besar di depan. Simpul seperti ini biasa pada gambar panglima Yunani dan Romawi. Jadi kain ini mungkin tanda kedudukan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah berpeniti bundar",
+   "teks": "Jubah yang dijepit di bahu kanan dan jatuh dalam lipatan di dada. Dengan cara itu lengan kanan bebas memakai senjata. Jubahnya jelas di pahatan, warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang Palmyra",
+   "teks": "Pedang lebar dengan kepala gagang dari beberapa bola. Katalog museum sering menyebutnya gaya Romawi. Kepala gagang berbola empat dan dua gelang di sarungnya kami salin dari pahatan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak Palmyra",
+   "teks": "Tombak bermata daun di tangan kanan. Lengan kanan semua dewa di sana sudah patah. Para ahli menduga mereka memegang tombak atau tongkat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Pita rambut",
+   "teks": "Kain sempit yang dililitkan di sekeliling rambut. Kedua ujungnya jatuh di punggung.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "palmyra_celana",
+   "kat": "pakaian",
+   "nama": "Celana lipit Palmyra",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana longgar dengan lipatan bersusun di bawah lutut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_sepatu",
+   "kat": "pakaian",
+   "nama": "Bot rendah kulit lunak",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Bot rendah dari kulit lunak.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik berlengan kerut",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Linen",
+   "teks": "Tunik berlengan panjang yang berkerut rapat sampai pergelangan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_zirah",
+   "kat": "zirah",
+   "nama": "Zirah bilah Palmyra",
+   "sebutan": "lamellar",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Logam, kulit, linen",
+   "teks": "Baris bilah kecil tegak, dengan dua lapis rumbai di bawah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_sabuk",
+   "kat": "pakaian",
+   "nama": "Kain pinggang bersimpul",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kain",
+   "teks": "Kain yang dililit dua kali, dengan simpul besar di depan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah berpeniti bundar",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol, perunggu",
+   "teks": "Jubah yang dijepit di bahu kanan dan jatuh dalam lipatan di dada.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_helm",
+   "kat": "pakaian",
+   "nama": "Pita rambut Parthia",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Kain",
+   "teks": "Pita di sekeliling rambut dengan dua ujung berumbai di belakang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "palmyra_pedang",
+   "kat": "senjata",
+   "nama": "Pedang Palmyra",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, perunggu, kulit",
+   "teks": "Pedang lebar dengan kepala gagang dari beberapa bola.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "palmyra_tombak",
+   "kat": "senjata",
+   "nama": "Tombak Palmyra",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak bermata daun di tangan kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pita rambut",
+   "teks": "Kain sempit yang dililitkan di sekeliling rambut. Kedua ujungnya jatuh di punggung.",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Zirah gaya Yunani dan Romawi, celana dan pita gaya Parthia.",
+   "kenapa": "Palmyra ada di antara Roma dan Parthia. Campuran gaya dari barat dan timur terlihat jelas pada pakaiannya.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Pita di sekeliling rambut dengan dua ujung berumbai di belakang.",
+   "kenapa": "Di Parthia pita seperti ini dipakai raja, dan di pahatan ini dipakai dewa. Untuk prajurit, ini tafsiran kami.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Baris bilah kecil tegak, dengan dua lapis rumbai di bawah.",
+   "kenapa": "Batu tidak bisa menunjukkan logamnya. Bentuk bilah dan hiasannya jelas di pahatan, tetapi warna perunggu di sini perkiraan.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Pahatan yang kami tiru tidak memperlihatkan perisai. Tangan kirinya memegang gagang pedang.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Bot rendah dari kulit lunak.",
+   "kenapa": "Bagian bawah pahatan itu patah, jadi kaki para dewa hilang. Bentuk sepatu ini perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lebar dengan kepala gagang dari beberapa bola.",
+   "kenapa": "Katalog museum sering menyebutnya gaya Romawi. Kepala gagang berbola empat dan dua gelang di sarungnya kami salin dari pahatan.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto-foto relief yang kami tiru.",
+   "judul": "Wikimedia Commons, Louvre AO 19801",
+   "url": "https://commons.wikimedia.org/wiki/Category:Three_deities_of_Palmyra,_relief_(Louvre)"
+  },
+  {
+   "klaim": "Asal, umur, dan ukuran relief.",
+   "judul": "Silk Road Seattle, University of Washington",
+   "url": "https://depts.washington.edu/silkroad/museums/ml/mlpalmyra.html"
+  },
+  {
+   "klaim": "Ketiga dewa dan goresan para peziarah.",
+   "judul": "Museum of Classical Archaeology, Cambridge, no. 643",
+   "url": "https://museum.classics.cam.ac.uk/node/22680"
+  },
+  {
+   "klaim": "Pakaian, zirah, pedang, dan lengan yang hilang.",
+   "judul": "Museum of Antiquities, University of Saskatchewan",
+   "url": "https://hub.catalogit.app/museum-of-antiquities-university-of-saskatchewan/folder/entry/01182dd0-283d-11eb-b0d3-53970b800665"
+  },
+  {
+   "klaim": "Nisan tentara dari Palmyra.",
+   "judul": "Palmyra Portrait Project, Aarhus University",
+   "url": "https://projects.au.dk/palmyraportrait/test/show/artikel/youre-in-the-army-now-funerary-representations-of-military-personnel-in-palmyra"
+  },
+  {
+   "klaim": "Sejarah kota, kafilah, dan kuilnya.",
+   "judul": "Palmyra, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palmyra"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah semua orang boleh memakainya?",
+    [
+     0.03,
+     0.037,
+     0.101
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Di Parthia pita seperti ini dipakai raja, dan di pahatan ini dipakai dewa. Untuk prajurit, ini tafsiran kami."
+   ],
+   [
+    "zirah",
+    "Terbuat dari logam apa?",
+    [
+     0.033,
+     -0.644,
+     0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Batu tidak bisa menunjukkan logamnya. Bentuk bilah dan hiasannya jelas di pahatan, tetapi warna perunggu di sini perkiraan."
+   ],
+   [
+    "tunik",
+    "Apakah kerutan di lengannya zirah?",
+    [
+     0.059,
+     -0.607,
+     0.098
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Itu kain. Lengannya dibuat panjang dan sempit, lalu didorong ke atas sehingga berkerut banyak."
+   ],
+   [
+    "sabuk",
+    "Apa guna kain ini?",
+    [
+     0.029,
+     -0.586,
+     0.135
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Simpul seperti ini biasa pada gambar panglima Yunani dan Romawi. Jadi kain ini mungkin tanda kedudukan."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,844 @@
+{
+ "id": "adamklissi",
+ "nama": "Legiuner di perang Dacia",
+ "tahun": 105,
+ "tempat": "Perang Dacia, sekitar tahun 105",
+ "sub": "Adamclisi, Rumania",
+ "peta": {
+  "w": "romawi",
+  "x": "Legiuner Trajan dengan pelindung di lengan pedangnya dan palang besi di helmnya, seperti di relief Adamclisi."
+ },
+ "lambang": "adamclisi adamklissi tropaeum traiani trajan trajanus dacia dacian falx decebalus legiun legionary legiuner manica pelindung lengan scutum rumania romania romawi roman",
+ "pembuka": "Setelah mengalahkan Dacia, Kaisar Trajan membangun monumen besar di Adamclisi. Reliefnya memperlihatkan prajurit yang berlapis pelindung lebih banyak daripada biasanya.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "besi_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#a7abb0",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "kuningan": {
+   "jenis": "polos",
+   "warna": "#b8934a",
+   "logam": 1,
+   "kasar": 0.33
+  },
+  "tulang_gagang": {
+   "jenis": "polos",
+   "warna": "#d9ccae",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "alas_sisik": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.6,
+   "warna": "#74787b",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "sisik": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.6,
+   "warna": "#8b8f92",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#9c3c2e",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#bfa47a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  }
+ },
+ "urut": [
+  "sepatu",
+  "tunik",
+  "betis",
+  "zirah",
+  "sabuk",
+  "lengan",
+  "helm",
+  "pedang",
+  "perisai"
+ ],
+ "ikut": {
+  "pedang2": "pedang"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lengan": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang2": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   1.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.24
+  ],
+  [
+   8,
+   0.45,
+   0.24
+  ],
+  [
+   8.6,
+   0.47,
+   0.24
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sandal militer",
+   "petak": 0,
+   "teks": "Sandal kulit dengan banyak tali dan sol berpaku.",
+   "kenapa": "Kakinya sudah aus di batu. Kami memakai sandal tentara yang umum pada masa itu.",
+   "tombol": "Pakai sandal militer",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik legiuner",
+   "petak": 1,
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah.",
+   "kenapa": "Zirah dan rumbainya turun sampai paha. Warna tunik tidak diketahui, jadi merah ini perkiraan kami.",
+   "tombol": "Pakai tunik legiuner",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung tulang kering polos",
+   "petak": 2,
+   "teks": "Pelat besi dari bawah lutut sampai punggung kaki.",
+   "kenapa": "Di banyak gambar lain legiuner tidak memakainya. Di Adamclisi prajurit biasa pun digambarkan memakainya.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah sisik dengan rumbai ganda",
+   "petak": 3,
+   "teks": "Baju sisik berlengan pendek dengan dua baris bilah di bawah pinggul.",
+   "kenapa": "Zirah pelat sama sekali tidak ada di panel Adamclisi. Prajurit legiun di sana memakai sisik atau baju rantai.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk kulit berpelat",
+   "petak": 4,
+   "teks": "Sabuk selebar 4 cm yang mengencangkan zirah di pinggang.",
+   "kenapa": "Di perut prajurit hanya ada garis melintang. Pelat dan gespernya perkiraan kami.",
+   "tombol": "Pakai sabuk kulit berpelat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pelindung lengan legiuner",
+   "petak": 5,
+   "teks": "Puluhan bilah besi sempit yang bertumpuk dari pergelangan sampai bahu.",
+   "kenapa": "Contoh yang hampir utuh ditemukan di Sarmizegetusa, bekas ibu kota Romawi di Dacia, dan di Carlisle, Inggris.",
+   "tombol": "Pasang pelindung lengan legiuner",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm berpalang besi",
+   "petak": 6,
+   "teks": "Helm dengan dua palang yang bersilang di puncak dan pelindung tengkuk lebar.",
+   "kenapa": "Palang itu menahan pukulan keras dari atas. Pada beberapa helm lama, palangnya dipasang belakangan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang tusuk legiuner",
+   "petak": 7,
+   "teks": "Pedang pendek lurus bergagang bulat, dipegang di tangan kanan.",
+   "kenapa": "Di salah satu panel prajurit menusuk mendatar dari samping perisai. Dengan cara itu badannya tetap terlindung.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai melengkung legiun",
+   "petak": 8,
+   "teks": "Perisai persegi panjang yang melengkung, dengan tanda siku di tiap sudut.",
+   "kenapa": "Tanda siku dan bingkainya dipahat di panel Adamclisi. Warnanya sudah hilang, jadi merah dan kuning ini perkiraan.",
+   "tombol": "Ambil perisai melengkung legiun",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer",
+   "teks": "Sandal kulit dengan banyak tali dan sol berpaku. Kakinya sudah aus di batu. Kami memakai sandal tentara yang umum pada masa itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik legiuner",
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah. Zirah dan rumbainya turun sampai paha. Warna tunik tidak diketahui, jadi merah ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung tulang kering polos",
+   "teks": "Pelat besi dari bawah lutut sampai punggung kaki. Di banyak gambar lain legiuner tidak memakainya. Di Adamclisi prajurit biasa pun digambarkan memakainya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah sisik dengan rumbai ganda",
+   "teks": "Baju sisik berlengan pendek dengan dua baris bilah di bawah pinggul. Zirah pelat sama sekali tidak ada di panel Adamclisi. Prajurit legiun di sana memakai sisik atau baju rantai.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit berpelat",
+   "teks": "Sabuk selebar 4 cm yang mengencangkan zirah di pinggang. Di perut prajurit hanya ada garis melintang. Pelat dan gespernya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "lengan",
+   "nama": "Pelindung lengan legiuner",
+   "teks": "Puluhan bilah besi sempit yang bertumpuk dari pergelangan sampai bahu. Contoh yang hampir utuh ditemukan di Sarmizegetusa, bekas ibu kota Romawi di Dacia, dan di Carlisle, Inggris.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^lengan__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang tusuk legiuner",
+   "teks": "Pedang pendek lurus bergagang bulat, dipegang di tangan kanan. Di salah satu panel prajurit menusuk mendatar dari samping perisai. Dengan cara itu badannya tetap terlindung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ],
+    [
+     "^pedang2__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai melengkung legiun",
+   "teks": "Perisai persegi panjang yang melengkung, dengan tanda siku di tiap sudut. Tanda siku dan bingkainya dipahat di panel Adamclisi. Warnanya sudah hilang, jadi merah dan kuning ini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kenop puncak",
+   "teks": "Kenop kecil di tempat kedua palang bertemu. Di relief ujung helm memang tampak lancip.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pelindung dahi",
+   "teks": "Pita tebal yang menonjol di atas mata untuk menahan tebasan ke wajah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi lebar",
+   "teks": "Dua keping berengsel dari pelipis sampai dagu. Telinga tetap terbuka supaya ia bisa mendengar perintah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_telinga",
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_telinga(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Lempeng miring yang menonjol jauh ke belakang. Di panel Adamclisi bagian ini sangat mudah dikenali.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Palang bersilang",
+   "teks": "Dua palang besi, satu dari dahi ke tengkuk dan satu dari telinga ke telinga. Lebarnya perkiraan, tetapi bentuknya terlihat di panel XVII.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah legiuner",
+   "teks": "Kubah besi bulat. Ukurannya perkiraan, dibandingkan dengan helm besi dari Colchester.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "adamklissi_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer",
+   "sebutan": "caligae",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit dengan banyak tali dan sol berpaku.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik legiuner",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Tunik yang hampir seluruhnya tertutup zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_betis",
+   "kat": "zirah",
+   "nama": "Pelindung tulang kering polos",
+   "sebutan": "ocreae",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Besi, kulit",
+   "teks": "Pelat besi dari bawah lutut sampai punggung kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_zirah",
+   "kat": "zirah",
+   "nama": "Zirah sisik dengan rumbai ganda",
+   "sebutan": "lorica squamata",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Besi, linen, kulit",
+   "teks": "Baju sisik berlengan pendek dengan dua baris bilah di bawah pinggul.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit berpelat",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 5,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk selebar 4 cm yang mengencangkan zirah di pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_lengan",
+   "kat": "zirah",
+   "nama": "Pelindung lengan legiuner",
+   "sebutan": "manica",
+   "jala": "^lengan__",
+   "langkah": 6,
+   "bahan": "Besi, kulit, kuningan",
+   "teks": "Puluhan bilah besi sempit yang bertumpuk dari pergelangan sampai bahu.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_helm",
+   "kat": "helm",
+   "nama": "Helm berpalang besi",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Besi, kuningan",
+   "teks": "Helm dengan dua palang yang bersilang di puncak dan pelindung tengkuk lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "adamklissi_pedang",
+   "kat": "senjata",
+   "nama": "Pedang tusuk legiuner",
+   "sebutan": "gladius",
+   "jala": "^(pedang|pedang2)__",
+   "langkah": 8,
+   "bahan": "Besi, kayu",
+   "teks": "Pedang pendek lurus bergagang bulat, dipegang di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "adamklissi_perisai",
+   "kat": "senjata",
+   "nama": "Perisai melengkung legiun",
+   "sebutan": "scutum",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, kuningan",
+   "teks": "Perisai persegi panjang yang melengkung, dengan tanda siku di tiap sudut.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kenop puncak",
+   "teks": "Kenop kecil di tempat kedua palang bertemu. Di relief ujung helm memang tampak lancip.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung dahi",
+   "teks": "Pita tebal yang menonjol di atas mata untuk menahan tebasan ke wajah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi lebar",
+   "teks": "Dua keping berengsel dari pelipis sampai dagu. Telinga tetap terbuka supaya ia bisa mendengar perintah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Bibir di atas telinga",
+   "teks": "Lempeng kecil yang menonjol di atas telinga. Gunanya menahan senjata yang meluncur turun dari kubah.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk lebar",
+   "teks": "Lempeng miring yang menonjol jauh ke belakang. Di panel Adamclisi bagian ini sangat mudah dikenali.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Palang bersilang",
+   "teks": "Dua palang besi, satu dari dahi ke tengkuk dan satu dari telinga ke telinga. Lebarnya perkiraan, tetapi bentuknya terlihat di panel XVII.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah legiuner",
+   "teks": "Kubah besi bulat. Ukurannya perkiraan, dibandingkan dengan helm besi dari Colchester.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Legiuner dengan pelindung di lengan, badan, dan kaki.",
+   "kenapa": "Lengan kanannya maju saat menusuk, jadi paling mudah terkena. Di relief ini justru lengan itu yang dilapisi.",
+   "t": 9
+  },
+  "helm": {
+   "isi": "Helm dengan dua palang yang bersilang di puncak dan pelindung tengkuk lebar.",
+   "kenapa": "Palang itu menahan pukulan keras dari atas. Pada beberapa helm lama, palangnya dipasang belakangan.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Puluhan bilah besi sempit yang bertumpuk dari pergelangan sampai bahu.",
+   "kenapa": "Contoh yang hampir utuh ditemukan di Sarmizegetusa, bekas ibu kota Romawi di Dacia, dan di Carlisle, Inggris.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Perisai persegi panjang yang melengkung, dengan tanda siku di tiap sudut.",
+   "kenapa": "Tanda siku dan bingkainya dipahat di panel Adamclisi. Warnanya sudah hilang, jadi merah dan kuning ini perkiraan.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Pelat besi dari bawah lutut sampai punggung kaki.",
+   "kenapa": "Di banyak gambar lain legiuner tidak memakainya. Di Adamclisi prajurit biasa pun digambarkan memakainya.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang pendek lurus bergagang bulat, dipegang di tangan kanan.",
+   "kenapa": "Di salah satu panel prajurit menusuk mendatar dari samping perisai. Dengan cara itu badannya tetap terlindung.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Monumen, panel, dan perlengkapan prajuritnya.",
+   "judul": "Tropaeum Traiani, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tropaeum_Traiani"
+  },
+  {
+   "klaim": "Foto panel XVII: helm, sisik, dan perisai.",
+   "judul": "Adamclisi metope XVII, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:AdamclisiMetope36.jpg"
+  },
+  {
+   "klaim": "Foto panel XX: pelindung lengan, rumbai, dan pedang.",
+   "judul": "Adamclisi metope XX, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:AdamclisiMetope37.jpg"
+  },
+  {
+   "klaim": "Pelindung lengan, ukuran bilah, dan perbandingan gambar.",
+   "judul": "M. C. Bishop, Lorica Segmentata I",
+   "url": "https://lorseg.mcbishop.co.uk/wp-content/uploads/2020/09/Bishop2002.pdf"
+  },
+  {
+   "klaim": "Ukuran helm besi dari Colchester.",
+   "judul": "Helmet COLEM:2002.35, Colchester Museums",
+   "url": "https://cim-web.adlibhosting.com/ais6/Details/collect/165674"
+  },
+  {
+   "klaim": "Palang besi pada helm Romawi.",
+   "judul": "Imperial helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Imperial_helmet"
+  },
+  {
+   "klaim": "Ukuran perisai melengkung dari Dura-Europos.",
+   "judul": "Shield, ISAW, New York University",
+   "url": "https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/shield"
+  },
+  {
+   "klaim": "Trajan dan perban di Tapae.",
+   "judul": "Cassius Dio 68.8, Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/10890/pg10890.txt"
+  }
+ ],
+ "tur": {
+  "t": 9,
+  "henti": [
+   [
+    "helm_kubah",
+    "Untuk apa palang di atas helm?",
+    [
+     0.027,
+     0.103,
+     0.098
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Palang itu menahan pukulan keras dari atas. Pada beberapa helm lama, palangnya dipasang belakangan."
+   ],
+   [
+    "lengan",
+    "Apakah benda seperti ini pernah ditemukan?",
+    [
+     -0.235,
+     -0.508,
+     0.024
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Contoh yang hampir utuh ditemukan di Sarmizegetusa, bekas ibu kota Romawi di Dacia, dan di Carlisle, Inggris."
+   ],
+   [
+    "zirah",
+    "Di mana zirah pelat yang terkenal itu?",
+    [
+     0.055,
+     -0.481,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah pelat sama sekali tidak ada di panel Adamclisi. Prajurit legiun di sana memakai sisik atau baju rantai."
+   ],
+   [
+    "tunik",
+    "Ke mana tuniknya?",
+    [
+     0.025,
+     -0.569,
+     0.09
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Zirah dan rumbainya turun sampai paha. Warna tunik tidak diketahui, jadi merah ini perkiraan kami."
+   ]
+  ]
+ }
+}

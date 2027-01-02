@@ -1,0 +1,595 @@
+{
+ "id": "todi",
+ "nama": "Mars dari Todi",
+ "tahun": -400,
+ "tempat": "Todi, Italia tengah, sekitar 400 SM",
+ "sub": "Todi, Umbria",
+ "peta": {
+  "w": "romawi",
+  "x": "Patung perunggu prajurit yang sedang memberi persembahan. Zirahnya tersusun dari ratusan lempeng logam kecil."
+ },
+ "lambang": "todi mars marte umbria umbri etruska etruscan vatikan vatican patung perunggu bronze statue lamelar lamellar korset linen ahal trutitis patera tombak spear italia italy kuno ancient",
+ "pembuka": "Zirah, tunik, dan sikap tangannya mengikuti patung perunggu di Vatikan. Helm patung itu hilang, jadi kami memakai helm dari makam di kota yang sama.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#9a3c2e",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7b5434",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#ded0b0",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "garis_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8f2d24",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "tali_merah": {
+   "jenis": "polos",
+   "warna": "#7d2a20",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "lamel": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#b08c4e",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  }
+ },
+ "urut": [
+  "tunik",
+  "zirah",
+  "helm",
+  "tombak",
+  "kantong"
+ ],
+ "ikut": {},
+ "tunda": [],
+ "datang": {
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kantong": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   2.02,
+   3.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   2,
+   0.45,
+   0.16
+  ],
+  [
+   2.6,
+   0.45,
+   0.22
+  ],
+  [
+   3,
+   0.45,
+   0.22
+  ],
+  [
+   3.6,
+   0.46,
+   0.58
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik pendek berlipat",
+   "petak": 0,
+   "teks": "Tunik tipis yang hanya sampai paha atas.",
+   "kenapa": "Patung aslinya juga tanpa alas kaki, mungkin karena ia sedang beribadah. Warna merah tuniknya perkiraan kami.",
+   "tombol": "Pakai tunik pendek berlipat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Zirah lempeng Todi",
+   "petak": 1,
+   "teks": "Korset dengan enam ban lempeng kecil, bilah bahu, dan dua lapis bilah di bawah.",
+   "kenapa": "Korsetnya dililitkan ke badan dan ditutup di sisi kiri. Lalu bilah bahu ditarik ke depan dan diikat pada kancing.",
+   "tombol": "Pasang zirah lempeng Todi",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm beralis perak",
+   "petak": 2,
+   "teks": "Helm setinggi 22,5 cm dengan pelindung hidung dan pipi berengsel.",
+   "kenapa": "Helm patungnya hilang. Yang ini dari makam prajurit di Todi pada masa yang sama, dan telinganya juga terbuka.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak Todi",
+   "petak": 3,
+   "teks": "Tombak panjang di tangan kiri, tempat ia bertumpu.",
+   "kenapa": "Tombak itu hanya menyisakan beberapa potong besi di lemari museum. Panjang 2,2 meter dan bentuk matanya perkiraan kami.",
+   "tombol": "Ambil tombak Todi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Mangkuk persembahan",
+   "petak": 4,
+   "teks": "Mangkuk dangkal di telapak tangan kanan.",
+   "kenapa": "Biasanya anggur, yang dituang ke tanah untuk dewa. Mangkuk patung ini masih ada di museum, tetapi ukuran buatan kami hanya perkiraan.",
+   "tombol": "Pakai mangkuk persembahan",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik pendek berlipat",
+   "teks": "Tunik tipis yang hanya sampai paha atas. Patung aslinya juga tanpa alas kaki, mungkin karena ia sedang beribadah. Warna merah tuniknya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah lempeng Todi",
+   "teks": "Korsetnya dililitkan ke badan dan ditutup di sisi kiri. Lalu bilah bahu ditarik ke depan dan diikat pada kancing.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak Todi",
+   "teks": "Tombak panjang di tangan kiri, tempat ia bertumpu. Tombak itu hanya menyisakan beberapa potong besi di lemari museum. Panjang 2,2 meter dan bentuk matanya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "kantong",
+   "nama": "Mangkuk persembahan",
+   "teks": "Mangkuk dangkal di telapak tangan kanan. Biasanya anggur, yang dituang ke tanah untuk dewa. Mangkuk patung ini masih ada di museum, tetapi ukuran buatan kami hanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kantong__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hidung",
+   "nama": "Pelindung hidung sempit",
+   "teks": "Lidah perunggu kecil di tengah wajah, setebal 4 mm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hidung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Dahi beralis perak",
+   "teks": "Dua alis perak dipasang di pita dahi, di antara daun palem, kuda laut, dan ombak.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi bergambar",
+   "teks": "Dua keping berengsel yang meruncing ke bawah. Di tiap sisi ada relief prajurit yang sedang bertempur.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Dinding belakang turun lurus lalu melebar sedikit. Di depannya ada lubang untuk telinga.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah agak menggembung",
+   "teks": "Kubah perunggu setebal 1 mm tanpa tempat jambul.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "todi_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik pendek berlipat",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Wol atau linen",
+   "teks": "Tunik tipis yang hanya sampai paha atas.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "todi_zirah",
+   "kat": "zirah",
+   "nama": "Zirah lempeng Todi",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 2,
+   "bahan": "Logam, linen atau kulit",
+   "teks": "Korset dengan enam ban lempeng kecil, bilah bahu, dan dua lapis bilah di bawah.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "todi_helm",
+   "kat": "helm",
+   "nama": "Helm beralis perak",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 3,
+   "bahan": "Perunggu, perak",
+   "teks": "Helm setinggi 22,5 cm dengan pelindung hidung dan pipi berengsel.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "todi_tombak",
+   "kat": "senjata",
+   "nama": "Tombak Todi",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 4,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak panjang di tangan kiri, tempat ia bertumpu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "todi_kantong",
+   "kat": "pakaian",
+   "nama": "Mangkuk persembahan",
+   "sebutan": "patera",
+   "jala": "^kantong__",
+   "langkah": 5,
+   "bahan": "Perunggu",
+   "teks": "Mangkuk dangkal di telapak tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pelindung hidung sempit",
+   "teks": "Lidah perunggu kecil di tengah wajah, setebal 4 mm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dahi beralis perak",
+   "teks": "Dua alis perak dipasang di pita dahi, di antara daun palem, kuda laut, dan ombak.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi bergambar",
+   "teks": "Dua keping berengsel yang meruncing ke bawah. Di tiap sisi ada relief prajurit yang sedang bertempur.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk pendek",
+   "teks": "Dinding belakang turun lurus lalu melebar sedikit. Di depannya ada lubang untuk telinga.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah agak menggembung",
+   "teks": "Kubah perunggu setebal 1 mm tanpa tempat jambul.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit tanpa alas kaki yang menuang persembahan.",
+   "kenapa": "Sebelum bertempur, prajurit meminta bantuan dewa. Itu sebabnya ia memegang mangkuk, bukan pedang.",
+   "t": 5
+  },
+  "helm": {
+   "isi": "Helm setinggi 22,5 cm dengan pelindung hidung dan pipi berengsel.",
+   "kenapa": "Helm patungnya hilang. Yang ini dari makam prajurit di Todi pada masa yang sama, dan telinganya juga terbuka.",
+   "t": 3
+  },
+  "badan": {
+   "isi": "Korset dengan enam ban lempeng kecil, bilah bahu, dan dua lapis bilah di bawah.",
+   "kenapa": "Korsetnya dililitkan ke badan dan ditutup di sisi kiri. Lalu bilah bahu ditarik ke depan dan diikat pada kancing.",
+   "t": 2
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Patungnya tidak membawa perisai. Satu tangan memegang tombak, tangan yang lain terulur untuk persembahan.",
+   "t": 5
+  },
+  "kaki": {
+   "isi": "Kakinya telanjang.",
+   "kenapa": "Patungnya berdiri tanpa sandal dan tanpa pelindung kaki, seperti orang yang sedang berdoa.",
+   "t": 5
+  },
+  "senjata": {
+   "isi": "Tombak panjang di tangan kiri, tempat ia bertumpu.",
+   "kenapa": "Tombak itu hanya menyisakan beberapa potong besi di lemari museum. Panjang 2,2 meter dan bentuk matanya perkiraan kami.",
+   "t": 4
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, umur, dan penemuan patung.",
+   "judul": "Mars of Todi, cat. 13886, Musei Vaticani",
+   "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-etrusco/sala-iii--bronzi/marte-di-todi.html"
+  },
+  {
+   "klaim": "Tulisan pada patung.",
+   "judul": "PG·2 Todi, Lexicon Leponticum",
+   "url": "https://lexlep.univie.ac.at/wiki/PG%C2%B72_Todi"
+  },
+  {
+   "klaim": "Foto rinci zirah patung.",
+   "judul": "Mars of Todi, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mars_of_Todi"
+  },
+  {
+   "klaim": "Helm yang hilang, mangkuk, dan tombak.",
+   "judul": "Mars of Todi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mars_of_Todi"
+  },
+  {
+   "klaim": "Cara kerja korset linen berlapis lempeng.",
+   "judul": "M. Burns 2005, University College London",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1445381/2/Burns_1445381_thesis.pdf"
+  },
+  {
+   "klaim": "Ukuran dan gambar helm dari Todi.",
+   "judul": "J. M. Paddock 1993, The Bronze Italian Helmet, no. 3",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1348999/1/338165_vol1.pdf"
+  },
+  {
+   "klaim": "Foto helm Todi di Villa Giulia.",
+   "judul": "Etruscan Helmet found at Todi, D. Diffendale",
+   "url": "https://www.flickr.com/photos/dandiffendale/2183091859"
+  }
+ ],
+ "tur": {
+  "t": 5,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah ini helm patung itu?",
+    [
+     0.028,
+     0.095,
+     0.113
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Helm patungnya hilang. Yang ini dari makam prajurit di Todi pada masa yang sama, dan telinganya juga terbuka."
+   ],
+   [
+    "zirah",
+    "Bagaimana zirah ini dipasang?",
+    [
+     0.038,
+     -0.468,
+     0.116
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Korsetnya dililitkan ke badan dan ditutup di sisi kiri. Lalu bilah bahu ditarik ke depan dan diikat pada kancing."
+   ],
+   [
+    "tunik",
+    "Kenapa ia tidak memakai sandal?",
+    [
+     0.038,
+     -0.467,
+     0.094
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Patung aslinya juga tanpa alas kaki, mungkin karena ia sedang beribadah. Warna merah tuniknya perkiraan kami."
+   ],
+   [
+    "kantong",
+    "Apa isi mangkuknya?",
+    [
+     -0.267,
+     -0.371,
+     0.403
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Biasanya anggur, yang dituang ke tanah untuk dewa. Mangkuk patung ini masih ada di museum, tetapi ukuran buatan kami hanya perkiraan."
+   ]
+  ]
+ }
+}

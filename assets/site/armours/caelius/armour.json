@@ -1,0 +1,680 @@
+{
+ "id": "caelius",
+ "nama": "Centurion Marcus Caelius",
+ "tahun": 9,
+ "tempat": "Xanten, tepi Sungai Rhein, 9 M",
+ "sub": "Xanten, Jerman",
+ "peta": {
+  "w": "romawi",
+  "x": "Perwira legiun ke-18 yang gugur dalam perang Varus, lengkap dengan semua tanda jasanya."
+ },
+ "lambang": "caelius marcus centurion centurio varus teutoburg xanten bonn legio xviii corona civica mahkota daun ek oak crown phalerae medali medals torques armillae gelang vitis tongkat anggur vine staff perwira officer roma rome romawi roman",
+ "pembuka": "Batu peringatan dari Xanten memperlihatkan Caelius dari pinggul ke atas. Kami mengikuti batu itu dan melengkapi kakinya dengan dugaan.",
+ "bahan": {
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "kayu_anggur": {
+   "jenis": "polos",
+   "warna": "#7d5a36",
+   "logam": 0,
+   "kasar": 0.7
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#ded4bd",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_leher": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d3c5a2",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98345",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#cdbb93",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#c2b08a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#7d392c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3022",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4a3022",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "daun_ek": {
+   "jenis": "polos",
+   "warna": "#55702f",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "biji": {
+   "jenis": "polos",
+   "warna": "#a67c3c",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "batang_daun": {
+   "jenis": "polos",
+   "warna": "#5a4a2a",
+   "logam": 0,
+   "kasar": 0.8
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "medali",
+  "jubah",
+  "helm",
+  "tongkat"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [],
+ "datang": {
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "medali": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tongkat": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.5,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "kenapa": "Batunya berhenti di pinggul dan kain dalam tidak terlihat. Kami menambahkannya sendiri.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu perwira",
+   "petak": 1,
+   "teks": "Sepatu kulit tertutup yang diikat di atas kaki.",
+   "kenapa": "Kaki Caelius tidak ada di batunya. Sepatu ini meniru sepatu centurion lain, Sertorius Festus, di Verona.",
+   "tombol": "Pakai sepatu perwira",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik putih alami",
+   "petak": 2,
+   "teks": "Tunik berlengan pendek yang muncul di bawah strip bahu.",
+   "kenapa": "Batunya tidak memberi tahu. Kami memakai wol yang tidak dicelup. Salinan modernnya dicat hijau.",
+   "tombol": "Pakai tunik putih alami",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Zirah kulit berumbai",
+   "petak": 3,
+   "teks": "Zirah licin dengan dua susun strip berumbai di bahu dan pinggul.",
+   "kenapa": "Batunya tidak memastikan. Seorang peneliti pada 1882 memilih kulit, karena bagian bahunya menyatu dengan badan zirah.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Medali dan kalung jasa",
+   "petak": 4,
+   "teks": "Medali bundar pada jaring tali kulit, dua kalung, dan gelang lebar.",
+   "kenapa": "Di tengah ada Medusa dengan ular di bawah dagunya. Di sampingnya dua kepala berdaun ivy, dan di bawahnya kepala singa.",
+   "tombol": "Pasang medali dan kalung jasa",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah di bahu kiri",
+   "petak": 5,
+   "teks": "Jubah merah kecokelatan, tersampir di bahu dan lengan kiri.",
+   "kenapa": "Kainnya turun dari bahu kiri, lewat punggung, lalu melingkari lengan bawah. Warnanya perkiraan kami.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Mahkota daun ek",
+   "petak": 6,
+   "teks": "Lingkaran tebal dari daun ek dengan cakram kecil di dahi.",
+   "kenapa": "Orang yang menyelamatkan nyawa sesama warga Romawi. Ini salah satu penghargaan paling terhormat bagi prajurit.",
+   "tombol": "Pakai mahkota daun ek",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tongkat anggur",
+   "petak": 7,
+   "teks": "Tongkat kayu berbuku di tangan kanan, tanda pangkat centurion.",
+   "kenapa": "Tongkat ini tanda pangkat. Centurion juga memakainya untuk memukul prajurit yang melanggar aturan.",
+   "tombol": "Ambil tongkat anggur",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam sederhana di bawah tunik. Batunya berhenti di pinggul dan kain dalam tidak terlihat. Kami menambahkannya sendiri.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu perwira",
+   "teks": "Sepatu kulit tertutup yang diikat di atas kaki. Kaki Caelius tidak ada di batunya. Sepatu ini meniru sepatu centurion lain, Sertorius Festus, di Verona.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik putih alami",
+   "teks": "Tunik berlengan pendek yang muncul di bawah strip bahu. Batunya tidak memberi tahu. Kami memakai wol yang tidak dicelup. Salinan modernnya dicat hijau.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah kulit berumbai",
+   "teks": "Zirah licin dengan dua susun strip berumbai di bahu dan pinggul. Batunya tidak memastikan. Seorang peneliti pada 1882 memilih kulit, karena bagian bahunya menyatu dengan badan zirah.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "medali",
+   "nama": "Medali dan kalung jasa",
+   "teks": "Medali bundar pada jaring tali kulit, dua kalung, dan gelang lebar. Di tengah ada Medusa dengan ular di bawah dagunya. Di sampingnya dua kepala berdaun ivy, dan di bawahnya kepala singa.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^medali__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah di bahu kiri",
+   "teks": "Jubah merah kecokelatan, tersampir di bahu dan lengan kiri. Kainnya turun dari bahu kiri, lewat punggung, lalu melingkari lengan bawah. Warnanya perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "tongkat",
+   "nama": "Tongkat anggur",
+   "teks": "Tongkat kayu berbuku di tangan kanan, tanda pangkat centurion. Tongkat ini tanda pangkat. Centurion juga memakainya untuk memukul prajurit yang melanggar aturan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tongkat__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Daun ek dan cakram",
+   "teks": "Daun berlapis yang diikat melingkar, dengan biji ek di sela-selanya. Di dahi ada cakram kecil, seperti pada nisannya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "caelius_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam sederhana di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu perwira",
+   "sebutan": "calceus",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit tertutup yang diikat di atas kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik putih alami",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek yang muncul di bawah strip bahu.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_zirah",
+   "kat": "zirah",
+   "nama": "Zirah kulit berumbai",
+   "sebutan": "",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Kulit",
+   "teks": "Zirah licin dengan dua susun strip berumbai di bahu dan pinggul.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_medali",
+   "kat": "zirah",
+   "nama": "Medali dan kalung jasa",
+   "sebutan": "phalerae",
+   "jala": "^medali__",
+   "langkah": 5,
+   "bahan": "Perak, emas, kulit",
+   "teks": "Medali bundar pada jaring tali kulit, dua kalung, dan gelang lebar.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah di bahu kiri",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Jubah merah kecokelatan, tersampir di bahu dan lengan kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_helm",
+   "kat": "pakaian",
+   "nama": "Mahkota daun ek",
+   "sebutan": "corona civica",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Daun ek",
+   "teks": "Lingkaran tebal dari daun ek dengan cakram kecil di dahi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "caelius_tongkat",
+   "kat": "senjata",
+   "nama": "Tongkat anggur",
+   "sebutan": "vitis",
+   "jala": "^tongkat__",
+   "langkah": 8,
+   "bahan": "Kayu anggur",
+   "teks": "Tongkat kayu berbuku di tangan kanan, tanda pangkat centurion.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Mahkota utuh",
+   "teks": "Geser untuk melihat susunan mahkota ini."
+  },
+  {
+   "nama": "Daun ek dan cakram",
+   "teks": "Daun berlapis yang diikat melingkar, dengan biji ek di sela-selanya. Di dahi ada cakram kecil, seperti pada nisannya.",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Seorang perwira tua dengan semua tanda jasanya.",
+   "kenapa": "Ia tampil untuk dikenang, bukan untuk bertempur. Setiap hiasan di dadanya adalah hadiah atas keberanian.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Lingkaran tebal dari daun ek dengan cakram kecil di dahi.",
+   "kenapa": "Orang yang menyelamatkan nyawa sesama warga Romawi. Ini salah satu penghargaan paling terhormat bagi prajurit.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Medali bundar pada jaring tali kulit, dua kalung, dan gelang lebar.",
+   "kenapa": "Di tengah ada Medusa dengan ular di bawah dagunya. Di sampingnya dua kepala berdaun ivy, dan di bawahnya kepala singa.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Batunya tidak memperlihatkan perisai. Tangan kirinya tertutup jubah.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Sepatu kulit tertutup yang diikat di atas kaki.",
+   "kenapa": "Kaki Caelius tidak ada di batunya. Sepatu ini meniru sepatu centurion lain, Sertorius Festus, di Verona.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Tongkat kayu berbuku di tangan kanan, tanda pangkat centurion.",
+   "kenapa": "Tongkat ini tanda pangkat. Centurion juga memakainya untuk memukul prajurit yang melanggar aturan.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Ukuran, bahan, dan nomor inventaris batunya.",
+   "judul": "Kenotaph des Marcus Caelius, LVR-LandesMuseum Bonn",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/4CNNN4NXZJCPN3RGHTAENR3EZV6MJY7A"
+  },
+  {
+   "klaim": "Arti tulisan dan hiasan di batunya.",
+   "judul": "Marcus Caelius, Livius.org",
+   "url": "https://www.livius.org/articles/person/caelius/"
+  },
+  {
+   "klaim": "Uraian zirah, medali, dan tongkatnya.",
+   "judul": "L. Lindenschmit 1882, Tracht und Bewaffnung des römischen Heeres",
+   "url": "https://archive.org/details/trachtundbewaff00lindgoog"
+  },
+  {
+   "klaim": "Ukuran medali perak asli dari Lauersfort.",
+   "judul": "Phalera, Misc. 8124 bis 10, Antikensammlung Berlin",
+   "url": "https://id.smb.museum/object/783504"
+  },
+  {
+   "klaim": "Nama dua orang di sisi batunya.",
+   "judul": "Marcus Caelius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Caelius"
+  },
+  {
+   "klaim": "Mahkota bagi penyelamat sesama warga.",
+   "judul": "Polybius 6.39",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/6*.html"
+  },
+  {
+   "klaim": "Centurion Lucilius dan tongkatnya.",
+   "judul": "Tacitus, Annals 1.23",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/1B*.html"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Siapa yang berhak memakai mahkota ini?",
+    [
+     0.028,
+     0.069,
+     0.095
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Orang yang menyelamatkan nyawa sesama warga Romawi. Ini salah satu penghargaan paling terhormat bagi prajurit."
+   ],
+   [
+    "medali",
+    "Wajah siapa di medalinya?",
+    [
+     0.03,
+     -0.335,
+     0.126
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di tengah ada Medusa dengan ular di bawah dagunya. Di sampingnya dua kepala berdaun ivy, dan di bawahnya kepala singa."
+   ],
+   [
+    "zirah",
+    "Kulit atau logam?",
+    [
+     0.027,
+     -0.467,
+     0.107
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Batunya tidak memastikan. Seorang peneliti pada 1882 memilih kulit, karena bagian bahunya menyatu dengan badan zirah."
+   ],
+   [
+    "cawat",
+    "Kenapa bagian ini perkiraan?",
+    [
+     0.062,
+     -0.63,
+     0.082
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Batunya berhenti di pinggul dan kain dalam tidak terlihat. Kami menambahkannya sendiri."
+   ]
+  ]
+ }
+}

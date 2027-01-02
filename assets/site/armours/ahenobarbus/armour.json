@@ -1,0 +1,839 @@
+{
+ "id": "ahenobarbus",
+ "nama": "Mars berzirah panglima",
+ "tahun": -110,
+ "tempat": "Roma, sekitar 110 SM",
+ "sub": "Republik Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Sosok berzirah otot di samping altar pada relief Romawi di Louvre. Ia mungkin dewa Mars, dengan zirah seperti panglima."
+ },
+ "lambang": "ahenobarbus domitius altar louvre ma 975 mars dewa perang god of war perwira officer panglima commander zirah berotot muscle cuirass pteruges selendang sash helm korintus italo corinthian clipeus relief marmer marble republik republic romawi roman",
+ "pembuka": "Kami mengikuti satu sosok di relief marmer yang dulu dikenal sebagai altar Domitius Ahenobarbus. Sebagian besar bentuknya masih bisa dilihat.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "linen_cawat": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd3bb",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#17130f",
+   "logam": 0,
+   "kasar": 0.95
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#85302a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "lidah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#ddd2b8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "rumbai": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#cdbf9d",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kain_selempang": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8e2f2a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#6b2f4a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "surai": {
+   "jenis": "polos",
+   "warna": "#d9d2c2",
+   "logam": 0,
+   "kasar": 0.9
+  }
+ },
+ "urut": [
+  "cawat",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "selempang",
+  "jubah",
+  "helm",
+  "pedang",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "cawat": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   6.02,
+   7.02
+  ]
+ ],
+ "atas_dekat": 0.44,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   6,
+   0.45,
+   0.16
+  ],
+  [
+   6.6,
+   0.45,
+   0.39
+  ],
+  [
+   8,
+   0.45,
+   0.39
+  ],
+  [
+   8.6,
+   0.45,
+   0.68
+  ],
+  [
+   9,
+   0.45,
+   0.68
+  ],
+  [
+   9.6,
+   0.63,
+   0.68
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Cawat",
+   "petak": 0,
+   "teks": "Kain dalam polos di bawah tunik.",
+   "kenapa": "Tunik dan zirah menutupinya, jadi pemahat tidak memperlihatkannya. Ini perkiraan kami.",
+   "tombol": "Pakai cawat",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal kulit",
+   "petak": 1,
+   "teks": "Sandal kulit terbuka dengan tali di pergelangan kaki.",
+   "kenapa": "Jari kakinya terlihat dan tali sandal tidak tampak. Mungkin dulu talinya hanya dicat. Sandal ini perkiraan.",
+   "tombol": "Pakai sandal kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik merah tua",
+   "petak": 2,
+   "teks": "Tunik berlipat yang muncul di bawah strip zirah.",
+   "kenapa": "Marmernya sekarang tanpa warna. Bentuk tunik dan lengannya terlihat, merahnya perkiraan kami.",
+   "tombol": "Pakai tunik merah tua",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Zirah berotot dengan strip",
+   "petak": 3,
+   "teks": "Cangkang dada berbentuk otot dengan dua lapis strip di bawah pinggang.",
+   "kenapa": "Strip menutupi paha atas tetapi tetap membiarkan kaki bergerak. Bahan zirahnya tidak bisa dilihat dari marmer.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Selendang di dada",
+   "petak": 4,
+   "teks": "Pita kain di bawah dada dengan ujung yang dililit dan diselipkan.",
+   "kenapa": "Pita seperti ini sering ditafsirkan sebagai tanda panglima. Di relief bentuknya jelas, warnanya tidak diketahui.",
+   "tombol": "Pakai selendang di dada",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jubah ungu kemerahan",
+   "petak": 5,
+   "teks": "Jubah yang melingkari leher, lalu tersampir di lengan kiri.",
+   "kenapa": "Kainnya tertumpuk di bahu kiri, jatuh di punggung, lalu menggantung dari lengan kiri. Warnanya perkiraan.",
+   "tombol": "Pakai jubah ungu kemerahan",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm yang didorong ke atas",
+   "petak": 6,
+   "teks": "Helm runcing di depan dengan jambul dua ikal dan rambut yang jatuh ke bahu.",
+   "kenapa": "Bentuknya mirip helm Korintus yang topengnya didorong ke atas dahi, sehingga wajah terbuka.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang di pinggul kiri",
+   "petak": 7,
+   "teks": "Pedang dalam sarung, setengah tertutup kain jubah.",
+   "kenapa": "Tangan kirinya bertumpu di pinggul, di atas pedang yang tertutup jubah. Bentuk lengkapnya perkiraan kami.",
+   "tombol": "Ambil pedang di pinggul kiri",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak tegak Mars",
+   "petak": 8,
+   "teks": "Tombak setinggi 2,3 meter yang dipegang tegak di tangan kanan.",
+   "kenapa": "Ujung atasnya melewati tepi relief, jadi panjang dan mata tombaknya tidak diketahui. Ukuran ini perkiraan.",
+   "tombol": "Ambil tombak tegak Mars",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai bundar besar",
+   "petak": 9,
+   "teks": "Perisai selebar sekitar 95 cm yang berdiri di lantai di sisi kirinya.",
+   "kenapa": "Ini upacara, bukan pertempuran. Di relief, perisainya bersandar di kaki kirinya dan sebagian tertutup.",
+   "tombol": "Ambil perisai bundar besar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "cawat",
+   "nama": "Cawat",
+   "teks": "Kain dalam polos di bawah tunik. Tunik dan zirah menutupinya, jadi pemahat tidak memperlihatkannya. Ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^cawat__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal kulit",
+   "teks": "Sandal kulit terbuka dengan tali di pergelangan kaki. Jari kakinya terlihat dan tali sandal tidak tampak. Mungkin dulu talinya hanya dicat. Sandal ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik merah tua",
+   "teks": "Tunik berlipat yang muncul di bawah strip zirah. Marmernya sekarang tanpa warna. Bentuk tunik dan lengannya terlihat, merahnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Zirah berotot dengan strip",
+   "teks": "Cangkang dada berbentuk otot dengan dua lapis strip di bawah pinggang. Strip menutupi paha atas tetapi tetap membiarkan kaki bergerak. Bahan zirahnya tidak bisa dilihat dari marmer.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Selendang di dada",
+   "teks": "Pita kain di bawah dada dengan ujung yang dililit dan diselipkan. Pita seperti ini sering ditafsirkan sebagai tanda panglima. Di relief bentuknya jelas, warnanya tidak diketahui.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah ungu kemerahan",
+   "teks": "Jubah yang melingkari leher, lalu tersampir di lengan kiri. Kainnya tertumpuk di bahu kiri, jatuh di punggung, lalu menggantung dari lengan kiri. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang di pinggul kiri",
+   "teks": "Pedang dalam sarung, setengah tertutup kain jubah. Tangan kirinya bertumpu di pinggul, di atas pedang yang tertutup jubah. Bentuk lengkapnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak tegak Mars",
+   "teks": "Tombak setinggi 2,3 meter yang dipegang tegak di tangan kanan. Ujung atasnya melewati tepi relief, jadi panjang dan mata tombaknya tidak diketahui. Ukuran ini perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar besar",
+   "teks": "Perisai selebar sekitar 95 cm yang berdiri di lantai di sisi kirinya. Ini upacara, bukan pertempuran. Di relief, perisainya bersandar di kaki kirinya dan sebagian tertutup.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul dua ikal",
+   "teks": "Dua ikal membuka di puncak helm, lalu rambut kuda jatuh ke bahu. Bentuknya dari relief, warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng di atas dahi",
+   "teks": "Bagian depan yang meruncing, seperti topeng helm Korintus yang didorong ke atas. Lubang matanya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Bagian tengkuk",
+   "teks": "Sisi belakang helm turun sampai tengkuk. Di relief bagian ini sebagian tertutup jambul.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah halus",
+   "teks": "Kubah tanpa ukiran yang terlihat. Rambut ikal Mars tampak keluar di pelipis.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "ahenobarbus_cawat",
+   "kat": "pakaian",
+   "nama": "Cawat",
+   "sebutan": "",
+   "jala": "^cawat__",
+   "langkah": 1,
+   "bahan": "Linen",
+   "teks": "Kain dalam polos di bawah tunik.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal kulit",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal kulit terbuka dengan tali di pergelangan kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah tua",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlipat yang muncul di bawah strip zirah.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_zirah",
+   "kat": "zirah",
+   "nama": "Zirah berotot dengan strip",
+   "sebutan": "pteruges",
+   "jala": "^zirah__",
+   "langkah": 4,
+   "bahan": "Perunggu, linen, kulit",
+   "teks": "Cangkang dada berbentuk otot dengan dua lapis strip di bawah pinggang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_selempang",
+   "kat": "pakaian",
+   "nama": "Selendang di dada",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 5,
+   "bahan": "Linen",
+   "teks": "Pita kain di bawah dada dengan ujung yang dililit dan diselipkan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah ungu kemerahan",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 6,
+   "bahan": "Wol",
+   "teks": "Jubah yang melingkari leher, lalu tersampir di lengan kiri.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_helm",
+   "kat": "helm",
+   "nama": "Helm yang didorong ke atas",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 7,
+   "bahan": "Perunggu, rambut kuda",
+   "teks": "Helm runcing di depan dengan jambul dua ikal dan rambut yang jatuh ke bahu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "ahenobarbus_pedang",
+   "kat": "senjata",
+   "nama": "Pedang di pinggul kiri",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang dalam sarung, setengah tertutup kain jubah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "ahenobarbus_tombak",
+   "kat": "senjata",
+   "nama": "Tombak tegak Mars",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 9,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak setinggi 2,3 meter yang dipegang tegak di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "ahenobarbus_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar besar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 10,
+   "bahan": "Kayu, perunggu",
+   "teks": "Perisai selebar sekitar 95 cm yang berdiri di lantai di sisi kirinya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul dua ikal",
+   "teks": "Dua ikal membuka di puncak helm, lalu rambut kuda jatuh ke bahu. Bentuknya dari relief, warnanya perkiraan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topeng di atas dahi",
+   "teks": "Bagian depan yang meruncing, seperti topeng helm Korintus yang didorong ke atas. Lubang matanya perkiraan kami.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bagian tengkuk",
+   "teks": "Sisi belakang helm turun sampai tengkuk. Di relief bagian ini sebagian tertutup jambul.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah halus",
+   "teks": "Kubah tanpa ukiran yang terlihat. Rambut ikal Mars tampak keluar di pelipis.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Dewa perang yang berpakaian seperti panglima manusia.",
+   "kenapa": "Pemahat Romawi memberi Mars zirah gaya Yunani. Dari sosok ini kita bisa membayangkan perlengkapan seorang panglima.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm runcing di depan dengan jambul dua ikal dan rambut yang jatuh ke bahu.",
+   "kenapa": "Bentuknya mirip helm Korintus yang topengnya didorong ke atas dahi, sehingga wajah terbuka.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Cangkang dada berbentuk otot dengan dua lapis strip di bawah pinggang.",
+   "kenapa": "Strip menutupi paha atas tetapi tetap membiarkan kaki bergerak. Bahan zirahnya tidak bisa dilihat dari marmer.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai selebar sekitar 95 cm yang berdiri di lantai di sisi kirinya.",
+   "kenapa": "Ini upacara, bukan pertempuran. Di relief, perisainya bersandar di kaki kirinya dan sebagian tertutup.",
+   "t": 10
+  },
+  "kaki": {
+   "isi": "Sandal kulit terbuka dengan tali di pergelangan kaki.",
+   "kenapa": "Jari kakinya terlihat dan tali sandal tidak tampak. Mungkin dulu talinya hanya dicat. Sandal ini perkiraan.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang dalam sarung, setengah tertutup kain jubah.",
+   "kenapa": "Tangan kirinya bertumpu di pinggul, di atas pedang yang tertutup jubah. Bentuk lengkapnya perkiraan kami.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Nomor museum, ukuran, dan umur relief.",
+   "judul": "Ancient Rome, no. 4967 (Louvre Ma 975)",
+   "url": "https://ancientrome.ru/art/artworken/img.htm?id=4967"
+  },
+  {
+   "klaim": "Siapa sosok ini dan apa arti adegannya.",
+   "judul": "D. Maschek 2018, Journal of Roman Studies 108",
+   "url": "https://ora.ox.ac.uk/objects/uuid:e4eebc63-acbd-48c4-b141-e43b2678c29a/files/m39e9f5c410d1ffd9e6e00d5ef335d922"
+  },
+  {
+   "klaim": "Foto dekat sosok di samping altar.",
+   "judul": "Louvre Ma 975, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Altar_Domitius_Ahenobarbus_Louvre_n2.jpg"
+  },
+  {
+   "klaim": "Tahap-tahap sensus di relief dan perdebatan umurnya.",
+   "judul": "Wikipedia, Altar of Domitius Ahenobarbus",
+   "url": "https://en.wikipedia.org/wiki/Altar_of_Domitius_Ahenobarbus"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa depannya runcing?",
+    [
+     0.029,
+     0.123,
+     0.105
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Bentuknya mirip helm Korintus yang topengnya didorong ke atas dahi, sehingga wajah terbuka."
+   ],
+   [
+    "zirah",
+    "Untuk apa strip di bawahnya?",
+    [
+     0.053,
+     -0.486,
+     0.106
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Strip menutupi paha atas tetapi tetap membiarkan kaki bergerak. Bahan zirahnya tidak bisa dilihat dari marmer."
+   ],
+   [
+    "cawat",
+    "Apakah cawat ini ada di relief?",
+    [
+     0.046,
+     -0.629,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tunik dan zirah menutupinya, jadi pemahat tidak memperlihatkannya. Ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Apakah warna ini dari relief?",
+    [
+     0.046,
+     -0.542,
+     0.09
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Marmernya sekarang tanpa warna. Bentuk tunik dan lengannya terlihat, merahnya perkiraan kami."
+   ]
+  ]
+ }
+}

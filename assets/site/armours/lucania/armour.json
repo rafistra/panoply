@@ -1,0 +1,688 @@
+{
+ "id": "lucania",
+ "nama": "Penunggang kuda Lucania",
+ "tahun": -340,
+ "tempat": "Paestum, Italia selatan, sekitar 340 SM",
+ "sub": "Paestum, Italia selatan",
+ "peta": {
+  "w": "romawi",
+  "x": "Penunggang kuda dari lukisan makam di Paestum, dengan jambul merah, tunik bermotif ombak, dan sabuk perunggu."
+ },
+ "lambang": "lucania lucanian lukania paestum poseidonia andriuolo makam lukisan painted tomb penunggang kuda horseman rider cavalry sabuk perunggu bronze belt samnit samnite oscan perisai bundar aspis italia italy selatan southern",
+ "pembuka": "Warna dan bentuk pakaiannya terlihat di dinding sebuah makam batu. Ukurannya kami ambil dari benda perunggu yang ditemukan di makam lain di Paestum.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gelap": {
+   "jenis": "polos",
+   "warna": "#17130f",
+   "logam": 0,
+   "kasar": 0.95
+  },
+  "kulit_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#a98a5c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8e2b22",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_hitam": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#26201e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "ombak": {
+   "jenis": "polos",
+   "warna": "#e6ddc6",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "pita_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c09a50",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "bulu_merah": {
+   "jenis": "polos",
+   "warna": "#7d2420",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "bulu_putih": {
+   "jenis": "polos",
+   "warna": "#e2d8c2",
+   "logam": 0,
+   "kasar": 0.9
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.55
+  }
+ },
+ "urut": [
+  "tunik",
+  "sabuk",
+  "betis",
+  "selempang",
+  "helm",
+  "lembing",
+  "perisai"
+ ],
+ "ikut": {},
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "betis": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lembing": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "selempang": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "atas_dekat": 0.45,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.4
+  ],
+  [
+   5,
+   0.45,
+   0.4
+  ],
+  [
+   5.6,
+   0.45,
+   0.48
+  ],
+  [
+   6,
+   0.45,
+   0.48
+  ],
+  [
+   6.6,
+   0.52,
+   0.48
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik merah bermotif ombak",
+   "petak": 0,
+   "teks": "Tunik sangat pendek dengan pita hitam dan ombak putih di tepinya.",
+   "kenapa": "Warna dan motifnya disalin dari lukisan makam. Jarang sekali kita tahu warna pakaian setua ini.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk Lucania",
+   "petak": 1,
+   "teks": "Ban perunggu tipis setinggi 8 cm dengan dua kait berbentuk tonggeret.",
+   "kenapa": "Sabuk ini tanda bahwa pemakainya seorang prajurit. Banyak yang ditambal berkali-kali karena terlalu berharga untuk dibuang.",
+   "tombol": "Pakai sabuk Lucania",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung kaki dari Paestum",
+   "petak": 2,
+   "teks": "Pelindung perunggu dari lutut sampai pergelangan kaki, mengikuti bentuk otot.",
+   "kenapa": "Jarang. Di lukisan Paestum, pelindung ini lebih sering dipakai petarung yang berjalan kaki.",
+   "tombol": "Pasang pelindung kaki dari Paestum",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita kuning bersilang",
+   "petak": 3,
+   "teks": "Dua pita dari bahu yang bersilang di dada.",
+   "kenapa": "Belum ada yang tahu pasti. Warnanya sama dengan helm dan sabuk, jadi kami menafsirkannya sebagai pita berlapis perunggu.",
+   "tombol": "Pakai pita kuning bersilang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm berjambul bulu Lucania",
+   "petak": 4,
+   "teks": "Helm terbuka dengan jambul merah, dua bulu tegak, dan ekor panjang.",
+   "kenapa": "Jambul membuat prajurit tampak lebih tinggi dan mudah dikenali. Bentuk logamnya mengikuti helm asli dari Paestum.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak lempar Lucania",
+   "petak": 5,
+   "teks": "Mata besi sepanjang 54 cm dan tali kulit untuk melempar.",
+   "kenapa": "Keduanya bisa. Tali kulit di gagangnya membantu lemparan. Penunggang kuda di lukisan tidak memegang tombak, jadi ini tambahan kami.",
+   "tombol": "Ambil tombak lempar Lucania",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai berkarangan daun merah",
+   "petak": 6,
+   "teks": "Perisai bundar cekung selebar 88 cm dengan gelang untuk lengan.",
+   "kenapa": "Perisainya tergantung di lengan bawah, jadi jari kirinya tetap bebas. Gambar di depannya kami pinjam dari perisai lain di makam yang sama.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik merah bermotif ombak",
+   "teks": "Tunik sangat pendek dengan pita hitam dan ombak putih di tepinya. Warna dan motifnya disalin dari lukisan makam. Jarang sekali kita tahu warna pakaian setua ini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk Lucania",
+   "teks": "Ban perunggu tipis setinggi 8 cm dengan dua kait berbentuk tonggeret. Sabuk ini tanda bahwa pemakainya seorang prajurit. Banyak yang ditambal berkali-kali karena terlalu berharga untuk dibuang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "betis",
+   "nama": "Pelindung kaki dari Paestum",
+   "teks": "Pelindung perunggu dari lutut sampai pergelangan kaki, mengikuti bentuk otot. Jarang. Di lukisan Paestum, pelindung ini lebih sering dipakai petarung yang berjalan kaki.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^betis__"
+    ]
+   ]
+  },
+  {
+   "id": "selempang",
+   "nama": "Pita kuning bersilang",
+   "teks": "Dua pita dari bahu yang bersilang di dada. Belum ada yang tahu pasti. Warnanya sama dengan helm dan sabuk, jadi kami menafsirkannya sebagai pita berlapis perunggu.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^selempang__"
+    ]
+   ]
+  },
+  {
+   "id": "lembing",
+   "nama": "Tombak lempar Lucania",
+   "teks": "Mata besi sepanjang 54 cm dan tali kulit untuk melempar. Keduanya bisa. Tali kulit di gagangnya membantu lemparan. Penunggang kuda di lukisan tidak memegang tombak, jadi ini tambahan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lembing__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai berkarangan daun merah",
+   "teks": "Perisai bundar cekung selebar 88 cm dengan gelang untuk lengan. Perisainya tergantung di lengan bawah, jadi jari kirinya tetap bebas. Gambar di depannya kami pinjam dari perisai lain di makam yang sama.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul merah berekor",
+   "teks": "Bulu merah tua bertepi hitam dan putih. Ekornya menjuntai ke belakang sampai tengkuk.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Dua bulu tegak",
+   "teks": "Bulu ditancapkan pada tabung kecil di sisi helm, seperti pada helm sejenis di museum.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi polos",
+   "teks": "Pita lurus di atas mata, dipisahkan dari kubah oleh garis timbul.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk dalam",
+   "teks": "Dinding belakang turun rapat di bawah telinga, lalu tepinya melebar.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah Paestum",
+   "teks": "Kubah rendah dari satu lembar perunggu. Seluruh helm setinggi 22 cm.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "lucania_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah bermotif ombak",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Wol atau linen",
+   "teks": "Tunik sangat pendek dengan pita hitam dan ombak putih di tepinya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "lucania_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk Lucania",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 2,
+   "bahan": "Perunggu, kulit",
+   "teks": "Ban perunggu tipis setinggi 8 cm dengan dua kait berbentuk tonggeret.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "lucania_betis",
+   "kat": "zirah",
+   "nama": "Pelindung kaki dari Paestum",
+   "sebutan": "",
+   "jala": "^betis__",
+   "langkah": 3,
+   "bahan": "Perunggu",
+   "teks": "Pelindung perunggu dari lutut sampai pergelangan kaki, mengikuti bentuk otot.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "lucania_selempang",
+   "kat": "pakaian",
+   "nama": "Pita kuning bersilang",
+   "sebutan": "",
+   "jala": "^selempang__",
+   "langkah": 4,
+   "bahan": "Kulit, perunggu",
+   "teks": "Dua pita dari bahu yang bersilang di dada.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "lucania_helm",
+   "kat": "helm",
+   "nama": "Helm berjambul bulu Lucania",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu, bulu",
+   "teks": "Helm terbuka dengan jambul merah, dua bulu tegak, dan ekor panjang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "lucania_lembing",
+   "kat": "senjata",
+   "nama": "Tombak lempar Lucania",
+   "sebutan": "",
+   "jala": "^lembing__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Mata besi sepanjang 54 cm dan tali kulit untuk melempar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "lucania_perisai",
+   "kat": "senjata",
+   "nama": "Perisai berkarangan daun merah",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 7,
+   "bahan": "Kayu, perunggu",
+   "teks": "Perisai bundar cekung selebar 88 cm dengan gelang untuk lengan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul merah berekor",
+   "teks": "Bulu merah tua bertepi hitam dan putih. Ekornya menjuntai ke belakang sampai tengkuk.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Dua bulu tegak",
+   "teks": "Bulu ditancapkan pada tabung kecil di sisi helm, seperti pada helm sejenis di museum.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pita dahi polos",
+   "teks": "Pita lurus di atas mata, dipisahkan dari kubah oleh garis timbul.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk dalam",
+   "teks": "Dinding belakang turun rapat di bawah telinga, lalu tepinya melebar.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah Paestum",
+   "teks": "Kubah rendah dari satu lembar perunggu. Seluruh helm setinggi 22 cm.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang kuda berjambul merah dengan sabuk perunggu lebar.",
+   "kenapa": "Keluarga kaya di Paestum melukis makam dengan gambar prajurit yang pulang. Begitulah mereka ingin dikenang.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Helm terbuka dengan jambul merah, dua bulu tegak, dan ekor panjang.",
+   "kenapa": "Jambul membuat prajurit tampak lebih tinggi dan mudah dikenali. Bentuk logamnya mengikuti helm asli dari Paestum.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tunik sangat pendek dengan pita hitam dan ombak putih di tepinya.",
+   "kenapa": "Warna dan motifnya disalin dari lukisan makam. Jarang sekali kita tahu warna pakaian setua ini.",
+   "t": 1
+  },
+  "perisai": {
+   "isi": "Perisai bundar cekung selebar 88 cm dengan gelang untuk lengan.",
+   "kenapa": "Perisainya tergantung di lengan bawah, jadi jari kirinya tetap bebas. Gambar di depannya kami pinjam dari perisai lain di makam yang sama.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Pelindung perunggu dari lutut sampai pergelangan kaki, mengikuti bentuk otot.",
+   "kenapa": "Jarang. Di lukisan Paestum, pelindung ini lebih sering dipakai petarung yang berjalan kaki.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Mata besi sepanjang 54 cm dan tali kulit untuk melempar.",
+   "kenapa": "Keduanya bisa. Tali kulit di gagangnya membantu lemparan. Penunggang kuda di lukisan tidak memegang tombak, jadi ini tambahan kami.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Foto berwarna lukisan makam 58.",
+   "judul": "M. Carroll, Blood-spattered tunics, fig. 6",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/236547/1/Carroll_Blood_spattered_tunics.pdf"
+  },
+  {
+   "klaim": "Umur makam, sabuk, tombak, perisai, dan tunik.",
+   "judul": "M. Burns 2005, University College London",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1445381/2/Burns_1445381_thesis.pdf"
+  },
+  {
+   "klaim": "Ukuran helm dari Paestum dan tempat bulunya.",
+   "judul": "J. M. Paddock 1993, The Bronze Italian Helmet, no. 4",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1348999/1/338165_vol1.pdf"
+  },
+  {
+   "klaim": "Barang rampasan di lukisan prajurit.",
+   "judul": "M. T. Burns 2003, Visible Proofs of Valour",
+   "url": "https://student-journals.ucl.ac.uk/pia/article/422/galley/541/view"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apa gunanya jambul setinggi itu?",
+    [
+     0.032,
+     0.104,
+     0.098
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Jambul membuat prajurit tampak lebih tinggi dan mudah dikenali. Bentuk logamnya mengikuti helm asli dari Paestum."
+   ],
+   [
+    "tunik",
+    "Apakah warna tunik ini asli?",
+    [
+     0.027,
+     -0.526,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna dan motifnya disalin dari lukisan makam. Jarang sekali kita tahu warna pakaian setua ini."
+   ],
+   [
+    "tunik",
+    "Apakah warna tunik ini asli?",
+    [
+     0.027,
+     -0.526,
+     0.091
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Warna dan motifnya disalin dari lukisan makam. Jarang sekali kita tahu warna pakaian setua ini."
+   ],
+   [
+    "sabuk",
+    "Kenapa sabuknya begitu lebar?",
+    [
+     0.036,
+     -0.6,
+     0.097
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk ini tanda bahwa pemakainya seorang prajurit. Banyak yang ditambal berkali-kali karena terlalu berharga untuk dibuang."
+   ]
+  ]
+ }
+}

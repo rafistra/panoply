@@ -1,0 +1,16 @@
+# Prajurit Sasaniyah di Dura-Europos tahun 256: helm berbubungan dua belahan, baju rantai, celana longgar, pedang panjang
+import sys; sys.path.insert(0,'/home/claude/zirah/bengkel')
+exec(compile(open('/home/claude/zirah/bengkel/roman/kit.py').read(),'roman/kit.py','exec'))
+Z=Zirah('sasaniyah'); K=Z.K
+Z.bahan('besi','besi_tempa','besi_gelap','besi_terang','perunggu','perunggu_terang','linen','linen_cawat','kulit_sabuk','tali_kulit','kulit_sarung','sol','kayu_tombak','kayu_gagang','kayu','kayu_perisai','tali_pegangan','tepi_perisai','kulit','tepi_sepatu','kuningan','tulang_gagang','gelap','rantai',wol_celana='wol_halus #8f4630',wol_tunik='wol_halus #50647c',pita_hias='pita #d2b77c',kulit_bot='kulit #6a4630')
+Z.celana('celana','wol_celana',gombrong=.024,bawah=-1.47)
+Z.sepatu('bot','kulit_bot',tinggi=.270)
+Z.tunika(hem=-1.100,lengan=.50,lengan_prof=[(0,.006),(.20,.012),(.38,.009),(.50,.004)],tepi='pita_hias',tepi_w=.028,tepi_di=('hem','lengan'))
+Z.hamata('rantai',hem=-.950,lengan=.235)
+Z.sabuk('sabuk','kulit_sabuk',y=-.600,w=.0200,logam='besi_tempa',ujung=.16)
+H=Helm(Z,AX=.1010,AF=.1230,AB=.1260,Yb=.034,Yt=.205,pang=2.1,profil=[(0,1),(.16,.975),(.36,.89),(.56,.74),(.74,.54),(.88,.34),(.96,.19),(1,.06)]); H.kubah('besi_tempa',gulung=.0018)
+H.pita_tegak('besi',sudut=(0,180),w0=.0170,w1=.0120,f0=.02,f1=.99,teb=.0016,nm='rusuk',cembung=.0050,paku_='besi_terang',jarak=.032); H.pita_datar('besi',f0=.0,f1=.120,teb=.0016,nm='dahi',paku_='besi_terang',jarak=.034)
+for sg in(1,-1): e=np.linspace(0,1,21); p=H(sg*W(4+50*e),.085+.085*np.sin(np.pi*e)**.8,.0030); K.pipa('kabuto_dahi__besi',p,.0046*np.interp(e,[0,.5,1],[1,.9,.35]),ns=8)
+H.puncak('besi',profil=((0,.018),(.003,.0175),(.007,.0075),(.036,.0062),(.040,.0090),(.045,.0006))); H.tirai('rantai',buka=70.,rb=.168)
+LB=.84; KP=Kaku(); g=sarung_pedang(KP,LB,[(0,.0270),(.5,.0262),(.93,.0235),(1,.0120)],kulit='kulit_sarung',logam='besi_tempa',gelang=(.10,.26),ujung=.060,nm='pedang'); palang_pedang(KP,'pedang__besi_tempa',.012,L=.040,h=.0070,t=.0110); KP.pipa('pedang__kayu_gagang',np.array([[0,y,0] for y in np.linspace(.006,-.110,17)]),.0125,ns=14); bonggol(KP,'pedang__kayu_gagang',-.106,'cakram',r=.0250,t=.0110); Z.gantung(KP,g,sisi=1,pit=(56,64),yaw=(-10,0))
+Z.selesai(['celana','bot','tunik','rantai','sabuk','helm','pedang'],'pedang')

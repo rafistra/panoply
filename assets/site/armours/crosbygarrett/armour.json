@@ -1,0 +1,796 @@
+{
+ "id": "crosbygarrett",
+ "nama": "Penunggang topeng Crosby Garrett",
+ "tahun": 200,
+ "tempat": "Britania utara, sekitar 200 M",
+ "sub": "Britania, Kekaisaran Romawi",
+ "peta": {
+  "w": "romawi",
+  "x": "Penunggang kuda Romawi dalam tontonan ketangkasan, dengan topeng perak, topi runcing, dan seekor griffin di puncaknya."
+ },
+ "lambang": "crosby garrett topeng mask helm helmet griffin topi frigia phrygian cap kavaleri cavalry hippika gymnasia olahraga sports cumbria britania britain arrianus arrian romawi roman lembing javelin",
+ "pembuka": "Helmnya nyata dan ditemukan pada 2010. Pakaian dan perisainya mengikuti tulisan Arrianus, seorang gubernur Romawi yang melihat pertunjukan seperti ini.",
+ "bahan": {
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "perunggu_terang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#c79a55",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "kayu": {
+   "jenis": "polos",
+   "warna": "#7a5a38",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "kayu_perisai": {
+   "jenis": "polos",
+   "warna": "#9a764c",
+   "logam": 0,
+   "kasar": 0.66
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "topeng_timah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.15,
+   "kuat": 0.2,
+   "warna": "#bdb7a2",
+   "logam": 1,
+   "kasar": 0.28,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2f3e5c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "merah_nyala": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#b3352a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "ungu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#5e2f5a",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_kuning": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#d8ae45",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5c3c26",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perunggu_kuning": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#cda04c",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "perunggu_kelabu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#8d8468",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "ubin",
+   "peta": "shield.jpg",
+   "kasar": 0.6
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  }
+ },
+ "urut": [
+  "sepatu",
+  "celana",
+  "tunik",
+  "sabuk",
+  "helm",
+  "tombak",
+  "lembing",
+  "perisai"
+ ],
+ "ikut": {
+  "rambut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "lembing": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rambut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   0.98,
+   99
+  ],
+  "braies": [
+   1.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   4.02,
+   5.02
+  ]
+ ],
+ "atas_dekat": 0.47,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.42
+  ],
+  [
+   7,
+   0.45,
+   0.42
+  ],
+  [
+   7.6,
+   0.56,
+   0.42
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Sepatu kulit bertali",
+   "petak": 0,
+   "teks": "Sepatu kulit rendah yang diikat tali.",
+   "kenapa": "Sepatunya tidak ada, karena yang ditemukan helmnya saja. Arrianus juga tidak menyebut sepatu, jadi bentuk ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit bertali",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Celana ketat berkuda",
+   "petak": 1,
+   "teks": "Celana yang pas di kaki, dari pinggang sampai mata kaki.",
+   "kenapa": "Arrianus menulis bahwa penutup kakinya pas di tungkai, tidak longgar seperti di Parthia dan Armenia. Warnanya perkiraan.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tunik dua warna",
+   "petak": 2,
+   "teks": "Tunik merah dan ungu yang pas di badan.",
+   "kenapa": "Arrianus menulis bahwa tunik merah, ungu, atau beraneka warna menggantikan zirah dada. Pembagian warnanya perkiraan.",
+   "tombol": "Pakai tunik dua warna",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Sabuk kulit polos",
+   "petak": 3,
+   "teks": "Sabuk sempit tanpa pedang.",
+   "kenapa": "Arrianus menyebut lembing kayu untuk latihan ini, bukan pedang. Bentuk sabuknya perkiraan kami.",
+   "tombol": "Pakai sabuk kulit polos",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Helm topeng Crosby Garrett",
+   "petak": 4,
+   "teks": "Topeng pemuda berambut ikal dan topi runcing bergriffin.",
+   "kenapa": "Topengnya perunggu yang dilapisi timah supaya mengilap seperti perak. Rambut dan topinya tetap berwarna emas perunggu.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lembing latihan kayu",
+   "petak": 5,
+   "teks": "Lembing tumpul tanpa mata besi di tangan kanan.",
+   "kenapa": "Dalam tontonan ini lembing dilempar ke arah orang dan kuda. Kayu polos lebih aman. Panjangnya perkiraan.",
+   "tombol": "Ambil lembing latihan kayu",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lembing kayu cadangan",
+   "petak": 6,
+   "teks": "Tiga lembing lagi di tangan kiri, di belakang perisai.",
+   "kenapa": "Penunggang melempar banyak lembing dengan cepat sambil berpacu. Jumlah tiga adalah pilihan kami.",
+   "tombol": "Ambil lembing kayu cadangan",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai ringan berhias",
+   "petak": 7,
+   "teks": "Perisai lonjong tipis dengan gambar griffin.",
+   "kenapa": "Arrianus hanya menulis bahwa perisainya ringan dan dicat meriah. Gambar griffin ini pilihan kami, mengikuti hiasan helm.",
+   "tombol": "Ambil perisai ringan berhias",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit bertali",
+   "teks": "Sepatu kulit rendah yang diikat tali. Sepatunya tidak ada, karena yang ditemukan helmnya saja. Arrianus juga tidak menyebut sepatu, jadi bentuk ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "celana",
+   "nama": "Celana ketat berkuda",
+   "teks": "Celana yang pas di kaki, dari pinggang sampai mata kaki. Arrianus menulis bahwa penutup kakinya pas di tungkai, tidak longgar seperti di Parthia dan Armenia. Warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik dua warna",
+   "teks": "Tunik merah dan ungu yang pas di badan. Arrianus menulis bahwa tunik merah, ungu, atau beraneka warna menggantikan zirah dada. Pembagian warnanya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit polos",
+   "teks": "Sabuk sempit tanpa pedang. Arrianus menyebut lembing kayu untuk latihan ini, bukan pedang. Bentuk sabuknya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Lembing latihan kayu",
+   "teks": "Lembing tumpul tanpa mata besi di tangan kanan. Dalam tontonan ini lembing dilempar ke arah orang dan kuda. Kayu polos lebih aman. Panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "lembing",
+   "nama": "Lembing kayu cadangan",
+   "teks": "Tiga lembing lagi di tangan kiri, di belakang perisai. Penunggang melempar banyak lembing dengan cepat sambil berpacu. Jumlah tiga adalah pilihan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lembing__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai ringan berhias",
+   "teks": "Perisai lonjong tipis dengan gambar griffin. Arrianus hanya menulis bahwa perisainya ringan dan dicat meriah. Gambar griffin ini pilihan kami, mengikuti hiasan helm.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Griffin",
+   "teks": "Singa bersayap berkepala elang, duduk dengan kaki kanan di bibir kendi. Griffin adalah teman Nemesis, dewi pembalasan dan nasib.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng pemuda",
+   "teks": "Wajah tanpa janggut dengan tiga baris ikal. Matanya berlubang dengan cincin kecil di tengah, dan alisnya digores halus.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hias",
+   "nama": "Pita kuning",
+   "teks": "Helm aslinya punya cincin di belakang. Pita di cincin itu dugaan, karena Arrianus menulis tentang rumbai kuning yang berkibar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_hias(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Tepi sempit yang melebar di tengkuk, dihias garis miring. Di atasnya tampak satu baris ikal rambut.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi runcing",
+   "teks": "Topi perunggu yang puncaknya melengkung ke depan, dengan lima roset di samping dan belakang. Bentuk ini disebut topi Frigia.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "crosbygarrett_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit bertali",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 1,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah yang diikat tali.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "crosbygarrett_celana",
+   "kat": "pakaian",
+   "nama": "Celana ketat berkuda",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Celana yang pas di kaki, dari pinggang sampai mata kaki.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "crosbygarrett_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik dua warna",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik merah dan ungu yang pas di badan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "crosbygarrett_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit polos",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk sempit tanpa pedang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "crosbygarrett_helm",
+   "kat": "helm",
+   "nama": "Helm topeng Crosby Garrett",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 5,
+   "bahan": "Perunggu, lapisan timah",
+   "teks": "Topeng pemuda berambut ikal dan topi runcing bergriffin.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "crosbygarrett_tombak",
+   "kat": "senjata",
+   "nama": "Lembing latihan kayu",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 6,
+   "bahan": "Kayu",
+   "teks": "Lembing tumpul tanpa mata besi di tangan kanan.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "crosbygarrett_lembing",
+   "kat": "senjata",
+   "nama": "Lembing kayu cadangan",
+   "sebutan": "",
+   "jala": "^lembing__",
+   "langkah": 7,
+   "bahan": "Kayu",
+   "teks": "Tiga lembing lagi di tangan kiri, di belakang perisai.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "crosbygarrett_perisai",
+   "kat": "senjata",
+   "nama": "Perisai ringan berhias",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 8,
+   "bahan": "Kayu tipis, kulit",
+   "teks": "Perisai lonjong tipis dengan gambar griffin.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Griffin",
+   "teks": "Singa bersayap berkepala elang, duduk dengan kaki kanan di bibir kendi. Griffin adalah teman Nemesis, dewi pembalasan dan nasib.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topeng pemuda",
+   "teks": "Wajah tanpa janggut dengan tiga baris ikal. Matanya berlubang dengan cincin kecil di tengah, dan alisnya digores halus.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita kuning",
+   "teks": "Helm aslinya punya cincin di belakang. Pita di cincin itu dugaan, karena Arrianus menulis tentang rumbai kuning yang berkibar.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Tepi sempit yang melebar di tengkuk, dihias garis miring. Di atasnya tampak satu baris ikal rambut.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topi runcing",
+   "teks": "Topi perunggu yang puncaknya melengkung ke depan, dengan lima roset di samping dan belakang. Bentuk ini disebut topi Frigia.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang kuda untuk pertunjukan, bukan untuk perang.",
+   "kenapa": "Helm, tunik, dan perisainya dibuat supaya menarik mata. Lembingnya kayu saja, jadi tidak mudah melukai.",
+   "t": 8
+  },
+  "helm": {
+   "isi": "Topeng pemuda berambut ikal dan topi runcing bergriffin.",
+   "kenapa": "Topengnya perunggu yang dilapisi timah supaya mengilap seperti perak. Rambut dan topinya tetap berwarna emas perunggu.",
+   "t": 5
+  },
+  "badan": {
+   "isi": "Tunik merah dan ungu yang pas di badan.",
+   "kenapa": "Arrianus menulis bahwa tunik merah, ungu, atau beraneka warna menggantikan zirah dada. Pembagian warnanya perkiraan.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Perisai lonjong tipis dengan gambar griffin.",
+   "kenapa": "Arrianus hanya menulis bahwa perisainya ringan dan dicat meriah. Gambar griffin ini pilihan kami, mengikuti hiasan helm.",
+   "t": 8
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah yang diikat tali.",
+   "kenapa": "Sepatunya tidak ada, karena yang ditemukan helmnya saja. Arrianus juga tidak menyebut sepatu, jadi bentuk ini perkiraan kami.",
+   "t": 1
+  },
+  "senjata": {
+   "isi": "Lembing tumpul tanpa mata besi di tangan kanan.",
+   "kenapa": "Dalam tontonan ini lembing dilempar ke arah orang dan kuda. Kayu polos lebih aman. Panjangnya perkiraan.",
+   "t": 6
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Penemuan, bahan, perbaikan, dan lelang helm.",
+   "judul": "S. Worrell and others 2011, British Archaeology 116",
+   "url": "https://web.archive.org/web/20140201192037/http://www.archaeologyuk.org/ba/ba116/feat1.shtml"
+  },
+  {
+   "klaim": "Uraian rinci topeng, topi, dan griffin.",
+   "judul": "Christie’s sale 5488, lot 176, quoted by detecting.org.uk",
+   "url": "https://www.detecting.org.uk/blog/?p=191"
+  },
+  {
+   "klaim": "Umur helm dan penggalian sesudahnya.",
+   "judul": "Crosby Garrett Helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crosby_Garrett_Helmet"
+  },
+  {
+   "klaim": "Terjemahan Arrianus tentang tontonan berkuda.",
+   "judul": "Arrian, Ars Tactica 34, in J. Curle 1911",
+   "url": "https://curlesnewstead.org.uk/173.htm"
+  }
+ ],
+ "tur": {
+  "t": 8,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah wajahnya benar-benar perak?",
+    [
+     0.03,
+     0.163,
+     0.086
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Topengnya perunggu yang dilapisi timah supaya mengilap seperti perak. Rambut dan topinya tetap berwarna emas perunggu."
+   ],
+   [
+    "tunik",
+    "Kenapa tidak memakai zirah?",
+    [
+     -0.003,
+     -0.608,
+     0.101
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Arrianus menulis bahwa tunik merah, ungu, atau beraneka warna menggantikan zirah dada. Pembagian warnanya perkiraan."
+   ],
+   [
+    "tunik",
+    "Kenapa tidak memakai zirah?",
+    [
+     -0.003,
+     -0.608,
+     0.101
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Arrianus menulis bahwa tunik merah, ungu, atau beraneka warna menggantikan zirah dada. Pembagian warnanya perkiraan."
+   ],
+   [
+    "sabuk",
+    "Kenapa tidak ada pedang?",
+    [
+     0.012,
+     -0.601,
+     0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Arrianus menyebut lembing kayu untuk latihan ini, bukan pedang. Bentuk sabuknya perkiraan kami."
+   ]
+  ]
+ }
+}

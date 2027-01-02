@@ -1,0 +1,577 @@
+{
+ "id": "herculaneum",
+ "nama": "Tentara di pantai Herculaneum",
+ "tahun": 79,
+ "tempat": "Herculaneum, Italia, tahun 79",
+ "sub": "Herculaneum, Teluk Napoli",
+ "peta": {
+  "w": "romawi",
+  "x": "Ia ditemukan di pantai dekat sebuah perahu, dengan pedang, belati, dua sabuk berlapis perak, dan tas penuh perkakas."
+ },
+ "lambang": "herculaneum ercolano vesuvius vesuvio pompeii pompeji kerangka 26 skeleton soldier tentara armada fleet misenum gladius pugio cingulum sabuk perak silver belt faber navalis plinius pliny romawi roman",
+ "pembuka": "Pada tahun 79 Gunung Vesuvius meletus. Di pantai Herculaneum para penggali menemukan seorang tentara bersama semua barang yang ia bawa hari itu.",
+ "bahan": {
+  "besi_tempa": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.7,
+   "warna": "#7c8087",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "perunggu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.3,
+   "warna": "#b08646",
+   "logam": 1,
+   "kasar": 0.34,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_gagang": {
+   "jenis": "polos",
+   "warna": "#6b4a2c",
+   "logam": 0,
+   "kasar": 0.55
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfccc4",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "emas_sepuh": {
+   "jenis": "polos",
+   "warna": "#d2a247",
+   "logam": 1,
+   "kasar": 0.26
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#a5503f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "perak_kusam": {
+   "jenis": "polos",
+   "warna": "#b4b0a6",
+   "logam": 1,
+   "kasar": 0.3
+  },
+  "gading_gelap": {
+   "jenis": "polos",
+   "warna": "#b99f72",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "gading_muda": {
+   "jenis": "polos",
+   "warna": "#d9c9a0",
+   "logam": 0,
+   "kasar": 0.5
+  },
+  "kulit_tas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7b5636",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kantong_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4629",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "tunik",
+  "sepatu",
+  "sabuk",
+  "celemek",
+  "belati",
+  "pedang",
+  "kantong"
+ ],
+ "ikut": {
+  "rambut": "tunik"
+ },
+ "tunda": [],
+ "datang": {
+  "belati": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "celemek": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kantong": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "rambut": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   0.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Tunik merah pudar",
+   "petak": 0,
+   "teks": "Tunik berlengan pendek, sedikit ditarik ke atas di pinggang.",
+   "kenapa": "Laporan yang kami baca tidak menyebut sisa kain. Bentuk dan warna tunik ini perkiraan kami.",
+   "tombol": "Pakai tunik merah pudar",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sandal militer",
+   "petak": 1,
+   "teks": "Sandal bertali dengan sol tebal, diikat sampai atas mata kaki.",
+   "kenapa": "Alas kaki tidak disebut dalam laporan temuan. Kami memberinya sandal yang umum dipakai tentara Romawi.",
+   "tombol": "Pakai sandal militer",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Dua sabuk berlapis perak",
+   "petak": 2,
+   "teks": "Dua sabuk yang tertutup pelat persegi dan bundar dengan cincin timbul.",
+   "kenapa": "Ia membawa dua senjata. Kami menggantung belati di satu sabuk dan pedang di sabuk lain, tetapi cara aslinya tidak pasti.",
+   "tombol": "Pakai dua sabuk berlapis perak",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Juntai sabuk",
+   "petak": 3,
+   "teks": "Lima tali berlapis logam, masing-masing berujung lempeng bundar lebar.",
+   "kenapa": "Kegunaannya tidak pasti. Logamnya berkilau dan bergemerincing saat ia berjalan, jadi mungkin terutama untuk hiasan.",
+   "tombol": "Pakai juntai sabuk",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Belati bergagang pucat",
+   "petak": 4,
+   "teks": "Belati dalam sarung dengan dua batang lonjong halus di gagangnya.",
+   "kenapa": "Banyak belati Romawi bergagang besi pipih. Yang ini mirip gagang pedang kecil, dan alasannya belum diketahui.",
+   "tombol": "Ambil belati bergagang pucat",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang bersarung perak",
+   "petak": 5,
+   "teks": "Pedang pendek sekitar 72 cm dengan kepala bulat dan sarung berukir.",
+   "kenapa": "Bilahnya lurus dengan ujung pendek. Ahli menamainya dari pedang serupa yang ditemukan di Pompeii.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tas perkakas dan kantong uang",
+   "petak": 6,
+   "teks": "Tas persegi di punggung berisi pahat dan palu, ditambah kantong kecil di sabuk.",
+   "kenapa": "Tentara Romawi juga bekerja sebagai tukang. Ia mungkin memperbaiki kapal, karena pangkalan armada tidak jauh dari sana.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "tunik",
+   "nama": "Tunik merah pudar",
+   "teks": "Tunik berlengan pendek, sedikit ditarik ke atas di pinggang. Laporan yang kami baca tidak menyebut sisa kain. Bentuk dan warna tunik ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sandal militer",
+   "teks": "Sandal bertali dengan sol tebal, diikat sampai atas mata kaki. Alas kaki tidak disebut dalam laporan temuan. Kami memberinya sandal yang umum dipakai tentara Romawi.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Dua sabuk berlapis perak",
+   "teks": "Dua sabuk yang tertutup pelat persegi dan bundar dengan cincin timbul. Ia membawa dua senjata. Kami menggantung belati di satu sabuk dan pedang di sabuk lain, tetapi cara aslinya tidak pasti.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "celemek",
+   "nama": "Juntai sabuk",
+   "teks": "Lima tali berlapis logam, masing-masing berujung lempeng bundar lebar. Kegunaannya tidak pasti. Logamnya berkilau dan bergemerincing saat ia berjalan, jadi mungkin terutama untuk hiasan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^celemek__"
+    ]
+   ]
+  },
+  {
+   "id": "belati",
+   "nama": "Belati bergagang pucat",
+   "teks": "Belati dalam sarung dengan dua batang lonjong halus di gagangnya. Banyak belati Romawi bergagang besi pipih. Yang ini mirip gagang pedang kecil, dan alasannya belum diketahui.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^belati__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bersarung perak",
+   "teks": "Pedang pendek sekitar 72 cm dengan kepala bulat dan sarung berukir. Bilahnya lurus dengan ujung pendek. Ahli menamainya dari pedang serupa yang ditemukan di Pompeii.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "kantong",
+   "nama": "Tas perkakas dan kantong uang",
+   "teks": "Tas persegi di punggung berisi pahat dan palu, ditambah kantong kecil di sabuk. Tentara Romawi juga bekerja sebagai tukang. Ia mungkin memperbaiki kapal, karena pangkalan armada tidak jauh dari sana.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kantong__"
+    ]
+   ]
+  },
+  {
+   "id": "rambut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^rambut__"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "herculaneum_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik merah pudar",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek, sedikit ditarik ke atas di pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "herculaneum_sepatu",
+   "kat": "pakaian",
+   "nama": "Sandal militer",
+   "sebutan": "caligae",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sandal bertali dengan sol tebal, diikat sampai atas mata kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "herculaneum_sabuk",
+   "kat": "pakaian",
+   "nama": "Dua sabuk berlapis perak",
+   "sebutan": "cingula",
+   "jala": "^sabuk__",
+   "langkah": 3,
+   "bahan": "Perak, tembaga, kulit",
+   "teks": "Dua sabuk yang tertutup pelat persegi dan bundar dengan cincin timbul.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "herculaneum_celemek",
+   "kat": "pakaian",
+   "nama": "Juntai sabuk",
+   "sebutan": "",
+   "jala": "^celemek__",
+   "langkah": 4,
+   "bahan": "Perak, kulit",
+   "teks": "Lima tali berlapis logam, masing-masing berujung lempeng bundar lebar.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "herculaneum_belati",
+   "kat": "senjata",
+   "nama": "Belati bergagang pucat",
+   "sebutan": "pugio",
+   "jala": "^belati__",
+   "langkah": 5,
+   "bahan": "Besi, gading atau tulang",
+   "teks": "Belati dalam sarung dengan dua batang lonjong halus di gagangnya.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "herculaneum_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bersarung perak",
+   "sebutan": "gladius",
+   "jala": "^pedang__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, perak",
+   "teks": "Pedang pendek sekitar 72 cm dengan kepala bulat dan sarung berukir.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "herculaneum_kantong",
+   "kat": "senjata",
+   "nama": "Tas perkakas dan kantong uang",
+   "sebutan": "",
+   "jala": "^kantong__",
+   "langkah": 7,
+   "bahan": "Kulit, kayu, besi",
+   "teks": "Tas persegi di punggung berisi pahat dan palu, ditambah kantong kecil di sabuk.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Tentara tanpa zirah, dengan sabuk perak dan tas perkakas.",
+   "kenapa": "Yang selamat hanya benda yang melekat di tubuhnya. Pakaiannya hilang, jadi tunik dan sandalnya perkiraan.",
+   "t": 7
+  },
+  "helm": {
+   "isi": "Tanpa helm.",
+   "kenapa": "Tidak ada helm yang ditemukan bersamanya, jadi kepalanya kami biarkan terbuka.",
+   "t": 7
+  },
+  "badan": {
+   "isi": "Tunik berlengan pendek, sedikit ditarik ke atas di pinggang.",
+   "kenapa": "Laporan yang kami baca tidak menyebut sisa kain. Bentuk dan warna tunik ini perkiraan kami.",
+   "t": 1
+  },
+  "perisai": {
+   "isi": "Ia tidak membawa perisai.",
+   "kenapa": "Tidak ada perisai yang ditemukan di dekatnya.",
+   "t": 7
+  },
+  "kaki": {
+   "isi": "Sandal bertali dengan sol tebal, diikat sampai atas mata kaki.",
+   "kenapa": "Alas kaki tidak disebut dalam laporan temuan. Kami memberinya sandal yang umum dipakai tentara Romawi.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Belati dalam sarung dengan dua batang lonjong halus di gagangnya.",
+   "kenapa": "Banyak belati Romawi bergagang besi pipih. Yang ini mirip gagang pedang kecil, dan alasannya belum diketahui.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Pedang, belati, dua sabuk, tas, dan pangkatnya.",
+   "judul": "S. Ortisi 2006, Germania 84",
+   "url": "https://journals.ub.uni-heidelberg.de/index.php/germania/article/view/61789"
+  },
+  {
+   "klaim": "Isi tas, uang, dan perahu.",
+   "judul": "Archeo: Ercolano",
+   "url": "https://www.docenti.unina.it/webdocenti-be/allegati/materiale-didattico/34109621"
+  },
+  {
+   "klaim": "Umur, uang, dan dugaan bahwa ia perwira armada.",
+   "judul": "ANSA, 9 May 2021",
+   "url": "https://www.ansa.it/english/news/2021/05/09/herculaneum-dig-sees-plinys-officer-who-died-trying-to-help_102b6c79-f936-4460-86e2-6f257a7b7c48.html"
+  },
+  {
+   "klaim": "Foto sabuk, juntai, pedang, dan belati.",
+   "judul": "The History Blog",
+   "url": "https://www.thehistoryblog.com/?p=61364"
+  },
+  {
+   "klaim": "Letusan Vesuvius dan armada Plinius Tua.",
+   "judul": "Pliny the Younger, Letters 6.16",
+   "url": "https://www.gutenberg.org/cache/epub/2811/pg2811.txt"
+  }
+ ],
+ "tur": {
+  "t": 7,
+  "henti": [
+   [
+    "tunik",
+    "Apakah pakaiannya ditemukan?",
+    [
+     0.053,
+     -0.577,
+     0.084
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Laporan yang kami baca tidak menyebut sisa kain. Bentuk dan warna tunik ini perkiraan kami."
+   ],
+   [
+    "tunik",
+    "Apakah pakaiannya ditemukan?",
+    [
+     0.053,
+     -0.577,
+     0.084
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Laporan yang kami baca tidak menyebut sisa kain. Bentuk dan warna tunik ini perkiraan kami."
+   ],
+   [
+    "sabuk",
+    "Untuk apa memakai dua sabuk?",
+    [
+     0.024,
+     -0.609,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Ia membawa dua senjata. Kami menggantung belati di satu sabuk dan pedang di sabuk lain, tetapi cara aslinya tidak pasti."
+   ],
+   [
+    "celemek",
+    "Apa gunanya juntai ini?",
+    [
+     0.049,
+     -0.753,
+     0.13
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kegunaannya tidak pasti. Logamnya berkilau dan bergemerincing saat ia berjalan, jadi mungkin terutama untuk hiasan."
+   ]
+  ]
+ }
+}
