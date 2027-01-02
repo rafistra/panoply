@@ -1,0 +1,956 @@
+{
+ "id": "birka",
+ "nama": "Prajurit garnisun Birka",
+ "tahun": 950,
+ "tempat": "Birka, Swedia, sekitar 950",
+ "sub": "Björkö, Swedia",
+ "peta": {
+  "w": "nordik",
+  "x": "Penjaga kota dagang Birka dengan lempeng besi gaya padang rumput, topi runcing berperak, dan kapak."
+ },
+ "lambang": "birka björkö bjorko swedia sweden viking rus garnisun garrison lamelar lamellar steppe padang rumput bj 581 topi cap perak silver kapak axe kaftan",
+ "pembuka": "Ia kami susun dari temuan di aula prajurit Birka dan makam di dekatnya. Ini pasukan dengan hubungan kuat ke timur, bukan pakaian Viking pada umumnya.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "linen": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#d3c6a8",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6b4629",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.028,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#83868c",
+   "dua": true
+  },
+  "lamel": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#8b8e93",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "tali_lamel": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#8a5a30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#d2d0c9",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "perunggu_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#b98a48",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7c2f26",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_lilitan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#6c6f5a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_kaftan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2f4b46",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_sutra": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c9a75a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "sutra": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#2b4a78",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "bulu": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7a6450",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#9a3426",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pucat": {
+   "jenis": "polos",
+   "warna": "#d8ceb4",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "lilit",
+  "sepatu",
+  "kaftan",
+  "rantai",
+  "lamelar",
+  "sabuk",
+  "pedang",
+  "helm",
+  "kapak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kaftan": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "lamelar": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "lilit": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   3.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "atas_dekat": 0.37,
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.32
+  ],
+  [
+   10,
+   0.45,
+   0.32
+  ],
+  [
+   10.6,
+   0.74,
+   0.32
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol longgar yang diikat di bawah lutut.",
+   "kenapa": "Celana lebar mungkin mode dari timur, tempat orang Birka berdagang. Warna dan lebarnya perkiraan kami.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lilitan betis",
+   "petak": 1,
+   "teks": "Pita wol yang melilit betis.",
+   "kenapa": "Lilitan dimulai di tempat celana longgar berakhir. Ia menahan ujung celana dan menghangatkan betis. Bagian ini perkiraan.",
+   "tombol": "Pakai lilitan betis",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 2,
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Sepatu ini mengikuti bentuk umum sepatu kulit abad ke-10. Kami tidak meniru satu sepatu tertentu dari Birka.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju luar bergaya timur",
+   "petak": 3,
+   "teks": "Baju wol hijau gelap dengan pita sutra keemasan.",
+   "kenapa": "Sutra datang lewat jalur dagang dari timur. Di makam Birka ditemukan sutra berhias perak. Potongan baju ini tafsiran.",
+   "tombol": "Pakai baju luar bergaya timur",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 4,
+   "teks": "Baju cincin besi di bawah lempeng.",
+   "kenapa": "Rantai dan lempeng ada di aula yang sama, tetapi berserakan. Memakainya bersama adalah kemungkinan, bukan bukti.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Baju lempeng besi",
+   "petak": 5,
+   "teks": "Baris lempeng besi kecil yang diikat tali kulit.",
+   "kenapa": "Di Birka ditemukan sekitar 720 lempeng, dan hanya 267 yang bisa diteliti. Seorang ahli menduga sebagian hanya besi bekas.",
+   "tombol": "Pasang baju lempeng besi",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk berkeping",
+   "petak": 6,
+   "teks": "Sabuk kulit dengan keping perunggu dan ujung panjang.",
+   "kenapa": "Di padang rumput timur, keping sabuk menunjukkan kedudukan. Keping ini bentuk umum, bukan tiruan satu temuan.",
+   "tombol": "Pakai sabuk berkeping",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pedang",
+   "petak": 7,
+   "teks": "Pedang bermata dua dengan bintik hias di gagang.",
+   "kenapa": "Para ahli menyebut pedang ini tipe E, dengan lekuk kecil di gagangnya. Pedang sejenis ada di makam Bj 581.",
+   "tombol": "Ambil pedang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Topi runcing berperak",
+   "petak": 8,
+   "teks": "Topi kain berkerucut perak dengan jumbai bola perak.",
+   "kenapa": "Topi ini tanda kedudukan, dan peraknya mungkin buatan Kiev. Laporan yang kami baca tidak menyebut helm dari aula Birka.",
+   "tombol": "Pasang topi runcing berperak",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kapak berjanggut lebar",
+   "petak": 9,
+   "teks": "Kapak perang dengan mata melebar sekitar 18 cm.",
+   "kenapa": "Bentuk kapak ini mengikuti kapak tipe M di makam Bj 581. Dua kapak lain ada di aula. Gagangnya perkiraan.",
+   "tombol": "Ambil kapak berjanggut lebar",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai bundar",
+   "petak": 10,
+   "teks": "Papan datar 86 cm dengan tonjolan besi, dicat merah dan pucat.",
+   "kenapa": "Sisa perisai memang ada di aula, tetapi catnya sudah hilang. Warna dan polanya pilihan kami.",
+   "tombol": "Ambil perisai bundar",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol longgar yang diikat di bawah lutut. Celana lebar mungkin mode dari timur, tempat orang Birka berdagang. Warna dan lebarnya perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "lilit",
+   "nama": "Lilitan betis",
+   "teks": "Pita wol yang melilit betis. Lilitan dimulai di tempat celana longgar berakhir. Ia menahan ujung celana dan menghangatkan betis. Bagian ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^lilit__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit setinggi mata kaki. Sepatu ini mengikuti bentuk umum sepatu kulit abad ke-10. Kami tidak meniru satu sepatu tertentu dari Birka.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "kaftan",
+   "nama": "Baju luar bergaya timur",
+   "teks": "Baju wol hijau gelap dengan pita sutra keemasan. Sutra datang lewat jalur dagang dari timur. Di makam Birka ditemukan sutra berhias perak. Potongan baju ini tafsiran.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kaftan__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Baju cincin besi di bawah lempeng. Rantai dan lempeng ada di aula yang sama, tetapi berserakan. Memakainya bersama adalah kemungkinan, bukan bukti.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "lamelar",
+   "nama": "Baju lempeng besi",
+   "teks": "Baris lempeng besi kecil yang diikat tali kulit. Di Birka ditemukan sekitar 720 lempeng, dan hanya 267 yang bisa diteliti. Seorang ahli menduga sebagian hanya besi bekas.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^lamelar__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk berkeping",
+   "teks": "Sabuk kulit dengan keping perunggu dan ujung panjang. Di padang rumput timur, keping sabuk menunjukkan kedudukan. Keping ini bentuk umum, bukan tiruan satu temuan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Pedang bermata dua dengan bintik hias di gagang. Para ahli menyebut pedang ini tipe E, dengan lekuk kecil di gagangnya. Pedang sejenis ada di makam Bj 581.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak berjanggut lebar",
+   "teks": "Kapak perang dengan mata melebar sekitar 18 cm. Bentuk kapak ini mengikuti kapak tipe M di makam Bj 581. Dua kapak lain ada di aula. Gagangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bundar",
+   "teks": "Papan datar 86 cm dengan tonjolan besi, dicat merah dan pucat. Sisa perisai memang ada di aula, tetapi catnya sudah hilang. Warna dan polanya pilihan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kerucut",
+   "nama": "Kerucut dan bola perak",
+   "teks": "Makam Bj 581 menyimpan ujung perak dan jumbai dari sebuah topi. Jumlah bola pada topi ini perkiraan kami.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kerucut(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pinggiran berbulu",
+   "teks": "Pinggiran tebal yang menghangatkan dahi dan telinga. Bagian ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Topi sutra",
+   "teks": "Kain sutra biru yang dijahit meruncing. Sisa sutra ditemukan di makam, tetapi bentuk dan warnanya ditafsirkan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "birka_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol longgar yang diikat di bawah lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_lilit",
+   "kat": "pakaian",
+   "nama": "Lilitan betis",
+   "sebutan": "",
+   "jala": "^lilit__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Pita wol yang melilit betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit setinggi mata kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_kaftan",
+   "kat": "pakaian",
+   "nama": "Baju luar bergaya timur",
+   "sebutan": "",
+   "jala": "^kaftan__",
+   "langkah": 4,
+   "bahan": "Wol, sutra",
+   "teks": "Baju wol hijau gelap dengan pita sutra keemasan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Baju cincin besi di bawah lempeng.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_lamelar",
+   "kat": "zirah",
+   "nama": "Baju lempeng besi",
+   "sebutan": "",
+   "jala": "^lamelar__",
+   "langkah": 6,
+   "bahan": "Besi, kulit",
+   "teks": "Baris lempeng besi kecil yang diikat tali kulit.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk berkeping",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 7,
+   "bahan": "Kulit, perunggu",
+   "teks": "Sabuk kulit dengan keping perunggu dan ujung panjang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_pedang",
+   "kat": "senjata",
+   "nama": "Pedang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, perak, kulit",
+   "teks": "Pedang bermata dua dengan bintik hias di gagang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "birka_helm",
+   "kat": "helm",
+   "nama": "Topi runcing berperak",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Sutra, wol, perak",
+   "teks": "Topi kain berkerucut perak dengan jumbai bola perak.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "birka_kapak",
+   "kat": "senjata",
+   "nama": "Kapak berjanggut lebar",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Kapak perang dengan mata melebar sekitar 18 cm.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "birka_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bundar",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Papan datar 86 cm dengan tonjolan besi, dicat merah dan pucat.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kerucut dan bola perak",
+   "teks": "Makam Bj 581 menyimpan ujung perak dan jumbai dari sebuah topi. Jumlah bola pada topi ini perkiraan kami.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pinggiran berbulu",
+   "teks": "Pinggiran tebal yang menghangatkan dahi dan telinga. Bagian ini perkiraan kami.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Topi sutra",
+   "teks": "Kain sutra biru yang dijahit meruncing. Sisa sutra ditemukan di makam, tetapi bentuk dan warnanya ditafsirkan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penjaga kota yang berpakaian gaya timur.",
+   "kenapa": "Birka berdagang sampai ke Sungai Volga dan Bizantium. Para penjaganya ikut memakai barang dan mode dari sana.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Topi kain berkerucut perak dengan jumbai bola perak.",
+   "kenapa": "Topi ini tanda kedudukan, dan peraknya mungkin buatan Kiev. Laporan yang kami baca tidak menyebut helm dari aula Birka.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Baris lempeng besi kecil yang diikat tali kulit.",
+   "kenapa": "Di Birka ditemukan sekitar 720 lempeng, dan hanya 267 yang bisa diteliti. Seorang ahli menduga sebagian hanya besi bekas.",
+   "t": 6
+  },
+  "perisai": {
+   "isi": "Papan datar 86 cm dengan tonjolan besi, dicat merah dan pucat.",
+   "kenapa": "Sisa perisai memang ada di aula, tetapi catnya sudah hilang. Warna dan polanya pilihan kami.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit setinggi mata kaki.",
+   "kenapa": "Sepatu ini mengikuti bentuk umum sepatu kulit abad ke-10. Kami tidak meniru satu sepatu tertentu dari Birka.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang bermata dua dengan bintik hias di gagang.",
+   "kenapa": "Para ahli menyebut pedang ini tipe E, dengan lekuk kecil di gagangnya. Pedang sejenis ada di makam Bj 581.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Jumlah, jenis, umur, dan asal lempeng Birka.",
+   "judul": "Lamellar armours of the Viking Age, Projekt Forlǫg",
+   "url": "https://sagy.vikingove.cz/en/lamellar-armours-of-the-viking-age/"
+  },
+  {
+   "klaim": "Aula prajurit, topi, dan pengaruh timur.",
+   "judul": "N. Price et al., Viking warrior women? Reassessing Birka chamber grave Bj.581, Antiquity, 2019",
+   "url": "https://www.cambridge.org/core/product/7CC691F69FAE51DDE905D27E049FADCD/core-reader"
+  },
+  {
+   "klaim": "Isi makam dan uji genomnya.",
+   "judul": "Birka grave Bj 581, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Birka_grave_Bj_581"
+  },
+  {
+   "klaim": "Pasukan garnisun dan hubungannya dengan timur.",
+   "judul": "The Birka Warrior, Medievalists.net",
+   "url": "https://www.medievalists.net/2008/09/the-birka-warrior-the-material-culture-of-a-martial-society/"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa ia memakai topi, bukan helm?",
+    [
+     0.029,
+     0.151,
+     0.063
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Topi ini tanda kedudukan, dan peraknya mungkin buatan Kiev. Laporan yang kami baca tidak menyebut helm dari aula Birka."
+   ],
+   [
+    "lamelar",
+    "Berapa lempeng yang ditemukan di Birka?",
+    [
+     0.083,
+     -0.457,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di Birka ditemukan sekitar 720 lempeng, dan hanya 267 yang bisa diteliti. Seorang ahli menduga sebagian hanya besi bekas."
+   ],
+   [
+    "rantai",
+    "Apakah rantai dan lempeng dipakai bersamaan?",
+    [
+     0.069,
+     -0.533,
+     0.096
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Rantai dan lempeng ada di aula yang sama, tetapi berserakan. Memakainya bersama adalah kemungkinan, bukan bukti."
+   ],
+   [
+    "kaftan",
+    "Dari mana pita sutranya?",
+    [
+     0.052,
+     -0.721,
+     0.112
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sutra datang lewat jalur dagang dari timur. Di makam Birka ditemukan sutra berhias perak. Potongan baju ini tafsiran."
+   ]
+  ]
+ }
+}

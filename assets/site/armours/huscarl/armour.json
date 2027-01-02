@@ -1,0 +1,940 @@
+{
+ "id": "huscarl",
+ "nama": "Huscarl di Hastings",
+ "tahun": 1066,
+ "tempat": "Hastings, Inggris, 1066",
+ "sub": "Hastings, Inggris",
+ "peta": {
+  "w": "britania",
+  "x": "Prajurit rumah tangga Raja Harold dengan rantai selutut dan kapak Dane dua tangan, menurut Permadani Bayeux."
+ },
+ "lambang": "huscarl housecarl hastings 1066 harold godwinson bayeux tapestry permadani kapak dane axe anglo saxon inggris england norman conquest perisai layang kite shield kumis moustache",
+ "pembuka": "Ia mengikuti barisan perisai Inggris pada Permadani Bayeux, bukan satu orang tertentu. Permadani itu disulam tidak lama sesudah pertempuran.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kulit_muda": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a7448",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.028,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9299",
+   "dua": true
+  },
+  "besi_helm": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#7e8187",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "kaus": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#26364e",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "sepatu_": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2a20",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_t": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4a2e",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8b3a28",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "oker": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b98a44",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#24405c",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tepi_perisai": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#b07f3c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rantai_k": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.028,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9299",
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "tudung",
+  "sabuk",
+  "pedang",
+  "helm",
+  "perisai",
+  "kapak"
+ ],
+ "ikut": {
+  "kumis": "rantai",
+  "janggut": "rantai",
+  "ketiak": "tunik"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "ketiak": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kumis": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tudung": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ],
+  "ketiak": [
+   3.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   7.02,
+   8.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   4,
+   0.45,
+   0.16
+  ],
+  [
+   4.6,
+   0.45,
+   0.17
+  ],
+  [
+   7,
+   0.45,
+   0.17
+  ],
+  [
+   7.6,
+   0.45,
+   0.28
+  ],
+  [
+   9,
+   0.45,
+   0.28
+  ],
+  [
+   9.6,
+   0.62,
+   0.28
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kaus kaki panjang",
+   "petak": 0,
+   "teks": "Kaus kaki wol panjang berwarna biru tua.",
+   "kenapa": "Permadani memperlihatkan kaki biru, hijau, merah, dan cokelat. Warna itu pilihan penyulam, bukan seragam.",
+   "tombol": "Pakai kaus kaki panjang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit rendah berwarna gelap.",
+   "kenapa": "Sepatu di permadani rendah dan agak runcing. Tali dan jahitannya tidak tergambar, jadi bagian itu perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tunik wol merah",
+   "petak": 2,
+   "teks": "Tunik berlengan panjang di bawah rantai.",
+   "kenapa": "Permadani hanya memperlihatkan ujung lengan tuniknya. Mungkin ada lapisan empuk juga, tetapi buktinya tidak ada.",
+   "tombol": "Pakai tunik wol merah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju rantai selutut",
+   "petak": 3,
+   "teks": "Rantai besi sampai lutut dengan tepi kuning tanah.",
+   "kenapa": "Penyulam menggambar tepi rantai mengelilingi tiap kaki. Mungkin maksudnya rok yang terbelah di depan dan belakang.",
+   "tombol": "Pasang baju rantai selutut",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tudung rantai",
+   "petak": 4,
+   "teks": "Rantai yang menutup kepala, leher, dan dagu.",
+   "kenapa": "Helm kerucut tidak menutup telinga dan leher. Tudung rantai menjaga bagian itu dari sabetan.",
+   "tombol": "Pasang tudung rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk pedang",
+   "petak": 5,
+   "teks": "Sabuk kulit sempit di atas rantai.",
+   "kenapa": "Sabuk membawa pedang dan menahan sebagian berat rantai di pinggul. Di permadani ia jarang terlihat, jadi ini perkiraan.",
+   "tombol": "Pakai sabuk pedang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang",
+   "petak": 6,
+   "teks": "Pedang lurus bermata dua dengan kepala gagang seperti kacang.",
+   "kenapa": "Gagang kapak bisa patah, dan kapak butuh ruang untuk diayun. Pedang menjadi cadangan saat musuh terlalu dekat.",
+   "tombol": "Ambil pedang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm kerucut",
+   "petak": 7,
+   "teks": "Helm runcing dengan batang besi di depan hidung.",
+   "kenapa": "Kedua pihak memang memakai helm yang hampir sama. Di permadani, orang Inggris dikenali dari kumis dan kapaknya.",
+   "tombol": "Pasang helm kerucut",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai layang-layang",
+   "petak": 8,
+   "teks": "Perisai panjang 112 cm, disandang dengan tali kulit.",
+   "kenapa": "Sebagian besar perisai di permadani meruncing ke bawah, tetapi beberapa orang Inggris masih memakai yang bundar.",
+   "tombol": "Ambil perisai layang-layang",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kapak Dane",
+   "petak": 9,
+   "teks": "Kapak bermata lebar 25 cm dengan gagang 1,25 meter.",
+   "kenapa": "Kapak Dane hanya 1 sampai 2 kg. Matanya lebar tetapi sangat tipis, kadang cuma 2 mm, jadi cepat diayun.",
+   "tombol": "Ambil kapak Dane",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Kaus kaki panjang",
+   "teks": "Kaus kaki wol panjang berwarna biru tua. Permadani memperlihatkan kaki biru, hijau, merah, dan cokelat. Warna itu pilihan penyulam, bukan seragam.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah berwarna gelap. Sepatu di permadani rendah dan agak runcing. Tali dan jahitannya tidak tergambar, jadi bagian itu perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol merah",
+   "teks": "Tunik berlengan panjang di bawah rantai. Permadani hanya memperlihatkan ujung lengan tuniknya. Mungkin ada lapisan empuk juga, tetapi buktinya tidak ada.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ],
+    [
+     "^ketiak__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai selutut",
+   "teks": "Rantai besi sampai lutut dengan tepi kuning tanah. Penyulam menggambar tepi rantai mengelilingi tiap kaki. Mungkin maksudnya rok yang terbelah di depan dan belakang.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "tudung",
+   "nama": "Tudung rantai",
+   "teks": "Rantai yang menutup kepala, leher, dan dagu. Helm kerucut tidak menutup telinga dan leher. Tudung rantai menjaga bagian itu dari sabetan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tudung__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk pedang",
+   "teks": "Sabuk kulit sempit di atas rantai. Sabuk membawa pedang dan menahan sebagian berat rantai di pinggul. Di permadani ia jarang terlihat, jadi ini perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang",
+   "teks": "Pedang lurus bermata dua dengan kepala gagang seperti kacang. Gagang kapak bisa patah, dan kapak butuh ruang untuk diayun. Pedang menjadi cadangan saat musuh terlalu dekat.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai layang-layang",
+   "teks": "Perisai panjang 112 cm, disandang dengan tali kulit. Sebagian besar perisai di permadani meruncing ke bawah, tetapi beberapa orang Inggris masih memakai yang bundar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak Dane",
+   "teks": "Kapak bermata lebar 25 cm dengan gagang 1,25 meter. Kapak Dane hanya 1 sampai 2 kg. Matanya lebar tetapi sangat tipis, kadang cuma 2 mm, jadi cepat diayun.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Rambut",
+   "teks": "Rambut pada manekin ini perkiraan kami. Hampir seluruhnya tertutup tudung rantai.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "kumis",
+   "nama": "Kumis",
+   "teks": "Di permadani orang Inggris sering berkumis, sedangkan orang Norman bercukur bersih.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kumis__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Ujung runcing",
+   "teks": "Tutup kecil tempat semua bilah bertemu. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hidung",
+   "nama": "Batang hidung",
+   "teks": "Batang besi yang menahan sabetan ke wajah. Helm di permadani hampir semua memilikinya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hidung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi",
+   "teks": "Pita besi yang mengikat tepi bawah helm. Di permadani pita ini sering berwarna lain.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_rusuk",
+   "nama": "Bilah tegak",
+   "teks": "Empat bilah besi yang mengikat keping helm. Garis seperti ini tergambar di permadani.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_rusuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah kerucut",
+   "teks": "Bentuk runcing membuat pukulan dari atas tergelincir ke samping.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "huscarl_celana",
+   "kat": "pakaian",
+   "nama": "Kaus kaki panjang",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Kaus kaki wol panjang berwarna biru tua.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah berwarna gelap.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol merah",
+   "sebutan": "",
+   "jala": "^(tunik|ketiak)__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan panjang di bawah rantai.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai selutut",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 4,
+   "bahan": "Besi, kulit",
+   "teks": "Rantai besi sampai lutut dengan tepi kuning tanah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_tudung",
+   "kat": "zirah",
+   "nama": "Tudung rantai",
+   "sebutan": "",
+   "jala": "^tudung__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Rantai yang menutup kepala, leher, dan dagu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk pedang",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, besi",
+   "teks": "Sabuk kulit sempit di atas rantai.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_pedang",
+   "kat": "senjata",
+   "nama": "Pedang",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang lurus bermata dua dengan kepala gagang seperti kacang.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "huscarl_helm",
+   "kat": "helm",
+   "nama": "Helm kerucut",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 8,
+   "bahan": "Besi",
+   "teks": "Helm runcing dengan batang besi di depan hidung.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_perisai",
+   "kat": "senjata",
+   "nama": "Perisai layang-layang",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 9,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai panjang 112 cm, disandang dengan tali kulit.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "huscarl_kapak",
+   "kat": "senjata",
+   "nama": "Kapak Dane",
+   "sebutan": "",
+   "jala": "^kapak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Kapak bermata lebar 25 cm dengan gagang 1,25 meter.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Ujung runcing",
+   "teks": "Tutup kecil tempat semua bilah bertemu. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Batang hidung",
+   "teks": "Batang besi yang menahan sabetan ke wajah. Helm di permadani hampir semua memilikinya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pita dahi",
+   "teks": "Pita besi yang mengikat tepi bawah helm. Di permadani pita ini sering berwarna lain.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Bilah tegak",
+   "teks": "Empat bilah besi yang mengikat keping helm. Garis seperti ini tergambar di permadani.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah kerucut",
+   "teks": "Bentuk runcing membuat pukulan dari atas tergelincir ke samping.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Prajurit raja dengan kapak dua tangan.",
+   "kenapa": "Ia bertarung dengan berjalan kaki. Semua pasukan Inggris di Hastings adalah infanteri, juga para bangsawannya.",
+   "t": 10
+  },
+  "helm": {
+   "isi": "Helm runcing dengan batang besi di depan hidung.",
+   "kenapa": "Kedua pihak memang memakai helm yang hampir sama. Di permadani, orang Inggris dikenali dari kumis dan kapaknya.",
+   "t": 8
+  },
+  "badan": {
+   "isi": "Rantai besi sampai lutut dengan tepi kuning tanah.",
+   "kenapa": "Penyulam menggambar tepi rantai mengelilingi tiap kaki. Mungkin maksudnya rok yang terbelah di depan dan belakang.",
+   "t": 4
+  },
+  "perisai": {
+   "isi": "Perisai panjang 112 cm, disandang dengan tali kulit.",
+   "kenapa": "Sebagian besar perisai di permadani meruncing ke bawah, tetapi beberapa orang Inggris masih memakai yang bundar.",
+   "t": 9
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah berwarna gelap.",
+   "kenapa": "Sepatu di permadani rendah dan agak runcing. Tali dan jahitannya tidak tergambar, jadi bagian itu perkiraan kami.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang lurus bermata dua dengan kepala gagang seperti kacang.",
+   "kenapa": "Gagang kapak bisa patah, dan kapak butuh ruang untuk diayun. Pedang menjadi cadangan saat musuh terlalu dekat.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Barisan perisai Inggris pada permadani.",
+   "judul": "Bayeux Tapestry, scene 52, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bayeuxtapestryscene52.jpg"
+  },
+  {
+   "klaim": "Siapa huscarl, tugas mereka, dan batas bukti kita.",
+   "judul": "The Men Who Fought with King Harold at Hastings, Medievalists.net",
+   "url": "https://www.medievalists.net/2025/10/the-men-who-fought-with-king-harold-at-hastings/"
+  },
+  {
+   "klaim": "Pasukan Inggris, rantai, helm, dan perisai di Hastings.",
+   "judul": "Battle of Hastings, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  },
+  {
+   "klaim": "Ukuran, berat, dan pemakai kapak Dane.",
+   "judul": "Dane axe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dane_axe"
+  },
+  {
+   "klaim": "Kumis, zirah, dan bentuk perisai pada permadani.",
+   "judul": "F. Birrell, Guide to the Bayeux Tapestry, 1914, Project Gutenberg",
+   "url": "https://gutenberg.org/cache/epub/65918/pg65918-images.html"
+  }
+ ],
+ "tur": {
+  "t": 10,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa helmnya sama dengan helm Norman?",
+    [
+     0.032,
+     0.126,
+     0.073
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Kedua pihak memang memakai helm yang hampir sama. Di permadani, orang Inggris dikenali dari kumis dan kapaknya."
+   ],
+   [
+    "rantai",
+    "Kenapa baju rantai di permadani seperti celana?",
+    [
+     0.065,
+     -0.627,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Penyulam menggambar tepi rantai mengelilingi tiap kaki. Mungkin maksudnya rok yang terbelah di depan dan belakang."
+   ],
+   [
+    "tunik",
+    "Apa yang ia pakai di bawah rantai?",
+    [
+     0.036,
+     -0.594,
+     0.088
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Permadani hanya memperlihatkan ujung lengan tuniknya. Mungkin ada lapisan empuk juga, tetapi buktinya tidak ada."
+   ],
+   [
+    "sabuk",
+    "Apa gunanya sabuk di atas rantai?",
+    [
+     0.014,
+     -0.601,
+     0.122
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sabuk membawa pedang dan menahan sebagian berat rantai di pinggul. Di permadani ia jarang terlihat, jadi ini perkiraan."
+   ]
+  ]
+ }
+}

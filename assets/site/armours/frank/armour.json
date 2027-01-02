@@ -1,0 +1,1019 @@
+{
+ "id": "frank",
+ "nama": "Bangsawan Frank",
+ "tahun": 525,
+ "tempat": "Krefeld-Gellep, Jerman, sekitar 525",
+ "sub": "Krefeld-Gellep, Jerman",
+ "peta": {
+  "w": "jerman",
+  "x": "Bangsawan Frank di tepi Rhein dengan helm emas, pedang bercincin, kapak lempar, dan tombak besi panjang."
+ },
+ "lambang": "frank franks frankish merovingia merovingian krefeld gellep 1782 arpvar spangenhelm fransiska francisca ango ring sword clovis chlodwig burg linn rhein rhine",
+ "pembuka": "Senjata dan helmnya mengikuti satu makam di Krefeld-Gellep yang tidak pernah dijarah. Pakaiannya kami ambil dari surat seorang bangsawan Romawi yang melihat iring-iringan seperti ini.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kulit_muda": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a7448",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.034,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#85878d",
+   "dua": true
+  },
+  "sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#d2a24a",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#dcae44",
+   "logam": 1,
+   "kasar": 0.24
+  },
+  "garnet": {
+   "jenis": "polos",
+   "warna": "#7c0f18",
+   "logam": 0,
+   "kasar": 0.14
+  },
+  "batu_putih": {
+   "jenis": "polos",
+   "warna": "#e4ddca",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "sepatu_bulu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6e4c30",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#c8b083",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8e2230",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#8c6f4b",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "wol_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#35583a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "tepi_jubah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#9a2636",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#e0d6bd",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "ukir_sepuh": {
+   "jenis": "ubin",
+   "peta": "gilt_c.webp",
+   "normal": "gilt_n.webp",
+   "orm": "gilt_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "sepatu",
+  "tunik",
+  "sabuk",
+  "pedang",
+  "sax",
+  "kapak",
+  "jubah",
+  "helm",
+  "ango",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "ango": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "kapak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sax": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   2.98,
+   99
+  ],
+  "telapak_kaki": [
+   1.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   8,
+   0.45,
+   0.16
+  ],
+  [
+   8.6,
+   0.45,
+   0.26
+  ],
+  [
+   9,
+   0.45,
+   0.26
+  ],
+  [
+   9.6,
+   0.46,
+   0.71
+  ],
+  [
+   10,
+   0.46,
+   0.71
+  ],
+  [
+   10.6,
+   0.71,
+   0.71
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol pendek sampai atas lutut.",
+   "kenapa": "Surat Sidonius hanya bilang lutut dan betis terbuka. Celana pendek di bawah tunik ini tambahan kami.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 1,
+   "teks": "Sepatu kulit berbulu sampai mata kaki.",
+   "kenapa": "Sidonius menggambarkan sepatunya begitu. Kulit yang bulunya dibiarkan lebih hangat dan lebih tahan air.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tunik pendek ketat",
+   "petak": 2,
+   "teks": "Tunik berlengan pendek sampai lutut, dengan lis merah.",
+   "kenapa": "Sidonius menulis tentang tunik ketat hampir sampai lutut, dengan lengan yang hanya menutup lengan atas. Warna ini pilihan kami.",
+   "tombol": "Pakai tunik pendek ketat",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk bertatah garnet",
+   "petak": 3,
+   "teks": "Sabuk kulit dengan gesper dan keping emas.",
+   "kenapa": "Logam berhias garnet memang ada di makam itu, tetapi bentuk sabuk ini kami susun sendiri.",
+   "tombol": "Pakai sabuk bertatah garnet",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang bercincin",
+   "petak": 4,
+   "teks": "Pedang bermata dua bergagang emas, dengan cincin di kepala gagang.",
+   "kenapa": "Cincin di gagang pedang mungkin hadiah seorang pemimpin kepada pengikut setianya, tanda sumpah di antara mereka.",
+   "tombol": "Ambil pedang bercincin",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pisau tusuk",
+   "petak": 5,
+   "teks": "Pisau bermata satu di sabuk, disebut sax.",
+   "kenapa": "Pisau pendek lebih mudah dipakai saat musuh terlalu dekat untuk ayunan pedang. Sax ini ada di makamnya.",
+   "tombol": "Ambil pisau tusuk",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kapak lempar",
+   "petak": 6,
+   "teks": "Kapak kecil bermata melengkung ke atas, disebut fransiska.",
+   "kenapa": "Sidonius menyebut kapak lempar di tangan pengiring pangeran. Gagang kayunya lapuk, jadi panjangnya perkiraan.",
+   "tombol": "Ambil kapak lempar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Jubah hijau bertepi merah",
+   "petak": 7,
+   "teks": "Jubah wol hijau dengan pinggiran merah, dikancing di bahu.",
+   "kenapa": "Warna jubah ini dari surat Sidonius: hijau dengan tepi merah tua. Brosnya perkiraan kami.",
+   "tombol": "Pakai jubah hijau bertepi merah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm bersepuh emas",
+   "petak": 8,
+   "teks": "Helm dari keping dan bilah perunggu bersepuh di atas rangka besi.",
+   "kenapa": "Helm emas ini mungkin jarang dipakai bertempur. Ia lebih cocok sebagai tanda pangkat. Di Eropa ada sekitar 30 helm sejenis.",
+   "tombol": "Pasang helm bersepuh emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak besi panjang",
+   "petak": 9,
+   "teks": "Tombak lempar dengan batang besi 164 cm, disebut ango.",
+   "kenapa": "Batang besi tidak bisa dipotong dengan pedang setelah tombak menancap di perisai. Gagang kayunya perkiraan.",
+   "tombol": "Ambil tombak besi panjang",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai bertonjolan besi",
+   "petak": 10,
+   "teks": "Perisai bundar 84 cm dengan keling sepuhan di tonjolannya.",
+   "kenapa": "Perisai aslinya tinggal tonjolan besi berpaku sepuhan. Papan kayunya perkiraan, dan tepi putihnya dari surat Sidonius.",
+   "tombol": "Ambil perisai bertonjolan besi",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol pendek sampai atas lutut. Surat Sidonius hanya bilang lutut dan betis terbuka. Celana pendek di bawah tunik ini tambahan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit berbulu sampai mata kaki. Sidonius menggambarkan sepatunya begitu. Kulit yang bulunya dibiarkan lebih hangat dan lebih tahan air.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik pendek ketat",
+   "teks": "Tunik berlengan pendek sampai lutut, dengan lis merah. Sidonius menulis tentang tunik ketat hampir sampai lutut, dengan lengan yang hanya menutup lengan atas. Warna ini pilihan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk bertatah garnet",
+   "teks": "Sabuk kulit dengan gesper dan keping emas. Logam berhias garnet memang ada di makam itu, tetapi bentuk sabuk ini kami susun sendiri.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bercincin",
+   "teks": "Pedang bermata dua bergagang emas, dengan cincin di kepala gagang. Cincin di gagang pedang mungkin hadiah seorang pemimpin kepada pengikut setianya, tanda sumpah di antara mereka.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "sax",
+   "nama": "Pisau tusuk",
+   "teks": "Pisau bermata satu di sabuk, disebut sax. Pisau pendek lebih mudah dipakai saat musuh terlalu dekat untuk ayunan pedang. Sax ini ada di makamnya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sax__"
+    ]
+   ]
+  },
+  {
+   "id": "kapak",
+   "nama": "Kapak lempar",
+   "teks": "Kapak kecil bermata melengkung ke atas, disebut fransiska. Sidonius menyebut kapak lempar di tangan pengiring pangeran. Gagang kayunya lapuk, jadi panjangnya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kapak__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah hijau bertepi merah",
+   "teks": "Jubah wol hijau dengan pinggiran merah, dikancing di bahu. Warna jubah ini dari surat Sidonius: hijau dengan tepi merah tua. Brosnya perkiraan kami.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "ango",
+   "nama": "Tombak besi panjang",
+   "teks": "Tombak lempar dengan batang besi 164 cm, disebut ango. Batang besi tidak bisa dipotong dengan pedang setelah tombak menancap di perisai. Gagang kayunya perkiraan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^ango__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai bertonjolan besi",
+   "teks": "Perisai bundar 84 cm dengan keling sepuhan di tonjolannya. Perisai aslinya tinggal tonjolan besi berpaku sepuhan. Papan kayunya perkiraan, dan tepi putihnya dari surat Sidonius.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_puncak",
+   "nama": "Kancing di puncak",
+   "teks": "Cakram kecil dengan kancing tempat bilah bertemu. Mungkin dulu ada hiasan yang dipasang di sini.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_puncak(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tirai",
+   "nama": "Tirai rantai leher",
+   "teks": "Cincin besi yang melindungi tengkuk. Seorang ahli mencatat helm Gellep memilikinya; panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_tirai(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dahi",
+   "nama": "Pita dahi bergambar",
+   "teks": "Di depan ada wajah manusia di antara dua singa. Di sekelilingnya sulur anggur dan burung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_dahi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua lempeng besi bersepuh yang menggantung di sisi wajah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_bilah",
+   "nama": "Enam bilah bersepuh",
+   "teks": "Bilah perunggu yang melebar di bawah, penuh tusukan tanda kecil.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_bilah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Keping kubah",
+   "teks": "Enam keping melengkung di antara bilah. Permukaannya juga bersepuh.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "frank_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol pendek sampai atas lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 2,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit berbulu sampai mata kaki.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik pendek ketat",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 3,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan pendek sampai lutut, dengan lis merah.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk bertatah garnet",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 4,
+   "bahan": "Kulit, emas, garnet",
+   "teks": "Sabuk kulit dengan gesper dan keping emas.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bercincin",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 5,
+   "bahan": "Besi, emas, batu putih",
+   "teks": "Pedang bermata dua bergagang emas, dengan cincin di kepala gagang.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "frank_sax",
+   "kat": "senjata",
+   "nama": "Pisau tusuk",
+   "sebutan": "sax",
+   "jala": "^sax__",
+   "langkah": 6,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pisau bermata satu di sabuk, disebut sax.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "frank_kapak",
+   "kat": "senjata",
+   "nama": "Kapak lempar",
+   "sebutan": "fransiska|francisca",
+   "jala": "^kapak__",
+   "langkah": 7,
+   "bahan": "Besi, kayu",
+   "teks": "Kapak kecil bermata melengkung ke atas, disebut fransiska.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "frank_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah hijau bertepi merah",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 8,
+   "bahan": "Wol",
+   "teks": "Jubah wol hijau dengan pinggiran merah, dikancing di bahu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_helm",
+   "kat": "helm",
+   "nama": "Helm bersepuh emas",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Besi, perunggu sepuhan",
+   "teks": "Helm dari keping dan bilah perunggu bersepuh di atas rangka besi.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "frank_ango",
+   "kat": "senjata",
+   "nama": "Tombak besi panjang",
+   "sebutan": "ango",
+   "jala": "^ango__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak lempar dengan batang besi 164 cm, disebut ango.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.5
+  },
+  {
+   "id": "frank_perisai",
+   "kat": "senjata",
+   "nama": "Perisai bertonjolan besi",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai bundar 84 cm dengan keling sepuhan di tonjolannya.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Kancing di puncak",
+   "teks": "Cakram kecil dengan kancing tempat bilah bertemu. Mungkin dulu ada hiasan yang dipasang di sini.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tirai rantai leher",
+   "teks": "Cincin besi yang melindungi tengkuk. Seorang ahli mencatat helm Gellep memilikinya; panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pita dahi bergambar",
+   "teks": "Di depan ada wajah manusia di antara dua singa. Di sekelilingnya sulur anggur dan burung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua lempeng besi bersepuh yang menggantung di sisi wajah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Enam bilah bersepuh",
+   "teks": "Bilah perunggu yang melebar di bawah, penuh tusukan tanda kecil.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Keping kubah",
+   "teks": "Enam keping melengkung di antara bilah. Permukaannya juga bersepuh.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Bangsawan dengan helm emas dan banyak senjata.",
+   "kenapa": "Ia membawa senjata untuk setiap jarak: kapak dan tombak untuk dilempar, pedang dan pisau untuk pertarungan dekat.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm dari keping dan bilah perunggu bersepuh di atas rangka besi.",
+   "kenapa": "Helm emas ini mungkin jarang dipakai bertempur. Ia lebih cocok sebagai tanda pangkat. Di Eropa ada sekitar 30 helm sejenis.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Tunik berlengan pendek sampai lutut, dengan lis merah.",
+   "kenapa": "Sidonius menulis tentang tunik ketat hampir sampai lutut, dengan lengan yang hanya menutup lengan atas. Warna ini pilihan kami.",
+   "t": 3
+  },
+  "perisai": {
+   "isi": "Perisai bundar 84 cm dengan keling sepuhan di tonjolannya.",
+   "kenapa": "Perisai aslinya tinggal tonjolan besi berpaku sepuhan. Papan kayunya perkiraan, dan tepi putihnya dari surat Sidonius.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit berbulu sampai mata kaki.",
+   "kenapa": "Sidonius menggambarkan sepatunya begitu. Kulit yang bulunya dibiarkan lebih hangat dan lebih tahan air.",
+   "t": 2
+  },
+  "senjata": {
+   "isi": "Pedang bermata dua bergagang emas, dengan cincin di kepala gagang.",
+   "kenapa": "Cincin di gagang pedang mungkin hadiah seorang pemimpin kepada pengikut setianya, tanda sumpah di antara mereka.",
+   "t": 5
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Isi makam, tanggal, dan tulisan pada kendi.",
+   "judul": "Fürstengrab des Arpvar, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/F%C3%BCrstengrab_des_Arpvar"
+  },
+  {
+   "klaim": "Pakaian dan senjata pengiring Pangeran Sigismer.",
+   "judul": "Sidonius Apollinaris, Letter IV.20, Roman Letters",
+   "url": "https://romanletters.org/letters/sidonius_apollinaris/4020/"
+  },
+  {
+   "klaim": "Tirai rantai pada helm Gellep.",
+   "judul": "S. Coupland, Carolingian Arms and Armor in the Ninth Century, De Re Militari",
+   "url": "https://deremilitari.org/?p=1588"
+  },
+  {
+   "klaim": "Foto helm dan tonjolan perisai di museum.",
+   "judul": "FrankFürstGrab.JPG, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:FrankF%C3%BCrstGrab.JPG"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Apakah helm emas ini dipakai bertempur?",
+    [
+     0.03,
+     0.109,
+     0.086
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Helm emas ini mungkin jarang dipakai bertempur. Ia lebih cocok sebagai tanda pangkat. Di Eropa ada sekitar 30 helm sejenis."
+   ],
+   [
+    "tunik",
+    "Kenapa lengannya pendek?",
+    [
+     0.063,
+     -0.528,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sidonius menulis tentang tunik ketat hampir sampai lutut, dengan lengan yang hanya menutup lengan atas. Warna ini pilihan kami."
+   ],
+   [
+    "tunik",
+    "Kenapa lengannya pendek?",
+    [
+     0.063,
+     -0.528,
+     0.086
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Sidonius menulis tentang tunik ketat hampir sampai lutut, dengan lengan yang hanya menutup lengan atas. Warna ini pilihan kami."
+   ],
+   [
+    "sabuk",
+    "Apakah sabuknya dari makam itu?",
+    [
+     0.031,
+     -0.594,
+     0.101
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Logam berhias garnet memang ada di makam itu, tetapi bentuk sabuk ini kami susun sendiri."
+   ]
+  ]
+ }
+}

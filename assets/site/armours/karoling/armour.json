@@ -1,0 +1,1036 @@
+{
+ "id": "karoling",
+ "nama": "Penunggang Karoling",
+ "tahun": 885,
+ "tempat": "Kerajaan Frank Barat, sekitar 885",
+ "sub": "Kerajaan Frank Barat",
+ "peta": {
+  "w": "prancis",
+  "x": "Penunggang Frank dari halaman kitab mazmur emas: baju sisik selutut, helm berpinggir runcing, dan tombak bersayap."
+ },
+ "lambang": "karoling carolingian frank frankish charlemagne karl agung psalterium aureum golden psalter st gallen joab yoab brunia byrnie sisik scale tombak bersayap winged spear ulfberht penunggang cavalry",
+ "pembuka": "Ia mengikuti gambar Yoab di Psalterium Aureum, kitab mazmur dari akhir abad ke-9. Helm seperti ini belum pernah ditemukan di tanah.",
+ "bahan": {
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "besi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#85878c",
+   "logam": 1,
+   "kasar": 0.42,
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kulit_muda": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a7448",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "celana_": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#e8e0cc",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "lilitan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.04,
+   "kuat": 0.45,
+   "warna": "#cfc3a4",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "sepatu_h": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b7048",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sepatu_t": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#324c31",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#d9c9a0",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pita_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#5f7d4c",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "alas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4d4334",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sisik_a": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#b4bcc4",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "sisik_b": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c8b98c",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "tepi_zirah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#ddd0ab",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "hitam": {
+   "jenis": "polos",
+   "warna": "#1d1a19",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#b8401f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "tepi_merah": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#8d2c17",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "helm_k": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#b9ad8c",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "helm_h": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#6f8a6c",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#cf9f4c",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.032,
+   "kuat": 0.5,
+   "warna": "#b9431f",
+   "kasar": 0.93,
+   "dua": true
+  },
+  "pucat": {
+   "jenis": "polos",
+   "warna": "#e2d8bd",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  }
+ },
+ "urut": [
+  "celana",
+  "lilit",
+  "sepatu",
+  "tunik",
+  "zirah",
+  "sabuk",
+  "pedang",
+  "jubah",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "jubah": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "lilit": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "zirah": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   3.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   8.02,
+   9.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   7,
+   0.45,
+   0.16
+  ],
+  [
+   7.6,
+   0.48,
+   0.16
+  ],
+  [
+   8,
+   0.48,
+   0.16
+  ],
+  [
+   8.6,
+   0.48,
+   0.24
+  ],
+  [
+   9,
+   0.48,
+   0.24
+  ],
+  [
+   9.6,
+   0.48,
+   0.83
+  ],
+  [
+   10,
+   0.48,
+   0.83
+  ],
+  [
+   10.6,
+   0.67,
+   0.83
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Kaus kaki panjang",
+   "petak": 0,
+   "teks": "Kaus kaki panjang berwarna putih.",
+   "kenapa": "Kaki Yoab digambar putih. Orang di dekatnya berkaki merah, hijau, dan cokelat, jadi warnanya bukan seragam.",
+   "tombol": "Pakai kaus kaki panjang",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lilitan betis",
+   "petak": 1,
+   "teks": "Kain linen yang melilit betis.",
+   "kenapa": "Lilitan kaki tidak jelas terlihat di gambar. Kami menambahkannya sebagai perkiraan dari kebiasaan berpakaian orang Frank.",
+   "tombol": "Pakai lilitan betis",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 2,
+   "teks": "Sepatu kulit rendah berwarna hijau.",
+   "kenapa": "Di gambar, sepatu Yoab memang hijau. Pelukisnya hanya memakai sedikit warna, jadi hijau ini belum tentu warna aslinya.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tunik krem",
+   "petak": 3,
+   "teks": "Tunik berlengan panjang dengan manset hijau.",
+   "kenapa": "Tunik Yoab hanya terlihat di lengan, longgar dengan manset hijau bertitik. Bagian di bawah baju sisik perkiraan.",
+   "tombol": "Pakai tunik krem",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Brunia sisik",
+   "petak": 4,
+   "teks": "Baju kulit penuh sisik logam sampai lutut, dengan tepi bertitik hitam.",
+   "kenapa": "Kita tidak yakin. Gambar baju sisik mungkin meniru seni Romawi Timur. Yang pasti, orang Frank punya zirah mahal bernama brunia.",
+   "tombol": "Pasang brunia sisik",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Sabuk kulit",
+   "petak": 5,
+   "teks": "Sabuk dengan gesper bersepuh di pinggang.",
+   "kenapa": "Di gambar, pinggang Yoab tertutup jubah. Sabuk ini perkiraan, karena pedangnya harus tergantung pada sesuatu.",
+   "tombol": "Pakai sabuk kulit",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Pedang Frank",
+   "petak": 6,
+   "teks": "Pedang bermata dua sekitar 95 cm dengan kepala gagang bercuping.",
+   "kenapa": "Ulfberht adalah nama pada sekitar 170 bilah abad ke-9 sampai ke-11. Di gambar Yoab tidak ada tulisan, jadi bilah ini polos.",
+   "tombol": "Ambil pedang Frank",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Jubah merah jingga",
+   "petak": 7,
+   "teks": "Jubah pendek yang dikancing bros bundar di bahu kanan.",
+   "kenapa": "Di gambar, Yoab menunggang kuda dengan jubah terpasang. Kita tidak tahu apakah jubah dilepas sebelum bertempur.",
+   "tombol": "Pakai jubah merah jingga",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Helm berpinggir",
+   "petak": 8,
+   "teks": "Helm dengan pinggiran yang naik di dahi dan meruncing di tengkuk.",
+   "kenapa": "Pinggiran yang turun di belakang melindungi tengkuk dari sabetan. Bentuk dan warna hijaunya mengikuti gambar Yoab.",
+   "tombol": "Pasang helm berpinggir",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tombak bersayap",
+   "petak": 9,
+   "teks": "Tombak 2,1 meter dengan dua sayap kecil di bawah mata.",
+   "kenapa": "Sayap kecil itu menahan tombak supaya tidak menancap terlalu dalam. Mungkin juga untuk menangkis senjata lawan.",
+   "tombol": "Ambil tombak bersayap",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Perisai cembung",
+   "petak": 10,
+   "teks": "Perisai bundar 80 cm dengan lis melengkung dan tonjolan runcing.",
+   "kenapa": "Garis di perisai ini mungkin lis logam berpaku yang menguatkan papan. Pemiliknya penunggang di belakang Yoab.",
+   "tombol": "Ambil perisai cembung",
+   "keyakinan": "ditafsirkan"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Kaus kaki panjang",
+   "teks": "Kaus kaki panjang berwarna putih. Kaki Yoab digambar putih. Orang di dekatnya berkaki merah, hijau, dan cokelat, jadi warnanya bukan seragam.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "lilit",
+   "nama": "Lilitan betis",
+   "teks": "Kain linen yang melilit betis. Lilitan kaki tidak jelas terlihat di gambar. Kami menambahkannya sebagai perkiraan dari kebiasaan berpakaian orang Frank.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^lilit__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah berwarna hijau. Di gambar, sepatu Yoab memang hijau. Pelukisnya hanya memakai sedikit warna, jadi hijau ini belum tentu warna aslinya.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik krem",
+   "teks": "Tunik berlengan panjang dengan manset hijau. Tunik Yoab hanya terlihat di lengan, longgar dengan manset hijau bertitik. Bagian di bawah baju sisik perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "zirah",
+   "nama": "Brunia sisik",
+   "teks": "Baju kulit penuh sisik logam sampai lutut, dengan tepi bertitik hitam. Kita tidak yakin. Gambar baju sisik mungkin meniru seni Romawi Timur. Yang pasti, orang Frank punya zirah mahal bernama brunia.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^zirah__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Sabuk kulit",
+   "teks": "Sabuk dengan gesper bersepuh di pinggang. Di gambar, pinggang Yoab tertutup jubah. Sabuk ini perkiraan, karena pedangnya harus tergantung pada sesuatu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang Frank",
+   "teks": "Pedang bermata dua sekitar 95 cm dengan kepala gagang bercuping. Ulfberht adalah nama pada sekitar 170 bilah abad ke-9 sampai ke-11. Di gambar Yoab tidak ada tulisan, jadi bilah ini polos.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "jubah",
+   "nama": "Jubah merah jingga",
+   "teks": "Jubah pendek yang dikancing bros bundar di bahu kanan. Di gambar, Yoab menunggang kuda dengan jubah terpasang. Kita tidak tahu apakah jubah dilepas sebelum bertempur.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^jubah__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak bersayap",
+   "teks": "Tombak 2,1 meter dengan dua sayap kecil di bawah mata. Sayap kecil itu menahan tombak supaya tidak menancap terlalu dalam. Mungkin juga untuk menangkis senjata lawan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai cembung",
+   "teks": "Perisai bundar 80 cm dengan lis melengkung dan tonjolan runcing. Garis di perisai ini mungkin lis logam berpaku yang menguatkan papan. Pemiliknya penunggang di belakang Yoab.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Pita puncak dan kancing dahi",
+   "teks": "Pita dari dahi ke belakang, dengan satu kancing bundar besar di depan. Keduanya jelas di gambar.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pita",
+   "nama": "Pita bertitik",
+   "teks": "Pita logam di sekeliling kepala dengan paku-paku kecil.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pita(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pinggiran",
+   "nama": "Pinggiran runcing",
+   "teks": "Pinggiran sempit di depan yang memanjang menjadi pelindung tengkuk.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_pinggiran(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah",
+   "teks": "Kubahnya hijau di gambar. Mungkin itu cat, mungkin cara pelukis menggambar besi.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "karoling_celana",
+   "kat": "pakaian",
+   "nama": "Kaus kaki panjang",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Kaus kaki panjang berwarna putih.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_lilit",
+   "kat": "pakaian",
+   "nama": "Lilitan betis",
+   "sebutan": "",
+   "jala": "^lilit__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Kain linen yang melilit betis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah berwarna hijau.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik krem",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 4,
+   "bahan": "Wol",
+   "teks": "Tunik berlengan panjang dengan manset hijau.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_zirah",
+   "kat": "zirah",
+   "nama": "Brunia sisik",
+   "sebutan": "brunia",
+   "jala": "^zirah__",
+   "langkah": 5,
+   "bahan": "Besi, perunggu, kulit",
+   "teks": "Baju kulit penuh sisik logam sampai lutut, dengan tepi bertitik hitam.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_sabuk",
+   "kat": "pakaian",
+   "nama": "Sabuk kulit",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 6,
+   "bahan": "Kulit, perunggu sepuhan",
+   "teks": "Sabuk dengan gesper bersepuh di pinggang.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_pedang",
+   "kat": "senjata",
+   "nama": "Pedang Frank",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 7,
+   "bahan": "Besi, kayu, kulit",
+   "teks": "Pedang bermata dua sekitar 95 cm dengan kepala gagang bercuping.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "karoling_jubah",
+   "kat": "pakaian",
+   "nama": "Jubah merah jingga",
+   "sebutan": "",
+   "jala": "^jubah__",
+   "langkah": 8,
+   "bahan": "Wol",
+   "teks": "Jubah pendek yang dikancing bros bundar di bahu kanan.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_helm",
+   "kat": "helm",
+   "nama": "Helm berpinggir",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 9,
+   "bahan": "Besi",
+   "teks": "Helm dengan pinggiran yang naik di dahi dan meruncing di tengkuk.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "karoling_tombak",
+   "kat": "senjata",
+   "nama": "Tombak bersayap",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 10,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak 2,1 meter dengan dua sayap kecil di bawah mata.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "karoling_perisai",
+   "kat": "senjata",
+   "nama": "Perisai cembung",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 11,
+   "bahan": "Kayu, kulit, besi",
+   "teks": "Perisai bundar 80 cm dengan lis melengkung dan tonjolan runcing.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Pita puncak dan kancing dahi",
+   "teks": "Pita dari dahi ke belakang, dengan satu kancing bundar besar di depan. Keduanya jelas di gambar.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pita bertitik",
+   "teks": "Pita logam di sekeliling kepala dengan paku-paku kecil.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Pinggiran runcing",
+   "teks": "Pinggiran sempit di depan yang memanjang menjadi pelindung tengkuk.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kubah",
+   "teks": "Kubahnya hijau di gambar. Mungkin itu cat, mungkin cara pelukis menggambar besi.",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penunggang kaya dengan zirah sisik dan jubah merah.",
+   "kenapa": "Ia turun dari kudanya di sini. Di kitab aslinya Yoab menunggang kuda oranye dengan tombak terangkat.",
+   "t": 11
+  },
+  "helm": {
+   "isi": "Helm dengan pinggiran yang naik di dahi dan meruncing di tengkuk.",
+   "kenapa": "Pinggiran yang turun di belakang melindungi tengkuk dari sabetan. Bentuk dan warna hijaunya mengikuti gambar Yoab.",
+   "t": 9
+  },
+  "badan": {
+   "isi": "Baju kulit penuh sisik logam sampai lutut, dengan tepi bertitik hitam.",
+   "kenapa": "Kita tidak yakin. Gambar baju sisik mungkin meniru seni Romawi Timur. Yang pasti, orang Frank punya zirah mahal bernama brunia.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai bundar 80 cm dengan lis melengkung dan tonjolan runcing.",
+   "kenapa": "Garis di perisai ini mungkin lis logam berpaku yang menguatkan papan. Pemiliknya penunggang di belakang Yoab.",
+   "t": 11
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah berwarna hijau.",
+   "kenapa": "Di gambar, sepatu Yoab memang hijau. Pelukisnya hanya memakai sedikit warna, jadi hijau ini belum tentu warna aslinya.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang bermata dua sekitar 95 cm dengan kepala gagang bercuping.",
+   "kenapa": "Ulfberht adalah nama pada sekitar 170 bilah abad ke-9 sampai ke-11. Di gambar Yoab tidak ada tulisan, jadi bilah ini polos.",
+   "t": 7
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Tanggal, asal, dan gambar dalam kitab.",
+   "judul": "Golden Psalter of St. Gallen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Golden_Psalter_of_St._Gallen"
+  },
+  {
+   "klaim": "Perdebatan helm dan sisik, pedang, tombak, perisai, dan harga.",
+   "judul": "S. Coupland, Carolingian Arms and Armor in the Ninth Century, De Re Militari",
+   "url": "https://deremilitari.org/?p=1588"
+  },
+  {
+   "klaim": "Gambar Yoab, halaman 140.",
+   "judul": "Psalterium aureum 140 Ioab.jpg, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Psalterium_aureum_140_Ioab.jpg"
+  },
+  {
+   "klaim": "Umur dan sebaran pedang Ulfberht.",
+   "judul": "Ulfberht swords, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulfberht_swords"
+  }
+ ],
+ "tur": {
+  "t": 11,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa pinggirannya turun di belakang?",
+    [
+     0.03,
+     0.121,
+     0.085
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Pinggiran yang turun di belakang melindungi tengkuk dari sabetan. Bentuk dan warna hijaunya mengikuti gambar Yoab."
+   ],
+   [
+    "zirah",
+    "Apakah orang Frank benar memakai baju sisik?",
+    [
+     0.046,
+     -0.518,
+     0.107
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kita tidak yakin. Gambar baju sisik mungkin meniru seni Romawi Timur. Yang pasti, orang Frank punya zirah mahal bernama brunia."
+   ],
+   [
+    "tunik",
+    "Apa yang terlihat dari tuniknya?",
+    [
+     0.04,
+     -0.625,
+     0.104
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Tunik Yoab hanya terlihat di lengan, longgar dengan manset hijau bertitik. Bagian di bawah baju sisik perkiraan."
+   ],
+   [
+    "sabuk",
+    "Apakah Yoab memakai sabuk?",
+    [
+     0.014,
+     -0.593,
+     0.125
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Di gambar, pinggang Yoab tertutup jubah. Sabuk ini perkiraan, karena pedangnya harus tergantung pada sesuatu."
+   ]
+  ]
+ }
+}

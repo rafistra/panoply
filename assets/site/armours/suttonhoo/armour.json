@@ -1,0 +1,1157 @@
+{
+ "id": "suttonhoo",
+ "nama": "Raja Sutton Hoo",
+ "tahun": 625,
+ "tempat": "Sutton Hoo, Suffolk, sekitar 625",
+ "sub": "Suffolk, Inggris",
+ "peta": {
+  "w": "britania",
+  "x": "Penguasa Anglo-Saxon dari makam kapal, dengan helm bertopeng, emas bertatah garnet, dan perisai burung dan naga."
+ },
+ "lambang": "sutton hoo raedwald rædwald east anglia anglo saxon suffolk ship burial makam kapal helm topeng masked helmet garnet cloisonne emas gold british museum mound 1",
+ "pembuka": "Semua benda berharganya mengikuti isi satu makam kapal di Suffolk. Helmnya hancur ketika ditemukan, jadi bentuk utuhnya mengikuti susunan ulang British Museum.",
+ "bahan": {
+  "rantai": {
+   "jenis": "anyam",
+   "tekstur": "mail",
+   "ubin": 0.028,
+   "kuat": 1.3,
+   "logam": 0.9,
+   "kasar": 0.44,
+   "warna": "#8f9298",
+   "dua": true
+  },
+  "besi_gelap": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.35,
+   "warna": "#5f6064",
+   "logam": 1,
+   "kasar": 0.5,
+   "dua": true
+  },
+  "kulit_sabuk": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#4b2c1a",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tali_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5f3a22",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sarung": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3b2417",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#50331f",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "tepi_sepatu": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3a2416",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "sol": {
+   "jenis": "polos",
+   "warna": "#2c1c12",
+   "logam": 0,
+   "kasar": 0.88
+  },
+  "kayu_tombak": {
+   "jenis": "polos",
+   "warna": "#8a6a44",
+   "logam": 0,
+   "kasar": 0.6
+  },
+  "papan": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.5,
+   "warna": "#8a6b47",
+   "kasar": 0.8,
+   "dua": true
+  },
+  "tali_pegangan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#4c321e",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "gagang": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.04,
+   "kuat": 0.6,
+   "warna": "#4a2d1c",
+   "kasar": 0.72,
+   "dua": true
+  },
+  "kulit_muda": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#9a7448",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "rambut_kepala": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62
+  },
+  "emas": {
+   "jenis": "polos",
+   "warna": "#d9a83f",
+   "logam": 1,
+   "kasar": 0.24
+  },
+  "timah": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#b9bbbd",
+   "logam": 1,
+   "kasar": 0.24,
+   "dua": true
+  },
+  "perunggu_sepuh": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.16,
+   "kuat": 0.2,
+   "warna": "#cf9d48",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "perak": {
+   "jenis": "polos",
+   "warna": "#cfcdc6",
+   "logam": 1,
+   "kasar": 0.28
+  },
+  "garnet": {
+   "jenis": "polos",
+   "warna": "#7c0f18",
+   "logam": 0,
+   "kasar": 0.14
+  },
+  "wol_tunik": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#7d2a22",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "pita_tenun": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.018,
+   "kuat": 0.9,
+   "warna": "#c8a04a",
+   "kasar": 0.85,
+   "dua": true
+  },
+  "wol_celana": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#5b4a38",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "wol_lilitan": {
+   "jenis": "anyam",
+   "tekstur": "weave",
+   "ubin": 0.05,
+   "kuat": 0.7,
+   "warna": "#8a6f4a",
+   "kasar": 0.95,
+   "dua": true
+  },
+  "kirab_kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#5a3822",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kirab_tepi": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#3c2415",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "muka": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7c1d1c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "kulit_tas": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#7a4f2c",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "lembaran": {
+   "jenis": "ubin",
+   "peta": "foils_c.webp",
+   "normal": "foils_n.webp",
+   "orm": "foils_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "topeng_ukir": {
+   "jenis": "ubin",
+   "peta": "mask_c.webp",
+   "normal": "mask_n.webp",
+   "orm": "mask_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "ukir_emas": {
+   "jenis": "ubin",
+   "peta": "gold_c.webp",
+   "normal": "gold_n.webp",
+   "orm": "gold_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "ukir_perisai": {
+   "jenis": "ubin",
+   "peta": "shieldgold_c.webp",
+   "normal": "shieldgold_n.webp",
+   "orm": "shieldgold_r.webp",
+   "logam": 1.0,
+   "kasar": 1.0,
+   "kuat": 1.0,
+   "dua": true
+  },
+  "kulit": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.1,
+   "kuat": 0.5,
+   "warna": "#6a4428",
+   "kasar": 0.66,
+   "dua": true
+  },
+  "baja": {
+   "jenis": "anyam",
+   "tekstur": "steel",
+   "ubin": 0.14,
+   "kuat": 0.2,
+   "warna": "#c3c6cb",
+   "logam": 1,
+   "kasar": 0.27,
+   "dua": true
+  },
+  "rambut": {
+   "jenis": "polos",
+   "warna": "#3a2a1e",
+   "logam": 0,
+   "kasar": 0.62,
+   "warnaTitik": true
+  }
+ },
+ "urut": [
+  "celana",
+  "lilit",
+  "sepatu",
+  "tunik",
+  "rantai",
+  "kirab",
+  "sabuk",
+  "pedang",
+  "tas",
+  "helm",
+  "tombak",
+  "perisai"
+ ],
+ "ikut": {
+  "janggut": "helm"
+ },
+ "tunda": [
+  "perisai"
+ ],
+ "datang": {
+  "celana": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "helm": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "janggut": [
+   0,
+   0.3,
+   0,
+   1.02
+  ],
+  "kirab": [
+   0,
+   0.05,
+   0.25,
+   1.08
+  ],
+  "lilit": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "pedang": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "perisai": [
+   0.15,
+   0,
+   0.32,
+   1
+  ],
+  "rantai": [
+   0,
+   0.45,
+   0,
+   1.1
+  ],
+  "sabuk": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "sepatu": [
+   0,
+   -0.12,
+   0.1,
+   1.1
+  ],
+  "tas": [
+   0,
+   0.03,
+   0.2,
+   1.1
+  ],
+  "tombak": [
+   -0.25,
+   0.05,
+   0.15,
+   1
+  ],
+  "tunik": [
+   0,
+   0.45,
+   0,
+   1.1
+  ]
+ },
+ "sembunyi": {
+  "tubuh": [
+   3.98,
+   99
+  ],
+  "telapak_kaki": [
+   2.98,
+   99
+  ],
+  "braies": [
+   0.98,
+   99
+  ]
+ },
+ "dekat": [
+  [
+   9.02,
+   10.02
+  ]
+ ],
+ "ruang": [
+  [
+   0,
+   0.45,
+   0.16
+  ],
+  [
+   9,
+   0.45,
+   0.16
+  ],
+  [
+   9.6,
+   0.45,
+   0.22
+  ],
+  [
+   10,
+   0.45,
+   0.22
+  ],
+  [
+   10.6,
+   0.46,
+   0.79
+  ],
+  [
+   11,
+   0.46,
+   0.79
+  ],
+  [
+   11.6,
+   0.73,
+   0.79
+  ]
+ ],
+ "langkah": [
+  {
+   "nama": "Celana wol",
+   "petak": 0,
+   "teks": "Celana wol sempit sampai mata kaki.",
+   "kenapa": "Baju dan celananya hampir seluruhnya lapuk. Hanya sisa kain kecil yang menempel pada logam. Warna dan potongannya perkiraan.",
+   "tombol": "Pakai celana wol",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lilitan betis",
+   "petak": 1,
+   "teks": "Pita wol yang melilit betis sampai bawah lutut.",
+   "kenapa": "Pita itu menahan celana dan menghangatkan kaki. Di makam ini tidak ada buktinya, jadi kami menebak dari kebiasaan masa itu.",
+   "tombol": "Pakai lilitan betis",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Sepatu kulit rendah",
+   "petak": 2,
+   "teks": "Sepatu kulit rendah dengan sol tipis.",
+   "kenapa": "Ada sisa beberapa sepatu kulit, tetapi bentuknya sulit dibaca. Sepatu ini perkiraan kami.",
+   "tombol": "Pakai sepatu kulit rendah",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Tunik wol berpita",
+   "petak": 3,
+   "teks": "Tunik merah sampai dekat lutut, dengan pita tenun di tepinya.",
+   "kenapa": "Merah dari akar tumbuhan adalah warna yang disukai orang kaya pada masa itu. Untuk raja ini, warnanya tebakan kami.",
+   "tombol": "Pakai tunik wol berpita",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Baju rantai",
+   "petak": 4,
+   "teks": "Baju cincin besi sampai paha, berlengan pendek.",
+   "kenapa": "Baju rantai aslinya terlipat dan berkarat menjadi satu gumpalan. Cincin yang dilas berselang dengan cincin yang dikeling.",
+   "tombol": "Pasang baju rantai",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Kirab kulit dan kancing bahu",
+   "petak": 5,
+   "teks": "Kulit tebal di dada dan punggung, disatukan dua kancing emas di bahu.",
+   "kenapa": "Kancing emasnya nyata, 12,7 cm. Baju kulitnya dugaan, karena kancing itu punya lubang jahitan untuk kulit atau kain tebal.",
+   "tombol": "Pasang bagian ini",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Gesper emas besar",
+   "petak": 6,
+   "teks": "Gesper emas berat 412,7 gram, penuh hewan yang saling melilit.",
+   "kenapa": "Paling sedikit ada 13 hewan pada gesper aslinya. Badan mereka memanjang seperti pita dan saling menggigit. Ukiran kami meniru gayanya saja.",
+   "tombol": "Pakai gesper emas besar",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pedang bergagang emas",
+   "petak": 7,
+   "teks": "Pedang dalam sarung kayu berlapis kulit, dengan kepala gagang garnet.",
+   "kenapa": "Pandai besinya memilin batang-batang besi, lalu menempanya menjadi satu bilah. Hasilnya motif seperti riak air.",
+   "tombol": "Ambil pedang bergagang emas",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tas berhias garnet",
+   "petak": 8,
+   "teks": "Kantong kulit dengan tutup 19 cm, tergantung di sabuk.",
+   "kenapa": "Ada 37 koin emas, tiga keping polos, dan dua batangan kecil. Semua koinnya dari bengkel uang yang berbeda di negeri Frank.",
+   "tombol": "Pakai tas berhias garnet",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Helm bertopeng",
+   "petak": 9,
+   "teks": "Kubah besi berlapis lembaran logam bergambar, dengan topeng, pelindung pipi, dan pelindung tengkuk.",
+   "kenapa": "Ruang makamnya runtuh dan meremukkan helm itu menjadi lebih dari 500 keping. Model kami memperlihatkannya saat masih baru.",
+   "tombol": "Pasang helm bertopeng",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tombak",
+   "petak": 10,
+   "teks": "Tombak bermata daun, panjangnya sekitar 2,1 meter.",
+   "kenapa": "Ada beberapa tombak di makam itu, termasuk tiga tombak lempar berkait. Gagang kayunya lapuk, jadi panjangnya perkiraan.",
+   "tombol": "Ambil tombak",
+   "keyakinan": "ditafsirkan"
+  },
+  {
+   "nama": "Perisai burung dan naga",
+   "petak": 11,
+   "teks": "Perisai bundar 91 cm dengan burung pemangsa dan naga bersayap.",
+   "kenapa": "Hewan kuat mungkin dipercaya melindungi pemiliknya. Hiasan serupa ada di makam kapal Swedia, jadi kedua daerah itu berhubungan.",
+   "tombol": "Ambil perisai burung dan naga",
+   "keyakinan": "terbukti"
+  }
+ ],
+ "bagian": [
+  {
+   "id": "celana",
+   "nama": "Celana wol",
+   "teks": "Celana wol sempit sampai mata kaki. Baju dan celananya hampir seluruhnya lapuk. Hanya sisa kain kecil yang menempel pada logam. Warna dan potongannya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^celana__"
+    ]
+   ]
+  },
+  {
+   "id": "lilit",
+   "nama": "Lilitan betis",
+   "teks": "Pita wol yang melilit betis sampai bawah lutut. Pita itu menahan celana dan menghangatkan kaki. Di makam ini tidak ada buktinya, jadi kami menebak dari kebiasaan masa itu.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^lilit__"
+    ]
+   ]
+  },
+  {
+   "id": "sepatu",
+   "nama": "Sepatu kulit rendah",
+   "teks": "Sepatu kulit rendah dengan sol tipis. Ada sisa beberapa sepatu kulit, tetapi bentuknya sulit dibaca. Sepatu ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^sepatu__"
+    ]
+   ]
+  },
+  {
+   "id": "tunik",
+   "nama": "Tunik wol berpita",
+   "teks": "Tunik merah sampai dekat lutut, dengan pita tenun di tepinya. Merah dari akar tumbuhan adalah warna yang disukai orang kaya pada masa itu. Untuk raja ini, warnanya tebakan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^tunik__"
+    ]
+   ]
+  },
+  {
+   "id": "rantai",
+   "nama": "Baju rantai",
+   "teks": "Baju cincin besi sampai paha, berlengan pendek. Baju rantai aslinya terlipat dan berkarat menjadi satu gumpalan. Cincin yang dilas berselang dengan cincin yang dikeling.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^rantai__"
+    ]
+   ]
+  },
+  {
+   "id": "kirab",
+   "nama": "Kirab kulit dan kancing bahu",
+   "teks": "Kulit tebal di dada dan punggung, disatukan dua kancing emas di bahu. Kancing emasnya nyata, 12,7 cm. Baju kulitnya dugaan, karena kancing itu punya lubang jahitan untuk kulit atau kain tebal.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^kirab__"
+    ]
+   ]
+  },
+  {
+   "id": "sabuk",
+   "nama": "Gesper emas besar",
+   "teks": "Paling sedikit ada 13 hewan pada gesper aslinya. Badan mereka memanjang seperti pita dan saling menggigit. Ukiran kami meniru gayanya saja.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^sabuk__"
+    ]
+   ]
+  },
+  {
+   "id": "pedang",
+   "nama": "Pedang bergagang emas",
+   "teks": "Pedang dalam sarung kayu berlapis kulit, dengan kepala gagang garnet. Pandai besinya memilin batang-batang besi, lalu menempanya menjadi satu bilah. Hasilnya motif seperti riak air.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^pedang__"
+    ]
+   ]
+  },
+  {
+   "id": "tas",
+   "nama": "Tas berhias garnet",
+   "teks": "Kantong kulit dengan tutup 19 cm, tergantung di sabuk. Ada 37 koin emas, tiga keping polos, dan dua batangan kecil. Semua koinnya dari bengkel uang yang berbeda di negeri Frank.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^tas__"
+    ]
+   ]
+  },
+  {
+   "id": "tombak",
+   "nama": "Tombak",
+   "teks": "Tombak bermata daun, panjangnya sekitar 2,1 meter. Ada beberapa tombak di makam itu, termasuk tiga tombak lempar berkait. Gagang kayunya lapuk, jadi panjangnya perkiraan.",
+   "keyakinan": "ditafsirkan",
+   "kena": [
+    [
+     "^tombak__"
+    ]
+   ]
+  },
+  {
+   "id": "perisai",
+   "nama": "Perisai burung dan naga",
+   "teks": "Perisai bundar 91 cm dengan burung pemangsa dan naga bersayap. Hewan kuat mungkin dipercaya melindungi pemiliknya. Hiasan serupa ada di makam kapal Swedia, jadi kedua daerah itu berhubungan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^perisai__"
+    ]
+   ]
+  },
+  {
+   "id": "janggut",
+   "nama": "Janggut",
+   "teks": "Rambut dan janggut pada manekin ini perkiraan kami.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^janggut__"
+    ]
+   ]
+  },
+  {
+   "id": "helm_jambul",
+   "nama": "Jambul bertatah perak",
+   "teks": "Pipa besi dari dahi ke tengkuk, bertatah kawat perak. Di kedua ujungnya ada kepala naga bermata garnet.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_jambul(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_hidung",
+   "nama": "Hidung dan kumis",
+   "teks": "Perunggu cor bersepuh. Di bawah hidungnya ada dua lubang kecil untuk bernapas.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_hidung(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_alis",
+   "nama": "Alis bersayap",
+   "teks": "Alis perunggu bertatah kawat perak, dengan deret garnet di bawahnya. Ujung luarnya kepala babi hutan.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_alis(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_topeng",
+   "nama": "Topeng wajah",
+   "teks": "Lembar besi yang menutup wajah, dilapisi pita anyaman kecil. Pita-pitanya menyebar dari hidung.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_topeng(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pipi",
+   "nama": "Pelindung pipi",
+   "teks": "Dua lempeng besar yang digantung pada tali kulit. Mereka hampir bertemu dengan topeng.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pipi(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tengkuk",
+   "nama": "Pelindung tengkuk",
+   "teks": "Lembar besi yang melebar seperti kipas di belakang leher. Ia menahan pukulan dari belakang.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_tengkuk(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_alur",
+   "nama": "Lis berusuk",
+   "teks": "Lis logam beralur yang menjepit tepi setiap gambar. Paku kecil menahannya pada kubah.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_alur(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_pelat",
+   "nama": "Lembaran bergambar",
+   "teks": "Perunggu tipis berlapis timah. Gambarnya dua penari bertopi tanduk, penunggang kuda, dan hewan berjalin. Kami menggambarnya ulang menurut polanya.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_pelat(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_kubah",
+   "nama": "Kubah besi",
+   "teks": "Kubahnya ditempa dari satu lembar besi. Ini tidak lazim untuk masa itu.",
+   "keyakinan": "terbukti",
+   "kena": [
+    [
+     "^kabuto_kubah(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_tali",
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_tali(__|$)"
+    ]
+   ]
+  },
+  {
+   "id": "helm_dalam",
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan",
+   "kena": [
+    [
+     "^kabuto_dalam(__|$)"
+    ]
+   ]
+  }
+ ],
+ "inventaris": [
+  {
+   "id": "suttonhoo_celana",
+   "kat": "pakaian",
+   "nama": "Celana wol",
+   "sebutan": "",
+   "jala": "^celana__",
+   "langkah": 1,
+   "bahan": "Wol",
+   "teks": "Celana wol sempit sampai mata kaki.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_lilit",
+   "kat": "pakaian",
+   "nama": "Lilitan betis",
+   "sebutan": "",
+   "jala": "^lilit__",
+   "langkah": 2,
+   "bahan": "Wol",
+   "teks": "Pita wol yang melilit betis sampai bawah lutut.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_sepatu",
+   "kat": "pakaian",
+   "nama": "Sepatu kulit rendah",
+   "sebutan": "",
+   "jala": "^sepatu__",
+   "langkah": 3,
+   "bahan": "Kulit",
+   "teks": "Sepatu kulit rendah dengan sol tipis.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_tunik",
+   "kat": "pakaian",
+   "nama": "Tunik wol berpita",
+   "sebutan": "",
+   "jala": "^tunik__",
+   "langkah": 4,
+   "bahan": "Wol",
+   "teks": "Tunik merah sampai dekat lutut, dengan pita tenun di tepinya.",
+   "keyakinan": "perkiraan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_rantai",
+   "kat": "zirah",
+   "nama": "Baju rantai",
+   "sebutan": "",
+   "jala": "^rantai__",
+   "langkah": 5,
+   "bahan": "Besi",
+   "teks": "Baju cincin besi sampai paha, berlengan pendek.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_kirab",
+   "kat": "zirah",
+   "nama": "Kirab kulit dan kancing bahu",
+   "sebutan": "",
+   "jala": "^kirab__",
+   "langkah": 6,
+   "bahan": "Kulit, emas, garnet, kaca",
+   "teks": "Kulit tebal di dada dan punggung, disatukan dua kancing emas di bahu.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_sabuk",
+   "kat": "pakaian",
+   "nama": "Gesper emas besar",
+   "sebutan": "",
+   "jala": "^sabuk__",
+   "langkah": 7,
+   "bahan": "Emas, kulit",
+   "teks": "Gesper emas berat 412,7 gram, penuh hewan yang saling melilit.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_pedang",
+   "kat": "senjata",
+   "nama": "Pedang bergagang emas",
+   "sebutan": "",
+   "jala": "^pedang__",
+   "langkah": 8,
+   "bahan": "Besi, emas, garnet",
+   "teks": "Pedang dalam sarung kayu berlapis kulit, dengan kepala gagang garnet.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "suttonhoo_tas",
+   "kat": "pakaian",
+   "nama": "Tas berhias garnet",
+   "sebutan": "",
+   "jala": "^tas__",
+   "langkah": 9,
+   "bahan": "Emas, garnet, kaca, kulit",
+   "teks": "Kantong kulit dengan tutup 19 cm, tergantung di sabuk.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_helm",
+   "kat": "helm",
+   "nama": "Helm bertopeng",
+   "sebutan": "",
+   "jala": "helm",
+   "langkah": 10,
+   "bahan": "Besi, perunggu, perak, garnet",
+   "teks": "Kubah besi berlapis lembaran logam bergambar, dengan topeng, pelindung pipi, dan pelindung tengkuk.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  },
+  {
+   "id": "suttonhoo_tombak",
+   "kat": "senjata",
+   "nama": "Tombak",
+   "sebutan": "",
+   "jala": "^tombak__",
+   "langkah": 11,
+   "bahan": "Besi, kayu",
+   "teks": "Tombak bermata daun, panjangnya sekitar 2,1 meter.",
+   "keyakinan": "ditafsirkan",
+   "az": 0.35,
+   "el": 0.08,
+   "gulir": 0.75
+  },
+  {
+   "id": "suttonhoo_perisai",
+   "kat": "senjata",
+   "nama": "Perisai burung dan naga",
+   "sebutan": "",
+   "jala": "^perisai__",
+   "langkah": 12,
+   "bahan": "Kayu, kulit, perunggu, besi",
+   "teks": "Perisai bundar 91 cm dengan burung pemangsa dan naga bersayap.",
+   "keyakinan": "terbukti",
+   "az": 0.35,
+   "el": 0.08
+  }
+ ],
+ "bongkar": [
+  {
+   "nama": "Helm utuh",
+   "teks": "Geser untuk melihat susunan helm ini dari luar ke dalam."
+  },
+  {
+   "nama": "Jambul bertatah perak",
+   "teks": "Pipa besi dari dahi ke tengkuk, bertatah kawat perak. Di kedua ujungnya ada kepala naga bermata garnet.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Hidung dan kumis",
+   "teks": "Perunggu cor bersepuh. Di bawah hidungnya ada dua lubang kecil untuk bernapas.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Alis bersayap",
+   "teks": "Alis perunggu bertatah kawat perak, dengan deret garnet di bawahnya. Ujung luarnya kepala babi hutan.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Topeng wajah",
+   "teks": "Lembar besi yang menutup wajah, dilapisi pita anyaman kecil. Pita-pitanya menyebar dari hidung.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung pipi",
+   "teks": "Dua lempeng besar yang digantung pada tali kulit. Mereka hampir bertemu dengan topeng.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Pelindung tengkuk",
+   "teks": "Lembar besi yang melebar seperti kipas di belakang leher. Ia menahan pukulan dari belakang.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lis berusuk",
+   "teks": "Lis logam beralur yang menjepit tepi setiap gambar. Paku kecil menahannya pada kubah.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Lembaran bergambar",
+   "teks": "Perunggu tipis berlapis timah. Gambarnya dua penari bertopi tanduk, penunggang kuda, dan hewan berjalin. Kami menggambarnya ulang menurut polanya.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Kubah besi",
+   "teks": "Kubahnya ditempa dari satu lembar besi. Ini tidak lazim untuk masa itu.",
+   "keyakinan": "terbukti"
+  },
+  {
+   "nama": "Tali dagu",
+   "teks": "Tali kulit yang menahan helm saat kepala bergerak. Bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  },
+  {
+   "nama": "Lapisan dalam",
+   "teks": "Lapisan kain atau kulit supaya logam tidak langsung mengenai kepala. Bagian seperti ini jarang selamat, jadi bentuknya perkiraan.",
+   "keyakinan": "perkiraan"
+  }
+ ],
+ "banding": {
+  "semua": {
+   "isi": "Penguasa berhelm topeng dengan emas dan garnet.",
+   "kenapa": "Wajah topengnya juga seekor burung. Alisnya sayap, hidungnya badan, dan kumisnya ekor.",
+   "t": 12
+  },
+  "helm": {
+   "isi": "Kubah besi berlapis lembaran logam bergambar, dengan topeng, pelindung pipi, dan pelindung tengkuk.",
+   "kenapa": "Ruang makamnya runtuh dan meremukkan helm itu menjadi lebih dari 500 keping. Model kami memperlihatkannya saat masih baru.",
+   "t": 10
+  },
+  "badan": {
+   "isi": "Baju cincin besi sampai paha, berlengan pendek.",
+   "kenapa": "Baju rantai aslinya terlipat dan berkarat menjadi satu gumpalan. Cincin yang dilas berselang dengan cincin yang dikeling.",
+   "t": 5
+  },
+  "perisai": {
+   "isi": "Perisai bundar 91 cm dengan burung pemangsa dan naga bersayap.",
+   "kenapa": "Hewan kuat mungkin dipercaya melindungi pemiliknya. Hiasan serupa ada di makam kapal Swedia, jadi kedua daerah itu berhubungan.",
+   "t": 12
+  },
+  "kaki": {
+   "isi": "Sepatu kulit rendah dengan sol tipis.",
+   "kenapa": "Ada sisa beberapa sepatu kulit, tetapi bentuknya sulit dibaca. Sepatu ini perkiraan kami.",
+   "t": 3
+  },
+  "senjata": {
+   "isi": "Pedang dalam sarung kayu berlapis kulit, dengan kepala gagang garnet.",
+   "kenapa": "Pandai besinya memilin batang-batang besi, lalu menempanya menjadi satu bilah. Hasilnya motif seperti riak air.",
+   "t": 8
+  }
+ },
+ "sumber": [
+  {
+   "klaim": "Bahan, gambar, dan penyusunan ulang helm.",
+   "judul": "Sutton Hoo helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sutton_Hoo_helmet"
+  },
+  {
+   "klaim": "Galian 1939, kapal, emas, pedang, rantai, dan tombak.",
+   "judul": "Sutton Hoo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sutton_Hoo"
+  },
+  {
+   "klaim": "Ukuran dan isi tas.",
+   "judul": "Purse lid from the ship burial at Sutton Hoo, British Museum, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/purse-lid-from-the-ship-burial-at-sutton-hoo/2gEt0nsMJ7_S7w?hl=en"
+  },
+  {
+   "klaim": "Ringkasan makam dari museum.",
+   "judul": "Sutton Hoo, British Museum, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/story/-wXhwCPNMxMA8A"
+  },
+  {
+   "klaim": "Berat dan hewan pada gesper.",
+   "judul": "Gold belt buckle from the ship burial at Sutton Hoo, British Museum, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/gold-belt-buckle-from-the-ship-burial-at-sutton-hoo/ywGloVQL6jfErg"
+  }
+ ],
+ "tur": {
+  "t": 12,
+  "henti": [
+   [
+    "helm_kubah",
+    "Kenapa helm aslinya terlihat cokelat dan rusak?",
+    [
+     0.028,
+     0.093,
+     0.103
+    ],
+    0.35,
+    0.1,
+    0.62,
+    "Ruang makamnya runtuh dan meremukkan helm itu menjadi lebih dari 500 keping. Model kami memperlihatkannya saat masih baru."
+   ],
+   [
+    "rantai",
+    "Seperti apa baju rantai aslinya?",
+    [
+     0.079,
+     -0.484,
+     0.096
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Baju rantai aslinya terlipat dan berkarat menjadi satu gumpalan. Cincin yang dilas berselang dengan cincin yang dikeling."
+   ],
+   [
+    "kirab",
+    "Apakah baju kulit ini nyata?",
+    [
+     0.064,
+     -0.193,
+     0.065
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Kancing emasnya nyata, 12,7 cm. Baju kulitnya dugaan, karena kancing itu punya lubang jahitan untuk kulit atau kain tebal."
+   ],
+   [
+    "tunik",
+    "Kenapa tuniknya merah?",
+    [
+     0.088,
+     -0.744,
+     0.103
+    ],
+    0.35,
+    0.08,
+    0.95,
+    "Merah dari akar tumbuhan adalah warna yang disukai orang kaya pada masa itu. Untuk raja ini, warnanya tebakan kami."
+   ]
+  ]
+ }
+}
